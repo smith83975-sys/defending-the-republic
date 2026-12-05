@@ -539,14 +539,17 @@ h2{border-bottom-color:var(--gold)}
 .acc-photo img{width:160px;max-width:100%;height:auto;display:block;border:1px solid #16264a;background:#e8edf6}
 .acc-photo figcaption{font-size:.75rem;line-height:1.35;color:#333;padding:6px 0 0}
 .acc-meta{flex:1;min-width:200px}
-.acc-lead{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;margin:12px 0;padding:12px;background:#f5efe3;color:#1c2a44;border:1px solid #c8a24a99;border-radius:14px}
-.acc-lead-photo{margin:0;flex:none;width:140px}
-.acc-lead-photo img{width:140px;height:auto;display:block;border:1px solid #16264a;background:#e8edf6}
-.acc-lead-name{font-weight:700;font-size:1.08rem;margin:0 0 6px;color:#1c2a44}
-.acc-lead p{margin:0 0 6px;color:#1c2a44;line-height:1.4}
-.acc-lead .src,.acc-lead p.src,.case-hero .acc-lead .src,.case-hero .acc-lead p.src,.acc-lead .src a,.case-hero .acc-lead .src a{color:#333!important}
-.acc-lead a{text-decoration:underline}
-@media (max-width:420px){.acc-lead-photo,.acc-lead-photo img{width:120px}}
+.case-pair-wrap{margin:10px 0 14px;padding:10px;background:#f5efe3;color:#1c2a44;border:1px solid #c8a24a99;border-radius:14px}
+.case-pair{display:flex;flex-wrap:nowrap;gap:8px;align-items:flex-start}
+.case-pair>figure{flex:1 1 0;min-width:0;margin:0}
+.case-pair img{width:100%;height:168px;object-fit:cover;object-position:50% 18%;display:block;border:1px solid #16264a;background:#e8edf6}
+.case-pair figure:last-child img{object-position:50% 12%}
+.case-pair figcaption{font-size:.7rem;line-height:1.3;color:#1c2a44;padding:6px 1px 0}
+.case-pair .who{display:block;font-weight:700;font-size:.78rem;color:#1c2a44;margin:0 0 2px}
+.case-pair .src,.case-pair .src a,.case-pair-wrap .src,.case-pair-wrap .src a,.case-hero .case-pair-wrap .src,.case-hero .case-pair-wrap p.src,.case-hero .case-pair-wrap .src a{color:#333!important}
+.case-pair a,.case-pair-wrap a{text-decoration:underline}
+.case-charge{margin:8px 0 0;font-size:.88rem;line-height:1.4;color:#1c2a44}
+@media (max-width:420px){.case-pair{gap:6px}.case-pair img{height:150px}.case-pair figcaption{font-size:.65rem}.case-pair .who{font-size:.72rem}}
 .acc-kv{display:grid;grid-template-columns:minmax(110px,32%) 1fr;gap:4px 10px;margin:6px 0}
 .acc-kv dt{font-weight:700;color:#16264a}.acc-kv dd{margin:0;overflow-wrap:anywhere;color:#111}
 .acc-kv .na{color:#555;font-style:italic}

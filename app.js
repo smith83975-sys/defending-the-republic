@@ -340,11 +340,11 @@ const POP = {
     const nat = c.timeline.filter(r => r.scope === "national");
     const late = nat.filter(r => r.first && (r.days_after || 0) >= th).length; const none = nat.filter(r => !r.first).length;
     const skip = ownersOf(c.timeline.filter(r => r.outlet_id && (r.days_after == null || r.days_after >= th)).map(r => r.outlet_id));
-    return { title: c.title, html: `<p class="kicker">Flagship Blackout case study · ${esc(c.date)}</p><div class="memorial pop">${portrait(person, 150)}<p class="big">${esc(c.summary)}</p></div>
+    const pair = casePhotoPair("case:" + id, person, id === "iryna-zarutska" ? "23" : "");
+    return { title: c.title, html: `<p class="kicker">Flagship Blackout case study · ${esc(c.date)}</p>${pair || `<div class="memorial pop">${portrait(person, 150)}</div>`}<p class="big">${esc(c.summary)}</p>
       <div class="stats"><div class="stat"><b>${late}</b><span>of ${nat.length} national outlets first ran it ${th}+ days after the first report</span></div><div class="stat"><b>${none}</b><span>national outlets with no item found in the index</span></div></div>
       ${malfFor("case", c)}
       <h3>Reported facts (cited)</h3><ul>${c.facts.map(f => `<li>${f.label ? statusTag(f.label) + " " : ""}${esc(f.text)} ${f.url ? `<a href="${esc(f.url)}" ${NEWTAB}>[source]</a>` : ""}</li>`).join("")}</ul>
-      ${accusedLead("case:" + c.id)}
       ${xEmbed(c)}
       <h3>Coverage timeline: first story found per outlet${c.times ? " (date and time, ET)" : ""}</h3><div class="tblwrap"><table class="tbl"><tr><td><b>Outlet / owner</b></td><td><b>First found</b></td><td><b>Days after</b></td><td><b>Story</b></td></tr>${caseRows(c)}</table></div>
       <p class="src">${esc(c.method)}</p>
@@ -649,12 +649,13 @@ function caseHero() {
   const c = S.cases?.find(x => x.id === "iryna-zarutska") || S.cases?.[0]; if (!c) return "";
   const nat = c.timeline.filter(r => r.scope === "national" && r.days_after != null); const late = nat.filter(r => r.days_after >= 14).length;
   const it = { kind: "case", title: c.title, route: "case/" + c.id, c };
-  return `<section class="sec case-hero flag-top" id="flagship"><div class="kicker">Flagship case · What They Didn't Tell You</div><div class="memorial">${portrait("Iryna Zarutska", 200)}<div><h2 class="sec-h">Iryna Zarutska, 23</h2>
+  return `<section class="sec case-hero flag-top" id="flagship"><div class="kicker">Flagship case · What They Didn't Tell You</div>
+    ${casePhotoPair("case:" + c.id, "Iryna Zarutska", "23")}
+    <h2 class="sec-h">Iryna Zarutska, 23</h2>
     <p class="big">A Ukrainian refugee who fled war, killed on Charlotte's light rail on Aug. 22, 2025. Local outlets reported it the same night. ${late} of ${nat.length} national outlets we checked first ran it 14 or more days later.</p>
-    ${accusedLead("case:" + c.id)}
     <ol class="strip">${caseStrip(c)}</ol>
     <p class="src">First-found dates from Google News site searches; every date is in the full case file. Nothing graphic is shown.</p>
-    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
+    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
 }
 function caseCard2() {
   const c = S.cases?.find(x => x.id === "jacky-liang"); if (!c) return "";
@@ -1001,25 +1002,33 @@ function mediaBar(it) {
 }
 function fld(f) { if (!f || !f.v) return `<span class="na">Not reported</span>`; return `${esc(f.v)} <span class="lbl l-${esc(f.label)}">${esc(f.label)}</span> ${(f.src || []).slice(0, 3).map((u, i) => `<a href="${esc(u)}" ${NEWTAB} aria-label="Source ${i + 1}">[${i + 1}]</a>`).join(" ")}`; }
 function accusedMini(k) { return ""; }
-function accusedLead(key) {
-  if (key !== "case:iryna-zarutska") return "";
-  const p = S.acc?.entries?.[key]?.persons?.[0];
-  if (!p || p.adult === false) return "";
-  const info = p.booking_photo || {};
-  const file = info.file || photoOf(p.name?.v)?.file;
-  if (!file) return "";
-  const name = p.name?.v || "Decarlos Dejuan Brown Jr.";
+function casePhotoPair(key, victimName, victimAge) {
+  const vic = photoOf(victimName);
+  const accused = (S.acc?.entries?.[key]?.persons || []).find(x => x.adult !== false && x.booking_photo?.file);
+  if (!vic || !accused) return "";
+  const info = accused.booking_photo;
+  const name = accused.name?.v || "";
   const credit = info.credit_line || "Booking photo: Mecklenburg County Sheriff's Office";
   const src = info.url || "";
-  const alt = info.alt || ("Booking photo of " + name);
-  return `<aside class="acc-lead" id="acc-lead-iryna-zarutska">
-    <figure class="acc-lead-photo"><img src="${esc(file)}" width="140" alt="${esc(alt)}"></figure>
-    <div>
-      <p class="acc-lead-name">${esc(name)}</p>
-      <p>Charged with first-degree murder (N.C.) and a federal mass-transit violence charge. Not convicted.</p>
-      <p class="src">${esc(credit)}${src ? ` <a href="${esc(src)}" ${NEWTAB}>source</a>` : ""}</p>
+  const alt = info.alt || (name ? ("Booking photo of " + name) : "Official booking photo");
+  const vLine = vic.credit_line || ("Photo: " + (vic.author || "see credit"));
+  const age = victimAge ? ", " + victimAge : "";
+  const chargeBits = (accused.charges || []).flatMap(c => (c.src || []).slice(0, 2));
+  const chargeSrc = [...new Set(chargeBits)].slice(0, 3).map((u, i) => `<a href="${esc(u)}" ${NEWTAB} aria-label="Charge source ${i + 1}">[${i + 1}]</a>`).join(" ");
+  const sid = "acc-lead-" + key.replace(/[^a-z0-9]/gi, "-");
+  return `<div class="case-pair-wrap" id="${esc(sid)}">
+    <div class="case-pair">
+      <figure>
+        <img src="${esc(vic.file)}" alt="${esc("Portrait of " + victimName)}">
+        <figcaption><span class="who">${esc(victimName)}${esc(age)}</span><span class="src">${esc(vLine)}${vic.source_url ? ` <a href="${esc(vic.source_url)}" ${NEWTAB}>source</a>` : ""}</span></figcaption>
+      </figure>
+      <figure>
+        <img src="${esc(info.file)}" alt="${esc(alt)}">
+        <figcaption><span class="who">${esc(name)} · Charged, not convicted</span><span class="src">${esc(credit)}${src ? ` <a href="${esc(src)}" ${NEWTAB}>source</a>` : ""}</span></figcaption>
+      </figure>
     </div>
-  </aside>`;
+    <p class="case-charge">Charged with first-degree murder (N.C.) and a federal mass-transit violence charge. Not convicted.${chargeSrc ? " " + chargeSrc : ""}</p>
+  </div>`;
 }
 function accusedPanel(key, open) {
   let a = S.acc?.entries?.[key];
