@@ -1,8 +1,8 @@
 {
 "meta": {
-"last_updated": "2026-12-05T03:30:19Z",
-"items": 807,
-"articles_scanned": 3305,
+"last_updated": "2026-12-05T03:45:00Z",
+"items": 811,
+"articles_scanned": 3370,
 "feeds_ok": 71,
 "feeds_failed": 2,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
@@ -26,6 +26,23 @@
 "via": "gnews-search"
 },
 {
+"id": "2b1fb395d357",
+"title": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+"time": "2026-12-05T03:22:06Z",
+"summary": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"executive order"
+],
+"via": "rss"
+},
+{
 "id": "31326f9d0e62",
 "title": "Fort Hood mass shooter's execution set for Saturday",
 "outlet": "NBC News",
@@ -41,6 +58,23 @@
 "Supreme Court"
 ],
 "via": "rss"
+},
+{
+"id": "2d35de404bbf",
+"title": "Texas Supreme Court says Allen mall is not liable for 2023 mass shooting",
+"outlet": "The Dallas Morning News",
+"outlet_id": "dallasnews",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkFhR1hJVnAyVjFnX3d1VzRkeWU3a1RmeThOdnNlQnN4cVJ3WEVIZUN4Q2ZOSGUyR0F5YXZYWHJORjlSZjFMcFhUVEsxN2txV3Zqb2RVQ1BxRkxWTS1PanBtUGpKWEFJYTA3WWo2aWgxUFo1Zm9iTGxSWUVZUVBuMGlleE42T0xMM2kzWTNJQWo3Zzg?oc=5",
+"time": "2026-12-05T02:39:49Z",
+"summary": "Texas Supreme Court says Allen mall is not liable for 2023 mass shooting Dallas News",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "gnews-site"
 },
 {
 "id": "51cba1b4059e",
@@ -568,6 +602,23 @@
 "Nvidia"
 ],
 "via": "rss"
+},
+{
+"id": "18356428d7b9",
+"title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2I3cl9ERWNDMG00MGR5SDZZa3JpLU8wXzk4Z29DcGNyNUVSQXRnQS1CcWl1WGhmQlh5Y0RORlNyMkU2WVFDM0VnZ3A2Z3MwMzByVUx0Yk1MVVF3c2syYzY3YTYzc25tbmNFdnJXSGkzT1JtVGJ5a3hJV1Q4eDhYeEtFQy05N2s5SnNaZWp5M3JUZ2xCUEpWaGJEN1BLTWFCdkZqVEEtNDMxdw?oc=5",
+"time": "2026-12-05T01:12:34Z",
+"summary": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt Reuters",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba"
+],
+"via": "gnews-search"
 },
 {
 "id": "481745c4cce5",
@@ -2646,9 +2697,9 @@
 "title": "Cuban fighter jet scrambles after plane drops leaflets over Havana",
 "outlet": "UPI",
 "outlet_id": "upi",
-"url": "https://www.upi.com/Top_News/World-News/2026/12/04/latam-cuba-jet-leaflet-flight/4091796407850/",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWtMVmp6cmlEQlYycjBUTnRBcDNsN3VITHpJV00wcWJBT0lpeW9mamFacGVvcVhkQnJPT1BNcFNWaEg3enpEUHZ1TVk5UHVocEJraTZpUDNFZFZ3Sl9GOW1fUFpaT3FXSHVSNjNWdXpGdHFJMUw4M3VQbE5ZVGVMYnpFdzJDR24tM3ZXa1hxMzR1d3NCTl80M3ZMY9IBoAFBVV95cUxOZ1BEX0lHRjdNWUpvV01qbEFvMzNvMWxscFZJTjhONENub0MzUDJkUk9FbU0tWWFDQTJlVktLU0ViaVFvOGVzUEp0WFVLc3M1R2hLNncyZzdFUy1aSUMtam5YOFU5cjNYWU4taTlSUG5QQVppOXZIVE96SzlmLVJ2VUMxX0pMeVB2OEJrUDQ3MHhTdmF6TUZfSG1uRjl2R1JX?oc=5",
 "time": "2026-12-04T22:01:48Z",
-"summary": "A small plane dropped leaflets calling for free elections over Havana before a military jet appeared, independent Cuban media reported Friday.",
+"summary": "Cuban fighter jet scrambles after plane drops leaflets over Havana upi",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -2657,7 +2708,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "9625dee8d906",
@@ -5854,7 +5905,7 @@
 "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjhWY0JkdU1DUUp4d3NGTDE4VHFJYWhsQXgyLW1CdHhxMkJfN1E2UDA4OUVSYjJqbEhlMGhzUEhTVS10Ml9xRTRsakdPckFnbTRrUW9QOU1FSTkxX1RJbUdGbDZob19HSElrMGMtbE5tZDFzbHdfNDc4X2ZmV3dYa1UwTTE?oc=5",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFME83c3lsa2xwbDFqaVJWV2xlX0xqWTdBNjFSRmw2XzI3aklSazhaRENnTmtmcERZbnBBQmUwNXJUNWpsc2xKdDA2VnFqY0FWLUM2NjhQYmxkTldZQUs1bmZ5N04xeEJBdnJ2aHcwbEpSMGFpeHFQd1N2YmRicW8?oc=5",
 "time": "2026-12-04T17:12:18Z",
 "summary": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana CNN",
 "goal_ids": [
@@ -6979,6 +7030,26 @@
 "area_ids": [],
 "terms": [
 "climate change"
+],
+"via": "gnews-search"
+},
+{
+"id": "cba76fad144e",
+"title": "Nvidia CEO Jensen Huang led push to sell advanced AI chips to China",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3d6NTNSZ2JFMDlsOTFsOWtjYWFxWVR3UjVndWJrRmZuc1BjX3FRdUt3SlgxZEp3N3dtMU5wUDJSX0lKdkRHaU55WHlGbE1XX2pnUTB4Z21XMUUxTEZrNkhjM3g1R09yZGZRVy1HdzFYeGEyMEJJVk83bmY0MWxEal9KWFlkZGl1YW9kMHl6OVowSGRBTk5VemhQNV9WTGduakE3SlFvX3NUWVRQcWxv?oc=5",
+"time": "2026-12-04T14:23:42Z",
+"summary": "Nvidia CEO Jensen Huang led push to sell advanced AI chips to China Washington Times",
+"goal_ids": [
+"ccp-chips",
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI",
+"Nvidia",
+"chips"
 ],
 "via": "gnews-search"
 },

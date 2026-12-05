@@ -16,11 +16,11 @@
 "lm": "Mon, 27 Jan 2025 19:24:55 GMT"
 },
 "https://feeds.bloomberg.com/markets/news.rss": {
-"etag": "W/\"4098-P8zx9GQ8ArJ8G18+9/IeEx/3DvY\"",
+"etag": "W/\"40e6-a/4p2x3YSwNgJAjRREu8QTxWhn0\"",
 "lm": null
 },
 "https://feeds.bloomberg.com/politics/news.rss": {
-"etag": "W/\"3fb1-b+Sr50ErCMTxYOuBNzt7f7EP6l0\"",
+"etag": "W/\"3fb1-R3alvOBTj0+Ad+wdTV/bVLobjUM\"",
 "lm": null
 },
 "https://feeds.businessinsider.com/custom/all": {
@@ -311,6 +311,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -356,6 +360,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -431,6 +439,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aaxios.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Abloomberg.com+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -475,6 +487,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Abreitbart.com+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -512,6 +528,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abreitbart.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -572,6 +592,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abusinessinsider.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -707,6 +731,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Adailywire.com+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -744,6 +772,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Adailywire.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -859,6 +891,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Alatimes.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -915,6 +951,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Alatimes.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ams.now+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -959,6 +999,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ams.now+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Amsnbc.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1000,6 +1044,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Amsnbc.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1071,6 +1119,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsweek.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1119,6 +1171,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anpr.org+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1148,6 +1204,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anpr.org+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1267,6 +1327,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anytimes.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Apbs.org+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1296,6 +1360,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apbs.org+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1360,6 +1428,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apolitico.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1455,6 +1527,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Athehill.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1492,6 +1568,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Athehill.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1575,6 +1655,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Atime.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ausatoday.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1616,6 +1700,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Ausatoday.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1663,6 +1751,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1676,6 +1768,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1708,6 +1804,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonpost.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1760,6 +1860,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtontimes.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1824,6 +1928,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awsj.com+supreme+hood+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+trump+wayne+john+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1920,8 +2028,8 @@
 "lm": null
 },
 "https://nypost.com/feed/": {
-"etag": "\"ca5d5c4df014e4751e7f5b970496e6e3\"",
-"lm": "Sat, 05 Dec 2026 03:29:50 GMT"
+"etag": "\"1ce5333d8e287e9be54e69c64f529f68\"",
+"lm": "Sat, 05 Dec 2026 03:45:01 GMT"
 },
 "https://reason.com/feed/": {
 "etag": "\"2ccc3b4dd2c95dd4c607b1ec2e9fb057\"",
@@ -1937,19 +2045,19 @@
 },
 "https://rss.politico.com/politics-news.xml": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:30:19 GMT"
+"lm": "Sat, 05 Dec 2026 03:44:19 GMT"
 },
 "https://rss.upi.com/news/top_news.rss": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:29:44 GMT"
+"lm": "Sat, 05 Dec 2026 03:44:13 GMT"
 },
 "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
 "etag": null,
 "lm": null
 },
 "https://thefederalist.com/feed/": {
-"etag": "W/\"01121d72c6d2a639e2e3d883ea3c4ca1\"",
-"lm": "Sat, 05 Dec 2026 03:10:54 GMT"
+"etag": "W/\"0bf568734e604b9ef52a6eccae376054\"",
+"lm": "Sat, 05 Dec 2026 03:16:17 GMT"
 },
 "https://thehill.com/news/feed/": {
 "etag": "\"d44fbc66e091d538a5a304cc7067c355\"",
@@ -1964,16 +2072,16 @@
 "lm": null
 },
 "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"bf366-ovk/+Bqqsu41pksFIs3ZlCVhxGs\"",
-"lm": "Sat, 05 Dec 2026 03:28:58 GMT"
+"etag": "W/\"be967-FSbU+wx8ut1SJUIQoNCzGTgLC00\"",
+"lm": "Sat, 05 Dec 2026 03:40:22 GMT"
 },
 "https://www.breitbart.com/feed/": {
 "etag": null,
-"lm": "Sat, 5 Dec 2026 03:04:23 GMT"
+"lm": "Sat, 5 Dec 2026 03:41:19 GMT"
 },
 "https://www.cbsnews.com/latest/rss/main": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:27:00 GMT"
+"lm": "Sat, 05 Dec 2026 03:42:03 GMT"
 },
 "https://www.dailysignal.com/feed/": {
 "etag": "\"c6c460c3b6e50ef6ce49b9ac519897a7\"",
@@ -1992,8 +2100,8 @@
 "lm": null
 },
 "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"828ca-8Nv8X8k5SUCU1tsI9KGdLc42KNU\"",
-"lm": "Sat, 05 Dec 2026 03:29:19 GMT"
+"etag": "W/\"80a0b-Lj9b92FFlW24ZO1WvU5G4XTQOdE\"",
+"lm": "Sat, 05 Dec 2026 03:43:55 GMT"
 },
 "https://www.latimes.com/world-nation/rss2.0.xml": {
 "etag": null,
@@ -2020,8 +2128,8 @@
 "lm": "Sat, 05 Dec 2026 02:41:36 GMT"
 },
 "https://www.pbs.org/newshour/feeds/rss/headlines": {
-"etag": "\"d8ca953f79758f761c4bd91e3a0117a2\"",
-"lm": "Sat, 05 Dec 2026 03:27:39 GMT"
+"etag": "\"11bc7a369fd007d3e9d8169c46a898aa\"",
+"lm": "Sat, 05 Dec 2026 03:42:41 GMT"
 },
 "https://www.propublica.org/feeds/propublica/main": {
 "etag": "W/\"4c8ed9e9742df9ecd01810c39fd4a15e\"",
@@ -2032,20 +2140,20 @@
 "lm": "Thu, 03 Dec 2026 14:08:57 GMT"
 },
 "https://www.seattletimes.com/feed/": {
-"etag": "W/\"39feb2119f39b55ceaf30138733d671e-gzip\"",
-"lm": "Sat, 05 Dec 2026 03:23:03 GMT"
+"etag": "W/\"5fd776278f4bc64c23bb9b0a34df301b-gzip\"",
+"lm": "Sat, 05 Dec 2026 03:42:18 GMT"
 },
 "https://www.semafor.com/rss.xml": {
 "etag": "\"0dcbfe28590f4b42a66ac66184e6b1ba\"",
 "lm": "Fri, 04 Dec 2026 22:53:23 GMT"
 },
 "https://www.startribune.com/rss/?sf=1&s=/": {
-"etag": "W/\"2785-1qq/Wb2uPvygm6ALoN5gEqMiSqQ\"",
+"etag": "W/\"2785-hClR6O1M0qoSIEW/11QVMI0UC9k\"",
 "lm": null
 },
 "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"41694-fpCo7nrFTaRml6naxtpP6c3RKUw\"",
-"lm": "Sat, 05 Dec 2026 03:29:17 GMT"
+"etag": "W/\"41694-L+/efVe/g2Uf9qc8A5evcj6aznc\"",
+"lm": "Sat, 05 Dec 2026 03:42:18 GMT"
 },
 "https://www.theatlantic.com/feed/all/": {
 "etag": null,

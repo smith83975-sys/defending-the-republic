@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T03:30:19Z",
+ "last_updated": "2026-12-05T03:45:00Z",
  "feeds": [
   {
    "outlet_id": "ap",
@@ -133,7 +133,7 @@
    "kind": "rss",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
    "status": "ok",
-   "items": 14,
+   "items": 15,
    "error": null
   },
   {
@@ -303,9 +303,9 @@
    "outlet": "Newsweek",
    "kind": "rss",
    "url": "https://www.newsweek.com/rss",
-   "status": "ok",
-   "items": 20,
-   "error": null
+   "status": "fail",
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "outlet_id": "newsweek",
@@ -511,7 +511,7 @@
    "kind": "rss",
    "url": "https://www.seattletimes.com/feed/",
    "status": "ok",
-   "items": 32,
+   "items": 33,
    "error": null
   },
   {
@@ -591,9 +591,9 @@
    "outlet": "The Atlanta Journal-Constitution",
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en",
-   "status": "fail",
-   "items": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "status": "ok",
+   "items": 81,
+   "error": null
   },
   {
    "outlet_id": "miamiherald",
