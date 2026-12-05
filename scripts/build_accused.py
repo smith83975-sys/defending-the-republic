@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Builds data/accused.json: the 'Accused' panel for EVERY case (flagships, Blackout stories, Records cases, daily-sweep cases).
 Daily-sweep data format (what a new case needs so it gets this panel AND the one-tap press email automatically):
+  EMAIL: mail_line (one short sentence, <=150 chars + "Charges are allegations until proven in court.") and place feed the pre-filled "Coverage vs. the record" email;
+  the record bullets come from case facts / story facts, the coverage gaps from timeline / not_found / race_omitted, so new entries need no extra work.
   entries["<key>"] = { kind: "persons" | "none" | "pending" | "agency", note, mail_line, place, persons:[Person], race_omitted:{...}, checked }
   key = "case:<id>" | "blackout:<story id>" | "record:<id>"
   Person = { ref, adult: true|false, name|age|sex|race|nationality|status|agency: Field, charges:[Field], booking_photo: null|{url,by} }
@@ -32,7 +34,7 @@ NR = None  # 'Not reported'
 
 MANUAL = {
  "case:iryna-zarutska": dict(kind="persons", place="Charlotte, N.C.", note=DISC,
-   mail_line="Decarlos Brown Jr., 36, is accused (charged with murder in state court and a federal mass-transportation death offense); found not competent to stand trial for now. Charges are allegations until proven in court.",
+   mail_line="Decarlos Brown Jr., 36, is charged with murder (state) and a federal mass-transportation death offense; found not competent for now. Charges are allegations until proven in court.",
    persons=[dict(ref="Defendant", adult=True,
      name=F("Decarlos Dejuan Brown Jr.", "DOCUMENTED", Z_AFF, Z_DOJ),
      age=F("36 (34 at the time of the attack; date of birth on the arrest affidavit: 10/01/1990)", "DOCUMENTED", Z_AFF, Z_OBS),
@@ -45,7 +47,7 @@ MANUAL = {
      status=F("Jun. 9, 2026: a federal judge found him not competent 'at this time' and committed him for up to four months of treatment (AP, CNN). Oct. 27, 2026: state hearing continued to May 4; state hospital officials found him incapable to proceed in both cases; prosecutors have not said whether they will seek death (Charlotte Observer, Spectrum News).", "DOCUMENTED", Z_AP, Z_CNN, Z_OBS, Z_SP),
      booking_photo=dict(url="https://www.usatoday.com/story/news/nation/2025/09/10/decarlos-brown-criminal-history/86065854007/", by="Mecklenburg County Sheriff's Office (as credited by USA TODAY); linked, not copied here"))]),
  "case:jacky-liang": dict(kind="persons", place="Brooklyn, N.Y.", note=DISC,
-   mail_line="Three minors (ages 12, 15 and 17) were arrested and charged with attempted murder; the 17-year-old was indicted on second-degree attempted murder and prosecutors say they will seek a murder count. Charges are allegations until proven in court.",
+   mail_line="Three minors (ages 12, 15 and 17) were arrested; the 17-year-old was indicted for second-degree attempted murder. Charges are allegations until proven in court.",
    persons=[
     dict(ref="Accused minor 1 (the 17-year-old)", adult=False, name=None,
       age=F("17", "REPORTED", L_ABC, L_DA), sex=F("Male", "REPORTED", L_ABC), race=NR, nationality=NR,

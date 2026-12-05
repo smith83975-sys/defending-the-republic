@@ -927,23 +927,62 @@ function srcList(it) {
   const out = []; all.forEach(u => { if (out.length < 3 && !out.some(o => host(o) === host(u))) out.push(u); }); all.forEach(u => { if (out.length < 3 && !out.includes(u)) out.push(u); });
   return out;
 }
-function mailParts(it) {
-  const { title } = storyInfo(it); const url = permalink(it.route); const a = S.acc?.entries?.[accKey(it)];
+/* "Coverage vs. the record" email. Built only from data (case facts, accused.json, timeline / not_found), so every new case and sweep story gets it. */
+const encM = (s) => enc(s).replace(/%3A/g, ":").replace(/%2F/g, "/").replace(/%40/g, "@").replace(/%2C/g, ",");
+const MAIL_BODY_CAP = 1400;
+const OFFICIAL = /\.gov\b|\.mil\b|court|police|sheriff|nypd|cmpd|cats|da\.|attorney|justice/i;
+const COVERAGE_FACT = /outlets?|silen|ignored|coverage|media|network|newsweek reports that|reported (first|that)/i;
+function recordBullets(it, n, len) {
+  const clean = (t) => String(t || "").replace(/\s+Per [^.]*\.?$/i, "").replace(/\s+/g, " ").trim();
+  let facts = [];
+  if (it.kind === "case") { const c = it.c || S.caseById[(it.route || "").split("/")[1]]; facts = (c?.facts || []).filter(f => f.url && !COVERAGE_FACT.test(f.text)); facts.sort((x, y) => (OFFICIAL.test(y.url) ? 1 : 0) - (OFFICIAL.test(x.url) ? 1 : 0)); }
+  else if (it.kind === "blackout") { facts = (it.facts || []).filter(f => (f.url || f.source) && !COVERAGE_FACT.test(f.text || "")).map(f => ({ text: f.text || f.fact, url: f.url || f.source })); if (!facts.length) { const u = srcList(it); if (u[0] && it.summary) facts = [{ text: firstSent(it.summary, 400), url: u[0] }]; } }
+  else if (it.kind === "record") { const u = (it.sources || [])[0]?.url; if (u) facts = [{ text: `The record said: ${it.record_said}`, url: u }, ...(it.documented ? [{ text: firstSent(it.documented, 300), url: (it.sources || [])[1]?.url || u }] : [])]; }
+  else { const u = srcList(it)[0]; if (u) facts = [{ text: storyInfo(it).fact, url: u }]; }
+  const out = [], seen = new Set();
+  facts.forEach(f => { if (out.length < n && !seen.has(f.url)) { seen.add(f.url); out.push(f); } });
+  facts.forEach(f => { if (out.length < n && !out.includes(f)) out.push(f); });
+  return out.map(f => `- ${trimTo(clean(f.text), len)} ${f.url}`);
+}
+function coverageGaps(it, key, names) {
+  const g = []; const a = S.acc?.entries?.[key]; const asof = (S.meta?.generated || new Date().toISOString()).slice(0, 10);
+  const nm = (arr) => { const u = [...new Set(arr)]; return u.slice(0, names).join(", ") + (u.length > names ? ` and ${u.length - names} more` : ""); };
+  const ro = a?.race_omitted; if (ro?.stated_by?.length && ro?.omitted_by?.length) g.push(`Race of the accused is stated in ${ro.stated_by[0].outlet} but not in the articles we checked from ${nm(ro.omitted_by.map(x => x.outlet))}.`);
+  if (it.kind === "case") {
+    const c = it.c || S.caseById[(it.route || "").split("/")[1]]; const nat = (c?.timeline || []).filter(r => r.scope === "national");
+    const late = nat.filter(r => r.days_after != null && r.days_after >= 14), none = nat.filter(r => r.days_after == null);
+    if (nat.length && late.length) g.push(`${late.length} of ${nat.length} national outlets we checked first ran it 14 or more days after the incident.`);
+    if (none.length) g.push(`Not found as of ${asof} in our checks: ${nm(none.map(r => r.outlet))}.`);
+  } else if (it.kind === "blackout") {
+    const nf = (it.not_found || []).filter(n => n.status === "not found"); if (nf.length) g.push(`Not found in ${nf.length} of ${nf.length + (it.n_covered || 0)} major feeds we checked as of ${asof}: ${nm(nf.map(n => n.outlet))}.`);
+  }
+  return g;
+}
+function mailParts(it, lvl = 0) {
+  const { title } = storyInfo(it); const url = permalink(it.route); const key = accKey(it); const a = S.acc?.entries?.[key];
   const c = it.kind === "case" ? (it.c || S.caseById[(it.route || "").split("/")[1]]) : null;
   const date = it.kind === "blackout" ? (it.first_report || "").slice(0, 10) : (c?.date || it.date || ""); const place = a?.place || c?._place || it.jurisdiction || "";
   const subj = `Coverage request: ${trimTo(title, 90)}`;
-  const mk = (n) => `Hello,\n\nI'm a reader writing about: "${trimTo(title, 120)}"\n${date ? "Date: " + date + "\n" : ""}${place ? "Place: " + place + "\n" : ""}${a?.mail_line ? "Accused: " + trimTo(a.mail_line, 300) + "\n" : ""}\nSources:\n${srcList(it).slice(0, n).map(x => "- " + x).join("\n")}\n\nFull record: ${url}\n\nCould you tell me whether you are covering this story, or send me the link if you already have? Thank you for your time.\n\n[Your name]`;
-  let body = mk(3), n = 3; while (n > 1 && enc(body).length > 1050) { n--; body = mk(n); }
+  const status = a && (a.kind === "persons" || a.kind === "pending") && a.mail_line ? (a.mail_status || a.mail_line).replace(/\s*Charges are allegations until proven in court\.?$/i, "").trim() : "";
+  const L = [[3, 3, 100, 4, 230], [3, 3, 80, 3, 170], [3, 2, 65, 3, 150], [2, 2, 60, 2, 140], [2, 2, 50, 2, 110], [2, 1, 45, 2, 90], [1, 1, 40, 1, 70]];
+  let body = "";
+  for (const [nb, ng, bl, nn, sl] of L) {
+    const rec = recordBullets(it, nb, bl); if (status) rec.push(`- Accused status: ${trimTo(status, sl)} (allegations, not proven)`);
+    const gaps = coverageGaps(it, key, nn).slice(0, ng).map(x => "- " + trimTo(x, 40 + bl * 2));
+    body = [`Case: ${trimTo(title, 80)}${date ? ", " + date : ""}${place ? ", " + place : ""}`, "", rec.length ? "What the record shows:\n" + rec.join("\n") : "", "", gaps.length ? "What coverage showed (our checks, not a claim about intent):\n" + gaps.join("\n") : "", "", "Reporters are stenographers.", "", "Request: please cover this or correct the record, and reply with your coverage link.", "", `Story: ${url}`, "No Targets. Just Truth.", "[Your name]"].join("\n").replace(/\n{3,}/g, "\n\n");
+    if (encM(body).length <= MAIL_BODY_CAP) break;
+  }
   return { subj, body };
 }
 function emailBatches(it) {
   const { subj, body } = mailParts(it);
-  const head = `mailto:?subject=${enc(subj)}&body=${enc(body)}&bcc=`; const ghead = `${GMAIL}&su=${enc(subj)}&body=${enc(body)}&bcc=`;
+  const head = `mailto:?subject=${encM(subj)}&body=${encM(body)}&bcc=`; const ghead = `${GMAIL}&su=${encM(subj)}&body=${encM(body)}&bcc=`;
   const budget = Math.max(1800 - head.length, 240); const addrs = mediaList().emails.map(x => x.email);
-  const batches = []; let cur = [], len = 0;
-  addrs.forEach(a => { const add = enc(a).length + 3; if (cur.length && len + add > budget) { batches.push(cur); cur = []; len = 0; } cur.push(a); len += add; });
+  const sz = (x) => encM(x).length + 1; const total = addrs.reduce((s, x) => s + sz(x), 0); const nb = Math.max(1, Math.ceil(total / budget)); const target = total / nb;
+  let batches = [], cur = [], len = 0;
+  addrs.forEach(x => { const add = sz(x); if (cur.length && (len + add > budget || (len >= target && batches.length < nb - 1))) { batches.push(cur); cur = []; len = 0; } cur.push(x); len += add; });
   if (cur.length) batches.push(cur);
-  return batches.map((b, i) => ({ i: i + 1, n: batches.length, count: b.length, addrs: b, href: head + b.map(enc).join(","), gmail: ghead + b.map(enc).join(",") }));
+  return batches.map((b, i) => ({ i: i + 1, n: batches.length, count: b.length, addrs: b, href: head + b.map(encM).join(","), gmail: ghead + b.map(encM).join(",") }));
 }
 function xBatches(it) {
   const { title } = storyInfo(it); const url = permalink(it.route); const head = `Why haven't you covered "${trimTo(title, 62)}"?`; const tail = ` ${NT}`;

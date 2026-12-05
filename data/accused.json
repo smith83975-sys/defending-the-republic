@@ -6,7 +6,7 @@
    "kind": "persons",
    "place": "Charlotte, N.C.",
    "note": "Charges are allegations until proven in court.",
-   "mail_line": "Decarlos Brown Jr., 36, is accused (charged with murder in state court and a federal mass-transportation death offense); found not competent to stand trial for now. Charges are allegations until proven in court.",
+   "mail_line": "Decarlos Brown Jr., 36, is charged with murder (state) and a federal mass-transportation death offense; found not competent for now. Charges are allegations until proven in court.",
    "persons": [
     {
      "ref": "Defendant",
@@ -202,7 +202,7 @@
    "kind": "persons",
    "place": "Brooklyn, N.Y.",
    "note": "Charges are allegations until proven in court.",
-   "mail_line": "Three minors (ages 12, 15 and 17) were arrested and charged with attempted murder; the 17-year-old was indicted on second-degree attempted murder and prosecutors say they will seek a murder count. Charges are allegations until proven in court.",
+   "mail_line": "Three minors (ages 12, 15 and 17) were arrested; the 17-year-old was indicted for second-degree attempted murder. Charges are allegations until proven in court.",
    "persons": [
     {
      "ref": "Accused minor 1 (the 17-year-old)",
@@ -609,7 +609,7 @@
    "kind": "persons",
    "place": "Brooklyn, N.Y.",
    "note": "Charges are allegations until proven in court.",
-   "mail_line": "Three minors (ages 12, 15 and 17) were arrested and charged with attempted murder; the 17-year-old was indicted on second-degree attempted murder and prosecutors say they will seek a murder count. Charges are allegations until proven in court.",
+   "mail_line": "Three minors (ages 12, 15 and 17) were arrested; the 17-year-old was indicted for second-degree attempted murder. Charges are allegations until proven in court.",
    "persons": [
     {
      "ref": "Accused minor 1 (the 17-year-old)",
@@ -839,6 +839,13 @@
     ],
     "checked": "2026-12-04"
    }
+  },
+  "blackout:0b899306f0": {
+   "kind": "none",
+   "note": "No criminal accusation in this story.",
+   "mail_line": "",
+   "persons": [],
+   "checked": "2026-12-04"
   },
   "blackout:992488a598": {
    "kind": "none",
