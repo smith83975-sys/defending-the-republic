@@ -1,13 +1,47 @@
 {
 "meta": {
-"last_updated": "2026-12-05T02:30:01Z",
-"items": 791,
-"articles_scanned": 3391,
+"last_updated": "2026-12-05T03:00:00Z",
+"items": 801,
+"articles_scanned": 3427,
 "feeds_ok": 72,
 "feeds_failed": 1,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
+{
+"id": "51cba1b4059e",
+"title": "Trump Renames Forest, Mountain for John Wayne After Airport Snub",
+"outlet": "Bloomberg",
+"outlet_id": "bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-05/trump-renames-forest-mountain-for-john-wayne-after-airport-snub",
+"time": "2026-12-05T02:38:43Z",
+"summary": "President Donald Trump signed an executive order renaming a national forest and the highest peak in Orange County, California, for the late actor John Wayne, in a rebuke to local officials who voted earlier this week to strip Wayne’s name from the county’s international airport.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"executive order"
+],
+"via": "rss"
+},
+{
+"id": "886e2fdce91b",
+"title": "ICE agent shoots man during ‘physical altercation’ following traffic stop at Texas strip mall",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/04/us-news/ice-agent-shoots-man-during-traffic-stop-at-texas-strip-mall/",
+"time": "2026-12-05T02:35:33Z",
+"summary": "An ICE officer shot a man during a traffic stop in San Antonio, leaving him hospitalized in the latest shooting of a national immigration crackdown.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
 {
 "id": "3ed3034bd602",
 "title": "Michael Caine’s incredible mutiny against communism, the taxman and his nation’s rigid class system",
@@ -22,6 +56,23 @@
 "area_ids": [],
 "terms": [
 "communism"
+],
+"via": "rss"
+},
+{
+"id": "9ce2cd78e069",
+"title": "Man Dies A Week After Subway Attack, Family Says",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+"time": "2026-12-05T02:27:08Z",
+"summary": "The man, Liang Jiecai, 42, had been attacked by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
 ],
 "via": "rss"
 },
@@ -182,12 +233,12 @@
 },
 {
 "id": "4ec0b91c8b0b",
-"title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+"title": "Fire breaks out in Chinese traffic tunnel, killing 26",
 "outlet": "The Seattle Times",
 "outlet_id": "seattletimes",
 "url": "https://www.seattletimes.com/nation-world/fire-breaks-out-in-chinese-traffic-tunnel-killing-22/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
 "time": "2026-12-05T01:50:07Z",
-"summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people.",
+"summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people.",
 "goal_ids": [
 "ccp-soft-power"
 ],
@@ -199,12 +250,12 @@
 },
 {
 "id": "822e4340b71c",
-"title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+"title": "Fire breaks out in Chinese traffic tunnel, killing 26",
 "outlet": "The Philadelphia Inquirer",
 "outlet_id": "inquirer",
 "url": "https://www.inquirer.com/wires/ap/fire-breaks-out-chinese-traffic-tunnel-killing-22-20261204.html",
 "time": "2026-12-05T01:49:08Z",
-"summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people",
+"summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people",
 "goal_ids": [
 "ccp-soft-power"
 ],
@@ -268,6 +319,23 @@
 "via": "gnews-search"
 },
 {
+"id": "6b251ce5c370",
+"title": "Trump says U.S. military 'feared again' under his rule in California speech",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://www.washingtontimes.com/news/2026/dec/4/trump-says-us-military-feared-rule-california-speech/",
+"time": "2026-12-05T01:44:52Z",
+"summary": "President Trump on Friday praised Ronald Reagan at the late president's museum and library here on Friday night and compared Trump administration military and foreign policy successes to those of the Cold War-ending Reagan administration.",
+"goal_ids": [
+"cpusa-china-cold-war"
+],
+"area_ids": [],
+"terms": [
+"Cold War"
+],
+"via": "rss"
+},
+{
 "id": "26ac2eac92be",
 "title": "Trump renames California forest, peak for John Wayne",
 "outlet": "The Hill",
@@ -317,6 +385,26 @@
 "police"
 ],
 "via": "rss"
+},
+{
+"id": "59e5a3f66b68",
+"title": "Clip: How China could use Nvidia's AI chips to bolster its military",
+"outlet": "PBS NewsHour",
+"outlet_id": "pbs",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmRQbWNSMHdCREk4Yk92cFlWeHI3NG1DbExycE1YdGZubWd1ZFhtN0llaWl3N2JKa1kwaERzV0lXUW14emFWTkF5aEsyWFpBeWNySUF0dDZrajNyTHJzNjNHQkl6bFp3Ty1tN01pS2VBald2YzJBaU1wdEtTM3NGT0M0S2JsYnl2bmt4aUlsQkNvUHRhZF9QazdsZWt6SXZzYmhCNU5kZGU0V2FqTnRrTWJTVHI?oc=5",
+"time": "2026-12-05T01:30:00Z",
+"summary": "Clip: How China could use Nvidia's AI chips to bolster its military PBS",
+"goal_ids": [
+"ccp-chips",
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI",
+"Nvidia",
+"chips"
+],
+"via": "gnews-search"
 },
 {
 "id": "47e5d0589b1b",
@@ -613,6 +701,26 @@
 "via": "gnews-search"
 },
 {
+"id": "083fe3196bb6",
+"title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://www.washingtontimes.com/news/2026/dec/4/nvidias-ceo-huang-said-not-know-could-not-recall-200-times-private/",
+"time": "2026-12-05T00:41:52Z",
+"summary": "Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company's operations and his affair with a suspected spy from China, according to a transcript ",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"national security",
+"spy"
+],
+"via": "rss"
+},
+{
 "id": "9bf70e30ffa2",
 "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
 "outlet": "The Seattle Times",
@@ -688,6 +796,23 @@
 "via": "rss"
 },
 {
+"id": "d695d6167194",
+"title": "Boy, 10, injured in shooting near South Side elementary school: police",
+"outlet": "Chicago Tribune",
+"outlet_id": "chicagotribune",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYi16ZnFzYnNXREVJNkZGa3l6MTlxLW1jSWRWNjdlLTdlRG5FY0J5NkR0UjloTXFTSU5rR0FMQzZ5d1B1VGFQN3l0N0FFX2VJRWo5QUxHWkpLV1l5WWtnTi05bWdmcHBDQTNjdTRuLXItYlY2dFJaeG1vamZfcVlpUzdmN2dfWGxtTmVLekJ0U2lLOS1TVk94STRHUmJDcE52SHBZbGFJSTU4OXpRWFJN?oc=5",
+"time": "2026-12-05T00:27:30Z",
+"summary": "Boy, 10, injured in shooting near South Side elementary school: police Chicago Tribune",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
+},
+{
 "id": "f2ca78c1cde3",
 "title": "Woman seriously injured in Salem hit-and-run, driver arrested",
 "outlet": "The Boston Globe",
@@ -754,6 +879,23 @@
 "area_ids": [],
 "terms": [
 "Cuba"
+],
+"via": "gnews-search"
+},
+{
+"id": "954461636df2",
+"title": "Huntington Beach Police Dept. receives $89,000 in traffic safety grants",
+"outlet": "Los Angeles Times",
+"outlet_id": "latimes",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNG16WlNzeWZqUUV0ckdlU2hfbjRkV0F6V2FZS25zU2tuNV9wRXZKM1R3akZ6ekxjVURydDFwTEl4UTV3ajNqdnRnWm9meVhERGFrMjlqSzY2dF9SSnFBTHpkOEtsUmZYaHRTb2JrcjNTQlJBUm1PUHRXMDgzTVNGRm1paHhBZ0kyd2xEVUF2SzZPdGk4YkpVRlYtWlRad3cxUjRVYXZIOEpzWENndk5JaFAzRVpRTEZRbEVrdmFBa3c5Mkl4TmtHc015bE1pYUVBMkMyM1RR?oc=5",
+"time": "2026-12-05T00:16:00Z",
+"summary": "Huntington Beach Police Dept. receives $89,000 in traffic safety grants Los Angeles Times",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
 ],
 "via": "gnews-search"
 },
@@ -1115,9 +1257,9 @@
 "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWVmSzJqeDRwX0FCcHdrTlhaWFQ2VnpsZ1hhTzFaSjB1bkRSZ01PZW1zQUZpMWZCS3gzZ3JaeUY4X1F5aUw5UnNLem41UzBFQzdra0dVUmxGckVka3poTzBRRklhWVBIUGpxeG5RT2x2MmRCRkNOT1U1TmNicFJUYTl0NFNoSjFSQ2doNzU0TWtjaTRCU2lUNHRPMHQyUQ?oc=5",
 "time": "2026-12-04T23:45:03Z",
-"summary": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy and faced bipartisan criticism of the company's c",
+"summary": "Why the U.S. wants to keep advanced AI chips out of China's hands PBS",
 "goal_ids": [
 "ccp-chips",
 "ccp-future-industries",
@@ -1133,7 +1275,7 @@
 "manufacturing",
 "spy"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "15a164acdbde",
@@ -1381,6 +1523,23 @@
 ],
 "terms": [
 "homicide"
+],
+"via": "rss"
+},
+{
+"id": "f7f8a8dd23ea",
+"title": "12/4: CBS Evening News",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://www.cbsnews.com/video/120426-cbs-evening-news/",
+"time": "2026-12-04T23:30:00Z",
+"summary": "Severe weather slams Southeast; Two U.S. police departments rocked by shootings.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
 ],
 "via": "rss"
 },
@@ -1634,9 +1793,9 @@
 "time": "2026-12-04T23:00:00Z",
 "summary": "President Donald Trump traveled to Phoenix on Friday to headline the groundbreaking ceremony for the fifth fabrication facility at Taiwan Semiconductor Manufacturing Company’s (TSMC) north Phoenix campus, celebrating a major domestic expansion fueled by super intelligence (SI) demand.",
 "goal_ids": [
-"ccp-taiwan",
 "ccp-chips",
-"ccp-mic2025"
+"ccp-mic2025",
+"ccp-taiwan"
 ],
 "area_ids": [],
 "terms": [
@@ -1760,7 +1919,7 @@
 "title": "US Officials Link China Hackers to CIA, FBI Breaches",
 "outlet": "Newsmax",
 "outlet_id": "newsmax",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFZsc2hnSlRrelRZNmd5MHM3Zm1mSjB0UUV5UmI0MXFaV3BTUjRXckNiWEhjZzVSZ0RpbENtXzl0NGkwZWlOQ0xKcUFURHFMNzU3MWpVSjZfMUNSZ2VVdGlLR3hLcHV3M2RYVUtnd0xRQXdQNTBhXy1jREZfSzdPU1gwZVBWSnhmdkJpeV9BSmVUVzVRd1VTZUpyREFPR3Vyemdj?oc=5",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42ZjlNamdaaDEwMEJaNjJuTDhlXzkybDlwSUxRMVA4N21qREJqcUdLTUVnMl9VNGswUmRRa2dPYWcwMEM5eUFrMHRVcjZXVFF5UC1mZVVsWDZ1YWpxY3VhaDlGdVJ5dHNTa185X3FJeENuVXV3N1E?oc=5",
 "time": "2026-12-04T22:48:37Z",
 "summary": "US Officials Link China Hackers to CIA, FBI Breaches Newsmax",
 "goal_ids": [
@@ -2056,7 +2215,7 @@
 "terms": [
 "police"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "d4335c84b865",
@@ -2569,6 +2728,23 @@
 "via": "rss"
 },
 {
+"id": "af3293dc71be",
+"title": "Dems Have A Shot To Kill The Filibuster. They Should Take It.",
+"outlet": "HuffPost",
+"outlet_id": "huffpost",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS25oYkk4ajYyeWJMV2hOcVN0aFRhcDhxRnRKT0JpRUxYVnJadklUQndTWXZ5R3BYMlRVVzBSR3RvbFhWc0UwZmhmMXFjLTFiemVxdmNxWFR4cnFmX2NIWVJUVUJlckgxa1dNOVZhSXYzVzZaNW5HSmFwVEIxVkRHVkRud3BtTFc2YTFodjdSSldtYlNzcUpYSzVremM3WGwyRVHSAacBQVVfeXFMT1JyTk5zUkxpN3ZzQzZma1phRVF5SVFLYVBjRFEzTmJuNEl1VHBWOWIyMjlQaXdBYnJ2bmlQY19OQkJWX2t6TDBfZVY5bERyelZINWxwZEk5eklHMkwwQUxLSy1FWnhyelRaVXlaQUIxejZreGtsLXhucklweDEwM0x0TkhvX2ZOZzZTN2xwVS1URTBvdmFIM1A4aDQ3dkVrd2VZNTNlTzA?oc=5",
+"time": "2026-12-04T21:55:57Z",
+"summary": "Dems Have A Shot To Kill The Filibuster. They Should Take It. HuffPost",
+"goal_ids": [
+"cpusa-filibuster"
+],
+"area_ids": [],
+"terms": [
+"filibuster"
+],
+"via": "gnews-search"
+},
+{
 "id": "83c680c1ab25",
 "title": "EminentDomain",
 "outlet": "Reason",
@@ -2840,7 +3016,7 @@
 "AI",
 "hackers"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "cad07b0a8cec",
@@ -5184,7 +5360,7 @@
 "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWJaR3BuU3ktaWZrM2VUM1hHNVI4ajBhdUl2WHFQdGN5Q0ZMM1dJU1lCR2xtVVIyYllVVjF6aFBlUk5oZWxCWG1HYlRnbDlCbTRjZFFrM3dBY1FWZUlORkVKMTJDcGlYS3pSVm5CN1hjbFQ3QjFBUVdBSGRRdjlqX2hkMnQzU3MxY3pqRjZZcHctWVVSLXJMZ25XVGsxY3p0N2ctNkl4X0QtTkk3OUVCLXpubGpzSG9vbVHSAboBQVVfeXFMT2ViWkdwblN5LWlmazNlVDNYRzVSOGowYXVJdlhxUHRjeUNGTDNXSVNZQkdsbVVSMmJZVVYxemhQZVJOaGVsQlhtR2JUZ2w5Qm00Y2RRazN3QWNRVmVJTkZFSjEyQ3BpWEt6UlZuQjdYY2xUN0IxQVFXQUhkUXY5al9oZDJ0M1NzMWN6akY2WXB3LVlVUi1yTGduV1RrMWN6dDdnLTZJeF9ELU5JNzlFQi16bmxqc0hvb21R?oc=5",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXU2NUtiUko4ZGl3T3Rtc1lrWS1TRXZYclFqcm9NcHZYN3BVdFA5c0dlMGk2YmhWOG5fVGJNM19wdlZnU0c4UjlWQnl3TWQxb1RpNEdCYXJyLWJNY0V4aDN0em9Id1dSNTlEc3VkcTliWmNIT1hKS0dtM1U0Nm1sOWszXzJOYXdtUkV6b2Vwa3d6dG5LSXA4dndlSWdHN1UzWlVRYU1tbEx6b3lsUzNoeHJLNHnSAboBQVVfeXFMT2ViWkdwblN5LWlmazNlVDNYRzVSOGowYXVJdlhxUHRjeUNGTDNXSVNZQkdsbVVSMmJZVVYxemhQZVJOaGVsQlhtR2JUZ2w5Qm00Y2RRazN3QWNRVmVJTkZFSjEyQ3BpWEt6UlZuQjdYY2xUN0IxQVFXQUhkUXY5al9oZDJ0M1NzMWN6akY2WXB3LVlVUi1yTGduV1RrMWN6dDdnLTZJeF9ELU5JNzlFQi16bmxqc0hvb21R?oc=5",
 "time": "2026-12-04T17:59:19Z",
 "summary": "Renewable energy is still growing globally, despite collapse of UN climate talks PBS",
 "goal_ids": [
@@ -5495,7 +5671,7 @@
 "terms": [
 "NATO"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "d1f156e12cb8",
@@ -6622,7 +6798,7 @@
 "outlet_id": "jaxtu",
 "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEZ0M0VqWUtrY2xsb2NNMm1IaEs0N0djWGxnUVFXbk9walRFWm5EUmtmQlBXRDNZRC13NWs5ZjIzVFBJSHF5WVNVR29qbHB2T2ZKbDBybUxSNks0VVBPdU8tVnNXSkcxVGljYzIwSkhqSDZXQlFTQ1dCU1RXUjhGVER6eTJuZDZqOWxMZDVLMFZTeWg5RXF6Tk1tMzQ5ZTJ3RjFEQW5uX0kwV2trSTRqVjl0cmVTTmhTbGx4QURBZzVKZ29VNDZxTXdDdEllbkJWTTYtRlY3R1R5Rllt?oc=5",
 "time": "2026-12-04T14:41:39Z",
-"summary": "Will Duval School Board fire 2 educators charged with child abuse? FL Times-Union",
+"summary": "Will Duval School Board fire 2 educators charged with child abuse? The Florida Times-Union",
 "goal_ids": [],
 "area_ids": [
 "dm-education"
