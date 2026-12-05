@@ -1,21 +1,72 @@
 {
 "meta": {
-"last_updated": "2026-12-05T02:16:46Z",
-"items": 786,
-"articles_scanned": 3415,
+"last_updated": "2026-12-05T02:30:01Z",
+"items": 791,
+"articles_scanned": 3391,
 "feeds_ok": 72,
 "feeds_failed": 1,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
 {
+"id": "3ed3034bd602",
+"title": "Michael Caine’s incredible mutiny against communism, the taxman and his nation’s rigid class system",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/04/opinion/michael-caines-incredible-mutiny-against-communism-the-taxman-and-his-nations-rigid-class-system/",
+"time": "2026-12-05T02:27:40Z",
+"summary": "Michael Caine, who passed away this week at age 93, was not just one of the most iconic actors of the last 60 years but a wonderful story teller, a devoted husband and son and an inspiration to many for his rise from the working-class slums of London to stardom. I interviewed him once...",
+"goal_ids": [
+"cpusa-socialism"
+],
+"area_ids": [],
+"terms": [
+"communism"
+],
+"via": "rss"
+},
+{
+"id": "ee0f5fde52a4",
+"title": "Man shot by ICE in San Antonio",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://www.cbsnews.com/video/man-hospitalized-after-ice-involved-shooting-in-texas/",
+"time": "2026-12-05T02:20:40Z",
+"summary": "A man was hospitalized Friday after he was shot by an ICE agent in San Antonio, local officials said. CBS News' Camilo Montoya-Galvez has more.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
+{
+"id": "573492d58c3d",
+"title": "Pilot’s daring Cuba flyover",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjZNTHQxZGtvVzlYWW8tOEV0T0dyMmRXY2tBNS1mT3JxVFVJNXdRb2Z4UWlwOUxWSGE2T2hveHBYSm1HS3BpWGpkZmR0SkF5RG1OdjlXZ3hicmZsTlRMekFqdXBKbmxGcVpiVHZwbzRlSzE4eVZldWNDMDR5Sk41V0tuSE5HejNOSnRr?oc=5",
+"time": "2026-12-05T02:18:19Z",
+"summary": "Pilot’s daring Cuba flyover NBC News",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba"
+],
+"via": "gnews-search"
+},
+{
 "id": "1541eb2d8a4a",
 "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
 "outlet": "Fox News",
 "outlet_id": "fox",
-"url": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2RWNmxDRnoxd3h6aDZqRVVHS1Q2UWdqQ3pURjRvaEdBSGctQjNVUklYNG8wRzJxdU9GdW1PTE9hRW5XQzJaY0hEUVMtQXdnRWtzcW9PblA1Z3doXzZtRlNac1hjTm95V1dER2ZydW10Vng4V01ETHZMd2ZhVUU1MjNqdkRQMWJJMUx3d3NyTm1jekJ3cW5Ca3NBYURjRzlXQzFKUGpRSUlXVjFOQWpQVUN30gG3AUFVX3lxTE80bTNzQlN1NzMydUU5N0RHSHE3b2tkdmk5YUx3a3J2Mnhvc0d5cVk0YzVEaEp3X0Z5LTk3aHBXY2VSRWNrYktieGhLVkNXbmpONXVnR2ZxdXlJZ2pyQ2hXVDR1bWs0Y1JWNDNpN3pESTZweUVaTERETmx3SF9yV0w3aDlWT2RmZnZnSmk4am9sWTN2WldyLVN1TG9QTUVDamtqWHItLXVqM2NtQUJkblFlS2Fpb3lqdw?oc=5",
 "time": "2026-12-05T02:08:47Z",
-"summary": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+"summary": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget Fox News",
 "goal_ids": [
 "cpusa-military-budget"
 ],
@@ -23,7 +74,7 @@
 "terms": [
 "defense budget"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "5b5df049ccf8",
@@ -505,6 +556,23 @@
 ],
 "terms": [
 "police"
+],
+"via": "gnews-site"
+},
+{
+"id": "68dd9be253ef",
+"title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
+"outlet": "The San Diego Union-Tribune",
+"outlet_id": "sdut",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DODhxSDBLNGNCNnRka29uMlNLbWEycVNqUGlVdElCdnl5eVJNSWk3YUcwQU5tM19aVWxUYUMxVm9IbERxZmhvVzNXM2RIM3lleG5UUFJlVHV5SU9WNWNtSlVZYzQ0NWFaaWFnNTYwdw?oc=5",
+"time": "2026-12-05T00:59:15Z",
+"summary": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections San Diego Union-Tribune",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Havana"
 ],
 "via": "gnews-site"
 },
@@ -2772,7 +2840,7 @@
 "AI",
 "hackers"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "cad07b0a8cec",
@@ -3571,6 +3639,23 @@
 "via": "gnews-search"
 },
 {
+"id": "8cc647dddd69",
+"title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3hUX1BycThYUWFXWEVxZFZRcTEzSlk1VFBVQVRHbk80aFJ6T0ZrYncxYjhPYmFoUHdiR2NuNWZHdjU3dElvX09aOHk3YTBnbHY0ZVJEZXdERXlqUUNfbXhlZS1kN0VwcWZ3U3BfcEVxQVliTnIzeF9CVGRPTUE2TGxzbXhrZmotUmF5RVBLTDJiTkc4ajU3MUpWNUlncl80?oc=5",
+"time": "2026-12-04T20:31:00Z",
+"summary": "Mississippi Republicans Approve Redrawn State Supreme Court Map The New York Times",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "gnews-search"
+},
+{
 "id": "b041cac0c23a",
 "title": "International force could enter Gaza in a month, Board of Peace head tells the AP",
 "outlet": "The San Diego Union-Tribune",
@@ -3846,8 +3931,8 @@
 "summary": "President Donald Trump on Friday signed an executive order renaming a Southern California national forest and directing the Interior Department to rename a mountain peak in honor of Hollywood legend John Wayne. Speaking at the Reagan National Defense Forum, Trump honored members of Wayne’s family on",
 "goal_ids": [],
 "area_ids": [
-"dm-social",
-"dm-power"
+"dm-power",
+"dm-social"
 ],
 "terms": [
 "executive order",
@@ -5410,7 +5495,7 @@
 "terms": [
 "NATO"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "d1f156e12cb8",
@@ -5836,7 +5921,7 @@
 "terms": [
 "Havana"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "e731c192d6a4",
