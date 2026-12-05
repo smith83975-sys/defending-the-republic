@@ -1,0 +1,1339 @@
+{
+ "generated_note": "Goals curated from each party's own published documents; quotes verified against source text.",
+ "goals": [
+  {
+   "id": "ccp-taiwan",
+   "party": "CCP",
+   "title": "Taiwan reunification, not ruling out force",
+   "description": "The Party pledges to pursue 'complete reunification' with Taiwan, preferring peaceful means but refusing to rule out force.",
+   "category": "Taiwan",
+   "keywords": [
+    "Taiwan",
+    "Taiwan Strait",
+    "cross-Strait",
+    "Taiwan independence",
+    "Lai Ching-te"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan",
+    "PLA"
+   ],
+   "source": "ccp20",
+   "quote": "we will never promise to renounce the use of force, and we reserve the option of taking all measures necessary",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-pla-2027",
+   "party": "CCP",
+   "title": "PLA centenary goal by 2027; world-class military",
+   "description": "Hit the People's Liberation Army's 2027 centenary modernization goals and raise the armed forces to world-class standards.",
+   "category": "military",
+   "keywords": [
+    "PLA",
+    "People's Liberation Army",
+    "Chinese military",
+    "Chinese navy",
+    "Chinese warships",
+    "Chinese aircraft carrier",
+    "China's military",
+    "nuclear arsenal"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "Achieving the goals for the centenary of the People's Liberation Army in 2027 and more quickly elevating our people's armed forces to world-class standards",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-2035",
+   "party": "CCP",
+   "title": "Basic socialist modernization by 2035",
+   "description": "Two-step plan: basically realize socialist modernization by 2035 and reach per-capita GDP of a mid-level developed country, then a 'great modern socialist country' by mid-century.",
+   "category": "economy",
+   "keywords": [
+    "Chinese economy",
+    "China's economy",
+    "China economy",
+    "China GDP",
+    "China's growth",
+    "economic growth"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "Basically realize socialist modernization from 2020 through 2035",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-scitech",
+   "party": "CCP",
+   "title": "Self-reliance in science and technology",
+   "description": "Join the world's most innovative countries with 'great self-reliance and strength in science and technology'.",
+   "category": "tech",
+   "keywords": [
+    "self-reliance",
+    "Chinese tech",
+    "China tech",
+    "tech rivalry",
+    "tech race",
+    "innovation",
+    "DeepSeek",
+    "Huawei"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "Join the ranks of the world's most innovative countries, with great self-reliance and strength in science and technology",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-chips",
+   "party": "CCP",
+   "title": "Decisive breakthroughs in chips and core technologies",
+   "description": "Use 'unconventional measures' to achieve breakthroughs in integrated circuits, machine tools, high-end equipment, basic software and advanced materials.",
+   "category": "tech",
+   "keywords": [
+    "chip",
+    "chips",
+    "semiconductor",
+    "semiconductors",
+    "chipmaker",
+    "SMIC",
+    "Nvidia",
+    "export controls",
+    "lithography"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "adopt unconventional measures to drive decisive breakthroughs in core technologies across entire chains in key fields such as integrated circuits",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-future-industries",
+   "party": "CCP",
+   "title": "Future industries: AI, quantum, 6G, fusion",
+   "description": "Foster new growth drivers in quantum technology, biomanufacturing, hydrogen and fusion power, brain-computer interfaces, embodied AI and 6G.",
+   "category": "tech",
+   "keywords": [
+    "artificial intelligence",
+    "AI",
+    "quantum",
+    "6G",
+    "humanoid",
+    "robot",
+    "robots",
+    "robotics",
+    "fusion",
+    "brain-computer"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "quantum technology, biomanufacturing, hydrogen and nuclear fusion power, brain-computer interfaces, embodied artificial intelligence (AI), and 6G mobile communications",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-consumption",
+   "party": "CCP",
+   "title": "Raise household consumption's share of GDP",
+   "description": "Make domestic demand the main engine of growth, with a notable increase in household consumption as a share of GDP.",
+   "category": "economy",
+   "keywords": [
+    "consumer spending",
+    "consumption",
+    "retail sales",
+    "stimulus",
+    "deflation",
+    "property crisis",
+    "domestic demand"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "achieve a notable increase in household consumption as a share of GDP",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-mic2025",
+   "party": "CCP",
+   "title": "Made in China 2025: manufacturing powerhouse",
+   "description": "Become a manufacturing powerhouse that leads global manufacturing by the PRC's centenary (2049); MIC2025 is the first ten-year action plan.",
+   "category": "manufacturing",
+   "keywords": [
+    "Made in China 2025",
+    "manufacturing",
+    "factories",
+    "factory",
+    "overcapacity",
+    "electric vehicles",
+    "EV",
+    "EVs",
+    "BYD",
+    "shipbuilding",
+    "steel"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "mic2025",
+   "quote": "把我国建设成为引领世界制造业发展的制造强国",
+   "citation": {
+    "title": "State Council Notice on Issuing 'Made in China 2025' (Guofa [2015] No. 28), official Chinese text",
+    "url": "https://www.gov.cn/zhengce/zhengceku/2015-05/19/content_9784.htm",
+    "publisher": "www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-mic-components",
+   "party": "CCP",
+   "title": "70% self-sufficiency in core components and materials",
+   "description": "MIC2025 targets 70% domestic self-sufficiency in core basic components and key basic materials by 2025.",
+   "category": "supply chains",
+   "keywords": [
+    "supply chain",
+    "supply chains",
+    "rare earth",
+    "rare earths",
+    "critical minerals",
+    "magnets",
+    "gallium",
+    "germanium",
+    "decoupling",
+    "de-risking"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "mic2025",
+   "quote": "到2025年，70%的核心基础零部件、关键基础材料实现自主保障",
+   "citation": {
+    "title": "State Council Notice on Issuing 'Made in China 2025' (Guofa [2015] No. 28), official Chinese text",
+    "url": "https://www.gov.cn/zhengce/zhengceku/2015-05/19/content_9784.htm",
+    "publisher": "www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-bri",
+   "party": "CCP",
+   "title": "High-quality Belt and Road cooperation",
+   "description": "Deepen Belt and Road connectivity with partner countries, in infrastructure as well as rules and standards.",
+   "category": "foreign policy",
+   "keywords": [
+    "Belt and Road",
+    "BRI",
+    "Chinese loans",
+    "Chinese investment",
+    "debt trap",
+    "Panama Canal",
+    "ports"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "Pursuing high-quality Belt and Road cooperation",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-digital-rmb",
+   "party": "CCP",
+   "title": "Steadily develop the digital renminbi",
+   "description": "Build secure financial infrastructure and steadily develop the digital RMB; make Shanghai an international financial center.",
+   "category": "finance",
+   "keywords": [
+    "digital yuan",
+    "e-CNY",
+    "yuan",
+    "renminbi",
+    "de-dollarization",
+    "dedollarization",
+    "CIPS",
+    "BRICS currency"
+   ],
+   "context": [],
+   "source": "fyp15",
+   "quote": "the digital Renminbi (RMB) should be steadily developed",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-global-initiatives",
+   "party": "CCP",
+   "title": "Global Development / Security Initiatives",
+   "description": "Promote Xi's Global Development Initiative and Global Security Initiative and a 'human community with a shared future'.",
+   "category": "foreign policy",
+   "keywords": [
+    "Global Security Initiative",
+    "Global Development Initiative",
+    "Global Governance Initiative",
+    "Wang Yi",
+    "Chinese diplomacy",
+    "shared future",
+    "SCO summit",
+    "Shanghai Cooperation Organization"
+   ],
+   "context": [],
+   "source": "ccp20",
+   "quote": "China has put forward the Global Development Initiative and the Global Security Initiative",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-anti-hegemony",
+   "party": "CCP",
+   "title": "Oppose 'hegemonism', unilateralism and protectionism",
+   "description": "Stand against 'hegemonism and power politics' and oppose unilateralism, protectionism and 'bullying' - language aimed largely at US trade and sanctions policy.",
+   "category": "trade",
+   "keywords": [
+    "tariff",
+    "tariffs",
+    "trade war",
+    "sanctions",
+    "trade deal",
+    "trade talks",
+    "entity list",
+    "hegemony",
+    "hegemonism"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "We have taken a clear-cut stance against hegemonism and power politics in all their forms",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-foreign-investment",
+   "party": "CCP",
+   "title": "Attract foreign investment; shorten negative list",
+   "description": "Attract foreign capital by easing market access and shortening the negative list for foreign investment.",
+   "category": "trade",
+   "keywords": [
+    "foreign investment",
+    "market access",
+    "US companies",
+    "American companies",
+    "Boeing",
+    "Apple",
+    "Tesla",
+    "joint venture"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "shortening the negative list for foreign investment",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-carbon",
+   "party": "CCP",
+   "title": "Peak carbon emissions before 2030",
+   "description": "Achieve peak carbon emissions before 2030 'as scheduled' and build a new clean, low-carbon energy system.",
+   "category": "environment",
+   "keywords": [
+    "carbon emissions",
+    "emissions",
+    "climate",
+    "solar",
+    "wind power",
+    "coal",
+    "clean energy",
+    "net zero",
+    "carbon neutrality"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "the goal of peaking carbon emissions before 2030 should be achieved as scheduled",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-food-security",
+   "party": "CCP",
+   "title": "Food security and the farmland red line",
+   "description": "Reinforce food security and keep total farmland above a 120-million-hectare red line.",
+   "category": "agriculture",
+   "keywords": [
+    "soybean",
+    "soybeans",
+    "grain",
+    "farm purchases",
+    "agricultural purchases",
+    "farmers",
+    "food security",
+    "farmland"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "China's total area of farmland does not fall below the redline of 120 million hectares",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-hong-kong",
+   "party": "CCP",
+   "title": "'One Country, Two Systems' in Hong Kong and Macao",
+   "description": "Implement One Country, Two Systems under central-government 'overall jurisdiction', including the Hong Kong national security law.",
+   "category": "Hong Kong",
+   "keywords": [
+    "Hong Kong",
+    "Jimmy Lai",
+    "Macao",
+    "Macau"
+   ],
+   "context": [],
+   "source": "fyp15",
+   "quote": "We must resolutely implement the policy of One Country, Two Systems",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-overseas",
+   "party": "CCP",
+   "title": "Work with Chinese nationals overseas; united front",
+   "description": "Strengthen 'work related to Chinese nationals overseas' and expand the 'patriotic united front'.",
+   "category": "influence",
+   "keywords": [
+    "united front",
+    "overseas police station",
+    "transnational repression",
+    "Chinese influence",
+    "foreign agent",
+    "Chinese students",
+    "influence operation"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "We will improve and strengthen our work related to Chinese nationals overseas to give shape to a powerful joint force",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-soft-power",
+   "party": "CCP",
+   "title": "Raise China's soft power and cultural appeal",
+   "description": "Increase the appeal of Chinese culture and see a 'continued rise in China's soft power'.",
+   "category": "media & culture",
+   "keywords": [
+    "soft power",
+    "TikTok",
+    "CGTN",
+    "Confucius Institute",
+    "propaganda",
+    "Chinese state media",
+    "disinformation",
+    "RedNote"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "the appeal of Chinese culture and a continued rise in China's soft power",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-party-leadership",
+   "party": "CCP",
+   "title": "Uphold Communist Party leadership",
+   "description": "The first 'essential requirement' of Chinese modernization is upholding the leadership of the Communist Party of China.",
+   "category": "governance",
+   "keywords": [
+    "Chinese Communist Party",
+    "Communist Party of China",
+    "CCP",
+    "Politburo",
+    "plenum",
+    "Xi Jinping",
+    "Central Committee",
+    "Central Military Commission"
+   ],
+   "context": [],
+   "source": "ccp20",
+   "quote": "upholding the leadership of the Communist Party of China and socialism with Chinese characteristics",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-national-security",
+   "party": "CCP",
+   "title": "Holistic approach to national security",
+   "description": "Apply a 'holistic approach to national security' and resolutely safeguard sovereignty, security and development interests.",
+   "category": "security",
+   "keywords": [
+    "espionage",
+    "spy",
+    "spies",
+    "hackers",
+    "hacking",
+    "cyberattack",
+    "Salt Typhoon",
+    "Volt Typhoon",
+    "national security"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "ccp20",
+   "quote": "We have applied a holistic approach to national security",
+   "citation": {
+    "title": "Report to the 20th National Congress of the Communist Party of China (Xi Jinping, Oct 16, 2022), full text",
+    "url": "https://english.www.gov.cn/news/topnews/202210/25/content_WS6357df20c6d0a757729e1bfc.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "ccp-aerospace",
+   "party": "CCP",
+   "title": "Strength in manufacturing, aerospace and cyberspace",
+   "description": "Boost China's strength in manufacturing, product quality, aerospace, transportation and cyberspace; develop the low-altitude economy.",
+   "category": "tech",
+   "keywords": [
+    "space station",
+    "Tiangong",
+    "lunar",
+    "moon",
+    "rocket",
+    "satellite",
+    "satellites",
+    "aerospace",
+    "drone",
+    "drones",
+    "low-altitude"
+   ],
+   "context": [
+    "China",
+    "Chinese",
+    "Beijing",
+    "Xi Jinping",
+    "CCP",
+    "Communist Party of China",
+    "PRC",
+    "Huawei",
+    "Taiwan"
+   ],
+   "source": "fyp15",
+   "quote": "work faster to boost China's strength in manufacturing, product quality, aerospace, transportation, and cyberspace",
+   "citation": {
+    "title": "Recommendations of the CPC Central Committee for Formulating the 15th Five-Year Plan (adopted Oct 23, 2025), full text",
+    "url": "https://english.www.gov.cn/news/202510/28/content_WS6900adb9c6d00ca5f9a07216.html",
+    "publisher": "Xinhua via english.www.gov.cn (State Council)"
+   }
+  },
+  {
+   "id": "cpusa-m4a",
+   "party": "CPUSA",
+   "title": "Medicare for All",
+   "description": "A free, universal Medicare-for-All healthcare system.",
+   "category": "healthcare",
+   "keywords": [
+    "Medicare for All",
+    "single-payer",
+    "universal health care",
+    "universal healthcare",
+    "public option",
+    "health insurance",
+    "ACA subsidies",
+    "Obamacare"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "We need a Medicare-for-all healthcare system that is free to all Americans.",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-social-security",
+   "party": "CPUSA",
+   "title": "Scrap the cap; expand Social Security",
+   "description": "Lift the Social Security payroll-tax cap, tax unearned income, and expand benefits; oppose privatization and Medicare Advantage.",
+   "category": "healthcare",
+   "keywords": [
+    "Social Security",
+    "Medicare Advantage",
+    "payroll tax",
+    "Medicaid",
+    "Medicaid cuts",
+    "retirement benefits"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "on the Social Security tax, extend the tax to unearned income",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-min-wage",
+   "party": "CPUSA",
+   "title": "$25 federal minimum and tipped wage",
+   "description": "Raise the federal minimum and tipped wage to $25 an hour.",
+   "category": "labor",
+   "keywords": [
+    "minimum wage",
+    "tipped wage",
+    "living wage",
+    "no tax on tips",
+    "wage increase"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "We support increasing the federal minimum and tipped wage to $25 an hour",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-unions",
+   "party": "CPUSA",
+   "title": "Right to unionize; pro-union labor law",
+   "description": "Guarantee the right to form and join a union free from interference; labor laws that encourage organizing; stop right-to-work laws.",
+   "category": "labor",
+   "keywords": [
+    "labor union",
+    "labor unions",
+    "unionize",
+    "unionization",
+    "union drive",
+    "union workers",
+    "union members",
+    "PRO Act",
+    "NLRB",
+    "right-to-work",
+    "collective bargaining",
+    "workers strike",
+    "on strike",
+    "Teamsters",
+    "UAW"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "The right to form and join a union free from interference or retaliation",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-jobs-guarantee",
+   "party": "CPUSA",
+   "title": "Federal jobs guarantee",
+   "description": "A federal jobs guarantee providing union jobs in a green, peace-oriented economy, funded by taxing the 'financial oligarchy'.",
+   "category": "labor",
+   "keywords": [
+    "jobs guarantee",
+    "job guarantee",
+    "public works",
+    "federal jobs",
+    "layoffs",
+    "unemployment",
+    "automation"
+   ],
+   "context": [],
+   "source": "cpusa_labor26",
+   "quote": "federal jobs guarantee to provide union jobs building a green, peace-oriented economy",
+   "citation": {
+    "title": "The Labor Movement and the Struggle for a Working Class Future (Labor Commission statement adopted by the National Committee, Jan 31, 2026)",
+    "url": "https://cpusa.org/wp-content/uploads/2026/10/Labor-Pamphlet-ALT.pdf",
+    "publisher": "cpusa.org (PDF)"
+   }
+  },
+  {
+   "id": "cpusa-tax",
+   "party": "CPUSA",
+   "title": "Raise the corporate tax rate to 90%",
+   "description": "Raise the top corporate tax rate to 90% and tax the rich to fund housing, healthcare and childcare.",
+   "category": "taxes",
+   "keywords": [
+    "corporate tax",
+    "tax the rich",
+    "billionaire tax",
+    "wealth tax",
+    "tax cuts",
+    "millionaire tax",
+    "tax hike",
+    "tax bill"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "The corporate tax rate should be raised to 90%",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-public-ownership",
+   "party": "CPUSA",
+   "title": "Public ownership; nationalize big banks",
+   "description": "Grow public ownership of industries and nationalize 'too big to fail' banks.",
+   "category": "economy",
+   "keywords": [
+    "too big to fail",
+    "nationalize",
+    "nationalization",
+    "public ownership",
+    "public bank",
+    "bank bailout",
+    "state ownership",
+    "government stake"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "the growth of public ownership of industries; nationalization of",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-electoral-college",
+   "party": "CPUSA",
+   "title": "Abolish the Electoral College",
+   "description": "Eliminate the Electoral College and elect the President by direct popular vote.",
+   "category": "elections",
+   "keywords": [
+    "Electoral College",
+    "National Popular Vote",
+    "popular vote"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "Eliminate the Electoral College, institute direct elections for President and Vice-President.",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-rcv",
+   "party": "CPUSA",
+   "title": "Ranked-choice voting and proportional representation",
+   "description": "Adopt ranked-choice voting, proportional representation and fusion voting.",
+   "category": "elections",
+   "keywords": [
+    "ranked-choice",
+    "ranked choice",
+    "proportional representation",
+    "fusion voting",
+    "open primaries"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "Implement ranked-choice voting",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-vra",
+   "party": "CPUSA",
+   "title": "Restore the Voting Rights Act; end gerrymandering",
+   "description": "Restore and expand the Voting Rights Act, end gerrymandering via non-partisan commissions, end voter purges.",
+   "category": "elections",
+   "keywords": [
+    "Voting Rights Act",
+    "John Lewis Voting Rights",
+    "gerrymander",
+    "gerrymandering",
+    "redistricting",
+    "voter ID",
+    "voter purge",
+    "voter rolls",
+    "mail-in voting",
+    "mail ballots"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "Restore and expand the protections of the Voting Rights Act",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-immigrants",
+   "party": "CPUSA",
+   "title": "Citizenship path; noncitizen local voting",
+   "description": "Provide a pathway to citizenship and let non-citizen immigrants vote in local elections.",
+   "category": "immigration",
+   "keywords": [
+    "pathway to citizenship",
+    "noncitizen voting",
+    "non-citizen voting",
+    "noncitizens",
+    "DACA",
+    "Dreamers",
+    "deportation",
+    "deportations",
+    "ICE",
+    "immigration raids",
+    "amnesty"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "Provide a pathway to citizenship for immigrants; enable non-citizen immigrants to vote in local elections.",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-money-politics",
+   "party": "CPUSA",
+   "title": "Reverse Citizens United; public financing",
+   "description": "Reverse Citizens United and establish public financing of all elections.",
+   "category": "elections",
+   "keywords": [
+    "Citizens United",
+    "campaign finance",
+    "super PAC",
+    "dark money",
+    "public financing"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "establishing public financing of all elections",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-filibuster",
+   "party": "CPUSA",
+   "title": "End the filibuster",
+   "description": "End the Senate filibuster so no supermajority is required for legislation.",
+   "category": "government",
+   "keywords": [
+    "filibuster",
+    "nuclear option",
+    "supermajority"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "End the filibuster",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-military-budget",
+   "party": "CPUSA",
+   "title": "Cut the military budget by at least 50%",
+   "description": "Cut the military budget by at least half and 'move the money' to community needs.",
+   "category": "military",
+   "keywords": [
+    "defense budget",
+    "military budget",
+    "Pentagon budget",
+    "NDAA",
+    "defense spending",
+    "military spending",
+    "Golden Dome"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "We need to cut the military budget by at least 50%",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-cuba",
+   "party": "CPUSA",
+   "title": "End the Cuba blockade",
+   "description": "End the US embargo of Cuba and normalize diplomatic relations.",
+   "category": "foreign policy",
+   "keywords": [
+    "Cuba",
+    "Cuban",
+    "Havana"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "The blockade must be ended",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-china-cold-war",
+   "party": "CPUSA",
+   "title": "Oppose the 'Cold War 2.0' against China",
+   "description": "Oppose the US-led 'Cold War 2.0' against China, Cuba and others; promote non-interference.",
+   "category": "foreign policy",
+   "keywords": [
+    "Cold War",
+    "China hawk",
+    "China hawks",
+    "decoupling",
+    "US-China",
+    "U.S.-China",
+    "China tariffs",
+    "China policy"
+   ],
+   "context": [],
+   "source": "cpusa_res32",
+   "quote": "to oppose the U.S.-led Cold War 2.0 against China, Cuba, and other countries",
+   "citation": {
+    "title": "Resolutions of the 32nd National Convention, CPUSA (May 2024)",
+    "url": "https://cpusa.org/article/32nd-national-convention-cpusa-preliminary-resolutions/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-nato",
+   "party": "CPUSA",
+   "title": "Reverse NATO expansion",
+   "description": "Reverse NATO's expansion, leading to dissolving the alliance.",
+   "category": "foreign policy",
+   "keywords": [
+    "NATO",
+    "NATO expansion",
+    "NATO allies"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "NATO's ongoing expansion must be reversed leading to dissolving the military block.",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-gaza",
+   "party": "CPUSA",
+   "title": "Gaza ceasefire; end military aid to Israel",
+   "description": "An immediate, permanent ceasefire in Gaza and an end to US military aid to Israel.",
+   "category": "foreign policy",
+   "keywords": [
+    "Gaza",
+    "Gaza ceasefire",
+    "military aid to Israel",
+    "arms to Israel",
+    "Israel aid",
+    "Hamas",
+    "West Bank"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "We demand an immediate and permanent ceasefire in Gaza and an end to military aid to Israel.",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-climate",
+   "party": "CPUSA",
+   "title": "Green New Deal / end fossil fuel dependence",
+   "description": "Net-zero emissions, renewable energy, green jobs and an end to fossil-fuel dependence with a just transition.",
+   "category": "environment",
+   "keywords": [
+    "Green New Deal",
+    "climate change",
+    "renewable energy",
+    "fossil fuel",
+    "fossil fuels",
+    "clean energy",
+    "net-zero",
+    "net zero",
+    "just transition",
+    "offshore wind",
+    "EPA"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "net-zero emissions and renewable energy, green jobs",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-student-debt",
+   "party": "CPUSA",
+   "title": "Cancel all student debt; free college",
+   "description": "Cancel all student debt and make undergraduate college free.",
+   "category": "education",
+   "keywords": [
+    "student debt",
+    "student loan",
+    "student loans",
+    "loan forgiveness",
+    "free college",
+    "tuition-free",
+    "Department of Education"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "The CPUSA demands the cancellation of all student debt",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-housing",
+   "party": "CPUSA",
+   "title": "Housing for people, not profit",
+   "description": "End evictions and foreclosures and provide safe, affordable housing to all.",
+   "category": "housing",
+   "keywords": [
+    "eviction",
+    "evictions",
+    "affordable housing",
+    "rent control",
+    "homelessness",
+    "homeless",
+    "foreclosure",
+    "foreclosures",
+    "housing crisis",
+    "tenants",
+    "rent prices",
+    "housing costs"
+   ],
+   "context": [],
+   "source": "cpusa_res32",
+   "quote": "ending evictions and foreclosures, and providing safe, affordable housing to all",
+   "citation": {
+    "title": "Resolutions of the 32nd National Convention, CPUSA (May 2024)",
+    "url": "https://cpusa.org/article/32nd-national-convention-cpusa-preliminary-resolutions/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-policing",
+   "party": "CPUSA",
+   "title": "End qualified immunity; community control of police",
+   "description": "Eliminate qualified immunity and institute community control of police.",
+   "category": "policing",
+   "keywords": [
+    "qualified immunity",
+    "police reform",
+    "police violence",
+    "police brutality",
+    "civilian review board",
+    "police shooting",
+    "George Floyd",
+    "National Guard"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "We support efforts in Congress to eliminate qualified immunity for police officers.",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-roe",
+   "party": "CPUSA",
+   "title": "Codify Roe v. Wade",
+   "description": "Have Congress and the President codify Roe v. Wade into federal law.",
+   "category": "reproductive rights",
+   "keywords": [
+    "Roe v. Wade",
+    "abortion",
+    "reproductive rights",
+    "mifepristone",
+    "abortion pill"
+   ],
+   "context": [],
+   "source": "cpusa_platform24",
+   "quote": "support having Congress and the President codify Roe v. Wade into law",
+   "citation": {
+    "title": "CPUSA 2024 election platform: A People's Agenda",
+    "url": "https://www.cpusa.org/article/cpusa-2024-election-platform/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-dc-statehood",
+   "party": "CPUSA",
+   "title": "D.C. statehood and court reform",
+   "description": "Adopt D.C. statehood and reverse 'ultra-right domination' of the Supreme Court and judiciary.",
+   "category": "government",
+   "keywords": [
+    "D.C. statehood",
+    "DC statehood",
+    "court packing",
+    "term limits for justices",
+    "Supreme Court reform"
+   ],
+   "context": [],
+   "source": "cpusa_elect24",
+   "quote": "adopting D.C. Statehood",
+   "citation": {
+    "title": "Resolution on the 2024 Elections (National Committee, July 2024)",
+    "url": "https://www.cpusa.org/article/resolution-on-the-2024-elections/",
+    "publisher": "cpusa.org"
+   }
+  },
+  {
+   "id": "cpusa-socialism",
+   "party": "CPUSA",
+   "title": "Socialism, then communism",
+   "description": "The program's stated ultimate goal: the revolutionary transformation of society toward socialism and then communism.",
+   "category": "ideology",
+   "keywords": [
+    "socialism",
+    "socialist",
+    "democratic socialist",
+    "communism",
+    "communist",
+    "Marxist"
+   ],
+   "context": [],
+   "source": "cpusa_program",
+   "quote": "toward socialism and then communism",
+   "citation": {
+    "title": "The Road to Socialism USA: CPUSA Party Program (2025 edition, approved by the National Committee July 13, 2025)",
+    "url": "https://www.cpusa.org/party_info/cpusa-party-program/",
+    "publisher": "cpusa.org"
+   }
+  }
+ ]
+}

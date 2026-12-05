@@ -1,0 +1,324 @@
+{
+ "note": "Verified cases only. New candidates are queued in data/records_watch_candidates.json for human review. Classification 'alleged deliberate practice' is used only when a source alleges it, with the allegation attributed.",
+ "checked": "2026-12-04",
+ "cases": [
+  {
+   "id": "tx-dps-2015",
+   "title": "Texas DPS troopers recorded Hispanic, Black and Asian drivers as 'white'",
+   "agency_ids": [
+    "tx-dps",
+    "ag-tx"
+   ],
+   "jurisdiction": "Texas (statewide)",
+   "date": "2015-11",
+   "period": "2010–2015",
+   "record_type": "Traffic citation / racial-profiling stop data",
+   "record_said": "Race: White, for large numbers of minority drivers, mostly Hispanic",
+   "documented": "KXAN reviewed more than 16 million DPS citation records. It found more than 1.9 million drivers with traditionally Hispanic surnames listed as white over five years, against about 1.6 million recorded as Hispanic. It confirmed individual cases with about 150 citations and about 50 dashcam videos obtained by records request. After the reports, DPS added training. A 2016 follow-up found the share of 'white' drivers with Hispanic surnames fell from up to 18% to 4%.",
+   "classification": "clerical/practice error (documented); agency acknowledged and changed training",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "KXAN: Texas troopers ticketing Hispanic drivers as white",
+     "url": "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/",
+     "verified": "2026-12-04: verified via search-index fetch (site blocks curl)"
+    },
+    {
+     "label": "KXAN: DPS troopers getting race right after KXAN investigation",
+     "url": "https://www.kxan.com/news/dps-troopers-getting-race-right-after-kxan-investigation/",
+     "verified": "2026-12-04: verified via search-index fetch (site blocks curl)"
+    },
+    {
+     "label": "IRE: Finding Errors in Texas Data (methodology)",
+     "url": "https://www.ire.org/2016/04/11/finding-errors-in-texas-data/",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    },
+    {
+     "label": "Christian Science Monitor: Why are Texas troopers identifying Hispanic drivers as 'white'?",
+     "url": "https://www.csmonitor.com/USA/Justice/2015/1109/Why-are-Texas-troopers-identifying-Hispanic-drivers-as-white",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    },
+    {
+     "label": "Texas Code of Criminal Procedure ch. 2 (art. 2.131–2.132 racial-profiling data law)",
+     "url": "https://statutes.capitol.texas.gov/Docs/CR/htm/CR.2.htm",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "KXAN",
+     "headline": "Texas troopers ticketing Hispanic drivers as white",
+     "url": "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/"
+    }
+   ]
+  },
+  {
+   "id": "austin-pd-2015",
+   "title": "Austin police recorded minority drivers as 'white'; chief ordered an audit",
+   "agency_ids": [
+    "austin-pd",
+    "ag-tx"
+   ],
+   "jurisdiction": "Austin, Texas",
+   "date": "2015-12",
+   "period": "2010–2015",
+   "record_type": "Traffic citation / racial-profiling data",
+   "record_said": "Race: White, for verified Hispanic, Black and Asian drivers",
+   "documented": "KXAN analyzed more than 632,000 Austin traffic violation records and verified individual minority drivers recorded as white. It also produced a list of thousands of drivers with Hispanic names that officers had listed as white. Police Chief Art Acevedo called it 'problematic', ordered a review of the citation system, and hired an outside racial-profiling expert to audit the data.",
+   "classification": "documented misrecording; cause under audit (training, data input, or individual conduct, per the chief)",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "KXAN: KXAN investigation prompts audit of APD citations, race data",
+     "url": "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/",
+     "verified": "2026-12-04: verified via search-index fetch (site blocks curl)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "KXAN",
+     "headline": "KXAN investigation prompts audit of APD citations, race data",
+     "url": "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/"
+    }
+   ]
+  },
+  {
+   "id": "saugus-ma-2023",
+   "title": "Saugus, Mass. police marked most Hispanic-surnamed men as 'white' (one of 57 towns)",
+   "agency_ids": [
+    "saugus-pd",
+    "ag-ma"
+   ],
+   "jurisdiction": "Saugus, Massachusetts (and 56 other Massachusetts communities)",
+   "date": "2023-11-16",
+   "period": "Jan 2014 – Jul 2020",
+   "record_type": "Traffic citations",
+   "record_said": "Race: White, for most men with Hispanic surnames",
+   "documented": "A USA TODAY Network analysis found that in 57 Massachusetts cities and towns, police marked most men with Hispanic surnames as white on traffic tickets. Saugus police identified more than 60% of men named Lopez as white, though fewer than 5% of Americans named Lopez identify as white in the census. Court records show some drivers marked white had given officers passports and licenses from Central and South American countries.",
+   "classification": "documented misrecording (investigative data analysis + court records)",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "USA TODAY: Investigation: How Saugus Police Department misidentified Hispanic drivers",
+     "url": "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/",
+     "verified": "2026-12-04: verified via search-index fetch (site blocks curl)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "USA TODAY",
+     "headline": "Investigation: How Saugus Police Department misidentified Hispanic drivers",
+     "url": "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/"
+    }
+   ]
+  },
+  {
+   "id": "jefferson-parish-2021",
+   "title": "Louisiana State Police and Jefferson Parish deputies: Hispanic drivers vanish from ticket data",
+   "agency_ids": [
+    "lsp",
+    "jpso",
+    "ag-la"
+   ],
+   "jurisdiction": "Jefferson Parish, Louisiana",
+   "date": "2021-11-22",
+   "period": "2015 – Sep 2020",
+   "record_type": "Traffic citations (clerk of court records)",
+   "record_said": "Race: White (no Hispanic), including for a Spanish-speaking Nicaraguan driver",
+   "documented": "Of nearly 80,000 tickets Louisiana State Police issued in Jefferson Parish over almost six years, none was issued to a person labeled Hispanic. Of more than 73,000 Sheriff's Office tickets from 2015 to Sep 2020, six were labeled Hispanic, in a parish that is about 18% Hispanic. No ticket to anyone named Lopez (167), Rodriguez (252), Martinez (234), Hernandez (223) or Garcia (189) was labeled Hispanic. State Police said the National Crime Information Center standard does not include Hispanic as a race. Louisiana law also exempts local agencies with an anti-profiling policy from reporting stop data.",
+   "classification": "policy / category definition (NCIC race codes; state reporting exemption)",
+   "allegation": "ProPublica/WWNO report that JPSO's own policy prohibits 'the deliberate recording of any misleading information' about race, and that this policy 'does not appear to be enforced'. That is the outlets' finding, not an official one.",
+   "sources": [
+    {
+     "label": "ProPublica / WWNO: 'If Everybody's White, There Can't Be Any Racial Bias'",
+     "url": "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    },
+    {
+     "label": "WWNO (co-publisher)",
+     "url": "https://www.wwno.org/2021-11-22/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    },
+    {
+     "label": "Louisiana R.S. 32:398.10 (traffic-stop data law)",
+     "url": "https://www.legis.la.gov/legis/Law.aspx?d=88363",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "ProPublica",
+     "headline": "The Disappearance of Hispanic Drivers From Traffic Records",
+     "url": "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records"
+    }
+   ]
+  },
+  {
+   "id": "kenner-westwego-gretna-2025",
+   "title": "Kenner, Westwego and Gretna tickets: 91% of top Hispanic surnames recorded without Hispanic identity",
+   "agency_ids": [
+    "ag-la"
+   ],
+   "agencies_named": [
+    "Kenner Police Department",
+    "Westwego Police Department",
+    "Gretna Police Department"
+   ],
+   "jurisdiction": "Jefferson Parish, Louisiana",
+   "date": "2025-02-14",
+   "period": "Jan 2020 – early 2025",
+   "record_type": "Traffic citations",
+   "record_said": "Race: White or Black only; no ethnicity field on the Louisiana Uniform Traffic Ticket",
+   "documented": "FOX 8 reviewed 83,519 ticket records. Of 3,385 stops of people with the five surnames Hernandez, Rodriguez, Martinez, Lopez and Garcia (90% Hispanic nationally, per the Census Bureau), officers identified 296 drivers (8.7%) as Hispanic. Kenner's police chief said Hispanic is an ethnicity, not a race, so officers mark 'Black' or 'white' on tickets, and the state ticket form has no ethnicity field.",
+   "classification": "policy / category definition (form design)",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "FOX 8: Racial profiling or data flaw? Louisiana law leaves officers guessing on race",
+     "url": "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "FOX 8 WVUE",
+     "headline": "Racial profiling or data flaw? Louisiana law leaves officers guessing on race",
+     "url": "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/"
+    }
+   ]
+  },
+  {
+   "id": "pasco-2019",
+   "title": "Pasco Sheriff's Office booked actress Stacey Dash as 'white'",
+   "agency_ids": [
+    "pasco-so",
+    "ag-fl"
+   ],
+   "jurisdiction": "Pasco County, Florida",
+   "date": "2019-10-02",
+   "period": "Sep 29, 2019 arrest",
+   "record_type": "Arrest report / booking record",
+   "record_said": "Race: White",
+   "documented": "The Sheriff's Office said the deputy never asked Dash's race and assumed she was Hispanic. Its computer system follows UCR race categories with no Hispanic option, so she was entered as 'white'. TMZ reports Dash has an African American father and a Mexican American mother. A spokesperson said her name would be corrected; reports differ on whether the race field would be.",
+   "classification": "policy / category definition (system lacks Hispanic option) + agency-acknowledged error",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "TMZ: Cops Admit Race Error on Stacey Dash Arrest Report (quotes Pasco Sheriff's spokesperson)",
+     "url": "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "TMZ",
+     "headline": "Cops Admit Race Error on Stacey Dash Arrest Report",
+     "url": "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/",
+     "note": "Booking photo is a Florida public record; view it at the outlet. Not copied here."
+    }
+   ]
+  },
+  {
+   "id": "lasd-2022",
+   "title": "LA County Sheriff's stop reports undercounted Hispanic people by 33,531",
+   "agency_ids": [
+    "lasd",
+    "ag-ca"
+   ],
+   "jurisdiction": "Los Angeles County, California",
+   "date": "2022-06-10",
+   "period": "One-year audit period",
+   "record_type": "RIPA stop data reported to the California Attorney General",
+   "record_said": "Stop data reported to the state (SACR system): 33,531 fewer stops of Hispanic people than the department's own dispatch (CAD) records",
+   "documented": "The County of Los Angeles Office of Inspector General compared the Sheriff's Department's CAD records with the stop data reported to the state. It found the reporting system logged 50,731 fewer observation-based stops overall and underreported stops of Hispanic people by 33,531.",
+   "classification": "data-system underreporting (official audit finding)",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "LA County OIG: The Sheriff's Department's Underreporting of Civilian Stop Data to the California Attorney General (June 10, 2022, PDF)",
+     "url": "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [
+    "lasd-oig-2022-p13",
+    "lasd-oig-2022-p1"
+   ],
+   "previews": []
+  },
+  {
+   "id": "sfpd-2023",
+   "title": "SFPD officer faces discipline for repeatedly misreporting the race of people he stopped",
+   "agency_ids": [
+    "sfpd",
+    "ag-ca"
+   ],
+   "jurisdiction": "San Francisco, California",
+   "date": "2023-09-13",
+   "period": "Stops reported under California RIPA",
+   "record_type": "Stop data (RIPA)",
+   "record_said": "Race of people stopped, repeatedly misreported (department investigation finding)",
+   "documented": "The San Francisco Standard reported that an SFPD investigation found an officer repeatedly misreported the race of people he stopped, and that he faced discipline. The Standard's own analysis flagged four other officers with improbable data, including one sergeant who reported all but six of 1,139 people stopped as white. SFPD declined to discuss the pending disciplinary matter. The Public Defender's Office called for an audit by the Department of Police Accountability.",
+   "classification": "alleged deliberate practice (one officer)",
+   "allegation": "Per The San Francisco Standard, an SFPD internal investigation found the officer 'repeatedly misreported' race and he is 'accused of altering race data'. The officer is not named here because no official finding has been published.",
+   "sources": [
+    {
+     "label": "The San Francisco Standard: Are San Francisco police officers misreporting the races of people they stop?",
+     "url": "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [],
+   "previews": [
+    {
+     "outlet": "The San Francisco Standard",
+     "headline": "Are San Francisco police officers misreporting the races of people they stop?",
+     "url": "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/"
+    }
+   ]
+  }
+ ],
+ "systemic": [
+  {
+   "id": "fbi-ucr-nibrs",
+   "title": "FBI UCR/NIBRS: Hispanic is an optional 'ethnicity', not a race, so Hispanic offenders are coded 'White' in race counts",
+   "agency_ids": [
+    "fbi-ucr"
+   ],
+   "jurisdiction": "United States (national crime statistics)",
+   "date": "ongoing",
+   "record_type": "National crime statistics (UCR/NIBRS)",
+   "record_said": "Race codes: W, B, I, A, P, U. For a Hispanic person, the agency enters 'the race code that most closely represents the individual'. Entry of ethnicity is optional.",
+   "documented": "Under the FBI's codes, race is mandatory for offenders and arrestees, but ethnicity (Hispanic or Latino) is a separate field and 'optional ... at the discretion of the reporting agency'. Most Hispanic offenders are therefore counted under 'White' in race tables. The Bureau of Justice Statistics had to estimate how many 'white' arrestees were Hispanic: in 2018, of 12,794 white rape arrestees, an estimated 3,957 were Hispanic.",
+   "classification": "policy / category definition",
+   "allegation": null,
+   "sources": [
+    {
+     "label": "WASPC (Washington state UCR program): NIBRS Tip of the Month, Race and Ethnicity Codes (PDF)",
+     "url": "https://www.waspc.org/assets/CJIS/trainingmanualsandreference/05_16_may%20tip%20of%20the%20month.pdf",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    },
+    {
+     "label": "FBI UCR: Hate Crime Statistics methodology (race and ethnicity categories)",
+     "url": "https://ucr.fbi.gov/hate-crime/2014/resource-pages/methodology_final",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    },
+    {
+     "label": "BJS: Race and Ethnicity of Violent Crime Offenders and Arrestees, 2018 (PDF)",
+     "url": "https://bjs.ojp.gov/sites/bjs/files/media/document/revcoa18.pdf",
+     "verified": "2026-12-04: loaded (HTTP 200)"
+    }
+   ],
+   "images": [
+    "nibrs-race-ethnicity-codes"
+   ],
+   "previews": []
+  }
+ ]
+}

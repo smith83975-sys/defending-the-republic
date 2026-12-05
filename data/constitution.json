@@ -1,0 +1,1060 @@
+{
+ "note": "Exact text from the National Archives transcriptions (public domain), spelling as in the original. Mapping of goals and areas to clauses is the site's analysis.",
+ "verified_against_archives_gov": true,
+ "provisions": [
+  {
+   "id": "preamble",
+   "name": "Preamble",
+   "text": "We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art1-s1",
+   "name": "Article I, Section 1 (Legislative power)",
+   "text": "All legislative Powers herein granted shall be vested in a Congress of the United States, which shall consist of a Senate and House of Representatives.",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art1-s8-commerce",
+   "name": "Article I, Section 8 (Commerce)",
+   "text": "To regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes;",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art1-s8-ip",
+   "name": "Article I, Section 8 (Patents and copyrights)",
+   "text": "To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art1-s9-habeas",
+   "name": "Article I, Section 9 (Habeas corpus)",
+   "text": "The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it.",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art2-oath",
+   "name": "Article II, Section 1 (Presidential oath)",
+   "text": "\"I do solemnly swear (or affirm) that I will faithfully execute the Office of President of the United States, and will to the best of my Ability, preserve, protect and defend the Constitution of the United States.\"",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art3-s1",
+   "name": "Article III, Section 1 (Judicial power)",
+   "text": "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish.",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art4-s4",
+   "name": "Article IV, Section 4 (Republican form of government)",
+   "text": "The United States shall guarantee to every State in this Union a Republican Form of Government, and shall protect each of them against Invasion;",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "art6",
+   "name": "Article VI (Supremacy and oath)",
+   "text": "This Constitution, and the Laws of the United States which shall be made in Pursuance thereof; and all Treaties made, or which shall be made, under the Authority of the United States, shall be the supreme Law of the Land;",
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am1-religion",
+   "name": "1st Amendment (Religion)",
+   "text": "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof;",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am1-speech",
+   "name": "1st Amendment (Speech and press)",
+   "text": "or abridging the freedom of speech, or of the press;",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am1-assembly",
+   "name": "1st Amendment (Assembly and petition)",
+   "text": "or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am2",
+   "name": "2nd Amendment",
+   "text": "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am4",
+   "name": "4th Amendment",
+   "text": "The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated,",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am5-due",
+   "name": "5th Amendment (Due process)",
+   "text": "nor be deprived of life, liberty, or property, without due process of law;",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am5-takings",
+   "name": "5th Amendment (Takings)",
+   "text": "nor shall private property be taken for public use, without just compensation.",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am6",
+   "name": "6th Amendment",
+   "text": "In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am9",
+   "name": "9th Amendment",
+   "text": "The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people.",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am10",
+   "name": "10th Amendment",
+   "text": "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.",
+   "source_url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am13",
+   "name": "13th Amendment",
+   "text": "Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.",
+   "source_url": "https://www.archives.gov/founding-docs/amendments-11-27",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am14",
+   "name": "14th Amendment, Section 1",
+   "text": "nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.",
+   "source_url": "https://www.archives.gov/founding-docs/amendments-11-27",
+   "also": "https://constitution.congress.gov/constitution/"
+  },
+  {
+   "id": "am15",
+   "name": "15th Amendment",
+   "text": "The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude--",
+   "source_url": "https://www.archives.gov/founding-docs/amendments-11-27",
+   "also": "https://constitution.congress.gov/constitution/"
+  }
+ ],
+ "goal_map": {
+  "ccp-taiwan": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath",
+    "am15"
+   ],
+   "themes": [
+    "sovereignty",
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959",
+    "hong-kong-nsl"
+   ]
+  },
+  "ccp-pla-2027": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath"
+   ],
+   "themes": [
+    "sovereignty"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959",
+    "hong-kong-nsl"
+   ]
+  },
+  "ccp-2035": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14",
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "property",
+    "economic"
+   ],
+   "history": [
+    "holodomor",
+    "tech-transfer-301",
+    "soviet-collectivization",
+    "cuba-1961"
+   ]
+  },
+  "ccp-scitech": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-chips": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-future-industries": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip",
+    "am4",
+    "am5-due",
+    "am6"
+   ],
+   "themes": [
+    "economic",
+    "surveillance"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "soviet-censorship-gulag",
+    "stasi",
+    "xinjiang"
+   ]
+  },
+  "ccp-consumption": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-mic2025": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-mic-components": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-bri": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath",
+    "art1-s8-commerce"
+   ],
+   "themes": [
+    "sovereignty",
+    "economic"
+   ],
+   "history": [
+    "hungary-1956",
+    "tech-transfer-301",
+    "prague-1968",
+    "tibet-1959"
+   ]
+  },
+  "ccp-digital-rmb": {
+   "clauses": [
+    "am4",
+    "am5-due",
+    "am6",
+    "am5-takings",
+    "am14"
+   ],
+   "themes": [
+    "surveillance",
+    "property"
+   ],
+   "history": [
+    "soviet-censorship-gulag",
+    "holodomor",
+    "stasi",
+    "xinjiang"
+   ]
+  },
+  "ccp-global-initiatives": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath",
+    "am1-speech"
+   ],
+   "themes": [
+    "sovereignty",
+    "influence"
+   ],
+   "history": [
+    "hungary-1956",
+    "nyc-police-station",
+    "prague-1968",
+    "tibet-1959"
+   ]
+  },
+  "ccp-anti-hegemony": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip",
+    "preamble",
+    "art4-s4",
+    "art6"
+   ],
+   "themes": [
+    "economic",
+    "sovereignty"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959"
+   ]
+  },
+  "ccp-foreign-investment": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-carbon": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "economic"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "holodomor"
+   ]
+  },
+  "ccp-food-security": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "property"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-collectivization",
+    "cuba-1961",
+    "khmer-rouge"
+   ]
+  },
+  "ccp-hong-kong": {
+   "clauses": [
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10",
+    "am1-speech"
+   ],
+   "themes": [
+    "elections",
+    "press"
+   ],
+   "history": [
+    "hungary-1956",
+    "holodomor",
+    "prague-1968",
+    "cuba-1961"
+   ]
+  },
+  "ccp-overseas": {
+   "clauses": [
+    "am14",
+    "art6",
+    "am1-speech",
+    "am10",
+    "am4"
+   ],
+   "themes": [
+    "influence",
+    "surveillance"
+   ],
+   "history": [
+    "nyc-police-station",
+    "soviet-censorship-gulag",
+    "confucius-institutes",
+    "stasi"
+   ]
+  },
+  "ccp-soft-power": {
+   "clauses": [
+    "am1-speech",
+    "art1-s9-habeas",
+    "art6",
+    "am10"
+   ],
+   "themes": [
+    "press",
+    "influence",
+    "education"
+   ],
+   "history": [
+    "holodomor",
+    "nyc-police-station",
+    "cultural-revolution",
+    "soviet-censorship-gulag"
+   ]
+  },
+  "ccp-party-leadership": {
+   "clauses": [
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10",
+    "am1-speech"
+   ],
+   "themes": [
+    "elections",
+    "press",
+    "religion"
+   ],
+   "history": [
+    "hungary-1956",
+    "holodomor",
+    "soviet-antireligion",
+    "prague-1968"
+   ]
+  },
+  "ccp-national-security": {
+   "clauses": [
+    "am4",
+    "am5-due",
+    "am6",
+    "am1-speech",
+    "art1-s9-habeas"
+   ],
+   "themes": [
+    "surveillance",
+    "press"
+   ],
+   "history": [
+    "soviet-censorship-gulag",
+    "holodomor",
+    "stasi",
+    "xinjiang"
+   ]
+  },
+  "ccp-aerospace": {
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip",
+    "preamble",
+    "art4-s4",
+    "art6"
+   ],
+   "themes": [
+    "economic",
+    "sovereignty"
+   ],
+   "history": [
+    "tech-transfer-301",
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959"
+   ]
+  },
+  "cpusa-m4a": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "property"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-collectivization",
+    "cuba-1961",
+    "khmer-rouge"
+   ]
+  },
+  "cpusa-social-security": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "property"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-collectivization",
+    "cuba-1961",
+    "khmer-rouge"
+   ]
+  },
+  "cpusa-min-wage": {
+   "clauses": [
+    "art1-s8-commerce",
+    "am13",
+    "am1-assembly",
+    "am5-takings",
+    "am5-due"
+   ],
+   "themes": [
+    "labor",
+    "property"
+   ],
+   "history": [
+    "soviet-collectivization",
+    "holodomor",
+    "khmer-rouge",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-unions": {
+   "clauses": [
+    "art1-s8-commerce",
+    "am13",
+    "am1-assembly"
+   ],
+   "themes": [
+    "labor"
+   ],
+   "history": [
+    "soviet-collectivization",
+    "khmer-rouge",
+    "solidarity-1981",
+    "tiananmen-1989"
+   ]
+  },
+  "cpusa-jobs-guarantee": {
+   "clauses": [
+    "am13",
+    "am1-assembly",
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "labor",
+    "property"
+   ],
+   "history": [
+    "soviet-collectivization",
+    "holodomor",
+    "khmer-rouge",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-tax": {
+   "clauses": [
+    "art1-s1",
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "property"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-collectivization",
+    "cuba-1961",
+    "khmer-rouge"
+   ]
+  },
+  "cpusa-public-ownership": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "property"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-collectivization",
+    "cuba-1961",
+    "khmer-rouge"
+   ]
+  },
+  "cpusa-electoral-college": {
+   "clauses": [
+    "art2-oath",
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-rcv": {
+   "clauses": [
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-vra": {
+   "clauses": [
+    "am14",
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-immigrants": {
+   "clauses": [
+    "am14",
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-money-politics": {
+   "clauses": [
+    "am1-speech",
+    "art1-s9-habeas",
+    "art4-s4",
+    "am15",
+    "am1-assembly"
+   ],
+   "themes": [
+    "press",
+    "elections"
+   ],
+   "history": [
+    "holodomor",
+    "hungary-1956",
+    "soviet-censorship-gulag",
+    "solzhenitsyn"
+   ]
+  },
+  "cpusa-filibuster": {
+   "clauses": [
+    "art1-s1",
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-military-budget": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath"
+   ],
+   "themes": [
+    "sovereignty"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959",
+    "hong-kong-nsl"
+   ]
+  },
+  "cpusa-cuba": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath",
+    "am15"
+   ],
+   "themes": [
+    "sovereignty",
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959",
+    "hong-kong-nsl"
+   ]
+  },
+  "cpusa-china-cold-war": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath",
+    "am1-speech"
+   ],
+   "themes": [
+    "sovereignty",
+    "influence"
+   ],
+   "history": [
+    "hungary-1956",
+    "nyc-police-station",
+    "prague-1968",
+    "tibet-1959"
+   ]
+  },
+  "cpusa-nato": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath"
+   ],
+   "themes": [
+    "sovereignty"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959",
+    "hong-kong-nsl"
+   ]
+  },
+  "cpusa-gaza": {
+   "clauses": [
+    "preamble",
+    "art4-s4",
+    "art6",
+    "art2-oath"
+   ],
+   "themes": [
+    "sovereignty"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "tibet-1959",
+    "hong-kong-nsl"
+   ]
+  },
+  "cpusa-climate": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14",
+    "art1-s8-commerce",
+    "art1-s8-ip"
+   ],
+   "themes": [
+    "property",
+    "economic"
+   ],
+   "history": [
+    "holodomor",
+    "tech-transfer-301",
+    "soviet-collectivization",
+    "cuba-1961"
+   ]
+  },
+  "cpusa-student-debt": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14",
+    "am1-speech",
+    "am10"
+   ],
+   "themes": [
+    "property",
+    "education"
+   ],
+   "history": [
+    "holodomor",
+    "cultural-revolution",
+    "soviet-collectivization",
+    "cuba-1961"
+   ]
+  },
+  "cpusa-housing": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14"
+   ],
+   "themes": [
+    "property"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-collectivization",
+    "cuba-1961",
+    "khmer-rouge"
+   ]
+  },
+  "cpusa-policing": {
+   "clauses": [
+    "am14",
+    "am4",
+    "am5-due",
+    "am6",
+    "art4-s4"
+   ],
+   "themes": [
+    "surveillance",
+    "elections"
+   ],
+   "history": [
+    "soviet-censorship-gulag",
+    "hungary-1956",
+    "stasi",
+    "xinjiang"
+   ]
+  },
+  "cpusa-roe": {
+   "clauses": [
+    "am14",
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-dc-statehood": {
+   "clauses": [
+    "art1-s1",
+    "art3-s1",
+    "art4-s4",
+    "am15",
+    "am1-assembly"
+   ],
+   "themes": [
+    "elections"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961",
+    "solidarity-1981"
+   ]
+  },
+  "cpusa-socialism": {
+   "clauses": [
+    "am5-takings",
+    "am5-due",
+    "am14",
+    "am1-religion",
+    "am1-speech"
+   ],
+   "themes": [
+    "property",
+    "religion",
+    "press",
+    "elections"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-antireligion",
+    "soviet-censorship-gulag",
+    "hungary-1956"
+   ]
+  }
+ },
+ "area_map": {
+  "dm-religion": {
+   "clauses": [
+    "am1-religion"
+   ],
+   "history": [
+    "soviet-antireligion",
+    "tibet-1959",
+    "cultural-revolution"
+   ]
+  },
+  "dm-education": {
+   "clauses": [
+    "am10",
+    "am1-speech"
+   ],
+   "history": [
+    "cultural-revolution",
+    "confucius-institutes"
+   ]
+  },
+  "dm-social": {
+   "clauses": [
+    "am1-assembly",
+    "am9"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-censorship-gulag",
+    "solzhenitsyn"
+   ]
+  },
+  "dm-power": {
+   "clauses": [
+    "art4-s4",
+    "art1-s1",
+    "am10"
+   ],
+   "history": [
+    "hungary-1956",
+    "prague-1968",
+    "cuba-1961"
+   ]
+  },
+  "dm-labor": {
+   "clauses": [
+    "am13",
+    "am1-assembly"
+   ],
+   "history": [
+    "soviet-collectivization",
+    "khmer-rouge",
+    "solidarity-1981"
+   ]
+  },
+  "dm-law": {
+   "clauses": [
+    "am4",
+    "am5-due",
+    "am6",
+    "am2",
+    "am14"
+   ],
+   "history": [
+    "soviet-censorship-gulag",
+    "stasi",
+    "xinjiang"
+   ]
+  },
+  "dm-media": {
+   "clauses": [
+    "am1-speech"
+   ],
+   "history": [
+    "holodomor",
+    "soviet-censorship-gulag",
+    "solzhenitsyn"
+   ]
+  }
+ }
+}

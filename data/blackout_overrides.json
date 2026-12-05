@@ -1,0 +1,123 @@
+{
+ "_readme": "Manual inputs for scripts/blackout.py. 'corrections': an outlet DID cover a story (add outlet_id, url, title, and terms or story_key); it is moved from 'not found' to 'covered'. 'dossiers': editor-seeded stories with verified URLs and cited facts. Juvenile suspects are never named, by ages only. Demographic details appear only when a credible source reports them, with the citation inline.",
+ "corrections": [],
+ "dossiers": [
+  {
+   "key": "liang-subway-2026-12",
+   "headline": "Chinese immigrant chef Jacky Jie Cai Liang, 42, dies after Brooklyn subway beating; three minors charged",
+   "first_report": "2026-11-26T12:00:00Z",
+   "summary": "Jacky Jie Cai Liang, 42, a chef riding home from work, was attacked on a D train and the Fort Hamilton Parkway station platform in Brooklyn on Nov. 25, 2026, and died Dec. 4 (per Brooklyn DA). Three minors were arrested: a 12-year-old boy (who turned 13 on Dec. 3, per the DA via ABC News), a 17-year-old boy, and a girl reported as 15 (ABC News/ABC7) or 16 (NYPD via CBS New York; NBC News). The 17-year-old was indicted for second-degree attempted murder, and the DA will seek a second-degree murder charge after the medical examiner's report.",
+   "facts": [
+    {
+     "text": "Victim: Jacky Jie Cai Liang, 42, a Chinese immigrant chef. Per NYPD via CBS New York; ABC News.",
+     "url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/"
+    },
+    {
+     "text": "Died Dec. 4, 2026. A grand jury indicted the 17-year-old on second-degree attempted murder, and the DA will seek a second-degree murder charge. Per Brooklyn DA statement.",
+     "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+    },
+    {
+     "text": "The DA is not ruling out a hate crime but says there is not sufficient evidence at this time that bias was the motive. No hate-crime charges have been filed. Per ABC News / WABC; DA spokesperson via Newsweek.",
+     "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+    },
+    {
+     "text": "A cousin said the attackers objected that Liang did not respond in English. Council Member Susan Zhuang has called for a hate-crime investigation. Per CBS New York; NBC News.",
+     "url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/"
+    },
+    {
+     "text": "The two younger defendants' cases are in Family Court, where the maximum sentence is 18 months. Per DA via ABC7 New York.",
+     "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+    },
+    {
+     "text": "Suspects' race or ethnicity: not reported by police, the DA or the outlets checked. The site does not state or guess it.",
+     "url": ""
+    }
+   ],
+   "details": [
+    {
+     "id": "victim-chinese-immigrant",
+     "label": "Victim was a Chinese immigrant (per NYPD via CBS New York; ABC News)",
+     "regex": "Chinese",
+     "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/"
+    },
+    {
+     "id": "language",
+     "label": "Family says the attackers reacted to Liang not speaking English (per CBS New York, NBC)",
+     "regex": "English",
+     "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/"
+    }
+   ],
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ],
+   "confirmed_coverage": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "title": "Chef assaulted on New York City subway platform declared dead: Brooklyn DA",
+     "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "title": "New York City subway rider dies after alleged brutal subway attack by 12-year-old and others",
+     "url": "https://www.nbcnews.com/news/us-news/new-york-city-subway-rider-dies-alleged-brutal-subway-attack-12-year-o-rcna612901"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "title": "NYC chef dies from vicious subway stomping, teens expected to face murder charges",
+     "url": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/"
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News (CBS New York)",
+     "title": "16-year-old girl arrested in Brooklyn subway station attack",
+     "url": "https://www.cbsnews.com/newyork/news/brooklyn-subway-station-attack-3rd-suspect-arrested/"
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "title": "Teens accused in subway attack should face 'hate crime' probe: councilwoman",
+     "url": "https://www.newsweek.com/teens-accused-in-subway-attack-should-face-hate-crime-probe-councilwoman-12791603"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The Guardian (US edition; not a tracked US outlet)",
+     "title": "New York City chef dies after subway station attack",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "ABC7 New York / WABC (local; not tracked)",
+     "title": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
+     "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "NBC New York (local; not tracked)",
+     "title": "Subway rider dies after alleged Brooklyn subway attack by 3 youths",
+     "url": "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Gothamist (local; not tracked)",
+     "title": "3rd suspect arrested in Brooklyn subway attack as victim unlikely to survive",
+     "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live"
+    }
+   ],
+   "match_all": [
+    "subway"
+   ],
+   "match_any": [
+    "chef",
+    "liang"
+   ],
+   "gnews_query": "subway (Liang OR chef) Brooklyn"
+  }
+ ]
+}

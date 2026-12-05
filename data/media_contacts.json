@@ -1,0 +1,2447 @@
+{
+ "note": "Official, published business contacts only (desk/role emails, main/desk lines, contact & tips & corrections & letters pages, official X account). No personal contacts.",
+ "outlets": [
+  {
+   "id": "ap",
+   "name": "Associated Press",
+   "type": "wire",
+   "homepage": "https://apnews.com",
+   "feeds": [],
+   "google_news_site": "apnews.com",
+   "x_handle": "AP",
+   "x_url": "https://x.com/AP",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.ap.org/contact-us/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.ap.org/about/news-values-and-principles/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "reuters",
+   "name": "Reuters",
+   "type": "wire",
+   "homepage": "https://www.reuters.com",
+   "feeds": [],
+   "google_news_site": "reuters.com",
+   "x_handle": "Reuters",
+   "x_url": "https://x.com/Reuters",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "upi",
+   "name": "UPI",
+   "type": "wire",
+   "homepage": "https://www.upi.com",
+   "feeds": [
+    "https://rss.upi.com/news/top_news.rss"
+   ],
+   "google_news_site": null,
+   "x_handle": "UPI",
+   "x_url": "https://x.com/UPI",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "abc",
+   "name": "ABC News",
+   "type": "broadcast",
+   "homepage": "https://abcnews.go.com",
+   "feeds": [
+    "https://abcnews.go.com/abcnews/topstories"
+   ],
+   "google_news_site": null,
+   "x_handle": "ABC",
+   "x_url": "https://x.com/ABC",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [
+    {
+     "value": "212-456-2828",
+     "role": "tips",
+     "source_url": "https://abcnews.com/US/tip-share-abc-news/story?id=61304290",
+     "context": "es that may be in the public interest. You can reach us via email at news.tips@abc.com news.tips@abc.com or by phone at (212) 456-2828 with the understanding th"
+    }
+   ],
+   "pages": [
+    {
+     "role": "corrections",
+     "url": "https://abcnews.com/US/ice-loosened-training-standards-thousands-officers-internal-watchdog/story?id=138631497"
+    },
+    {
+     "role": "contact",
+     "url": "https://abcnews.com/Contact"
+    },
+    {
+     "role": "tips",
+     "url": "https://abcnews.com/US/tip-share-abc-news/story?id=61304290"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "cbs",
+   "name": "CBS News",
+   "type": "broadcast",
+   "homepage": "https://www.cbsnews.com",
+   "feeds": [
+    "https://www.cbsnews.com/latest/rss/main"
+   ],
+   "google_news_site": null,
+   "x_handle": "CBSNews",
+   "x_url": "https://x.com/CBSNews",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://www.cbsnews.com/newsletters"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "nbc",
+   "name": "NBC News",
+   "type": "broadcast",
+   "homepage": "https://www.nbcnews.com",
+   "feeds": [
+    "https://feeds.nbcnews.com/nbcnews/public/news"
+   ],
+   "google_news_site": null,
+   "x_handle": "NBCNews",
+   "x_url": "https://x.com/NBCNews",
+   "x_source": "curated: outlet's official account",
+   "emails": [
+    {
+     "value": "tips@nbcuni.com",
+     "role": "tips",
+     "source_url": "https://www.nbcnews.com/tips/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.nbcnews.com/information/nbc-news-info/contact-us-n1232521"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.nbcnews.com/tips/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.nbcnews.com/profile/newsletters"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.nbcnews.com/newsletters"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "pbs",
+   "name": "PBS NewsHour",
+   "type": "broadcast",
+   "homepage": "https://www.pbs.org/newshour",
+   "feeds": [
+    "https://www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "google_news_site": null,
+   "x_handle": "NewsHour",
+   "x_url": "https://x.com/NewsHour",
+   "x_source": "curated: outlet's official account",
+   "emails": [
+    {
+     "value": "viewer@pbs.org",
+     "role": "feedback",
+     "source_url": "https://www.pbs.org/about/about-pbs/contact-information/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.pbs.org/newshour/about/contact-us"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.pbs.org/standards/"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.pbs.org/about/about-pbs/contact-information/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.pbs.org/newshour/newsletters"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "npr",
+   "name": "NPR",
+   "type": "broadcast",
+   "homepage": "https://www.npr.org",
+   "feeds": [
+    "https://feeds.npr.org/1001/rss.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "NPR",
+   "x_url": "https://x.com/NPR",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "cnn",
+   "name": "CNN",
+   "type": "cable",
+   "homepage": "https://www.cnn.com",
+   "feeds": [],
+   "google_news_site": "cnn.com",
+   "x_handle": "CNN",
+   "x_url": "https://x.com/CNN",
+   "x_source": "curated: outlet's official account",
+   "emails": [
+    {
+     "value": "tips@cnn.com",
+     "role": "tips",
+     "source_url": "https://www.cnn.com/tips/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "tips",
+     "url": "https://www.cnn.com/tips/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "fox",
+   "name": "Fox News",
+   "type": "cable",
+   "homepage": "https://www.foxnews.com",
+   "feeds": [
+    "https://moxie.foxnews.com/google-publisher/latest.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "FoxNews",
+   "x_url": "https://x.com/FoxNews",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.foxnews.com/contact"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.foxnews.com/tips"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.foxnews.com/games/letterhex"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.foxnews.com/newsletters"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.foxnews.com/press/media-contacts"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.foxnews.com/live-news/bill-gates-writes-open-letter-congress-ai-future-12-04-26"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.foxnews.com/tech/ai-newsletter-top-moments-nvidia-hearing"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.foxnews.com/entertainment/princess-anne-admits-hospital-staff-had-fill-the-blanks-after-suffering-concussion-memory-loss"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "msnow",
+   "name": "MS NOW (formerly MSNBC)",
+   "type": "cable",
+   "homepage": "https://www.ms.now",
+   "feeds": [],
+   "google_news_site": "ms.now",
+   "x_handle": "MSNOW",
+   "x_url": "https://x.com/MSNOW",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://www.ms.now/newsletters"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.ms.now/msnow/msnbccom-digital-contacts-rcna53317"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "cnbc",
+   "name": "CNBC",
+   "type": "cable",
+   "homepage": "https://www.cnbc.com",
+   "feeds": [
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+   ],
+   "google_news_site": null,
+   "x_handle": "CNBC",
+   "x_url": "https://x.com/CNBC",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "newsmax",
+   "name": "Newsmax",
+   "type": "cable",
+   "homepage": "https://www.newsmax.com",
+   "feeds": [
+    "https://www.newsmax.com/rss/Newsfront/16/"
+   ],
+   "google_news_site": null,
+   "x_handle": "newsmax",
+   "x_url": "https://x.com/newsmax",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "nyt",
+   "name": "The New York Times",
+   "type": "national paper",
+   "homepage": "https://www.nytimes.com",
+   "feeds": [
+    "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "nytimes",
+   "x_url": "https://x.com/nytimes",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "tips",
+     "url": "https://www.nytimes.com/tips"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "wsj",
+   "name": "The Wall Street Journal",
+   "type": "national paper",
+   "homepage": "https://www.wsj.com",
+   "feeds": [
+    "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "WSJ",
+   "x_url": "https://x.com/WSJ",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "tips",
+     "url": "https://www.wsj.com/tips"
+    },
+    {
+     "role": "contact",
+     "url": "https://customercenter.wsj.com/contact"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "wapo",
+   "name": "The Washington Post",
+   "type": "national paper",
+   "homepage": "https://www.washingtonpost.com",
+   "feeds": [
+    "https://feeds.washingtonpost.com/rss/politics",
+    "https://feeds.washingtonpost.com/rss/national"
+   ],
+   "google_news_site": null,
+   "x_handle": "washingtonpost",
+   "x_url": "https://x.com/washingtonpost",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "usatoday",
+   "name": "USA Today",
+   "type": "national paper",
+   "homepage": "https://www.usatoday.com",
+   "feeds": [],
+   "google_news_site": "usatoday.com",
+   "x_handle": "USATODAY",
+   "x_url": "https://x.com/USATODAY",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "corrections",
+     "url": "https://cm.usatoday.com/ethical-conduct/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "latimes",
+   "name": "Los Angeles Times",
+   "type": "national paper",
+   "homepage": "https://www.latimes.com",
+   "feeds": [
+    "https://www.latimes.com/world-nation/rss2.0.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "latimes",
+   "x_url": "https://x.com/latimes",
+   "x_source": "https://www.latimes.com",
+   "emails": [
+    {
+     "value": "tips@latimes.com",
+     "role": "tips",
+     "source_url": "https://www.latimes.com/tips/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/opinion/letters-to-the-editor"
+    },
+    {
+     "role": "letters",
+     "url": "https://membership.latimes.com/newsletters"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.latimes.com/tips/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/the-latinx-files-sign-up"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/suscribase-al-kiosco-digital"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/essential-california-sign-up"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/california-politics-sign-up"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/socal/daily-pilot/newsletters/times-oc-sign-up"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/the-envelope-sign-up"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/entertainment"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.latimes.com/newsletters/essential-arts-sign-up"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "politico",
+   "name": "Politico",
+   "type": "digital",
+   "homepage": "https://www.politico.com",
+   "feeds": [
+    "https://rss.politico.com/politics-news.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "politico",
+   "x_url": "https://x.com/politico",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "thehill",
+   "name": "The Hill",
+   "type": "digital",
+   "homepage": "https://thehill.com",
+   "feeds": [
+    "https://thehill.com/news/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "thehill",
+   "x_url": "https://x.com/thehill",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "axios",
+   "name": "Axios",
+   "type": "digital",
+   "homepage": "https://www.axios.com",
+   "feeds": [
+    "https://api.axios.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "axios",
+   "x_url": "https://x.com/axios",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "dailywire",
+   "name": "The Daily Wire",
+   "type": "digital",
+   "homepage": "https://www.dailywire.com",
+   "feeds": [
+    "https://www.dailywire.com/feeds/rss.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "realDailyWire",
+   "x_url": "https://x.com/realDailyWire",
+   "x_source": "https://www.dailywire.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "corrections",
+     "url": "https://www.dailywire.com/standards-policies"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "breitbart",
+   "name": "Breitbart News",
+   "type": "digital",
+   "homepage": "https://www.breitbart.com",
+   "feeds": [
+    "https://www.breitbart.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "BreitbartNews",
+   "x_url": "https://x.com/BreitbartNews",
+   "x_source": "https://www.breitbart.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.breitbart.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.breitbart.com/newsletters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.breitbart.com/national-security/2026/12/03/20-four-star-generals-letter-congress-trump-defense-budget-request/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.breitbart.com/masthead/"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.breitbart.com/send-a-tip/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "huffpost",
+   "name": "HuffPost",
+   "type": "digital",
+   "homepage": "https://www.huffpost.com",
+   "feeds": [
+    "https://www.huffpost.com/section/front-page/feed"
+   ],
+   "google_news_site": "huffpost.com",
+   "x_handle": "HuffPost",
+   "x_url": "https://x.com/HuffPost",
+   "x_source": "https://www.huffpost.com",
+   "emails": [
+    {
+     "value": "corrections@huffingtonpost.com",
+     "role": "corrections",
+     "source_url": "https://www.huffpost.com/static/contact-us"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.huffpost.com/static/contact-us"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.huffpost.com/newsletters"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "vox",
+   "name": "Vox",
+   "type": "digital",
+   "homepage": "https://www.vox.com",
+   "feeds": [
+    "https://www.vox.com/rss/index.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "voxdotcom",
+   "x_url": "https://x.com/voxdotcom",
+   "x_source": "https://www.vox.com",
+   "emails": [
+    {
+     "value": "corrections@vox.com",
+     "role": "corrections",
+     "source_url": "https://www.vox.com/2018/12/7/18113237/ethics-and-guidelines-at-vox-com"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.vox.com/contact"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/newsletters"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/good-medicine-newsletter/511738/cancer-vaccine-personal-treatment-mrna"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.vox.com/advice/509867/ethics-moving-red-state-blue-state"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/513210/jensen-huang-hearing-trump-nvidia-questions"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/513069/congress-massie-trump-epstein-files-transparency-act-ii"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/today-explained-newsletter/513029/jensen-huang-senate-hearing"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/today-explained-newsletter/512811/ar-15-ban-supreme-court"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.vox.com/today-explained-newsletter/512630/chuck-schumer-senate-majority-leader"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.vox.com/masthead"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.vox.com/2018/12/7/18113237/ethics-and-guidelines-at-vox-com"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "federalist",
+   "name": "The Federalist",
+   "type": "digital",
+   "homepage": "https://thefederalist.com",
+   "feeds": [
+    "https://thefederalist.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "FDRLST",
+   "x_url": "https://x.com/FDRLST",
+   "x_source": "https://thefederalist.com",
+   "emails": [
+    {
+     "value": "media@thefederalist.com",
+     "role": "press",
+     "source_url": "https://thefederalist.com/contact/"
+    },
+    {
+     "value": "info@thefederalist.com",
+     "role": "feedback",
+     "source_url": "https://thefederalist.com/contact/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://thefederalist.com/contact/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://thefederalist.com/2019/01/09/about-time-immigration-plan/"
+    },
+    {
+     "role": "letters",
+     "url": "https://thefederalist.com/newsletters/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://thefederalist.com/2026/12/02/chuck-schumer-crushes-democrat-leadership-rebellion/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "nypost",
+   "name": "New York Post",
+   "type": "national paper",
+   "homepage": "https://nypost.com",
+   "feeds": [
+    "https://nypost.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "nypost",
+   "x_url": "https://x.com/nypost",
+   "x_source": "https://nypost.com",
+   "emails": [
+    {
+     "value": "community@nypost.com",
+     "role": "feedback",
+     "source_url": "https://nypost.com/contact/"
+    },
+    {
+     "value": "tips@nypost.com",
+     "role": "tips",
+     "source_url": "https://nypost.com/contact/"
+    },
+    {
+     "value": "letters@nypost.com",
+     "role": "letters",
+     "source_url": "https://nypost.com/contact/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "800-552-7678",
+     "role": "corrections",
+     "source_url": "https://nypost.com/contact/",
+     "context": "indlehelp@nypost.com kindlehelp@nypost.com Home Delivery: customerservice@nypost.com customerservice@nypost.com or call 800-552-7678 PressReader e-Edition: Clic"
+    },
+    {
+     "value": "212-930-8288",
+     "role": "tips",
+     "source_url": "https://nypost.com/contact/",
+     "context": "eader e-Edition: Click here to contact NewspaperDirect Newsroom News Tips: Email tips@nypost.com tips@nypost.com , call 212-930-8288, or use our anonymous form "
+    },
+    {
+     "value": "646-357-3838",
+     "role": "tips",
+     "source_url": "https://nypost.com/contact/",
+     "context": "tips@nypost.com , call 212-930-8288, or use our anonymous form Online Editorial: online@nypost.com online@nypost.com or 646-357-3838 Letters to the Editor: lett"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://nypost.com/contact/"
+    },
+    {
+     "role": "tips",
+     "url": "https://nypost.com/tips/"
+    },
+    {
+     "role": "letters",
+     "url": "https://nypost.com/2026/12/04/opinion/lax-punishment-for-preteen-subway-stomper-letters/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://nypost.com/editorial-standards/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "examiner",
+   "name": "Washington Examiner",
+   "type": "digital",
+   "homepage": "https://www.washingtonexaminer.com",
+   "feeds": [
+    "https://www.washingtonexaminer.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "dcexaminer",
+   "x_url": "https://x.com/dcexaminer",
+   "x_source": "https://www.washingtonexaminer.com",
+   "emails": [
+    {
+     "value": "feedback@washingtonexaminer.com",
+     "role": "feedback",
+     "source_url": "https://www.washingtonexaminer.com/policies-and-standards/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://www.washingtonexaminer.com/newsletters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.washingtonexaminer.com/magazine/magazine-letter-from-the-editor/4822533/republicans-stiffen-spines/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.washingtonexaminer.com/policies-and-standards/"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.washingtonexaminer.com/contact/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.washingtonexaminer.com/staff-2/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "washtimes",
+   "name": "The Washington Times",
+   "type": "national paper",
+   "homepage": "https://www.washingtontimes.com",
+   "feeds": [
+    "https://www.washingtontimes.com/rss/headlines/news/"
+   ],
+   "google_news_site": null,
+   "x_handle": "WashTimes",
+   "x_url": "https://x.com/WashTimes",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "dailycaller",
+   "name": "The Daily Caller",
+   "type": "digital",
+   "homepage": "https://dailycaller.com",
+   "feeds": [
+    "https://dailycaller.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "DailyCaller",
+   "x_url": "https://x.com/DailyCaller",
+   "x_source": "https://dailycaller.com",
+   "emails": [
+    {
+     "value": "tips@dailycaller.com",
+     "role": "tips",
+     "source_url": "https://dailycaller.com/send-a-tip/"
+    },
+    {
+     "value": "corrections@dailycaller.com",
+     "role": "corrections",
+     "source_url": "https://dailycaller.com/journalistic-and-ethical-standards/"
+    },
+    {
+     "value": "opinion@dailycaller.com",
+     "role": "letters",
+     "source_url": "https://dailycaller.com/contact/"
+    },
+    {
+     "value": "sendtips@dailycaller.com",
+     "role": "tips",
+     "source_url": "https://dailycaller.com/contact/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "tips",
+     "url": "https://dailycaller.com/send-a-tip/"
+    },
+    {
+     "role": "letters",
+     "url": "https://dailycaller.com/newsletters/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://dailycaller.com/journalistic-and-ethical-standards/"
+    },
+    {
+     "role": "contact",
+     "url": "https://dailycaller.com/contact/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "newsweek",
+   "name": "Newsweek",
+   "type": "magazine",
+   "homepage": "https://www.newsweek.com",
+   "feeds": [
+    "https://www.newsweek.com/rss"
+   ],
+   "google_news_site": null,
+   "x_handle": "newsweek",
+   "x_url": "https://x.com/newsweek",
+   "x_source": "https://www.newsweek.com",
+   "emails": [
+    {
+     "value": "newsroom@newsweek.com",
+     "role": "tips",
+     "source_url": "https://www.newsweek.com/contact"
+    },
+    {
+     "value": "feedback@newsweek.com",
+     "role": "feedback",
+     "source_url": "https://www.newsweek.com/contact"
+    }
+   ],
+   "phones": [
+    {
+     "value": "646-867-7100",
+     "role": "newsroom",
+     "source_url": "https://www.newsweek.com/contact",
+     "context": "lly within 48 hours. Questions can also be sent by mail to Newsweek, One World Trade, New York, NY 10007 or by phone at +1.646.867.7100. Editorial Team Editoria"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.newsweek.com/contact"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.newsweek.com/corrections"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.newsweek.com/leadership"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.newsweek.com/turning-point-usa-denies-mass-layoffs-as-multiple-staffers-announce-exit-12794764"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "time",
+   "name": "TIME",
+   "type": "magazine",
+   "homepage": "https://time.com",
+   "feeds": [
+    "https://time.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "time",
+   "x_url": "https://x.com/time",
+   "x_source": "https://time.com",
+   "emails": [
+    {
+     "value": "feedback@time.com",
+     "role": "feedback",
+     "source_url": "https://time.com/tag/co2-leadership-report/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "leadership",
+     "url": "https://time.com/tag/co2-leadership-report/"
+    },
+    {
+     "role": "tips",
+     "url": "https://time.com/article/2026/11/27/tips-for-a-more-sustainable-black-friday/"
+    },
+    {
+     "role": "letters",
+     "url": "https://time.com/newsletters/?source=TD_Footer_Link&utm_source_pg=web&utm_medium_pg=footer&utm_campaign_pg=footer&utm_content_pg=footer-inside-time"
+    },
+    {
+     "role": "leadership",
+     "url": "https://time.com/time-masthead/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "atlantic",
+   "name": "The Atlantic",
+   "type": "magazine",
+   "homepage": "https://www.theatlantic.com",
+   "feeds": [
+    "https://www.theatlantic.com/feed/all/"
+   ],
+   "google_news_site": null,
+   "x_handle": "theatlantic",
+   "x_url": "https://x.com/theatlantic",
+   "x_source": "https://www.theatlantic.com/press-releases/",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "bloomberg",
+   "name": "Bloomberg",
+   "type": "business",
+   "homepage": "https://www.bloomberg.com",
+   "feeds": [
+    "https://feeds.bloomberg.com/politics/news.rss",
+    "https://feeds.bloomberg.com/markets/news.rss"
+   ],
+   "google_news_site": null,
+   "x_handle": "business",
+   "x_url": "https://x.com/business",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "tips",
+     "url": "https://www.bloomberg.com/tips/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "forbes",
+   "name": "Forbes",
+   "type": "business",
+   "homepage": "https://www.forbes.com",
+   "feeds": [
+    "https://www.forbes.com/business/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "Forbes",
+   "x_url": "https://x.com/Forbes",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.forbes.com/contact/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "bi",
+   "name": "Business Insider",
+   "type": "business",
+   "homepage": "https://www.businessinsider.com",
+   "feeds": [
+    "https://feeds.businessinsider.com/custom/all"
+   ],
+   "google_news_site": null,
+   "x_handle": "businessinsider",
+   "x_url": "https://x.com/businessinsider",
+   "x_source": "https://www.businessinsider.com",
+   "emails": [
+    {
+     "value": "corrections@businessinsider.com",
+     "role": "corrections",
+     "source_url": "https://www.businessinsider.com/contact"
+    },
+    {
+     "value": "newstips@businessinsider.com",
+     "role": "tips",
+     "source_url": "https://www.businessinsider.com/secure-news-tips"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.businessinsider.com/contact"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.businessinsider.com/subscription/newsletter"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.businessinsider.com/encryption-cybersecurity-warning-nsa-ai-privacy-bi-today-newsletter-2026-12"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.businessinsider.com/code-of-ethics"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.businessinsider.com/secure-news-tips"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.businessinsider.com/masthead"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.businessinsider.com/category/corrections"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "csm",
+   "name": "Christian Science Monitor",
+   "type": "national paper",
+   "homepage": "https://www.csmonitor.com",
+   "feeds": [
+    "https://rss.csmonitor.com/feeds/usa"
+   ],
+   "google_news_site": null,
+   "x_handle": "csmonitor",
+   "x_url": "https://x.com/csmonitor",
+   "x_source": "https://www.csmonitor.com",
+   "emails": [
+    {
+     "value": "letters@csmonitor.com",
+     "role": "letters",
+     "source_url": "https://www.csmonitor.com/About/Contact"
+    }
+   ],
+   "phones": [
+    {
+     "value": "617-450-2300",
+     "role": "newsroom",
+     "source_url": "https://www.csmonitor.com/About/Contact",
+     "context": "ll us at 1-800-456-2220 (Monday-Friday, 9:00 a.m. to 5:30 p.m. ET); for editorial feedback and site access issues, call 617-450-2300 (during the summer through "
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.csmonitor.com/About/Contact"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.csmonitor.com/monitornewsletters"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.csmonitor.com/About/Contact/Feedback/Contact-Customer-Service"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.csmonitor.com/World/Middle-East/2026/1204/turkey-erdogan-regional-power-leadership-iran"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "semafor",
+   "name": "Semafor",
+   "type": "digital",
+   "homepage": "https://www.semafor.com",
+   "feeds": [
+    "https://www.semafor.com/rss.xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "semafor",
+   "x_url": "https://x.com/semafor",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://www.semafor.com/newsletters"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "nationalreview",
+   "name": "National Review",
+   "type": "magazine",
+   "homepage": "https://www.nationalreview.com",
+   "feeds": [
+    "https://www.nationalreview.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "NRO",
+   "x_url": "https://x.com/NRO",
+   "x_source": "https://www.nationalreview.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://www.nationalreview.com/newsletters"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.nationalreview.com/masthead"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.nationalreview.com/submit-a-tip"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.nationalreview.com/author/nr-staff"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.nationalreview.com/the-morning-jolt/john-wayne-airport-renaming-a-monument-to-the-left-s-double-standards"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "reason",
+   "name": "Reason",
+   "type": "magazine",
+   "homepage": "https://reason.com",
+   "feeds": [
+    "https://reason.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "reason",
+   "x_url": "https://x.com/reason",
+   "x_source": "https://reason.com",
+   "emails": [
+    {
+     "value": "tips@reason.com",
+     "role": "tips",
+     "source_url": "https://reason.com/contact-reason/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://reason.com/contact-reason/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://reason.com/staff/"
+    },
+    {
+     "role": "contact",
+     "url": "https://reason.com/media-contact/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "dailysignal",
+   "name": "The Daily Signal",
+   "type": "digital",
+   "homepage": "https://www.dailysignal.com",
+   "feeds": [
+    "https://www.dailysignal.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "DailySignal",
+   "x_url": "https://x.com/DailySignal",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "blaze",
+   "name": "TheBlaze",
+   "type": "digital",
+   "homepage": "https://www.theblaze.com",
+   "feeds": [
+    "https://www.theblaze.com/feeds/feed.rss"
+   ],
+   "google_news_site": null,
+   "x_handle": "theblaze",
+   "x_url": "https://x.com/theblaze",
+   "x_source": "https://www.theblaze.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.theblaze.com/contact/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.theblaze.com/masthead"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.theblaze.com/newsletters/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.theblaze.com/editorial-standards"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.theblaze.com/u/theblazestaff"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "motherjones",
+   "name": "Mother Jones",
+   "type": "magazine",
+   "homepage": "https://www.motherjones.com",
+   "feeds": [
+    "https://www.motherjones.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "motherjones",
+   "x_url": "https://x.com/motherjones",
+   "x_source": "https://www.motherjones.com",
+   "emails": [
+    {
+     "value": "press@motherjones.com",
+     "role": "press",
+     "source_url": "https://www.motherjones.com/contact/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.motherjones.com/contact/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.motherjones.com/newsletters/?mj_oac=dropdown_nav"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.motherjones.com/newsletters/?mj_oac=desktop_header_nav"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.motherjones.com/politics/2026/12/schumer-survived-the-progressive-push-for-new-leadership-isnt-over/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.motherjones.com/politics/2026/11/911-emergency-response-calls-understaffed-dispatchers-hold-type-investigations-update-2026/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.motherjones.com/newsletters/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.motherjones.com/about/staff/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "intercept",
+   "name": "The Intercept",
+   "type": "digital",
+   "homepage": "https://theintercept.com",
+   "feeds": [
+    "https://theintercept.com/feed/?lang=en"
+   ],
+   "google_news_site": null,
+   "x_handle": "theintercept",
+   "x_url": "https://x.com/theintercept",
+   "x_source": "https://theintercept.com",
+   "emails": [
+    {
+     "value": "tips@theintercept.com",
+     "role": "tips",
+     "source_url": "https://theintercept.com/source/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "letters",
+     "url": "https://theintercept.com/newsletter/?campaign=web_hamburger"
+    },
+    {
+     "role": "letters",
+     "url": "https://theintercept.com/newsletter/?campaign=web_footer"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "propublica",
+   "name": "ProPublica",
+   "type": "digital",
+   "homepage": "https://www.propublica.org",
+   "feeds": [
+    "https://www.propublica.org/feeds/propublica/main"
+   ],
+   "google_news_site": null,
+   "x_handle": "propublica",
+   "x_url": "https://x.com/propublica",
+   "x_source": "https://www.propublica.org/contact",
+   "emails": [],
+   "phones": [
+    {
+     "value": "917-512-0201",
+     "role": "tips",
+     "source_url": "https://www.propublica.org/tips/",
+     "context": "location. One or more of your responses was too long. Reach Out to Us Using Signal Our general tips number on Signal is 917-512-0201 . Signal is a messaging app"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.propublica.org/contact"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.propublica.org/tips/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.propublica.org/newsletters"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.propublica.org/leadership"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.propublica.org/staff"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.propublica.org/article/donald-trump-jr-vulcan-lawmakers-letter"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.propublica.org/article/hhs-alicia-jackson-ethics-complaint"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.propublica.org/corrections"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.propublica.org/code-of-ethics"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "newyorker",
+   "name": "The New Yorker",
+   "type": "magazine",
+   "homepage": "https://www.newyorker.com",
+   "feeds": [
+    "https://www.newyorker.com/feed/news"
+   ],
+   "google_news_site": null,
+   "x_handle": "NewYorker",
+   "x_url": "https://x.com/NewYorker",
+   "x_source": "https://www.newyorker.com",
+   "emails": [
+    {
+     "value": "tips@newyorker.com",
+     "role": "tips",
+     "source_url": "https://www.newyorker.com/tips"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.newyorker.com/about/contact"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.newyorker.com/newsletters?sourceCode=navbar"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.newyorker.com/news/letter-from-trumps-washington/trumps-legacy-is-an-uglier-capital-and-an-uglier-world"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.newyorker.com/culture/screening-room/sense-of-water-is-an-iranian-exiles-love-letter-to-farsi"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.newyorker.com/tips"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.newyorker.com/newsletter"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "salon",
+   "name": "Salon",
+   "type": "digital",
+   "homepage": "https://www.salon.com",
+   "feeds": [
+    "https://www.salon.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "Salon",
+   "x_url": "https://x.com/Salon",
+   "x_source": "https://www.salon.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.salon.com/about/contact"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.salon.com/about/staff"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "oan",
+   "name": "One America News",
+   "type": "cable",
+   "homepage": "https://www.oann.com",
+   "feeds": [
+    "https://www.oann.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "OANN",
+   "x_url": "https://x.com/OANN",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "epoch",
+   "name": "The Epoch Times",
+   "type": "national paper",
+   "homepage": "https://www.theepochtimes.com",
+   "feeds": [],
+   "google_news_site": "theepochtimes.com",
+   "x_handle": "EpochTimes",
+   "x_url": "https://x.com/EpochTimes",
+   "x_source": "https://www.theepochtimes.com",
+   "emails": [],
+   "phones": [
+    {
+     "value": "929-206-4742",
+     "role": "newsroom",
+     "source_url": "https://www.theepochtimes.com/tips",
+     "context": "tact us. There are several ways to get information and documents to our editorial team. Signal App Add The Epoch Times: 929-206-4742 Signal is a text messaging "
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.theepochtimes.com/contact-us"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.theepochtimes.com/us/schumer-unveils-senate-democratic-leadership-team-elevates-warren-to-no-3-post-6132887"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.theepochtimes.com/us/schumer-unveils-senate-democratic-leadership-team-elevates-warren-to-no-3-post-6132887?cmt=1"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.theepochtimes.com/tips"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.theepochtimes.com/newsletter"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.theepochtimes.com/corrections"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.theepochtimes.com/bright/leadership"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "bostonglobe",
+   "name": "The Boston Globe",
+   "type": "metro",
+   "homepage": "https://www.bostonglobe.com",
+   "feeds": [
+    "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "BostonGlobe",
+   "x_url": "https://x.com/BostonGlobe",
+   "x_source": "curated: outlet's official account",
+   "emails": [
+    {
+     "value": "newstip@globe.com",
+     "role": "tips",
+     "source_url": "https://www.bostonglobe.com/contact/?p1=BGMenu_Sections"
+    },
+    {
+     "value": "communications@bostonglobemedia.com",
+     "role": "press",
+     "source_url": "https://www.bostonglobe.com/contact/?p1=BGMenu_Sections"
+    }
+   ],
+   "phones": [
+    {
+     "value": "617-929-3100",
+     "role": "tips",
+     "source_url": "https://www.bostonglobe.com/contact/?p1=BGMenu_Sections",
+     "context": "Not every idea will receive a response, but every submission is reviewed. Get in Touch Email: newstip@globe.com Phone: 617-929-3100 Reporter Directory: Find a r"
+    }
+   ],
+   "pages": [
+    {
+     "role": "leadership",
+     "url": "https://www.bostonglobe.com/about/staff-list/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.bostonglobe.com/opinion/letters/?p1=BGMenu_Sections"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.bostonglobe.com/lifestyle/relationships/love-letters/?p1=BGMenu_Sections"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.bostonglobe.com/contact/?p1=BGMenu_Sections"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.bostonglobe.com/contact/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.bostonglobe.com/about/staff-list/?p1=BGFooter"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.bostonglobe.com/newsletters/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "inquirer",
+   "name": "The Philadelphia Inquirer",
+   "type": "metro",
+   "homepage": "https://www.inquirer.com",
+   "feeds": [
+    "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "PhillyInquirer",
+   "x_url": "https://x.com/PhillyInquirer",
+   "x_source": "https://www.inquirer.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.inquirer.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.inquirer.com/newsletters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.inquirer.com/newsletters/morning/inquirer-games-council-budget-negotiations-20261204.html"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.inquirer.com/newsletters/sports/phillies-mlb-lockout-eagles-cardinals-joe-milton-sixers-flyers-20261204.html"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.inquirer.com/news/nation-world/pete-hegseth-defense-secretary-former-chief-staff-joe-kasper-quit-generals-trump-20261204.html"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.inquirer.com/about/philadelphia-inquirer-newsroom-staff.html"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.inquirer.com/confidential-tips/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "seattletimes",
+   "name": "The Seattle Times",
+   "type": "metro",
+   "homepage": "https://www.seattletimes.com",
+   "feeds": [
+    "https://www.seattletimes.com/feed/"
+   ],
+   "google_news_site": null,
+   "x_handle": "seattletimes",
+   "x_url": "https://x.com/seattletimes",
+   "x_source": "https://www.seattletimes.com",
+   "emails": [
+    {
+     "value": "letters@seattletimes.com",
+     "role": "letters",
+     "source_url": "https://www.seattletimes.com/opinion/letters-to-the-editor/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "206-464-2558",
+     "role": "newsroom",
+     "source_url": "https://www.seattletimes.com/newsroom-staff/",
+     "context": ".464.2450. achristnovich@seattletimes.com achristnovich@seattletimes.com . Twitter: @anne_c_1234 . Newsroom Producers , 206.464.2558. Jeff Albertson , metro pro"
+    },
+    {
+     "value": "206-464-2304",
+     "role": "newsroom",
+     "source_url": "https://www.seattletimes.com/newsroom-staff/",
+     "context": "istnovich@seattletimes.com . Twitter: @anne_c_1234 . Newsroom Producers , 206.464.2558. Jeff Albertson , metro producer 206.464.2304. jalbertson@seattletimes.co"
+    },
+    {
+     "value": "206-464-2204",
+     "role": "newsroom",
+     "source_url": "https://www.seattletimes.com/newsroom-staff/",
+     "context": "er anlim@seattletimes.com anlim@seattletimes.com . Local News LOCAL NEWS HOME | TRANSPORTATION | EDUCATION Metro Desk , 206.464.2204. Zachariah Bryan , law and "
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.seattletimes.com/contact/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.seattletimes.com/opinion/letters-to-the-editor/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.seattletimes.com/newsletters/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.seattletimes.com/newsroom-staff/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "startribune",
+   "name": "Minnesota Star Tribune",
+   "type": "metro",
+   "homepage": "https://www.startribune.com",
+   "feeds": [
+    "https://www.startribune.com/rss/?sf=1&s=/"
+   ],
+   "google_news_site": null,
+   "x_handle": "StarTribune",
+   "x_url": "https://x.com/StarTribune",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "tbtimes",
+   "name": "Tampa Bay Times",
+   "type": "metro",
+   "homepage": "https://www.tampabay.com",
+   "feeds": [
+    "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml"
+   ],
+   "google_news_site": null,
+   "x_handle": "TB_Times",
+   "x_url": "https://x.com/TB_Times",
+   "x_source": "https://www.tampabay.com",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.tampabay.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.tampabay.com/newsletters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.tampabay.com/viewpoints/letters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.tampabay.com/viewpoints/submit-letter/"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.tampabay.com/send-us-your-news-tips/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "chicagotribune",
+   "name": "Chicago Tribune",
+   "type": "metro",
+   "homepage": "https://www.chicagotribune.com",
+   "feeds": [],
+   "google_news_site": "chicagotribune.com",
+   "x_handle": "chicagotribune",
+   "x_url": "https://x.com/chicagotribune",
+   "x_source": "https://www.chicagotribune.com/contact-us/",
+   "emails": [
+    {
+     "value": "letters@chicagotribune.com",
+     "role": "letters",
+     "source_url": "https://www.chicagotribune.com/contact-us/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.chicagotribune.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.chicagotribune.com/opinion/letters-to-the-editor/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "denverpost",
+   "name": "The Denver Post",
+   "type": "metro",
+   "homepage": "https://www.denverpost.com",
+   "feeds": [],
+   "google_news_site": "denverpost.com",
+   "x_handle": "denverpost",
+   "x_url": "https://x.com/denverpost",
+   "x_source": "https://www.denverpost.com/contact-us/",
+   "emails": [
+    {
+     "value": "newsroom@denverpost.com",
+     "role": "tips",
+     "source_url": "https://www.denverpost.com/contact-us/"
+    },
+    {
+     "value": "tips@denverpost.com",
+     "role": "tips",
+     "source_url": "https://www.denverpost.com/news-tips/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "303-954-1010",
+     "role": "newsroom",
+     "source_url": "https://www.denverpost.com/contact-us/",
+     "context": "Rodgers? Holiday Lights map: Submit your home \ud83c\udf84 Home Contact Us How to contact The Denver Post Denver Post Switchboard: 303-954-1010 Toll-free number: 1-800-336"
+    },
+    {
+     "value": "800-336-7678",
+     "role": "newsroom",
+     "source_url": "https://www.denverpost.com/contact-us/",
+     "context": "bmit your home \ud83c\udf84 Home Contact Us How to contact The Denver Post Denver Post Switchboard: 303-954-1010 Toll-free number: 1-800-336-7678 Denver Post Membership an"
+    },
+    {
+     "value": "303-832-3232",
+     "role": "newsroom",
+     "source_url": "https://www.denverpost.com/contact-us/",
+     "context": "Post Denver Post Switchboard: 303-954-1010 Toll-free number: 1-800-336-7678 Denver Post Membership and Delivery Issues: 303-832-3232 Denver Post Newsroom: 303-9"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.denverpost.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.denverpost.com/opinion/letters/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.denverpost.com/2026/12/04/bent-county-prison-killings-colorado-corrections-dna/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.denverpost.com/2026/12/03/yes-get-rid-of-the-partisan-aisle-in-congress-letters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.denverpost.com/2026/12/02/colorado-democrats-republicans-bipartisan-letters/"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.denverpost.com/news-tips/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.denverpost.com/ethics-policy/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "orlandosentinel",
+   "name": "Orlando Sentinel",
+   "type": "metro",
+   "homepage": "https://www.orlandosentinel.com",
+   "feeds": [],
+   "google_news_site": "orlandosentinel.com",
+   "x_handle": "OrlandoSentinel",
+   "x_url": "https://x.com/OrlandoSentinel",
+   "x_source": "curated: outlet's official account",
+   "emails": [
+    {
+     "value": "corrections@orlandosentinel.com",
+     "role": "corrections",
+     "source_url": "https://www.orlandosentinel.com/contact-us/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "407-420-5000",
+     "role": "tips",
+     "source_url": "https://www.orlandosentinel.com/contact-us/",
+     "context": "com classified_legal@orlandosentinel.com or 407-420-5160 Place an Ad Newsroom Directory The general telephone number is 407-420-5000. Have a tip for a good news"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.orlandosentinel.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.orlandosentinel.com/opinion/letters-to-the-editor/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.orlandosentinel.com/2026/12/04/letters-iran-war-is-justified-knicks-white-house-snub-parade-delay-was-wise/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.orlandosentinel.com/2026/12/04/new-federal-plan-would-sell-public-lands-consolidate-staff/"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.orlandosentinel.com/news-tip/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "sfchronicle",
+   "name": "San Francisco Chronicle",
+   "type": "metro",
+   "homepage": "https://www.sfchronicle.com",
+   "feeds": [],
+   "google_news_site": "sfchronicle.com",
+   "x_handle": "sfchronicle",
+   "x_url": "https://x.com/sfchronicle",
+   "x_source": "https://www.sfchronicle.com",
+   "emails": [
+    {
+     "value": "feedback@sfchronicle.com",
+     "role": "feedback",
+     "source_url": "https://www.sfchronicle.com/newsroom_contacts/"
+    },
+    {
+     "value": "metrodesk@sfchronicle.com",
+     "role": "tips",
+     "source_url": "https://www.sfchronicle.com/newsroom_contacts/"
+    },
+    {
+     "value": "opinion@sfchronicle.com",
+     "role": "letters",
+     "source_url": "https://www.sfchronicle.com/newsroom_contacts/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.sfchronicle.com/newsroom_contacts/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.sfchronicle.com/opinion/letterstotheeditor/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.sfchronicle.com/opinion/letterstotheeditor/article/berkeley-pier-ferry-terminal-park-22557648.php"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.sfchronicle.com/standards/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "houstonchronicle",
+   "name": "Houston Chronicle",
+   "type": "metro",
+   "homepage": "https://www.houstonchronicle.com",
+   "feeds": [],
+   "google_news_site": "houstonchronicle.com",
+   "x_handle": "houstonchron",
+   "x_url": "https://x.com/houstonchron",
+   "x_source": "https://www.houstonchronicle.com",
+   "emails": [
+    {
+     "value": "citydesk@houstonchronicle.com",
+     "role": "tips",
+     "source_url": "https://www.houstonchronicle.com/newsroom_contacts/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "713-362-7211",
+     "role": "newsroom",
+     "source_url": "https://marketing.houstonchronicle.com/contact/",
+     "context": "learn more Houston chronicle newsroom: CLICK HERE for newsroom contacts houston chronicle subscription questions: Call: 713-362-7211 Email: help@houstonchronicl"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.houstonchronicle.com/newsroom_contacts/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/opinion/letters/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/the713/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/texas-take/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/the-weekend-wrap/"
+    },
+    {
+     "role": "contact",
+     "url": "https://marketing.houstonchronicle.com/contact/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/the713/?utm_source=homepage&utm_campaign=newsletter_module"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/report-card/?utm_source=homepage&utm_campaign=newsletter_module"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/wherewereeating/?utm_source=homepage&utm_campaign=newsletter_module"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.houstonchronicle.com/newsletters/houston-explained/?utm_source=homepage&utm_campaign=newsletter_module"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.houstonchronicle.com/standards/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "dallasnews",
+   "name": "The Dallas Morning News",
+   "type": "metro",
+   "homepage": "https://www.dallasnews.com",
+   "feeds": [],
+   "google_news_site": "dallasnews.com",
+   "x_handle": "dallasnews",
+   "x_url": "https://x.com/dallasnews",
+   "x_source": "https://www.dallasnews.com",
+   "emails": [
+    {
+     "value": "newstips@dallasnews.com",
+     "role": "tips",
+     "source_url": "https://www.dallasnews.com/contact-us/"
+    },
+    {
+     "value": "letters@dallasnews.com",
+     "role": "letters",
+     "source_url": "https://www.dallasnews.com/contact-us/"
+    },
+    {
+     "value": "corrections@dallasnews.com",
+     "role": "corrections",
+     "source_url": "https://www.dallasnews.com/contact-us/"
+    }
+   ],
+   "phones": [],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.dallasnews.com/contact-us/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.dallasnews.com/opinion/letters-to-the-editor/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.dallasnews.com/opinion/public-editor/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.dallasnews.com/opinion/letters-to-the-editor/2018/12/02/submit-a-letter-to-the-editor/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.dallasnews.com/news/politics/article/ethics-panel-finds-no-violations-by-lance-gooden-22564890.php"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.dallasnews.com/standards/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.dallasnews.com/corrections/"
+    },
+    {
+     "role": "tips",
+     "url": "https://www.dallasnews.com/business/local-companies/2017/09/01/have-a-news-tip-for-us-submit-it-here/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "ajc",
+   "name": "The Atlanta Journal-Constitution",
+   "type": "metro",
+   "homepage": "https://www.ajc.com",
+   "feeds": [],
+   "google_news_site": "ajc.com",
+   "x_handle": "ajc",
+   "x_url": "https://x.com/ajc",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "miamiherald",
+   "name": "Miami Herald",
+   "type": "metro",
+   "homepage": "https://www.miamiherald.com",
+   "feeds": [],
+   "google_news_site": "miamiherald.com",
+   "x_handle": "MiamiHerald",
+   "x_url": "https://x.com/MiamiHerald",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "freep",
+   "name": "Detroit Free Press",
+   "type": "metro",
+   "homepage": "https://www.freep.com",
+   "feeds": [],
+   "google_news_site": "freep.com",
+   "x_handle": "freep",
+   "x_url": "https://x.com/freep",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "azcentral",
+   "name": "The Arizona Republic",
+   "type": "metro",
+   "homepage": "https://www.azcentral.com",
+   "feeds": [],
+   "google_news_site": "azcentral.com",
+   "x_handle": "azcentral",
+   "x_url": "https://x.com/azcentral",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "baltsun",
+   "name": "The Baltimore Sun",
+   "type": "metro",
+   "homepage": "https://www.baltimoresun.com",
+   "feeds": [],
+   "google_news_site": "baltimoresun.com",
+   "x_handle": "baltimoresun",
+   "x_url": "https://x.com/baltimoresun",
+   "x_source": "curated: outlet's official account",
+   "emails": [
+    {
+     "value": "newstips@baltimoresun.com",
+     "role": "tips",
+     "source_url": "https://www.baltimoresun.com/contact/"
+    },
+    {
+     "value": "feedback@baltimoresun.com",
+     "role": "feedback",
+     "source_url": "https://www.baltimoresun.com/contact/"
+    },
+    {
+     "value": "community@baltsun.com",
+     "role": "feedback",
+     "source_url": "https://www.baltimoresun.com/contact/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "410-332-6100",
+     "role": "tips",
+     "source_url": "https://www.baltimoresun.com/contact/",
+     "context": "hone numbers. To give The Sun newsroom a general tip, email newstips@baltimoresun.com newstips@baltimoresun.com or call 410-332-6100. To submit a news release, "
+    },
+    {
+     "value": "410-539-7700",
+     "role": "newsroom",
+     "source_url": "https://www.baltimoresun.com/contact/",
+     "context": "r listed in this directory, or send the newsroom a fax to 410-332-6455. To submit a classified ad or death notice, call 410-539-7700. To license Sun content suc"
+    },
+    {
+     "value": "443-692-9011",
+     "role": "corrections",
+     "source_url": "https://www.baltimoresun.com/contact/",
+     "context": "ther customer service issues, including questions about your subscription or delivery or website technical issues, call 443-692-9011. Corrections and feedback: "
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact",
+     "url": "https://www.baltimoresun.com/contact/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.baltimoresun.com/submit-letter-to-editor/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.baltimoresun.com/2026/12/03/alsobrooks-van-hollen-senate-leadership/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.baltimoresun.com/2026/12/04/maryland-football-kyle-schmitt-lance-taylor-coaching-staff/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.baltimoresun.com/2026/12/04/nic-gil-new-zealand-ravens-strength-staff/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.baltimoresun.com/2026/12/04/inner-harbor-development-letter/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "sdut",
+   "name": "The San Diego Union-Tribune",
+   "type": "metro",
+   "homepage": "https://www.sandiegouniontribune.com",
+   "feeds": [],
+   "google_news_site": "sandiegouniontribune.com",
+   "x_handle": "sdut",
+   "x_url": "https://x.com/sdut",
+   "x_source": "https://www.sandiegouniontribune.com/about/",
+   "emails": [
+    {
+     "value": "letters@sduniontribune.com",
+     "role": "letters",
+     "source_url": "https://www.sandiegouniontribune.com/about/"
+    },
+    {
+     "value": "readers.rep@sduniontribune.com",
+     "role": "corrections",
+     "source_url": "https://www.sandiegouniontribune.com/contact-newsroom/"
+    }
+   ],
+   "phones": [
+    {
+     "value": "619-293-1211",
+     "role": "newsroom",
+     "source_url": "https://www.sandiegouniontribune.com/about/",
+     "context": "8 a.m. \u2013 11 a.m. Sunday Contact Customer Service Online self-service: Manage your account To contact the newsroom Call: (619) 293-1211 Email: local@sduniontribu"
+    },
+    {
+     "value": "619-299-3131",
+     "role": "newsroom",
+     "source_url": "https://www.sandiegouniontribune.com/about/",
+     "context": ": classifieds@sduniontribune.com classifieds@sduniontribune.com Hours: 8:30 a.m.-5 p.m. Monday-Friday Main office Call: (619) 299-3131 Email: customer.service@s"
+    },
+    {
+     "value": "619-293-1525",
+     "role": "corrections",
+     "source_url": "https://www.sandiegouniontribune.com/contact-newsroom/",
+     "context": ": (619) 293-1211 Corrections, complaints E-mail: readers.rep@sduniontribune.com readers.rep@sduniontribune.com | Phone: (619) 293-1525 Editor\u2019s Office Lora Cica"
+    }
+   ],
+   "pages": [
+    {
+     "role": "leadership",
+     "url": "https://www.sandiegouniontribune.com/about/"
+    },
+    {
+     "role": "contact",
+     "url": "https://www.sandiegouniontribune.com/contact-newsroom/"
+    },
+    {
+     "role": "letters",
+     "url": "https://www.sandiegouniontribune.com/opinion/letters-to-the-editor/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.sandiegouniontribune.com/2026/12/04/san-diego-jewish-arts-festival-planning-leadership-transition/"
+    },
+    {
+     "role": "leadership",
+     "url": "https://www.sandiegouniontribune.com/2026/12/04/new-federal-plan-would-sell-public-lands-consolidate-staff/"
+    },
+    {
+     "role": "corrections",
+     "url": "https://www.sandiegouniontribune.com/2024/07/17/corrections-heres-how-to-report-an-error-in-the-san-diego-union-tribune/"
+    }
+   ],
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+  },
+  {
+   "id": "jaxtu",
+   "name": "The Florida Times-Union",
+   "type": "metro",
+   "homepage": "https://www.jacksonville.com",
+   "feeds": [],
+   "google_news_site": "jacksonville.com",
+   "x_handle": "jaxdotcom",
+   "x_url": "https://x.com/jaxdotcom",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  },
+  {
+   "id": "staugrecord",
+   "name": "The St. Augustine Record",
+   "type": "metro",
+   "homepage": "https://www.staugustine.com",
+   "feeds": [],
+   "google_news_site": "staugustine.com",
+   "x_handle": "staugrecord",
+   "x_url": "https://x.com/staugrecord",
+   "x_source": "curated: outlet's official account",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+  }
+ ]
+}

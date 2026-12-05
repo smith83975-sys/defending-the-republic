@@ -1,0 +1,35 @@
+{
+ "rules": [
+  "Host only government-released images or public-record documents, credited with a source link.",
+  "Photos owned by news outlets are never copied. They appear as a linked preview ('View at [outlet]').",
+  "No photos of juveniles. Juvenile names and faces in documents are blurred or omitted.",
+  "Redact home addresses, DOB, SSN and phone numbers in record images. Keep only the adult's name, agency, date, charge and race field.",
+  "Every image carries a caption with its source, date and 'Record says: X'."
+ ],
+ "images": {
+  "lasd-oig-2022-p13": {
+   "file": "assets/records/lasd-oig-2022-p13-13.png",
+   "caption": "LA County OIG report, p. 13: 'Stops by Race'. Record says: 33,531 fewer Hispanic stops reported to the state than in the department's dispatch records.",
+   "source_url": "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf",
+   "date": "2022-06-10",
+   "basis": "Public government report (County of Los Angeles Office of Inspector General); page rendered from the official PDF. Contains no personal information.",
+   "kind": "record"
+  },
+  "lasd-oig-2022-p1": {
+   "file": "assets/records/lasd-oig-2022-p1-01.png",
+   "caption": "LA County OIG report cover (June 10, 2022)",
+   "source_url": "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf",
+   "date": "2022-06-10",
+   "basis": "Public government report; rendered from the official PDF.",
+   "kind": "record"
+  },
+  "nibrs-race-ethnicity-codes": {
+   "file": "assets/records/nibrs-race-ethnicity-codes-1.png",
+   "caption": "NIBRS race and ethnicity codes: 'For a person of Hispanic ethnicity, enter the race code that most closely represents the individual.' Ethnicity entry is optional.",
+   "source_url": "https://www.waspc.org/assets/CJIS/trainingmanualsandreference/05_16_may%20tip%20of%20the%20month.pdf",
+   "date": "2016-05",
+   "basis": "Public training document from the Washington state UCR program administrator (WASPC CJIS), reproducing FBI UCR codes. No personal information.",
+   "kind": "record"
+  }
+ }
+}

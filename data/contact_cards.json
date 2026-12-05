@@ -1,0 +1,264 @@
+{
+ "note": "Official sources only, each with a source link. Private individuals (owners' relatives, victims, suspects) have no personal contacts: use the company or agency channel. Historical or deceased figures link to the relevant archive or oversight office.",
+ "cards": {
+  "rep-luna": {
+   "name": "Rep. Anna Paulina Luna (R-FL), chair, Task Force on the Declassification of Federal Secrets",
+   "kind": "official",
+   "sources": [
+    "https://luna.house.gov/contact",
+    "https://luna.house.gov/"
+   ],
+   "phone": "202-225-5961",
+   "address": "226 Cannon House Office Building, Washington, DC 20515",
+   "website": "https://luna.house.gov",
+   "form": "https://luna.house.gov/contact",
+   "x": "RepLuna"
+  },
+  "rep-comer": {
+   "name": "Rep. James Comer (R-KY), chairman, House Oversight Committee",
+   "kind": "official",
+   "sources": [
+    "https://comer.house.gov/contact"
+   ],
+   "phone": "202-225-3115",
+   "address": "2410 Rayburn House Office Building, Washington, DC 20515",
+   "website": "https://comer.house.gov",
+   "form": "https://comer.house.gov/contact",
+   "x": "RepJamesComer"
+  },
+  "house-oversight": {
+   "name": "House Committee on Oversight and Government Reform",
+   "kind": "agency",
+   "sources": [
+    "https://oversight.house.gov/contact/",
+    "https://oversight.house.gov/"
+   ],
+   "phone": "202-225-5074",
+   "address": "2157 Rayburn House Office Building, Washington, DC 20515",
+   "website": "https://oversight.house.gov",
+   "form": "https://oversight.house.gov/contact/",
+   "x": "gopoversight"
+  },
+  "nara-jfk": {
+   "name": "National Archives: JFK Assassination Records Collection",
+   "kind": "archive",
+   "sources": [
+    "https://www.archives.gov/research/jfk"
+   ],
+   "phone": "1-866-272-6272",
+   "email": "inquire@nara.gov",
+   "website": "https://www.archives.gov/research/jfk",
+   "press_email": "public.affairs@nara.gov"
+  },
+  "cia-reading-room": {
+   "name": "CIA: FOIA Electronic Reading Room (JFK and other released records)",
+   "kind": "archive",
+   "sources": [
+    "https://www.cia.gov/readingroom/",
+    "https://www.cia.gov/"
+   ],
+   "website": "https://www.cia.gov/readingroom/",
+   "x": "CIA"
+  },
+  "congress-find": {
+   "name": "Find your U.S. Representative and Senators (official directories)",
+   "kind": "official",
+   "sources": [
+    "https://www.house.gov/representatives/find-your-representative",
+    "https://www.senate.gov/senators/senators-contact.htm"
+   ],
+   "website": "https://www.house.gov/representatives/find-your-representative",
+   "form": "https://www.senate.gov/senators/senators-contact.htm"
+  },
+  "co-fox": {
+   "name": "Fox Corp",
+   "kind": "company",
+   "phone": "212-852-7000",
+   "address": "1211 Avenue Of The Americas, New York, NY 10036",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001754301&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-newscorp": {
+   "name": "NEWS CORP",
+   "kind": "company",
+   "phone": "212-416-3400",
+   "address": "1211 Avenue Of The Americas, New York, NY 10036",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001564708&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-comcast": {
+   "name": "COMCAST CORP",
+   "kind": "company",
+   "phone": "215-286-1700",
+   "address": "One Comcast Center, Philadelphia, PA 19103-2838",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166691&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-disney": {
+   "name": "Walt Disney Co",
+   "kind": "company",
+   "phone": "(818) 560-1000",
+   "address": "500 South Buena Vista Street, Burbank, CA 91521",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001744489&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-nytco": {
+   "name": "NEW YORK TIMES CO",
+   "kind": "company",
+   "phone": "212-556-1234",
+   "address": "620 Eighth Avenue, New York, NY 10018",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000071691&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-usatodayco": {
+   "name": "USA TODAY Co., Inc.",
+   "kind": "company",
+   "phone": "(585) 598-0050",
+   "address": "175 Sully'S Trail, Suite 203, Pittsford, NY 14534-4560",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579684&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-nexstar": {
+   "name": "NEXSTAR MEDIA GROUP, INC.",
+   "kind": "company",
+   "phone": "972-373-8800",
+   "address": "545 East John Carpenter Freeway Suite 700, Irving, TX 75062",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001142417&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-thomson": {
+   "name": "THOMSON REUTERS CORP /CAN/",
+   "kind": "company",
+   "phone": "416-687-7500",
+   "address": "19 Duncan Street, Toronto, A6 M5H 3H1",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001075124&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-buzzfeed": {
+   "name": "BuzzFeed, Inc.",
+   "kind": "company",
+   "phone": "646-397-2039",
+   "address": "50 West 23Rd Street, 6Th Floor, New York, NY 10010",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828972&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-meta": {
+   "name": "Meta Platforms, Inc.",
+   "kind": "company",
+   "phone": "650-543-4800",
+   "address": "1 Meta Way, Menlo Park, CA 94025",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-alphabet": {
+   "name": "Alphabet Inc.",
+   "kind": "company",
+   "phone": "650-253-0000",
+   "address": "1600 Amphitheatre Parkway, Mountain View, CA 94043",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  },
+  "co-sinclair": {
+   "name": "Sinclair, Inc.",
+   "kind": "company",
+   "phone": "410-568-1500",
+   "address": "10706 Beaver Dam Road, Hunt Valley, MD 21030",
+   "website": null,
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001971213&type=10-K",
+    "https://www.sec.gov/edgar/search/"
+   ],
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+  }
+ },
+ "people": {
+  "anna-paulina-luna": [
+   "rep-luna"
+  ],
+  "james-comer": [
+   "rep-comer"
+  ],
+  "john-r-tunheim": [],
+  "john-ratcliffe": [
+   "cia-reading-room"
+  ],
+  "tulsi-gabbard": [],
+  "lee-harvey-oswald": [
+   "nara-jfk",
+   "cia-reading-room",
+   "house-oversight"
+  ],
+  "richard-helms": [
+   "nara-jfk",
+   "cia-reading-room",
+   "house-oversight"
+  ],
+  "james-angleton": [
+   "nara-jfk",
+   "cia-reading-room",
+   "house-oversight"
+  ],
+  "george-joannides": [
+   "nara-jfk",
+   "cia-reading-room",
+   "house-oversight"
+  ],
+  "allen-dulles": [
+   "nara-jfk",
+   "cia-reading-room",
+   "house-oversight"
+  ],
+  "jack-ruby": [
+   "nara-jfk",
+   "cia-reading-room",
+   "house-oversight"
+  ],
+  "abraham-bolden": [
+   "nara-jfk"
+  ]
+ }
+}

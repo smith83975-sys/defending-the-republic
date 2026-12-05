@@ -1,0 +1,302 @@
+{
+ "framework": {
+  "attribution": "The four-stage model below is Yuri Bezmenov's framework (a former Soviet Novosti/KGB-affiliated propagandist who defected in 1970), as he described it in his 1984 interview with G. Edward Griffin, released as 'Soviet Subversion of the Free World Press' (also circulated with 'Love Letter to America', his 1984 booklet written as Tomas Schuman). The list of target areas comes from his 1983 Los Angeles lecture. This page applies his lens as the site's own analysis; it does not claim that any person, outlet or journalist is a foreign agent or is acting for any party.",
+  "sources": [
+   {
+    "label": "Transcript: 1984 interview, G. Edward Griffin with Yuri Bezmenov (PDF)",
+    "url": "https://www.fisheaters.com/srpdf/bezmenovinterview.pdf"
+   },
+   {
+    "label": "Video: Yuri Bezmenov full interview with G. Edward Griffin (Internet Archive)",
+    "url": "https://archive.org/details/youtube-s2b-I0Yqisc"
+   },
+   {
+    "label": "Transcript: Bezmenov 1983 Los Angeles lecture on subversion and demoralization",
+    "url": "https://bezmenov.neocities.org/lecture/"
+   }
+  ],
+  "stages": [
+   {
+    "name": "Demoralization",
+    "duration": "15-20 years",
+    "summary": "Bezmenov said this takes about one generation of students: long enough to change how people perceive reality so that 'no one is able to come to sensible conclusions in the interests of defending themselves, their families, their community, and their country.'",
+    "quote": "It takes from fifteen to twenty years to demoralize a nation.",
+    "source": "https://www.fisheaters.com/srpdf/bezmenovinterview.pdf"
+   },
+   {
+    "name": "Destabilization",
+    "duration": "2-5 years",
+    "summary": "The focus moves from ideas to 'essentials': the economy, foreign relations and defense systems.",
+    "quote": "it takes only from two to five years to destabilize a nation, what matters is essentials: economy, foreign relations, and defense systems.",
+    "source": "https://www.fisheaters.com/srpdf/bezmenovinterview.pdf"
+   },
+   {
+    "name": "Crisis",
+    "duration": "up to ~6 weeks",
+    "summary": "A short period that brings the country to the verge of a crisis and a violent change of power, structure and economy.",
+    "quote": "It may take only up to six weeks to bring a country to the verge of crisis.",
+    "source": "https://www.fisheaters.com/srpdf/bezmenovinterview.pdf"
+   },
+   {
+    "name": "Normalization",
+    "duration": "indefinite",
+    "summary": "After the change of power comes 'normalization', a term he said was borrowed from Soviet propaganda about Czechoslovakia in 1968.",
+    "quote": "you have the so-called period of normalization. It may last indefinitely.",
+    "source": "https://www.fisheaters.com/srpdf/bezmenovinterview.pdf"
+   }
+  ]
+ },
+ "areas": [
+  {
+   "id": "dm-religion",
+   "name": "Religion",
+   "bezmenov": "In the 1983 lecture Bezmenov listed religion first: ridicule it and replace it with sects and cults that distract people from real faith.",
+   "bezmenov_quote": "Religion, educational system, social life, administration, law enforcement system, military of course, and labor and employer relations, economy.",
+   "bezmenov_source": "https://bezmenov.neocities.org/lecture/",
+   "keywords": [
+    "church attendance",
+    "religion",
+    "religious",
+    "Christianity",
+    "Christians",
+    "churches",
+    "pastor",
+    "Catholic Church",
+    "evangelical",
+    "secularism",
+    "religious freedom",
+    "faith leaders"
+   ],
+   "data": [
+    {
+     "stat": "Confidence in the church or organized religion: 33% in 2026, down from 65% in 1973 and a peak of 68%.",
+     "detail": "Share saying 'a great deal' or 'quite a lot' of confidence.",
+     "source": "Gallup, Confidence in Institutions (historical trends)",
+     "url": "https://news.gallup.com/poll/1597/confidence-institutions.aspx",
+     "needle": "The Church or Organized Religion"
+    },
+    {
+     "stat": "Church, synagogue or mosque membership fell to 47% of U.S. adults in 2020, below a majority for the first time in Gallup's eight-decade trend.",
+     "source": "Gallup, Mar 29, 2021",
+     "url": "https://news.gallup.com/poll/341963/church-membership-falls-below-majority-first-time.aspx",
+     "needle": "47%"
+    },
+    {
+     "stat": "62% of U.S. adults identify as Christian (2023-24), down from 78% in 2007 and 71% in 2014; Pew says the decline has slowed and may have leveled off.",
+     "source": "Pew Research Center, Religious Landscape Study, Feb 26, 2025",
+     "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-religious-identity/",
+     "needle": "62%"
+    }
+   ]
+  },
+  {
+   "id": "dm-education",
+   "name": "Education",
+   "bezmenov": "He described distracting students from 'constructive, pragmatic, efficient' subjects such as mathematics, physics, foreign languages and chemistry.",
+   "bezmenov_quote": "Distract them from learning something which is constructive, pragmatic, efficient.",
+   "bezmenov_source": "https://bezmenov.neocities.org/lecture/",
+   "keywords": [
+    "test scores",
+    "NAEP",
+    "reading scores",
+    "math scores",
+    "chronic absenteeism",
+    "curriculum",
+    "school board",
+    "public schools",
+    "teachers union",
+    "literacy",
+    "higher education",
+    "college campus",
+    "DEI"
+   ],
+   "data": [
+    {
+     "stat": "12th-grade NAEP reading and math scores in 2024 were the lowest ever reported; 45% of seniors scored below NAEP Basic in math and 32% in reading.",
+     "source": "National Assessment Governing Board (NAEP), Sept 2025",
+     "url": "https://www.nagb.gov/powered-by-naep/the-2024-nations-report-card/top-5-takeaways-from-12-grade-naep-math-reading-results.html",
+     "needle": "lowest ever reported"
+    },
+    {
+     "stat": "4th- and 8th-grade NAEP reading scores fell another 2 points in 2024 versus 2022, 'adding to a decade of declines.'",
+     "source": "National Assessment Governing Board, NAEP Reading",
+     "url": "https://www.nagb.gov/naep/reading.html",
+     "needle": "Decade of Declines"
+    },
+    {
+     "stat": "Confidence in the public schools: 27% in 2026, down from 58% in 1973.",
+     "source": "Gallup, Confidence in Institutions",
+     "url": "https://news.gallup.com/poll/1597/confidence-institutions.aspx",
+     "needle": "Public Schools"
+    }
+   ]
+  },
+  {
+   "id": "dm-social",
+   "name": "Social life",
+   "bezmenov": "He described replacing traditional institutions and the 'naturally established links' between people with artificial organizations.",
+   "bezmenov_quote": "Replace traditionally established institutions and organizations with fake organizations.",
+   "bezmenov_source": "https://bezmenov.neocities.org/lecture/",
+   "keywords": [
+    "loneliness",
+    "isolation",
+    "marriage rate",
+    "birth rate",
+    "fertility rate",
+    "family",
+    "social media",
+    "teen mental health",
+    "overdose",
+    "fentanyl",
+    "community",
+    "volunteering"
+   ],
+   "data": [
+    {
+     "stat": "The U.S. Surgeon General's 2023 advisory declared an 'epidemic of loneliness and isolation': approximately half of U.S. adults report experiencing loneliness.",
+     "source": "U.S. Surgeon General's Advisory, Our Epidemic of Loneliness and Isolation (2023), official GPO copy",
+     "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE20-PURL-gpo212387/pdf/GOVPUB-HE20-PURL-gpo212387.pdf",
+     "needle": "Approximately half of U.S. adults report experiencing loneliness"
+    },
+    {
+     "stat": "Counter-trend: provisional CDC data show about 80,391 U.S. drug overdose deaths in 2024, down almost 27% from 2023.",
+     "source": "CDC National Center for Health Statistics, May 14, 2025",
+     "url": "https://www.cdc.gov/nchs/pressroom/releases/20250514.html",
+     "needle": "80,391",
+     "verified_via": "WebFetch 2026-12-04 (site blocks curl)"
+    }
+   ]
+  },
+  {
+   "id": "dm-power",
+   "name": "Power structure",
+   "bezmenov": "He described elected or appointed bodies of administration being substituted by 'artificial bodies' that nobody elected.",
+   "bezmenov_quote": "The natural bodies of administration, which are traditionally either elected by people at large or appointed by elected leaders of society, are being actively substituted by artificial bodies.",
+   "bezmenov_source": "https://bezmenov.neocities.org/lecture/",
+   "keywords": [
+    "trust in government",
+    "Congress approval",
+    "approval rating",
+    "government shutdown",
+    "polarization",
+    "bureaucracy",
+    "federal workforce",
+    "Supreme Court",
+    "executive order",
+    "political violence",
+    "deep state"
+   ],
+   "data": [
+    {
+     "stat": "Only 17% of Americans trust the government in Washington to do what is right 'just about always' or 'most of the time' (Sept 2025), one of the lowest readings in nearly seven decades.",
+     "source": "Pew Research Center, Public Trust in Government: 1958-2025, Dec 4, 2025",
+     "url": "https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/",
+     "needle": "17%"
+    },
+    {
+     "stat": "Confidence in Congress: 9% in 2026, down from 42% in 1973. Average confidence across 14 core institutions is 27%, one point above the record low.",
+     "source": "Gallup, Confidence in Institutions; Gallup, July 13, 2026",
+     "url": "https://news.gallup.com/poll/712436/confidence-institutions-remains-near-time-low.aspx",
+     "needle": "27%"
+    }
+   ]
+  },
+  {
+   "id": "dm-labor",
+   "name": "Labor relations",
+   "bezmenov": "He described destroying the 'traditionally established links of bargaining between employer and employee'.",
+   "bezmenov_quote": "we destroy the traditionally established links of bargaining between employer and employee.",
+   "bezmenov_source": "https://bezmenov.neocities.org/lecture/",
+   "keywords": [
+    "workers strike",
+    "on strike",
+    "labor union",
+    "labor unions",
+    "union workers",
+    "labor dispute",
+    "walkout",
+    "NLRB",
+    "layoffs",
+    "collective bargaining"
+   ],
+   "data": [
+    {
+     "stat": "Union membership was 10.0% of wage and salary workers in 2025, down from 13.4% in 2000; the private-sector rate was 5.9%.",
+     "source": "U.S. Bureau of Labor Statistics, Feb 2026",
+     "url": "https://www.bls.gov/opub/ted/2026/union-membership-rate-10-0-percent-in-2025.htm",
+     "needle": "10.0 percent",
+     "verified_via": "WebFetch 2026-12-04 (site blocks curl)"
+    },
+    {
+     "stat": "Public approval of labor unions is 68% (Aug 2025), but confidence in organized labor as an institution is only 26% (2026).",
+     "source": "Gallup, Aug 28, 2025; Gallup Confidence in Institutions",
+     "url": "https://news.gallup.com/poll/694472/labor-union-approval-relatively-steady.aspx",
+     "needle": "68%"
+    }
+   ]
+  },
+  {
+   "id": "dm-law",
+   "name": "Law and order",
+   "bezmenov": "He described law-enforcement structures being eroded, and films where police and soldiers look 'dumb, angry, psychotic' while criminals look sympathetic.",
+   "bezmenov_quote": "Law and order organization and structure is being eroded.",
+   "bezmenov_source": "https://bezmenov.neocities.org/lecture/",
+   "keywords": [
+    "crime",
+    "crime rate",
+    "police",
+    "policing",
+    "defund",
+    "homicide",
+    "shoplifting",
+    "prosecutor",
+    "bail reform",
+    "riot",
+    "National Guard",
+    "sanctuary city"
+   ],
+   "data": [
+    {
+     "stat": "Confidence in the police: 45% in 2026; confidence in the criminal justice system: 17%.",
+     "source": "Gallup, Confidence in Institutions",
+     "url": "https://news.gallup.com/poll/1597/confidence-institutions.aspx",
+     "needle": "Criminal Justice System"
+    }
+   ]
+  },
+  {
+   "id": "dm-media",
+   "name": "Media",
+   "bezmenov": "The Griffin interview was released as 'Soviet Subversion of the Free World Press'. In it Bezmenov said ideological subversion is overt and visible, and criticized U.S. mass media for not seeing it. Media is not one of the areas listed in the 1983 lecture; the site adds it because of the interview's focus.",
+   "bezmenov_quote": "Ideological subversion is the process which is legitimate, overt, and open.",
+   "bezmenov_source": "https://www.fisheaters.com/srpdf/bezmenovinterview.pdf",
+   "keywords": [
+    "misinformation",
+    "disinformation",
+    "media bias",
+    "trust in media",
+    "press freedom",
+    "newsroom layoffs",
+    "correction",
+    "retraction",
+    "fact-check",
+    "propaganda",
+    "censorship"
+   ],
+   "data": [
+    {
+     "stat": "Trust in mass media to report the news 'fully, accurately and fairly' fell to 28% in 2025, the first reading under 30%. It was 68-72% in the 1970s. Republicans: 8%; Democrats: 51%.",
+     "source": "Gallup, Oct 2, 2025",
+     "url": "https://news.gallup.com/poll/695762/trust-media-new-low.aspx",
+     "needle": "28%"
+    },
+    {
+     "stat": "Confidence in newspapers: 17% in 2026, down from 39% in 1973. Television news: 14%, down from 46% in 1993.",
+     "source": "Gallup, Confidence in Institutions",
+     "url": "https://news.gallup.com/poll/1597/confidence-institutions.aspx",
+     "needle": "Television news"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3352 @@
+{
+ "last_updated": "2026-12-05T00:44:38Z",
+ "method": "Ownership chains come from company filings (SEC EDGAR), FCC rulings, company about pages and major-outlet reporting. Each fact links its source. 'Foreign tie' means a documented equity stake held by a foreign company, family or sovereign fund. It does not mean control or editorial influence unless the source says so.",
+ "stats": {
+  "tracked_outlets": 68,
+  "distinct_owners": 52,
+  "top8_owners": [
+   {
+    "owner_id": "usatodayco",
+    "owner": "USA TODAY Co., Inc. (formerly Gannett)",
+    "outlets": [
+     "usatoday",
+     "freep",
+     "azcentral",
+     "jaxtu",
+     "staugrecord"
+    ]
+   },
+   {
+    "owner_id": "alden",
+    "owner": "Alden Global Capital",
+    "outlets": [
+     "chicagotribune",
+     "denverpost",
+     "orlandosentinel",
+     "sdut"
+    ]
+   },
+   {
+    "owner_id": "hearst",
+    "owner": "Hearst Communications",
+    "outlets": [
+     "sfchronicle",
+     "houstonchronicle",
+     "dallasnews"
+    ]
+   },
+   {
+    "owner_id": "nwc",
+    "owner": "News World Communications / Operations Holdings",
+    "outlets": [
+     "upi",
+     "washtimes"
+    ]
+   },
+   {
+    "owner_id": "skydance",
+    "owner": "Skydance Corporation (formerly Paramount Skydance)",
+    "outlets": [
+     "cbs",
+     "cnn"
+    ]
+   },
+   {
+    "owner_id": "pubmedia",
+    "owner": "Public media (nonprofit)",
+    "outlets": [
+     "pbs",
+     "npr"
+    ]
+   },
+   {
+    "owner_id": "versant",
+    "owner": "Versant Media Group",
+    "outlets": [
+     "msnow",
+     "cnbc"
+    ]
+   },
+   {
+    "owner_id": "newscorp",
+    "owner": "News Corp",
+    "outlets": [
+     "wsj",
+     "nypost"
+    ]
+   }
+  ],
+  "top8_share": 22,
+  "outlets_with_foreign_stake": [
+   "reuters",
+   "cbs",
+   "cnn",
+   "politico",
+   "forbes",
+   "bi"
+  ],
+  "platforms_with_foreign_stake": [
+   "bytedance-jv",
+   "spacex-x"
+  ],
+  "dual_class_controlled": [
+   "fox",
+   "newscorp",
+   "comcast",
+   "versant",
+   "skydance",
+   "nytco",
+   "buzzfeed",
+   "meta",
+   "alphabet",
+   "sinclair"
+  ],
+  "hedge_fund_owned": [
+   "chicagotribune",
+   "denverpost",
+   "orlandosentinel",
+   "miamiherald",
+   "sdut"
+  ],
+  "controllers": [
+   {
+    "controller": "USA TODAY Co. (widely held)",
+    "outlets": [
+     "azcentral",
+     "freep",
+     "jaxtu",
+     "staugrecord",
+     "usatoday"
+    ]
+   },
+   {
+    "controller": "Alden Global Capital",
+    "outlets": [
+     "chicagotribune",
+     "denverpost",
+     "orlandosentinel",
+     "sdut"
+    ]
+   },
+   {
+    "controller": "Brian L. Roberts (Class B voting block)",
+    "outlets": [
+     "cnbc",
+     "msnow",
+     "nbc"
+    ]
+   },
+   {
+    "controller": "Murdoch Family Trust (Lachlan Murdoch)",
+    "outlets": [
+     "fox",
+     "nypost",
+     "wsj"
+    ]
+   },
+   {
+    "controller": "Hearst family trust",
+    "outlets": [
+     "dallasnews",
+     "houstonchronicle",
+     "sfchronicle"
+    ]
+   },
+   {
+    "controller": "Unification Church-founded companies",
+    "outlets": [
+     "upi",
+     "washtimes"
+    ]
+   },
+   {
+    "controller": "Ellison family & RedBird (100% of votes)",
+    "outlets": [
+     "cbs",
+     "cnn"
+    ]
+   },
+   {
+    "controller": "Springer family & Döpfner (Germany)",
+    "outlets": [
+     "bi",
+     "politico"
+    ]
+   },
+   {
+    "controller": "Cox family",
+    "outlets": [
+     "ajc",
+     "axios"
+    ]
+   }
+  ],
+  "tv_news_networks": {
+   "networks": [
+    "abc",
+    "cbs",
+    "nbc",
+    "cnn",
+    "fox",
+    "msnow",
+    "cnbc"
+   ],
+   "parents": [
+    "Comcast Corporation",
+    "Fox Corporation",
+    "Skydance Corporation (formerly Paramount Skydance)",
+    "The Walt Disney Company",
+    "Versant Media Group"
+   ]
+  }
+ },
+ "owners": {
+  "fox": {
+   "name": "Fox Corporation",
+   "type": "public (dual-class)",
+   "hq": "New York, NY, USA",
+   "ticker": "FOXA/FOX",
+   "cik": "1754301",
+   "control": "Murdoch Family Trust holds a controlling block of Class B voting stock. A Sept. 2025 settlement left the trust to Lachlan Murdoch's control; siblings Prudence, Elisabeth and James sold their interests.",
+   "people": [
+    {
+     "name": "Rupert Murdoch",
+     "note": "Chairman emeritus. Born in Australia; became a U.S. citizen in 1985."
+    },
+    {
+     "name": "Lachlan Murdoch",
+     "note": "Executive chair and CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "News Corp: resolution of Murdoch Family Trust matter (Sept. 8, 2025)",
+     "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter",
+     "check": "ok"
+    },
+    {
+     "title": "Fox Corp proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1754301&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "fox",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Rupert Murdoch",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Rupert%20Murdoch"
+    },
+    {
+     "name": "Lachlan Murdoch",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Lachlan%20Murdoch"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "fox"
+   ],
+   "family": {
+    "family": "Murdoch family",
+    "note": "Under the Sept. 2025 settlement, Prudence MacLeod, Elisabeth Murdoch and James Murdoch ceased to be beneficiaries of any trust holding Fox or News Corp shares, so they are not listed.",
+    "members": [
+     {
+      "name": "Rupert Murdoch",
+      "relation": "Patriarch",
+      "role": "Chairman Emeritus, Fox Corp. and News Corp",
+      "stake": "",
+      "citizenship": "United States (naturalized 1985); formerly Australia",
+      "birthplace": "Melbourne, Australia",
+      "background": "Built News Corp from an Adelaide newspaper inherited in 1953.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch",
+        "check": "ok"
+       },
+       {
+        "title": "News Corp: trust resolution",
+        "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     },
+     {
+      "name": "Lachlan Murdoch",
+      "relation": "Son of Rupert",
+      "role": "Executive Chair and CEO, Fox Corp.; Chair, News Corp; controls the Murdoch Family Trust's voting block after the 2025 settlement",
+      "stake": "",
+      "citizenship": "Australia (per cited bio)",
+      "birthplace": "London, United Kingdom",
+      "background": "Former News Corp deputy COO; executive chairman of Australia's Nova Entertainment.",
+      "sources": [
+       {
+        "title": "Fox Corporation: management",
+        "url": "https://www.foxcorporation.com/management/",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch",
+        "check": "ok"
+       },
+       {
+        "title": "News Corp: trust resolution",
+        "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter",
+        "check": "ok"
+       }
+      ],
+      "parent": "Rupert Murdoch"
+     }
+    ]
+   }
+  },
+  "newscorp": {
+   "name": "News Corp",
+   "type": "public (dual-class)",
+   "hq": "New York, NY, USA",
+   "ticker": "NWSA/NWS",
+   "cik": "1564708",
+   "control": "Same Murdoch Family Trust holds a controlling block of Class B voting stock (Lachlan Murdoch controls the trust after the Sept. 2025 settlement).",
+   "people": [
+    {
+     "name": "Lachlan Murdoch",
+     "note": "Chair"
+    },
+    {
+     "name": "Rupert Murdoch",
+     "note": "Chairman emeritus"
+    }
+   ],
+   "sources": [
+    {
+     "title": "News Corp: resolution of Murdoch Family Trust matter (Sept. 8, 2025)",
+     "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter",
+     "check": "ok"
+    },
+    {
+     "title": "News Corp proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1564708&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "newscorp",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Lachlan Murdoch",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Lachlan%20Murdoch"
+    },
+    {
+     "name": "Rupert Murdoch",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Rupert%20Murdoch"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "wsj",
+    "nypost"
+   ],
+   "family": {
+    "family": "Murdoch family",
+    "note": "Under the Sept. 2025 settlement, Prudence MacLeod, Elisabeth Murdoch and James Murdoch ceased to be beneficiaries of any trust holding Fox or News Corp shares, so they are not listed.",
+    "members": [
+     {
+      "name": "Rupert Murdoch",
+      "relation": "Patriarch",
+      "role": "Chairman Emeritus, Fox Corp. and News Corp",
+      "stake": "",
+      "citizenship": "United States (naturalized 1985); formerly Australia",
+      "birthplace": "Melbourne, Australia",
+      "background": "Built News Corp from an Adelaide newspaper inherited in 1953.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Rupert_Murdoch",
+        "check": "ok"
+       },
+       {
+        "title": "News Corp: trust resolution",
+        "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     },
+     {
+      "name": "Lachlan Murdoch",
+      "relation": "Son of Rupert",
+      "role": "Executive Chair and CEO, Fox Corp.; Chair, News Corp; controls the Murdoch Family Trust's voting block after the 2025 settlement",
+      "stake": "",
+      "citizenship": "Australia (per cited bio)",
+      "birthplace": "London, United Kingdom",
+      "background": "Former News Corp deputy COO; executive chairman of Australia's Nova Entertainment.",
+      "sources": [
+       {
+        "title": "Fox Corporation: management",
+        "url": "https://www.foxcorporation.com/management/",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Lachlan_Murdoch",
+        "check": "ok"
+       },
+       {
+        "title": "News Corp: trust resolution",
+        "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter",
+        "check": "ok"
+       }
+      ],
+      "parent": "Rupert Murdoch"
+     }
+    ]
+   }
+  },
+  "comcast": {
+   "name": "Comcast Corporation",
+   "type": "public (dual-class)",
+   "hq": "Philadelphia, PA, USA",
+   "ticker": "CMCSA",
+   "cik": "1166691",
+   "control": "Brian L. Roberts owns all Class B shares, which carry a non-dilutable 33⅓% of the combined vote.",
+   "people": [
+    {
+     "name": "Brian L. Roberts",
+     "note": "Chairman and CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Comcast proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1166691&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "comcast",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Brian L. Roberts",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Brian%20L.%20Roberts"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "nbc"
+   ],
+   "family": {
+    "family": "Roberts family",
+    "note": "",
+    "members": [
+     {
+      "name": "Brian L. Roberts",
+      "relation": "Son of Comcast founder Ralph J. Roberts (died 2015)",
+      "role": "Chairman and co-CEO, Comcast",
+      "stake": "Class B shares carrying 33⅓% of the vote (non-dilutable), per Comcast proxy",
+      "citizenship": "United States",
+      "birthplace": "Philadelphia, Pennsylvania, U.S.",
+      "background": "Has led Comcast since 1990.",
+      "sources": [
+       {
+        "title": "Comcast: leadership",
+        "url": "https://corporate.comcast.com/company/leadership",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Brian_L._Roberts",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "versant": {
+   "name": "Versant Media Group",
+   "type": "public (dual-class)",
+   "hq": "New York, NY, USA",
+   "ticker": "VSNT",
+   "cik": "",
+   "control": "Spun off from Comcast on Jan. 2, 2026. Brian Roberts keeps about one-third of the voting control through Class B shares, as he does at Comcast.",
+   "people": [
+    {
+     "name": "Brian L. Roberts",
+     "note": "Holds the Class B voting block"
+    },
+    {
+     "name": "Mark Lazarus",
+     "note": "CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Comcast press release on the Versant separation (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1166691/000095010326000079/dp239108_ex9901.htm",
+     "check": "ok"
+    },
+    {
+     "title": "Variety: Comcast completes Versant spinoff",
+     "url": "https://variety.com/2026/tv/news/comcast-completes-versant-spinoff-stock-public-company-1236623658/",
+     "check": "ok"
+    }
+   ],
+   "id": "versant",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Brian L. Roberts",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Brian%20L.%20Roberts"
+    },
+    {
+     "name": "Mark Lazarus",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Mark%20Lazarus"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "msnow",
+    "cnbc"
+   ],
+   "family": {
+    "family": "Roberts family",
+    "note": "",
+    "members": [
+     {
+      "name": "Brian L. Roberts",
+      "relation": "—",
+      "role": "Holder of Versant Class B voting shares",
+      "stake": "About one-third of the voting control, per Variety",
+      "citizenship": "United States",
+      "birthplace": "Philadelphia, Pennsylvania, U.S.",
+      "background": "Comcast chairman.",
+      "sources": [
+       {
+        "title": "Variety: Versant spinoff",
+        "url": "https://variety.com/2026/tv/news/comcast-completes-versant-spinoff-stock-public-company-1236623658/",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "disney": {
+   "name": "The Walt Disney Company",
+   "type": "public (widely held)",
+   "hq": "Burbank, CA, USA",
+   "ticker": "DIS",
+   "cik": "1744489",
+   "control": "Widely held. One class of common stock and no controlling shareholder.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Disney proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1744489&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "disney",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "abc"
+   ],
+   "family": null
+  },
+  "skydance": {
+   "name": "Skydance Corporation (formerly Paramount Skydance)",
+   "type": "public (dual-class)",
+   "hq": "Los Angeles, CA / New York, NY, USA",
+   "ticker": "SKYD",
+   "cik": "",
+   "control": "The Ellison family and RedBird Capital Partners hold 100% of the voting (Class A) shares. Skydance acquired Warner Bros. Discovery, and with it CNN, on Oct. 6, 2026.",
+   "people": [
+    {
+     "name": "David Ellison",
+     "note": "Chairman and CEO"
+    },
+    {
+     "name": "Larry Ellison",
+     "note": "Co-founder of Oracle; the family holds the largest equity stake"
+    }
+   ],
+   "foreign": [
+    {
+     "flag": "Gulf sovereign wealth funds (non-voting)",
+     "text": "Saudi Arabia's Public Investment Fund (15.1%), Abu Dhabi's L'IMAD Holding (12.8%) and the Qatar Investment Authority (10.6%) hold about 38.5% of the equity combined, through non-voting Class B shares. The FCC approved this in Sept. 2026, with no voting, governance, information or content rights.",
+     "url": "https://www.forbesmiddleeast.com/consumer/entertainment/saudi-uae-qatar-wealth-funds-cleared-for-paramount-warner-bros-investment",
+     "check": "ok"
+    },
+    {
+     "flag": "FCC foreign-ownership ruling",
+     "text": "Paramount's FCC filing said total foreign equity ownership would be about 49.5%.",
+     "url": "https://variety.com/2026/film/news/paramount-warner-bros-foreign-ownership-middle-eastern-funds-1236731732/",
+     "check": "ok"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Skydance: completion of the WBD acquisition (Oct. 6, 2026)",
+     "url": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+     "check": "ok"
+    },
+    {
+     "title": "WBD Form 8-K: change in control",
+     "url": "https://www.sec.gov/Archives/edgar/data/1437107/000119312526415055/d200872d8k.htm",
+     "check": "ok"
+    },
+    {
+     "title": "AP: CNN's new owner",
+     "url": "https://apnews.com/article/cnn-cbs-skydance-merger-david-ellison-a0b39dd71b3fa6361058357835b2b76e",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "skydance",
+   "fec_links": [
+    {
+     "name": "David Ellison",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=David%20Ellison"
+    },
+    {
+     "name": "Larry Ellison",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Larry%20Ellison"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "cbs",
+    "cnn"
+   ],
+   "family": {
+    "family": "Ellison family",
+    "note": "The Ellison family and RedBird Capital hold 100% of the voting Class A shares (Skydance release, Oct. 6, 2026).",
+    "members": [
+     {
+      "name": "Larry Ellison",
+      "relation": "Patriarch",
+      "role": "Equity investor; the Ellison family holds the largest equity stake in Skydance",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "New York City, U.S.",
+      "background": "Co-founder of Oracle (CEO 1977 to 2014; now CTO and executive chairman).",
+      "sources": [
+       {
+        "title": "Skydance: WBD acquisition release",
+        "url": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Larry_Ellison",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     },
+     {
+      "name": "David Ellison",
+      "relation": "Son of Larry",
+      "role": "Chairman and CEO, Skydance",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Santa Clara, California, U.S.",
+      "background": "Founded Skydance Media (2010), a film and TV producer.",
+      "sources": [
+       {
+        "title": "Skydance: WBD acquisition release",
+        "url": "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/David_Ellison",
+        "check": "ok"
+       }
+      ],
+      "parent": "Larry Ellison"
+     }
+    ]
+   }
+  },
+  "nytco": {
+   "name": "The New York Times Company",
+   "type": "public (dual-class)",
+   "hq": "New York, NY, USA",
+   "ticker": "NYT",
+   "cik": "71691",
+   "control": "The Ochs-Sulzberger family trust holds most of the Class B shares, which elect about 70% of the board.",
+   "people": [
+    {
+     "name": "A.G. Sulzberger",
+     "note": "Chairman and publisher"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NYT Co. proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=71691&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "nytco",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "A.G. Sulzberger",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=A.G.%20Sulzberger"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "nyt"
+   ],
+   "family": {
+    "family": "Ochs-Sulzberger family",
+    "note": "The family trust holds most of the Class B shares (see the NYT Co. proxy).",
+    "members": [
+     {
+      "name": "A.G. Sulzberger",
+      "relation": "Fifth generation of the family to lead the paper",
+      "role": "Publisher of The New York Times; Chairman, The New York Times Company",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Washington, D.C., U.S.",
+      "background": "Former NYT reporter; became publisher in 2018.",
+      "sources": [
+       {
+        "title": "NYT Co.: our people",
+        "url": "https://www.nytco.com/company/people/",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/A._G._Sulzberger",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "nash": {
+   "name": "Nash Holdings LLC",
+   "type": "private",
+   "hq": "USA",
+   "control": "Owned by Jeff Bezos, who bought The Washington Post in 2013.",
+   "people": [
+    {
+     "name": "Jeff Bezos",
+     "note": "Founder of Amazon"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Washington Post: Bezos agrees to buy the Post (2013)",
+     "url": "https://www.washingtonpost.com/national/washington-post-to-be-sold-to-jeff-bezos/2013/08/05/ca537c9e-fe0c-11e2-9711-3708310f6f4d_story.html",
+     "check": "ok"
+    }
+   ],
+   "id": "nash",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Jeff Bezos",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Jeff%20Bezos"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "wapo"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Jeff Bezos",
+      "relation": "Owner",
+      "role": "Owner of The Washington Post via Nash Holdings",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Albuquerque, New Mexico, U.S.",
+      "background": "Founder and executive chairman of Amazon.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "usatodayco": {
+   "name": "USA TODAY Co., Inc. (formerly Gannett)",
+   "type": "public (widely held)",
+   "hq": "New York, NY, USA",
+   "ticker": "TDAY",
+   "cik": "1579684",
+   "control": "Widely held. Gannett changed its name to USA TODAY Co. on Nov. 18, 2025.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Name-change press release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579684/000157968425000083/a11182025usatodaycopressre.htm",
+     "check": "ok"
+    },
+    {
+     "title": "Proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1579684&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "usatodayco",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "usatoday",
+    "freep",
+    "azcentral",
+    "jaxtu",
+    "staugrecord"
+   ],
+   "family": null
+  },
+  "soonshiong": {
+   "name": "Nant Capital / Patrick Soon-Shiong",
+   "type": "private",
+   "hq": "Los Angeles, CA, USA",
+   "control": "Patrick Soon-Shiong bought the Los Angeles Times in 2018.",
+   "people": [
+    {
+     "name": "Patrick Soon-Shiong",
+     "note": "Physician and biotech investor, born in South Africa"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LA Times: Soon-Shiong completes purchase (2018)",
+     "url": "https://www.latimes.com/about/pressreleases/la-mediagroup-20180618-story.html",
+     "check": "ok"
+    }
+   ],
+   "id": "soonshiong",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Patrick Soon-Shiong",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Patrick%20Soon-Shiong"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "latimes"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Patrick Soon-Shiong",
+      "relation": "Owner",
+      "role": "Owner and executive chairman, Los Angeles Times",
+      "stake": "",
+      "citizenship": "South Africa and United States",
+      "birthplace": "Port Elizabeth, South Africa",
+      "background": "Surgeon and biotech entrepreneur who invented the cancer drug Abraxane.",
+      "sources": [
+       {
+        "title": "LA Times: purchase completed (2018)",
+        "url": "https://www.latimes.com/about/pressreleases/la-mediagroup-20180618-story.html",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Soon-Shiong",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "axelspringer": {
+   "name": "Axel Springer SE",
+   "type": "private",
+   "hq": "Berlin, Germany",
+   "control": "Owned by the Springer family and CEO Mathias Döpfner after the April 2025 split with KKR and CPP Investments, which took majority control of the classifieds businesses.",
+   "people": [
+    {
+     "name": "Friede Springer",
+     "note": "Principal shareholder"
+    },
+    {
+     "name": "Mathias Döpfner",
+     "note": "CEO and shareholder"
+    }
+   ],
+   "foreign": [
+    {
+     "flag": "Foreign-owned (Germany)",
+     "text": "The parent is a German company. This is ownership by a foreign private company, not a foreign government.",
+     "url": "https://www.axelspringer.com/en/press-release/axel-springer-implements-new-corporate-structure",
+     "check": "ok"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Axel Springer: new corporate structure (Apr. 2025)",
+     "url": "https://www.axelspringer.com/en/press-release/axel-springer-implements-new-corporate-structure",
+     "check": "ok"
+    },
+    {
+     "title": "Reuters: Axel Springer and KKR finalize division",
+     "url": "https://www.reuters.com/business/media-telecom/axel-springer-kkr-finalize-division-media-group-2025-04-29/",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "axelspringer",
+   "fec_links": [
+    {
+     "name": "Friede Springer",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Friede%20Springer"
+    },
+    {
+     "name": "Mathias Döpfner",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Mathias%20D%C3%B6pfner"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "politico",
+    "bi"
+   ],
+   "family": {
+    "family": "Springer family",
+    "note": "Mathias Döpfner (CEO and shareholder) is not a family member.",
+    "members": [
+     {
+      "name": "Friede Springer",
+      "relation": "Widow of founder Axel Springer",
+      "role": "Principal shareholder, Axel Springer SE",
+      "stake": "",
+      "citizenship": "Germany",
+      "birthplace": "Oldsum, Föhr, Germany",
+      "background": "Vice-chair of the supervisory board for many years.",
+      "sources": [
+       {
+        "title": "Axel Springer: new corporate structure",
+        "url": "https://www.axelspringer.com/en/press-release/axel-springer-implements-new-corporate-structure",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Friede_Springer",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "cox": {
+   "name": "Cox Enterprises",
+   "type": "private (family)",
+   "hq": "Atlanta, GA, USA",
+   "control": "A private company controlled by the Cox family. It acquired majority control of Axios in 2022 (about 70%, per The Washington Post) and owns The Atlanta Journal-Constitution.",
+   "people": [
+    {
+     "name": "Alex Taylor",
+     "note": "Chairman and CEO (fourth generation of the Cox family)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cox Enterprises: acquires Axios Media (2022)",
+     "url": "https://www.prnewswire.com/news-releases/cox-enterprises-acquires-axios-media-inc-301601524.html",
+     "check": "ok"
+    },
+    {
+     "title": "Washington Post: Axios to be sold to Cox (2022)",
+     "url": "https://www.washingtonpost.com/media/2022/08/08/axios-cox-sale/",
+     "check": "ok"
+    }
+   ],
+   "id": "cox",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Alex Taylor",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Alex%20Taylor"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "axios",
+    "ajc"
+   ],
+   "family": null
+  },
+  "nexstar": {
+   "name": "Nexstar Media Group",
+   "type": "public (widely held)",
+   "hq": "Irving, TX, USA",
+   "ticker": "NXST",
+   "cik": "1142417",
+   "control": "Widely held. It closed its acquisition of TEGNA on Mar. 19, 2026, after the FCC waived the 39% national ownership cap, which makes it the largest U.S. local-TV station owner.",
+   "people": [
+    {
+     "name": "Perry Sook",
+     "note": "Chairman and CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nexstar: closes TEGNA acquisition (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1142417/000114241726000004/nxst-ex99_1.htm",
+     "check": "ok"
+    },
+    {
+     "title": "Reuters: FCC approves Nexstar-Tegna",
+     "url": "https://www.reuters.com/legal/litigation/fcc-approves-combination-nexstar-tegna-tv-stations-2026-03-19/",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "nexstar",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Perry Sook",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Perry%20Sook"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "thehill"
+   ],
+   "family": null
+  },
+  "bloomberglp": {
+   "name": "Bloomberg L.P.",
+   "type": "private",
+   "hq": "New York, NY, USA",
+   "control": "Majority-owned by founder Michael Bloomberg.",
+   "people": [
+    {
+     "name": "Michael R. Bloomberg",
+     "note": "Founder and former NYC mayor"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bloomberg L.P. company page",
+     "url": "https://www.bloomberg.com/company/",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "bloomberglp",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Michael R. Bloomberg",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Michael%20R.%20Bloomberg"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "bloomberg"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Michael R. Bloomberg",
+      "relation": "Founder",
+      "role": "Majority owner, Bloomberg L.P.",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Boston, Massachusetts, U.S.",
+      "background": "Mayor of New York City, 2002 to 2013.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Bloomberg",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "iwm": {
+   "name": "Integrated Whale Media Investments",
+   "type": "private",
+   "hq": "Hong Kong",
+   "control": "A Hong Kong-based investor group that has held a majority of Forbes Media since 2014. A 2023 sale to Austin Russell collapsed.",
+   "people": [
+    {
+     "name": "Steve Forbes",
+     "note": "Chairman and editor-in-chief (the Forbes family keeps a minority stake)"
+    }
+   ],
+   "foreign": [
+    {
+     "flag": "Foreign-owned (Hong Kong investor group)",
+     "text": "Majority owner based in Hong Kong. The Washington Post reported that the 2023 sale collapsed amid questions about possible foreign influence in the buyer group.",
+     "url": "https://www.washingtonpost.com/business/2023/11/21/forbes-sale-russell-musaev/",
+     "check": "ok"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Washington Post: Forbes sale collapses (2023)",
+     "url": "https://www.washingtonpost.com/business/2023/11/21/forbes-sale-russell-musaev/",
+     "check": "ok"
+    }
+   ],
+   "id": "iwm",
+   "fec_links": [
+    {
+     "name": "Steve Forbes",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Steve%20Forbes"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "forbes"
+   ],
+   "family": null
+  },
+  "thomson": {
+   "name": "Thomson Reuters / Woodbridge (Thomson family)",
+   "type": "public (controlled)",
+   "hq": "Toronto, Canada",
+   "ticker": "TRI",
+   "cik": "1075124",
+   "control": "The Woodbridge Company, the Thomson family's holding company, holds a majority of the shares.",
+   "people": [
+    {
+     "name": "David Thomson",
+     "note": "Chairman (the Thomson family, Canada)"
+    }
+   ],
+   "foreign": [
+    {
+     "flag": "Foreign-owned (Canada)",
+     "text": "Majority-controlled by a Canadian family holding company. Private ownership, not a foreign government.",
+     "url": "https://www.thomsonreuters.com/en/about-us/company-history",
+     "check": "ok"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Thomson Reuters: company history",
+     "url": "https://www.thomsonreuters.com/en/about-us/company-history",
+     "check": "ok"
+    },
+    {
+     "title": "Thomson Reuters filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1075124",
+     "check": "ok"
+    }
+   ],
+   "id": "thomson",
+   "fec_links": [
+    {
+     "name": "David Thomson",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=David%20Thomson"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "reuters"
+   ],
+   "family": {
+    "family": "Thomson family (Woodbridge)",
+    "note": "",
+    "members": [
+     {
+      "name": "David Thomson, 3rd Baron Thomson of Fleet",
+      "relation": "Grandson of founder Roy Thomson",
+      "role": "Chairman, Thomson Reuters; Chairman, Woodbridge",
+      "stake": "",
+      "citizenship": "Canada and United Kingdom",
+      "birthplace": "Toronto, Canada",
+      "background": "Art collector; has chaired Thomson since 2006.",
+      "sources": [
+       {
+        "title": "Thomson Reuters: board of directors",
+        "url": "https://www.thomsonreuters.com/en/about-us/board-of-directors.html",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/David_Thomson,_3rd_Baron_Thomson_of_Fleet",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "hearst": {
+   "name": "Hearst Communications",
+   "type": "private (family trust)",
+   "hq": "New York, NY, USA",
+   "control": "Private. Controlled by the Hearst family trust. It bought DallasNews Corp. (The Dallas Morning News) in 2025.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Hearst: about",
+     "url": "https://www.hearst.com/about",
+     "check": "ok"
+    },
+    {
+     "title": "DallasNews Corp.: merger with Hearst completed (SEC, Sept. 2025)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1413898/000141389825000098/daln-20250924xex99_1.htm",
+     "check": "ok"
+    }
+   ],
+   "id": "hearst",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "sfchronicle",
+    "houstonchronicle",
+    "dallasnews"
+   ],
+   "family": {
+    "family": "Hearst family",
+    "note": "Hearst is held by a family trust under William Randolph Hearst's will.",
+    "members": [
+     {
+      "name": "William R. Hearst III",
+      "relation": "Grandson of founder William Randolph Hearst",
+      "role": "Chairman of the Board, Hearst",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Not stated in sources checked",
+      "background": "Former San Francisco Examiner publisher and venture investor.",
+      "sources": [
+       {
+        "title": "Hearst: leadership",
+        "url": "https://www.hearst.com/leadership",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/William_Randolph_Hearst_III",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "alden": {
+   "name": "Alden Global Capital",
+   "type": "private (hedge fund)",
+   "hq": "New York, NY, USA",
+   "control": "A hedge fund that owns Tribune Publishing and MediaNews Group, the publishers of the Chicago Tribune, Denver Post, Orlando Sentinel and San Diego Union-Tribune.",
+   "people": [
+    {
+     "name": "Randall Smith",
+     "note": "Co-founder"
+    },
+    {
+     "name": "Heath Freeman",
+     "note": "President"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AP: Alden puts its stamp on Tribune (2021)",
+     "url": "https://apnews.com/article/business-a1ddfd98054a1e77175cf62fec4d2718",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "alden",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Randall Smith",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Randall%20Smith"
+    },
+    {
+     "name": "Heath Freeman",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Heath%20Freeman"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "chicagotribune",
+    "denverpost",
+    "orlandosentinel",
+    "sdut"
+   ],
+   "family": null
+  },
+  "chatham": {
+   "name": "Chatham Asset Management (McClatchy)",
+   "type": "private (hedge fund)",
+   "hq": "Chatham, NJ, USA",
+   "control": "Took over McClatchy out of bankruptcy in 2020.",
+   "people": [
+    {
+     "name": "Anthony Melchiorre",
+     "note": "Founder"
+    }
+   ],
+   "sources": [
+    {
+     "title": "McClatchy: acquired by Chatham Asset Management (2020)",
+     "url": "https://www.prnewswire.com/news-releases/mcclatchy-acquired-by-chatham-asset-management-llc-301124648.html",
+     "check": "ok"
+    }
+   ],
+   "id": "chatham",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Anthony Melchiorre",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Anthony%20Melchiorre"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "miamiherald"
+   ],
+   "family": null
+  },
+  "smithdd": {
+   "name": "David D. Smith",
+   "type": "private individual",
+   "hq": "Maryland, USA",
+   "control": "The executive chairman of Sinclair bought The Baltimore Sun in 2024.",
+   "people": [
+    {
+     "name": "David D. Smith",
+     "note": "Executive chairman of Sinclair, Inc."
+    }
+   ],
+   "sources": [
+    {
+     "title": "AP: Baltimore Sun bought by Sinclair executive (2024)",
+     "url": "https://apnews.com/article/baltimore-sun-sale-david-d-smith-9f9cefe838ca6f17830ca051a5c1efcb",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "smithdd",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "David D. Smith",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=David%20D.%20Smith"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "baltsun"
+   ],
+   "family": {
+    "family": "Smith family",
+    "note": "See Sinclair, Inc.",
+    "members": [
+     {
+      "name": "David D. Smith",
+      "relation": "—",
+      "role": "Owner, Baltimore Sun Media",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Not stated in sources checked",
+      "background": "Executive chairman of Sinclair.",
+      "sources": [
+       {
+        "title": "AP: Baltimore Sun bought by Sinclair executive",
+        "url": "https://apnews.com/article/baltimore-sun-sale-david-d-smith-9f9cefe838ca6f17830ca051a5c1efcb",
+        "check": "blocked-bot"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "henry": {
+   "name": "Boston Globe Media Partners (John & Linda Henry)",
+   "type": "private",
+   "hq": "Boston, MA, USA",
+   "control": "John Henry, principal owner of the Boston Red Sox, has owned the paper since 2013.",
+   "people": [
+    {
+     "name": "John W. Henry",
+     "note": "Owner"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NYT Co.: agrees to sell New England Media Group to John W. Henry (2013)",
+     "url": "https://investors.nytco.com/news-and-events/press-releases/news-details/2013/The-New-York-Times-Company-Agrees-to-Sell-Its-New-England-Media-Group-to-John-W-Henry/default.aspx",
+     "check": "ok"
+    }
+   ],
+   "id": "henry",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "John W. Henry",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=John%20W.%20Henry"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "bostonglobe"
+   ],
+   "family": {
+    "family": "Henry family",
+    "note": "",
+    "members": [
+     {
+      "name": "John W. Henry",
+      "relation": "Owner",
+      "role": "Owner, Boston Globe Media Partners",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Quincy, Illinois, U.S.",
+      "background": "Principal owner of the Boston Red Sox and Liverpool FC; founder of John W. Henry & Co.",
+      "sources": [
+       {
+        "title": "NYT Co.: sale to John W. Henry (2013)",
+        "url": "https://investors.nytco.com/news-and-events/press-releases/news-details/2013/The-New-York-Times-Company-Agrees-to-Sell-Its-New-England-Media-Group-to-John-W-Henry/default.aspx",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/John_W._Henry",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     },
+     {
+      "name": "Linda Pizzuti Henry",
+      "relation": "Wife of John W. Henry",
+      "role": "CEO, Boston Globe Media Partners",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Lynnfield, Massachusetts, U.S.",
+      "background": "Former real-estate executive.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Linda_Pizzuti_Henry",
+        "check": "ok"
+       }
+      ],
+      "parent": "John W. Henry"
+     }
+    ]
+   }
+  },
+  "lenfest": {
+   "name": "The Lenfest Institute for Journalism",
+   "type": "nonprofit",
+   "hq": "Philadelphia, PA, USA",
+   "control": "A nonprofit institute, donated by H.F. 'Gerry' Lenfest in 2016.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Lenfest Institute: about",
+     "url": "https://www.lenfestinstitute.org/about/",
+     "check": "ok"
+    }
+   ],
+   "id": "lenfest",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "inquirer"
+   ],
+   "family": null
+  },
+  "blethen": {
+   "name": "The Seattle Times Company (Blethen family)",
+   "type": "private (family)",
+   "hq": "Seattle, WA, USA",
+   "control": "Controlled by the Blethen family since 1896.",
+   "people": [
+    {
+     "name": "Frank Blethen",
+     "note": "Publisher"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Seattle Times (masthead/about)",
+     "url": "https://www.seattletimes.com/",
+     "check": "ok"
+    }
+   ],
+   "id": "blethen",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Frank Blethen",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Frank%20Blethen"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "seattletimes"
+   ],
+   "family": {
+    "family": "Blethen family",
+    "note": "",
+    "members": [
+     {
+      "name": "Frank A. Blethen",
+      "relation": "Fourth generation of the Blethen family",
+      "role": "Publisher and CEO, The Seattle Times Co.",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Seattle, Washington, U.S.",
+      "background": "Has led the paper since 1985.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Frank_Blethen",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "taylor": {
+   "name": "Glen Taylor",
+   "type": "private individual",
+   "hq": "Minnesota, USA",
+   "control": "The Minnesota businessman bought the Star Tribune in 2014.",
+   "people": [
+    {
+     "name": "Glen Taylor",
+     "note": "Owner"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CBS Minnesota: Star Tribune announces sale to Glen Taylor (2014)",
+     "url": "https://www.cbsnews.com/minnesota/news/star-tribune-announces-sale-to-glen-taylor/",
+     "check": "ok"
+    }
+   ],
+   "id": "taylor",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Glen Taylor",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Glen%20Taylor"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "startribune"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Glen Taylor",
+      "relation": "Owner",
+      "role": "Owner, Star Tribune",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Springfield, Minnesota, U.S.",
+      "background": "Founder of Taylor Corp.; former Minnesota state senator.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Glen_Taylor",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "poynter": {
+   "name": "The Poynter Institute",
+   "type": "nonprofit",
+   "hq": "St. Petersburg, FL, USA",
+   "control": "A nonprofit journalism school that owns the Tampa Bay Times.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Poynter: about",
+     "url": "https://www.poynter.org/about/",
+     "check": "ok"
+    }
+   ],
+   "id": "poynter",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "tbtimes"
+   ],
+   "family": null
+  },
+  "ap": {
+   "name": "The Associated Press (member cooperative)",
+   "type": "nonprofit cooperative",
+   "hq": "New York, NY, USA",
+   "control": "An independent, not-for-profit news cooperative owned by its U.S. member newspapers and broadcasters.",
+   "people": [],
+   "sources": [
+    {
+     "title": "AP: about",
+     "url": "https://www.ap.org/about/",
+     "check": "ok"
+    }
+   ],
+   "id": "ap",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "ap"
+   ],
+   "family": null
+  },
+  "nwc": {
+   "name": "News World Communications / Operations Holdings",
+   "type": "private",
+   "hq": "Washington, DC, USA",
+   "control": "Founded in 1976 by Unification Church founder Sun Myung Moon. Owns UPI, and The Washington Times is owned by the affiliated Operations Holdings.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Wikipedia: The Washington Times (ownership history, with citations)",
+     "url": "https://en.wikipedia.org/wiki/The_Washington_Times",
+     "check": "ok"
+    },
+    {
+     "title": "Wikipedia: United Press International",
+     "url": "https://en.wikipedia.org/wiki/United_Press_International",
+     "check": "ok"
+    }
+   ],
+   "id": "nwc",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "upi",
+    "washtimes"
+   ],
+   "family": null
+  },
+  "pubmedia": {
+   "name": "Public media (nonprofit)",
+   "type": "nonprofit",
+   "hq": "Washington, DC / Arlington, VA, USA",
+   "control": "Independent nonprofits. Federal CPB funding was rescinded in 2025.",
+   "people": [],
+   "sources": [
+    {
+     "title": "NPR: about",
+     "url": "https://www.npr.org/about/",
+     "check": "ok"
+    },
+    {
+     "title": "PBS: about",
+     "url": "https://www.pbs.org/about/",
+     "check": "ok"
+    }
+   ],
+   "id": "pubmedia",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "pbs",
+    "npr"
+   ],
+   "family": null
+  },
+  "buzzfeed": {
+   "name": "BuzzFeed, Inc.",
+   "type": "public (dual-class)",
+   "hq": "New York, NY, USA",
+   "ticker": "BZFD",
+   "cik": "1828972",
+   "control": "Co-founder Jonah Peretti holds super-voting Class B shares.",
+   "people": [
+    {
+     "name": "Jonah Peretti",
+     "note": "CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "BuzzFeed proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828972&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "buzzfeed",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Jonah Peretti",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Jonah%20Peretti"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "huffpost"
+   ],
+   "family": {
+    "family": "(individual)",
+    "note": "",
+    "members": [
+     {
+      "name": "Jonah Peretti",
+      "relation": "Co-founder",
+      "role": "Holder of Class B super-voting shares (per proxy)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Contra Costa County, California, U.S.",
+      "background": "Co-founder of BuzzFeed and HuffPost.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Jonah_Peretti",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "anschutz": {
+   "name": "Clarity Media Group (Philip Anschutz)",
+   "type": "private",
+   "hq": "Denver, CO, USA",
+   "control": "Owned by billionaire Philip Anschutz.",
+   "people": [
+    {
+     "name": "Philip Anschutz",
+     "note": "Owner"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Washington Examiner: about",
+     "url": "https://www.washingtonexaminer.com/",
+     "check": "ok"
+    }
+   ],
+   "id": "anschutz",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Philip Anschutz",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Philip%20Anschutz"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "examiner"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Philip Anschutz",
+      "relation": "Owner",
+      "role": "Owner, Clarity Media (Washington Examiner)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Russell, Kansas, U.S.",
+      "background": "Billionaire investor in energy, railroads and entertainment (AEG).",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Philip_Anschutz",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "benioff": {
+   "name": "Marc & Lynne Benioff",
+   "type": "private individuals",
+   "hq": "San Francisco, CA, USA",
+   "control": "The Salesforce co-founder and his wife bought TIME in 2018.",
+   "people": [
+    {
+     "name": "Marc Benioff",
+     "note": "Salesforce CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Meredith: sale of TIME to Marc and Lynne Benioff finalized (2018)",
+     "url": "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html",
+     "check": "ok"
+    }
+   ],
+   "id": "benioff",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Marc Benioff",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Marc%20Benioff"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "time"
+   ],
+   "family": {
+    "family": "Benioff family",
+    "note": "",
+    "members": [
+     {
+      "name": "Marc Benioff",
+      "relation": "Co-owner (with Lynne Benioff)",
+      "role": "Co-owner, TIME",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "San Francisco, California, U.S.",
+      "background": "Co-founder, chair and CEO of Salesforce.",
+      "sources": [
+       {
+        "title": "Meredith: sale of TIME finalized",
+        "url": "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Marc_Benioff",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "emerson": {
+   "name": "Emerson Collective (Laurene Powell Jobs)",
+   "type": "private",
+   "hq": "Palo Alto, CA, USA",
+   "control": "Took a majority stake in The Atlantic in 2017.",
+   "people": [
+    {
+     "name": "Laurene Powell Jobs",
+     "note": "Founder"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Atlantic: Emerson Collective majority stake (2017)",
+     "url": "https://www.theatlantic.com/press-releases/archive/2017/07/emerson-collective-to-acquire-majority-ownership-of-the-atlantic-forming-partnership-with-david-bradley/535230/",
+     "check": "ok"
+    }
+   ],
+   "id": "emerson",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Laurene Powell Jobs",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Laurene%20Powell%20Jobs"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "atlantic"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Laurene Powell Jobs",
+      "relation": "Founder, Emerson Collective",
+      "role": "Lead investor and chair, The Atlantic",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "West Milford, New Jersey, U.S.",
+      "background": "Philanthropist; co-founder of XQ Institute.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Laurene_Powell_Jobs",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "condenast": {
+   "name": "Advance Publications (Condé Nast)",
+   "type": "private (family)",
+   "hq": "New York, NY, USA",
+   "control": "Private. Controlled by the Newhouse family.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Condé Nast: about",
+     "url": "https://www.condenast.com/about",
+     "check": "ok"
+    }
+   ],
+   "id": "condenast",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "newyorker"
+   ],
+   "family": {
+    "family": "Newhouse family",
+    "note": "Advance describes itself as 'a private, family-held business' founded by S.I. Newhouse and his family in 1922.",
+    "members": [
+     {
+      "name": "Donald Newhouse",
+      "relation": "Son of founder S.I. Newhouse Sr.",
+      "role": "Family leader at Advance Publications",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "New York City, U.S.",
+      "background": "Ran Advance's newspaper division for decades.",
+      "sources": [
+       {
+        "title": "Advance: about",
+        "url": "https://www.advance.com/",
+        "check": "ok"
+       },
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Donald_Newhouse",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "skyeditorial": {
+   "name": "Newsweek Digital LLC",
+   "type": "private",
+   "hq": "New York, NY, USA",
+   "control": "Owned by CEO Dev Pragad and Johnathan Davis since 2018.",
+   "people": [
+    {
+     "name": "Dev Pragad",
+     "note": "CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Newsweek: about",
+     "url": "https://www.newsweek.com/about-newsweek",
+     "check": "ok"
+    }
+   ],
+   "id": "skyeditorial",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Dev Pragad",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Dev%20Pragad"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "newsweek"
+   ],
+   "family": null
+  },
+  "newsmaxinc": {
+   "name": "Newsmax Inc.",
+   "type": "public (since 2025)",
+   "hq": "Boca Raton, FL, USA",
+   "ticker": "NMAX",
+   "cik": "",
+   "control": "Founder and CEO Christopher Ruddy is the controlling shareholder. Listed on the NYSE in March 2025.",
+   "people": [
+    {
+     "name": "Christopher Ruddy",
+     "note": "Founder and CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Newsmax Inc. filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=newsmax&action=getcompany",
+     "check": "ok"
+    }
+   ],
+   "id": "newsmaxinc",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Christopher Ruddy",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Christopher%20Ruddy"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [
+    "newsmax"
+   ],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Christopher Ruddy",
+      "relation": "Founder",
+      "role": "CEO and majority owner, Newsmax",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Mineola, New York, U.S.",
+      "background": "Former journalist.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Ruddy",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "herring": {
+   "name": "Herring Networks",
+   "type": "private (family)",
+   "hq": "San Diego, CA, USA",
+   "control": "Owned by the Herring family.",
+   "people": [
+    {
+     "name": "Robert Herring Sr.",
+     "note": "Founder"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OAN: about",
+     "url": "https://www.oann.com/about/",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "herring",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Robert Herring Sr.",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Robert%20Herring%20Sr."
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "oan"
+   ],
+   "family": null
+  },
+  "epochmg": {
+   "name": "Epoch Media Group",
+   "type": "private / nonprofit",
+   "hq": "New York, NY, USA",
+   "control": "Founded in 2000 by Chinese-American supporters of the Falun Gong spiritual movement, which is banned in the PRC.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Epoch Times: about",
+     "url": "https://www.theepochtimes.com/about-us",
+     "check": "ok"
+    }
+   ],
+   "id": "epochmg",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "epoch"
+   ],
+   "family": null
+  },
+  "dailywirellc": {
+   "name": "The Daily Wire (DW)",
+   "type": "private",
+   "hq": "Nashville, TN, USA",
+   "control": "A private company co-founded by Ben Shapiro and Jeremy Boreing.",
+   "people": [
+    {
+     "name": "Ben Shapiro",
+     "note": "Co-founder"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Daily Wire: about",
+     "url": "https://www.dailywire.com/about",
+     "check": "ok"
+    }
+   ],
+   "id": "dailywirellc",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Ben Shapiro",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Ben%20Shapiro"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "dailywire"
+   ],
+   "family": null
+  },
+  "breitbartllc": {
+   "name": "Breitbart News Network LLC",
+   "type": "private",
+   "hq": "Los Angeles, CA, USA",
+   "control": "Private. Ownership is not publicly disclosed in full.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Breitbart: about",
+     "url": "https://www.breitbart.com/",
+     "check": "ok"
+    }
+   ],
+   "id": "breitbartllc",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "breitbart"
+   ],
+   "family": null
+  },
+  "dcnf": {
+   "name": "The Daily Caller, Inc.",
+   "type": "private",
+   "hq": "Washington, DC, USA",
+   "control": "Private. Co-founded by Tucker Carlson and Neil Patel. Carlson sold his stake to Patel in 2020.",
+   "people": [
+    {
+     "name": "Neil Patel",
+     "note": "Publisher"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Daily Caller: about",
+     "url": "https://dailycaller.com/about-us/",
+     "check": "ok"
+    }
+   ],
+   "id": "dcnf",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Neil Patel",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Neil%20Patel"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [
+    "dailycaller"
+   ],
+   "family": null
+  },
+  "voxmedia": {
+   "name": "Vox Media",
+   "type": "private",
+   "hq": "New York, NY, USA",
+   "control": "Private and venture-backed. Penske Media took a minority stake in 2023.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Vox Media: about",
+     "url": "https://corp.voxmedia.com/",
+     "check": "ok"
+    }
+   ],
+   "id": "voxmedia",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "vox"
+   ],
+   "family": null
+  },
+  "semaforinc": {
+   "name": "Semafor Inc.",
+   "type": "private",
+   "hq": "New York, NY, USA",
+   "control": "Private. Co-founded by Ben Smith and Justin Smith.",
+   "people": [],
+   "sources": [
+    {
+     "title": "Semafor: about",
+     "url": "https://www.semafor.com/about",
+     "check": "ok"
+    }
+   ],
+   "id": "semaforinc",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "semafor"
+   ],
+   "family": null
+  },
+  "nonprofit-misc": {
+   "name": "Independent nonprofit / foundation",
+   "type": "nonprofit",
+   "hq": "USA",
+   "control": "Owned by a nonprofit organization (see the outlet's own about page).",
+   "people": [],
+   "sources": [],
+   "id": "nonprofit-misc",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "csm",
+    "nationalreview",
+    "reason",
+    "dailysignal",
+    "motherjones",
+    "intercept",
+    "propublica"
+   ],
+   "family": null
+  },
+  "private-misc": {
+   "name": "Independent private company",
+   "type": "private",
+   "hq": "USA",
+   "control": "A small, privately held publisher (see the outlet's own about page).",
+   "people": [],
+   "sources": [],
+   "id": "private-misc",
+   "foreign": [],
+   "fec_links": [],
+   "holders_note": "",
+   "outlets": [
+    "federalist",
+    "blaze",
+    "salon"
+   ],
+   "family": null
+  },
+  "bytedance-jv": {
+   "name": "TikTok USDS Joint Venture LLC",
+   "type": "private JV",
+   "hq": "USA",
+   "platform": true,
+   "control": "Established Jan. 22, 2026. Oracle, Silver Lake and MGX each hold 15%, and ByteDance keeps 19.9%.",
+   "people": [
+    {
+     "name": "Adam Presser",
+     "note": "CEO"
+    }
+   ],
+   "foreign": [
+    {
+     "flag": "PRC company stake",
+     "text": "ByteDance, the Chinese parent of TikTok, keeps 19.9% of the U.S. joint venture.",
+     "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en",
+     "check": "ok"
+    },
+    {
+     "flag": "Gulf state-linked investor",
+     "text": "MGX, an Abu Dhabi-based investment firm, is one of three 15% managing investors.",
+     "url": "https://www.reuters.com/world/china/tiktok-reaches-deal-new-us-joint-venture-avoid-american-ban-2026-01-23/",
+     "check": "blocked-bot"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TikTok newsroom: JV announcement",
+     "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en",
+     "check": "ok"
+    },
+    {
+     "title": "Reuters: TikTok seals JV deal",
+     "url": "https://www.reuters.com/world/china/tiktok-reaches-deal-new-us-joint-venture-avoid-american-ban-2026-01-23/",
+     "check": "blocked-bot"
+    }
+   ],
+   "id": "bytedance-jv",
+   "fec_links": [
+    {
+     "name": "Adam Presser",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Adam%20Presser"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [],
+   "family": null
+  },
+  "spacex-x": {
+   "name": "X Corp → xAI → SpaceX",
+   "type": "private",
+   "hq": "USA",
+   "platform": true,
+   "control": "xAI acquired X in March 2025, and SpaceX acquired xAI in February 2026. Elon Musk controls the chain.",
+   "people": [
+    {
+     "name": "Elon Musk",
+     "note": "Controlling shareholder. Born in South Africa; U.S. citizen."
+    }
+   ],
+   "foreign": [
+    {
+     "flag": "Gulf investors (minority)",
+     "text": "Saudi Prince Alwaleed bin Talal's Kingdom Holding rolled over about $1.89B of Twitter shares in 2022, and the Qatar Investment Authority invested $375M.",
+     "url": "https://www.agbi.com/ai/2025/04/gulf-investors-rewarded-as-musks-xai-absorbs-x/",
+     "check": "ok"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reuters: xAI buys X (Mar. 2025)",
+     "url": "https://www.reuters.com/markets/deals/musks-xai-buys-social-media-platform-x-45-billion-2025-03-28/",
+     "check": "blocked-bot"
+    },
+    {
+     "title": "AGBI: Gulf investors in X",
+     "url": "https://www.agbi.com/ai/2025/04/gulf-investors-rewarded-as-musks-xai-absorbs-x/",
+     "check": "ok"
+    }
+   ],
+   "id": "spacex-x",
+   "fec_links": [
+    {
+     "name": "Elon Musk",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Elon%20Musk"
+    }
+   ],
+   "holders_note": "",
+   "outlets": [],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Elon Musk",
+      "relation": "Controlling shareholder",
+      "role": "CEO and largest shareholder, SpaceX (parent of xAI and X)",
+      "stake": "",
+      "citizenship": "United States, South Africa and Canada (per cited bio)",
+      "birthplace": "Pretoria, South Africa",
+      "background": "CEO of Tesla and SpaceX.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "meta": {
+   "name": "Meta Platforms (Facebook, Instagram)",
+   "type": "public (dual-class)",
+   "hq": "Menlo Park, CA, USA",
+   "ticker": "META",
+   "cik": "1326801",
+   "platform": true,
+   "control": "Mark Zuckerberg controls a majority of the voting power through Class B shares.",
+   "people": [
+    {
+     "name": "Mark Zuckerberg",
+     "note": "Chairman and CEO"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Meta proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "meta",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Mark Zuckerberg",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Mark%20Zuckerberg"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [],
+   "family": {
+    "family": "(individual owner)",
+    "note": "",
+    "members": [
+     {
+      "name": "Mark Zuckerberg",
+      "relation": "Co-founder",
+      "role": "Chairman, CEO and controlling shareholder, Meta",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "White Plains, New York, U.S.",
+      "background": "Co-founded Facebook in 2004.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "alphabet": {
+   "name": "Alphabet (Google, YouTube, Google News)",
+   "type": "public (multi-class)",
+   "hq": "Mountain View, CA, USA",
+   "ticker": "GOOGL",
+   "cik": "1652044",
+   "platform": true,
+   "control": "Co-founders Larry Page and Sergey Brin hold a majority of the voting power through Class B shares.",
+   "people": [
+    {
+     "name": "Larry Page",
+     "note": "Co-founder"
+    },
+    {
+     "name": "Sergey Brin",
+     "note": "Co-founder"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Alphabet proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "alphabet",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "Larry Page",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Larry%20Page"
+    },
+    {
+     "name": "Sergey Brin",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Sergey%20Brin"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [],
+   "family": {
+    "family": "(co-founders)",
+    "note": "",
+    "members": [
+     {
+      "name": "Larry Page",
+      "relation": "Co-founder",
+      "role": "Class B shareholder and director (per proxy)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Lansing, Michigan, U.S.",
+      "background": "Co-founded Google in 1998.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Larry_Page",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     },
+     {
+      "name": "Sergey Brin",
+      "relation": "Co-founder",
+      "role": "Class B shareholder and director (per proxy)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Moscow, Soviet Union",
+      "background": "Co-founded Google in 1998.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     }
+    ]
+   }
+  },
+  "sinclair": {
+   "name": "Sinclair, Inc.",
+   "type": "public (dual-class)",
+   "hq": "Hunt Valley, MD, USA",
+   "ticker": "SBGI",
+   "cik": "1971213",
+   "platform": true,
+   "control": "The Smith family controls the vote through Class B shares.",
+   "people": [
+    {
+     "name": "David D. Smith",
+     "note": "Executive chairman"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sinclair proxy filings (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1971213&type=DEF+14A",
+     "check": "ok"
+    }
+   ],
+   "id": "sinclair",
+   "foreign": [],
+   "fec_links": [
+    {
+     "name": "David D. Smith",
+     "url": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=David%20D.%20Smith"
+    }
+   ],
+   "holders_note": "Institutional holders (Vanguard, BlackRock, State Street, etc.) are listed in the company's latest proxy statement (DEF 14A) and in 13F filings. See the EDGAR link. Percentages are not shown until checked against the filing.",
+   "outlets": [],
+   "family": {
+    "family": "Smith family",
+    "note": "The Smith brothers hold Class B (10-vote) shares (see the Sinclair proxy).",
+    "members": [
+     {
+      "name": "David D. Smith",
+      "relation": "Son of founder Julian Sinclair Smith",
+      "role": "Executive Chairman, Sinclair; personal owner of The Baltimore Sun (2024)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Not stated in sources checked",
+      "background": "CEO 1988 to 2017.",
+      "sources": [
+       {
+        "title": "Wikipedia (cited bio)",
+        "url": "https://en.wikipedia.org/wiki/David_D._Smith",
+        "check": "ok"
+       },
+       {
+        "title": "Sinclair proxy filings (SEC EDGAR)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1971213&type=DEF+14A",
+        "check": "ok"
+       }
+      ],
+      "parent": null
+     },
+     {
+      "name": "Frederick G. Smith",
+      "relation": "Brother of David",
+      "role": "Director and Class B shareholder (per proxy)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Not stated in sources checked",
+      "background": "Long-time Sinclair executive.",
+      "sources": [
+       {
+        "title": "Sinclair proxy filings (SEC EDGAR)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1971213&type=DEF+14A",
+        "check": "ok"
+       }
+      ],
+      "parent": "David D. Smith"
+     },
+     {
+      "name": "J. Duncan Smith",
+      "relation": "Brother of David",
+      "role": "Director and Class B shareholder (per proxy)",
+      "stake": "",
+      "citizenship": "United States",
+      "birthplace": "Not stated in sources checked",
+      "background": "Long-time Sinclair executive.",
+      "sources": [
+       {
+        "title": "Sinclair proxy filings (SEC EDGAR)",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1971213&type=DEF+14A",
+        "check": "ok"
+       }
+      ],
+      "parent": "David D. Smith"
+     }
+    ]
+   }
+  }
+ },
+ "outlets": [
+  {
+   "outlet_id": "ap",
+   "outlet": "Associated Press",
+   "parent": "AP cooperative",
+   "owner_id": "ap",
+   "owner": "The Associated Press (member cooperative)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "reuters",
+   "outlet": "Reuters",
+   "parent": "Thomson Reuters",
+   "owner_id": "thomson",
+   "owner": "Thomson Reuters / Woodbridge (Thomson family)",
+   "foreign": true,
+   "controller": null
+  },
+  {
+   "outlet_id": "upi",
+   "outlet": "UPI",
+   "parent": "News World Communications",
+   "owner_id": "nwc",
+   "owner": "News World Communications / Operations Holdings",
+   "foreign": false,
+   "controller": "Unification Church-founded companies"
+  },
+  {
+   "outlet_id": "abc",
+   "outlet": "ABC News",
+   "parent": "ABC News",
+   "owner_id": "disney",
+   "owner": "The Walt Disney Company",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "cbs",
+   "outlet": "CBS News",
+   "parent": "CBS News",
+   "owner_id": "skydance",
+   "owner": "Skydance Corporation (formerly Paramount Skydance)",
+   "foreign": true,
+   "controller": "Ellison family & RedBird (100% of votes)"
+  },
+  {
+   "outlet_id": "nbc",
+   "outlet": "NBC News",
+   "parent": "NBCUniversal",
+   "owner_id": "comcast",
+   "owner": "Comcast Corporation",
+   "foreign": false,
+   "controller": "Brian L. Roberts (Class B voting block)"
+  },
+  {
+   "outlet_id": "pbs",
+   "outlet": "PBS NewsHour",
+   "parent": "PBS",
+   "owner_id": "pubmedia",
+   "owner": "Public media (nonprofit)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "npr",
+   "outlet": "NPR",
+   "parent": "NPR",
+   "owner_id": "pubmedia",
+   "owner": "Public media (nonprofit)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "cnn",
+   "outlet": "CNN",
+   "parent": "Warner Bros. Discovery",
+   "owner_id": "skydance",
+   "owner": "Skydance Corporation (formerly Paramount Skydance)",
+   "foreign": true,
+   "controller": "Ellison family & RedBird (100% of votes)"
+  },
+  {
+   "outlet_id": "fox",
+   "outlet": "Fox News",
+   "parent": "Fox News Media",
+   "owner_id": "fox",
+   "owner": "Fox Corporation",
+   "foreign": false,
+   "controller": "Murdoch Family Trust (Lachlan Murdoch)"
+  },
+  {
+   "outlet_id": "msnow",
+   "outlet": "MS NOW (formerly MSNBC)",
+   "parent": "Versant",
+   "owner_id": "versant",
+   "owner": "Versant Media Group",
+   "foreign": false,
+   "controller": "Brian L. Roberts (Class B voting block)"
+  },
+  {
+   "outlet_id": "cnbc",
+   "outlet": "CNBC",
+   "parent": "Versant",
+   "owner_id": "versant",
+   "owner": "Versant Media Group",
+   "foreign": false,
+   "controller": "Brian L. Roberts (Class B voting block)"
+  },
+  {
+   "outlet_id": "newsmax",
+   "outlet": "Newsmax",
+   "parent": "Newsmax",
+   "owner_id": "newsmaxinc",
+   "owner": "Newsmax Inc.",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "nyt",
+   "outlet": "The New York Times",
+   "parent": "NYT Co.",
+   "owner_id": "nytco",
+   "owner": "The New York Times Company",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "wsj",
+   "outlet": "The Wall Street Journal",
+   "parent": "Dow Jones",
+   "owner_id": "newscorp",
+   "owner": "News Corp",
+   "foreign": false,
+   "controller": "Murdoch Family Trust (Lachlan Murdoch)"
+  },
+  {
+   "outlet_id": "wapo",
+   "outlet": "The Washington Post",
+   "parent": "Nash Holdings",
+   "owner_id": "nash",
+   "owner": "Nash Holdings LLC",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "usatoday",
+   "outlet": "USA Today",
+   "parent": "USA TODAY Co.",
+   "owner_id": "usatodayco",
+   "owner": "USA TODAY Co., Inc. (formerly Gannett)",
+   "foreign": false,
+   "controller": "USA TODAY Co. (widely held)"
+  },
+  {
+   "outlet_id": "latimes",
+   "outlet": "Los Angeles Times",
+   "parent": "LA Times Communications",
+   "owner_id": "soonshiong",
+   "owner": "Nant Capital / Patrick Soon-Shiong",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "politico",
+   "outlet": "Politico",
+   "parent": "Axel Springer",
+   "owner_id": "axelspringer",
+   "owner": "Axel Springer SE",
+   "foreign": true,
+   "controller": "Springer family & Döpfner (Germany)"
+  },
+  {
+   "outlet_id": "thehill",
+   "outlet": "The Hill",
+   "parent": "Nexstar",
+   "owner_id": "nexstar",
+   "owner": "Nexstar Media Group",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "axios",
+   "outlet": "Axios",
+   "parent": "Cox Enterprises",
+   "owner_id": "cox",
+   "owner": "Cox Enterprises",
+   "foreign": false,
+   "controller": "Cox family"
+  },
+  {
+   "outlet_id": "dailywire",
+   "outlet": "The Daily Wire",
+   "parent": "DW",
+   "owner_id": "dailywirellc",
+   "owner": "The Daily Wire (DW)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "breitbart",
+   "outlet": "Breitbart News",
+   "parent": "Breitbart",
+   "owner_id": "breitbartllc",
+   "owner": "Breitbart News Network LLC",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "huffpost",
+   "outlet": "HuffPost",
+   "parent": "BuzzFeed",
+   "owner_id": "buzzfeed",
+   "owner": "BuzzFeed, Inc.",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "vox",
+   "outlet": "Vox",
+   "parent": "Vox Media",
+   "owner_id": "voxmedia",
+   "owner": "Vox Media",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "federalist",
+   "outlet": "The Federalist",
+   "parent": "FDRLST Media",
+   "owner_id": "private-misc",
+   "owner": "Independent private company",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "nypost",
+   "outlet": "New York Post",
+   "parent": "News Corp",
+   "owner_id": "newscorp",
+   "owner": "News Corp",
+   "foreign": false,
+   "controller": "Murdoch Family Trust (Lachlan Murdoch)"
+  },
+  {
+   "outlet_id": "examiner",
+   "outlet": "Washington Examiner",
+   "parent": "Clarity Media",
+   "owner_id": "anschutz",
+   "owner": "Clarity Media Group (Philip Anschutz)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "washtimes",
+   "outlet": "The Washington Times",
+   "parent": "Operations Holdings",
+   "owner_id": "nwc",
+   "owner": "News World Communications / Operations Holdings",
+   "foreign": false,
+   "controller": "Unification Church-founded companies"
+  },
+  {
+   "outlet_id": "dailycaller",
+   "outlet": "The Daily Caller",
+   "parent": "Daily Caller Inc.",
+   "owner_id": "dcnf",
+   "owner": "The Daily Caller, Inc.",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "newsweek",
+   "outlet": "Newsweek",
+   "parent": "Newsweek Digital",
+   "owner_id": "skyeditorial",
+   "owner": "Newsweek Digital LLC",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "time",
+   "outlet": "TIME",
+   "parent": "TIME USA LLC",
+   "owner_id": "benioff",
+   "owner": "Marc & Lynne Benioff",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "atlantic",
+   "outlet": "The Atlantic",
+   "parent": "Emerson Collective",
+   "owner_id": "emerson",
+   "owner": "Emerson Collective (Laurene Powell Jobs)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "bloomberg",
+   "outlet": "Bloomberg",
+   "parent": "Bloomberg L.P.",
+   "owner_id": "bloomberglp",
+   "owner": "Bloomberg L.P.",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "forbes",
+   "outlet": "Forbes",
+   "parent": "Forbes Media",
+   "owner_id": "iwm",
+   "owner": "Integrated Whale Media Investments",
+   "foreign": true,
+   "controller": null
+  },
+  {
+   "outlet_id": "bi",
+   "outlet": "Business Insider",
+   "parent": "Axel Springer",
+   "owner_id": "axelspringer",
+   "owner": "Axel Springer SE",
+   "foreign": true,
+   "controller": "Springer family & Döpfner (Germany)"
+  },
+  {
+   "outlet_id": "csm",
+   "outlet": "Christian Science Monitor",
+   "parent": "Christian Science Publishing Society",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "semafor",
+   "outlet": "Semafor",
+   "parent": "Semafor",
+   "owner_id": "semaforinc",
+   "owner": "Semafor Inc.",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "nationalreview",
+   "outlet": "National Review",
+   "parent": "National Review Inc.",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "reason",
+   "outlet": "Reason",
+   "parent": "Reason Foundation",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "dailysignal",
+   "outlet": "The Daily Signal",
+   "parent": "Heritage Foundation",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "blaze",
+   "outlet": "TheBlaze",
+   "parent": "Blaze Media",
+   "owner_id": "private-misc",
+   "owner": "Independent private company",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "motherjones",
+   "outlet": "Mother Jones",
+   "parent": "Foundation for National Progress",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "intercept",
+   "outlet": "The Intercept",
+   "parent": "The Intercept (nonprofit)",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "propublica",
+   "outlet": "ProPublica",
+   "parent": "ProPublica (nonprofit)",
+   "owner_id": "nonprofit-misc",
+   "owner": "Independent nonprofit / foundation",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "newyorker",
+   "outlet": "The New Yorker",
+   "parent": "Condé Nast",
+   "owner_id": "condenast",
+   "owner": "Advance Publications (Condé Nast)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "salon",
+   "outlet": "Salon",
+   "parent": "Salon.com LLC",
+   "owner_id": "private-misc",
+   "owner": "Independent private company",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "oan",
+   "outlet": "One America News",
+   "parent": "Herring Networks",
+   "owner_id": "herring",
+   "owner": "Herring Networks",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "epoch",
+   "outlet": "The Epoch Times",
+   "parent": "Epoch Media Group",
+   "owner_id": "epochmg",
+   "owner": "Epoch Media Group",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "bostonglobe",
+   "outlet": "The Boston Globe",
+   "parent": "Boston Globe Media",
+   "owner_id": "henry",
+   "owner": "Boston Globe Media Partners (John & Linda Henry)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "inquirer",
+   "outlet": "The Philadelphia Inquirer",
+   "parent": "Philadelphia Inquirer PBC",
+   "owner_id": "lenfest",
+   "owner": "The Lenfest Institute for Journalism",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "seattletimes",
+   "outlet": "The Seattle Times",
+   "parent": "Seattle Times Co.",
+   "owner_id": "blethen",
+   "owner": "The Seattle Times Company (Blethen family)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "startribune",
+   "outlet": "Minnesota Star Tribune",
+   "parent": "Star Tribune Media",
+   "owner_id": "taylor",
+   "owner": "Glen Taylor",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "tbtimes",
+   "outlet": "Tampa Bay Times",
+   "parent": "Times Publishing Co.",
+   "owner_id": "poynter",
+   "owner": "The Poynter Institute",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "chicagotribune",
+   "outlet": "Chicago Tribune",
+   "parent": "Tribune Publishing",
+   "owner_id": "alden",
+   "owner": "Alden Global Capital",
+   "foreign": false,
+   "controller": "Alden Global Capital"
+  },
+  {
+   "outlet_id": "denverpost",
+   "outlet": "The Denver Post",
+   "parent": "MediaNews Group",
+   "owner_id": "alden",
+   "owner": "Alden Global Capital",
+   "foreign": false,
+   "controller": "Alden Global Capital"
+  },
+  {
+   "outlet_id": "orlandosentinel",
+   "outlet": "Orlando Sentinel",
+   "parent": "Tribune Publishing",
+   "owner_id": "alden",
+   "owner": "Alden Global Capital",
+   "foreign": false,
+   "controller": "Alden Global Capital"
+  },
+  {
+   "outlet_id": "sfchronicle",
+   "outlet": "San Francisco Chronicle",
+   "parent": "Hearst Newspapers",
+   "owner_id": "hearst",
+   "owner": "Hearst Communications",
+   "foreign": false,
+   "controller": "Hearst family trust"
+  },
+  {
+   "outlet_id": "houstonchronicle",
+   "outlet": "Houston Chronicle",
+   "parent": "Hearst Newspapers",
+   "owner_id": "hearst",
+   "owner": "Hearst Communications",
+   "foreign": false,
+   "controller": "Hearst family trust"
+  },
+  {
+   "outlet_id": "dallasnews",
+   "outlet": "The Dallas Morning News",
+   "parent": "Hearst Newspapers",
+   "owner_id": "hearst",
+   "owner": "Hearst Communications",
+   "foreign": false,
+   "controller": "Hearst family trust"
+  },
+  {
+   "outlet_id": "ajc",
+   "outlet": "The Atlanta Journal-Constitution",
+   "parent": "Cox Enterprises",
+   "owner_id": "cox",
+   "owner": "Cox Enterprises",
+   "foreign": false,
+   "controller": "Cox family"
+  },
+  {
+   "outlet_id": "miamiherald",
+   "outlet": "Miami Herald",
+   "parent": "McClatchy",
+   "owner_id": "chatham",
+   "owner": "Chatham Asset Management (McClatchy)",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "freep",
+   "outlet": "Detroit Free Press",
+   "parent": "USA TODAY Co.",
+   "owner_id": "usatodayco",
+   "owner": "USA TODAY Co., Inc. (formerly Gannett)",
+   "foreign": false,
+   "controller": "USA TODAY Co. (widely held)"
+  },
+  {
+   "outlet_id": "azcentral",
+   "outlet": "The Arizona Republic",
+   "parent": "USA TODAY Co.",
+   "owner_id": "usatodayco",
+   "owner": "USA TODAY Co., Inc. (formerly Gannett)",
+   "foreign": false,
+   "controller": "USA TODAY Co. (widely held)"
+  },
+  {
+   "outlet_id": "baltsun",
+   "outlet": "The Baltimore Sun",
+   "parent": "Baltimore Sun Media",
+   "owner_id": "smithdd",
+   "owner": "David D. Smith",
+   "foreign": false,
+   "controller": null
+  },
+  {
+   "outlet_id": "sdut",
+   "outlet": "The San Diego Union-Tribune",
+   "parent": "MediaNews Group",
+   "owner_id": "alden",
+   "owner": "Alden Global Capital",
+   "foreign": false,
+   "controller": "Alden Global Capital"
+  },
+  {
+   "outlet_id": "jaxtu",
+   "outlet": "The Florida Times-Union",
+   "parent": "USA TODAY Co.",
+   "owner_id": "usatodayco",
+   "owner": "USA TODAY Co., Inc. (formerly Gannett)",
+   "foreign": false,
+   "controller": "USA TODAY Co. (widely held)"
+  },
+  {
+   "outlet_id": "staugrecord",
+   "outlet": "The St. Augustine Record",
+   "parent": "USA TODAY Co.",
+   "owner_id": "usatodayco",
+   "owner": "USA TODAY Co., Inc. (formerly Gannett)",
+   "foreign": false,
+   "controller": "USA TODAY Co. (widely held)"
+  }
+ ],
+ "fara": [
+  {
+   "name": "China Daily Distribution Corp.",
+   "text": "Registered under FARA as an agent of the PRC-owned China Daily. Its filings disclose payments to U.S. newspapers for paid 'China Watch' inserts.",
+   "url": "https://efile.fara.gov/ords/fara/f?p=1381:1"
+  },
+  {
+   "name": "CGTN America",
+   "text": "The U.S. arm of PRC state broadcaster CGTN, which registered under FARA in 2019 at DOJ's direction.",
+   "url": "https://efile.fara.gov/ords/fara/f?p=1381:1"
+  }
+ ],
+ "url_check": {
+  "https://apnews.com/article/baltimore-sun-sale-david-d-smith-9f9cefe838ca6f17830ca051a5c1efcb": "403",
+  "https://apnews.com/article/business-a1ddfd98054a1e77175cf62fec4d2718": "403",
+  "https://apnews.com/article/cnn-cbs-skydance-merger-david-ellison-a0b39dd71b3fa6361058357835b2b76e": "403",
+  "https://corp.voxmedia.com/": "200",
+  "https://corporate.comcast.com/company/leadership": "200",
+  "https://dailycaller.com/about-us/": "200",
+  "https://efile.fara.gov/ords/fara/f?p=1381:1": "200",
+  "https://en.wikipedia.org/wiki/A._G._Sulzberger": "200",
+  "https://en.wikipedia.org/wiki/Brian_L._Roberts": "200",
+  "https://en.wikipedia.org/wiki/Christopher_Ruddy": "200",
+  "https://en.wikipedia.org/wiki/David_D._Smith": "200",
+  "https://en.wikipedia.org/wiki/David_Ellison": "200",
+  "https://en.wikipedia.org/wiki/David_Thomson,_3rd_Baron_Thomson_of_Fleet": "200",
+  "https://en.wikipedia.org/wiki/Donald_Newhouse": "200",
+  "https://en.wikipedia.org/wiki/Elon_Musk": "200",
+  "https://en.wikipedia.org/wiki/Frank_Blethen": "200",
+  "https://en.wikipedia.org/wiki/Friede_Springer": "200",
+  "https://en.wikipedia.org/wiki/Glen_Taylor": "200",
+  "https://en.wikipedia.org/wiki/Jeff_Bezos": "200",
+  "https://en.wikipedia.org/wiki/John_W._Henry": "200",
+  "https://en.wikipedia.org/wiki/Jonah_Peretti": "200",
+  "https://en.wikipedia.org/wiki/Lachlan_Murdoch": "200",
+  "https://en.wikipedia.org/wiki/Larry_Ellison": "200",
+  "https://en.wikipedia.org/wiki/Larry_Page": "200",
+  "https://en.wikipedia.org/wiki/Laurene_Powell_Jobs": "200",
+  "https://en.wikipedia.org/wiki/Linda_Pizzuti_Henry": "200",
+  "https://en.wikipedia.org/wiki/Marc_Benioff": "200",
+  "https://en.wikipedia.org/wiki/Mark_Zuckerberg": "200",
+  "https://en.wikipedia.org/wiki/Michael_Bloomberg": "200",
+  "https://en.wikipedia.org/wiki/Patrick_Soon-Shiong": "200",
+  "https://en.wikipedia.org/wiki/Philip_Anschutz": "200",
+  "https://en.wikipedia.org/wiki/Rupert_Murdoch": "200",
+  "https://en.wikipedia.org/wiki/Sergey_Brin": "200",
+  "https://en.wikipedia.org/wiki/The_Washington_Times": "200",
+  "https://en.wikipedia.org/wiki/United_Press_International": "200",
+  "https://en.wikipedia.org/wiki/William_Randolph_Hearst_III": "200",
+  "https://investors.newscorp.com/news-releases/news-release-details/news-corp-announces-resolution-murdoch-family-trust-matter": "200",
+  "https://investors.nytco.com/news-and-events/press-releases/news-details/2013/The-New-York-Times-Company-Agrees-to-Sell-Its-New-England-Media-Group-to-John-W-Henry/default.aspx": "200",
+  "https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating": "200",
+  "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en": "200",
+  "https://variety.com/2026/film/news/paramount-warner-bros-foreign-ownership-middle-eastern-funds-1236731732/": "200",
+  "https://variety.com/2026/tv/news/comcast-completes-versant-spinoff-stock-public-company-1236623658/": "200",
+  "https://www.advance.com/": "200",
+  "https://www.agbi.com/ai/2025/04/gulf-investors-rewarded-as-musks-xai-absorbs-x/": "200",
+  "https://www.ap.org/about/": "200",
+  "https://www.axelspringer.com/en/press-release/axel-springer-implements-new-corporate-structure": "200",
+  "https://www.bloomberg.com/company/": "403",
+  "https://www.breitbart.com/": "200",
+  "https://www.cbsnews.com/minnesota/news/star-tribune-announces-sale-to-glen-taylor/": "200",
+  "https://www.condenast.com/about": "200",
+  "https://www.dailywire.com/about": "200",
+  "https://www.forbesmiddleeast.com/consumer/entertainment/saudi-uae-qatar-wealth-funds-cleared-for-paramount-warner-bros-investment": "200",
+  "https://www.foxcorporation.com/management/": "200",
+  "https://www.hearst.com/about": "200",
+  "https://www.hearst.com/leadership": "200",
+  "https://www.latimes.com/about/pressreleases/la-mediagroup-20180618-story.html": "200",
+  "https://www.lenfestinstitute.org/about/": "200",
+  "https://www.newsweek.com/about-newsweek": "200",
+  "https://www.npr.org/about/": "200",
+  "https://www.nytco.com/company/people/": "200",
+  "https://www.oann.com/about/": "403",
+  "https://www.pbs.org/about/": "200",
+  "https://www.poynter.org/about/": "200",
+  "https://www.prnewswire.com/news-releases/cox-enterprises-acquires-axios-media-inc-301601524.html": "200",
+  "https://www.prnewswire.com/news-releases/mcclatchy-acquired-by-chatham-asset-management-llc-301124648.html": "200",
+  "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html": "200",
+  "https://www.reuters.com/business/media-telecom/axel-springer-kkr-finalize-division-media-group-2025-04-29/": "401",
+  "https://www.reuters.com/legal/litigation/fcc-approves-combination-nexstar-tegna-tv-stations-2026-03-19/": "401",
+  "https://www.reuters.com/markets/deals/musks-xai-buys-social-media-platform-x-45-billion-2025-03-28/": "401",
+  "https://www.reuters.com/world/china/tiktok-reaches-deal-new-us-joint-venture-avoid-american-ban-2026-01-23/": "401",
+  "https://www.seattletimes.com/": "200",
+  "https://www.sec.gov/Archives/edgar/data/1142417/000114241726000004/nxst-ex99_1.htm": "200",
+  "https://www.sec.gov/Archives/edgar/data/1166691/000095010326000079/dp239108_ex9901.htm": "200",
+  "https://www.sec.gov/Archives/edgar/data/1413898/000141389825000098/daln-20250924xex99_1.htm": "200",
+  "https://www.sec.gov/Archives/edgar/data/1437107/000119312526415055/d200872d8k.htm": "200",
+  "https://www.sec.gov/Archives/edgar/data/1579684/000157968425000083/a11182025usatodaycopressre.htm": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1075124": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1166691&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1564708&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1579684&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1744489&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1754301&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1828972&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1971213&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=71691&type=DEF+14A": "200",
+  "https://www.sec.gov/cgi-bin/browse-edgar?company=newsmax&action=getcompany": "200",
+  "https://www.semafor.com/about": "200",
+  "https://www.theatlantic.com/press-releases/archive/2017/07/emerson-collective-to-acquire-majority-ownership-of-the-atlantic-forming-partnership-with-david-bradley/535230/": "200",
+  "https://www.theepochtimes.com/about-us": "200",
+  "https://www.thomsonreuters.com/en/about-us/board-of-directors.html": "200",
+  "https://www.thomsonreuters.com/en/about-us/company-history": "200",
+  "https://www.washingtonexaminer.com/": "200",
+  "https://www.washingtonpost.com/business/2023/11/21/forbes-sale-russell-musaev/": "200",
+  "https://www.washingtonpost.com/media/2022/08/08/axios-cox-sale/": "200",
+  "https://www.washingtonpost.com/national/washington-post-to-be-sold-to-jeff-bezos/2013/08/05/ca537c9e-fe0c-11e2-9711-3708310f6f4d_story.html": "200"
+ },
+ "unmapped": []
+}

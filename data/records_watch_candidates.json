@@ -1,0 +1,49 @@
+{
+ "note": "Candidates for human review only, NOT published. Verify against official records or credible reporting before adding a case.",
+ "items": [
+  {
+   "id": "portland-2020",
+   "query": "manual",
+   "title": "Portland Police are consistently booking people of color protestors as white",
+   "url": "https://villageportland.com/2020/12/03/portland-police-are-consistently-booking-people-of-color-protestors-as-white/",
+   "source": "Village Portland",
+   "published": "2020-12-03T00:00:00Z",
+   "found": "2026-12-04T00:00:00Z",
+   "status": "needs_review",
+   "note": "Small local outlet; agencies (Portland Police Bureau, Multnomah County Sheriff) deny or deflect. Needs official records or a second credible source."
+  },
+  {
+   "id": "lapd-oig-ripa",
+   "query": "manual",
+   "title": "LA City OIG audit: inaccurate RIPA stop data in nearly 40% of 190 reviewed stops (cited by SF Standard)",
+   "url": "https://www.oig.lacity.org/_files/ugd/b2dd23_d3e88738022547acb55f3ad9dd7a1dcb.pdf",
+   "source": "LAPD Office of the Inspector General",
+   "published": "",
+   "found": "2026-12-04T00:00:00Z",
+   "status": "needs_review",
+   "note": "PDF did not load from the box; verify before publishing."
+  },
+  {
+   "id": "ct-ghost-stops",
+   "query": "manual",
+   "title": "Connecticut audit: troopers may have inflated share of white drivers via 'ghost' stops (NYT, cited by SF Standard)",
+   "url": "https://www.nytimes.com/2023/09/04/nyregion/connecticut-false-tickets.html",
+   "source": "The New York Times",
+   "published": "2023-09-04T00:00:00Z",
+   "found": "2026-12-04T00:00:00Z",
+   "status": "needs_review",
+   "note": "Paywalled; locate the official audit (CT Racial Profiling Prohibition Project) before publishing."
+  },
+  {
+   "id": "fhp-2026",
+   "query": "manual",
+   "title": "TCPalm/ACLU-LatinoJustice: FHP repeatedly recorded Hispanic drivers as 'white' or 'other'",
+   "url": "https://www.tcpalm.com/story/news/local/florida/2026/04/23/florida-fhp-highway-patrol-aclu-latinojustice-report-show-racial-bias-discrimination-stops-arrests/89734362007/",
+   "source": "TCPalm",
+   "published": "2026-04-23T00:00:00Z",
+   "found": "2026-12-04T00:00:00Z",
+   "status": "needs_review",
+   "note": "Site blocks automated reads; verify the ACLU/LatinoJustice report text."
+  }
+ ]
+}

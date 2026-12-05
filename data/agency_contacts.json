@@ -1,0 +1,842 @@
+{
+ "note": "Official published agency contact points only, scraped from each agency's own website. Every value lists its source_url and the date checked. No personal or home information.",
+ "checked": "2026-12-04",
+ "agencies": [
+  {
+   "id": "tx-dps",
+   "name": "Texas Department of Public Safety",
+   "jurisdiction": "Texas",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.dps.texas.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "internal_affairs",
+     "url": "https://www.dps.texas.gov/section/office-inspector-general",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://twitter.com/TxDPS",
+     "source_url": "https://www.dps.texas.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/TxDPS",
+     "source_url": "https://www.dps.texas.gov/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.dps.texas.gov/section/media-and-communications",
+     "role": "pio",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.dps.texas.gov/section/office-general-counsel/public-information-act",
+     "role": "records",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.dps.texas.gov/contact",
+     "role": "contact_form",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "id": "austin-pd",
+   "name": "Austin Police Department",
+   "jurisdiction": "Austin, TX",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.austintexas.gov/police",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "oversight",
+     "url": "https://www.austintexas.gov/police-oversight",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://www.facebook.com/austintexasgov",
+     "source_url": "https://www.austintexas.gov/police",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://x.com/austintexasgov",
+     "source_url": "https://www.austintexas.gov/police",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.austintexas.gov/department/police/media-relations",
+     "role": "pio",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.austintexas.gov/department/police/public-information-request",
+     "role": "records",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.austintexas.gov/department/city-council/council/committees",
+     "role": "elected",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "id": "saugus-pd",
+   "name": "Saugus Police Department",
+   "jurisdiction": "Saugus, MA",
+   "emails": [],
+   "phones": [
+    {
+     "value": "(781) 231-4010",
+     "role": "records",
+     "context": "- SueAnn Cheung. VSO Admin - Nancy Stead. Office telephone -",
+     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(978) 542-1704",
+     "role": "records",
+     "context": " Plot Plan? Please contact the Registry of Deeds in Salem at",
+     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(781) 231-4135",
+     "role": "records",
+     "context": "water bills? Please call the Collectors/Treasurers office at",
+     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(781) 231-4137",
+     "role": "records",
+     "context": "ease call the Collectors/Treasurers office at 781-231-4135 /",
+     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(781) 231-4104",
+     "role": "records",
+     "context": "ntact Us Ellen Schena Town Clerk Contact Ellen Schena Phone:",
+     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(781) 231-4103",
+     "role": "records",
+     "context": "ie Hardy Assistant Town Clerk Contact Stephanie Hardy Phone:",
+     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "records",
+     "url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.saugus-ma.gov/police-department",
+     "role": "homepage",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.saugus-ma.gov/board-selectmen",
+     "role": "elected",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "id": "jpso",
+   "name": "Jefferson Parish Sheriff's Office",
+   "jurisdiction": "Jefferson Parish, LA",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "social": [],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.jpso.com/",
+     "role": "homepage",
+     "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
+    },
+    {
+     "url": "https://www.jpso.com/170/Public-Information-Office",
+     "role": "pio",
+     "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
+    },
+    {
+     "url": "https://www.jpso.com/162/Records",
+     "role": "records",
+     "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
+    },
+    {
+     "url": "https://www.jpso.com/164/Internal-Affairs",
+     "role": "internal_affairs",
+     "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
+    },
+    {
+     "url": "https://www.jeffparish.gov/224/Parish-Council",
+     "role": "elected",
+     "error": "HTTPError:HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  {
+   "id": "lsp",
+   "name": "Louisiana State Police",
+   "jurisdiction": "Louisiana",
+   "emails": [],
+   "phones": [],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "pio",
+     "url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "records",
+     "url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "contact_form",
+     "url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "http://www.facebook.com/LouisianaStatePolice",
+     "source_url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "http://www.twitter.com/LAStatePolice",
+     "source_url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/LouisianaStatePolice",
+     "source_url": "https://lsp.org/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": []
+  },
+  {
+   "id": "pasco-so",
+   "name": "Pasco Sheriff's Office",
+   "jurisdiction": "Pasco County, FL",
+   "emails": [],
+   "phones": [
+    {
+     "value": "(727) 847-5878",
+     "role": "homepage",
+     "context": "istration Office 8661 Citizens Dr. New Port Richey, FL 34654",
+     "source_url": "https://pascosheriff.com/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://pascosheriff.com/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://www.facebook.com/pascosheriff",
+     "source_url": "https://pascosheriff.com/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://twitter.com/PascoSheriff",
+     "source_url": "https://pascosheriff.com/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.pascosheriff.com/about-us/media-relations/",
+     "role": "pio",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.pascosheriff.com/records/",
+     "role": "records",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.pascocountyfl.net/365/Board-of-County-Commissioners",
+     "role": "elected",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "id": "lasd",
+   "name": "Los Angeles County Sheriff's Department",
+   "jurisdiction": "Los Angeles County, CA",
+   "emails": [
+    {
+     "value": "inspectorgeneral@oig.lacounty.gov",
+     "role": "oversight",
+     "source_url": "https://oig.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "executiveoffice@bos.lacounty.gov",
+     "role": "elected",
+     "source_url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "(213) 974-6100",
+     "role": "oversight",
+     "context": "Office of Inspector General Skip to main content",
+     "source_url": "https://oig.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(213) 253-5678",
+     "role": "oversight",
+     "context": "th respect to the Sheriff\u2019s Department. Skip to main content",
+     "source_url": "https://coc.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(213) 974-1411",
+     "role": "elected",
+     "context": "Los Angeles Board of Supervisors > Home Skip to main content",
+     "source_url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(213) 620-0636",
+     "role": "elected",
+     "context": "Los Angeles, CA 90012 Phone: (213) 974-1411 Main Fax Number:",
+     "source_url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(213) 974-1471",
+     "role": "elected",
+     "context": "11 Main Fax Number: (213) 620-0636 Assessment Appeals Board:",
+     "source_url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://lasd.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "oversight",
+     "url": "https://oig.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "oversight",
+     "url": "https://coc.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "elected",
+     "url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://twitter.com/LASDHQ",
+     "source_url": "https://lasd.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/LosAngelesCountySheriffsDepartment",
+     "source_url": "https://lasd.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://twitter.com/LACountyCOC",
+     "source_url": "https://coc.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/LACountyCOC",
+     "source_url": "https://coc.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/LACountyBOS",
+     "source_url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://twitter.com/lacountybos",
+     "source_url": "https://bos.lacounty.gov/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://lasd.org/information-bureau/",
+     "role": "pio",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://lasd.org/public-records-act/",
+     "role": "records",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "id": "sfpd",
+   "name": "San Francisco Police Department",
+   "jurisdiction": "San Francisco, CA",
+   "emails": [
+    {
+     "value": "sfpd.commission@sfgov.org",
+     "role": "oversight",
+     "source_url": "https://www.sf.gov/departments--police-commission",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "(415) 553-0123",
+     "role": "homepage",
+     "context": "r Medical Emergencies within San Francisco) Non-Emergency 1-",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(415) 575-4444",
+     "role": "homepage",
+     "context": "ints). City Services & Questions 3-1-1 Anonymous Tip Line 1-",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(415) 671-2300",
+     "role": "homepage",
+     "context": "community. Learn more Contact Your Police Station Bayview 1-",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(415) 315-2400",
+     "role": "homepage",
+     "context": "ontact Your Police Station Bayview 1-415-671-2300 Central 1-",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(415) 837-7000",
+     "role": "homepage",
+     "context": "reet San Francisco, CA 94158 Get Directions General Phone 1-",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(415) 837-7070",
+     "role": "oversight",
+     "context": "sco , CA 94158 Get directions Phone Police Commission Office",
+     "source_url": "https://www.sf.gov/departments--police-commission",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "records",
+     "url": "https://www.sanfranciscopolice.org/get-service/public-records-request-incident-related-documentationbwc",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "oversight",
+     "url": "https://www.sf.gov/departments--department-police-accountability",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "oversight",
+     "url": "https://www.sf.gov/departments--police-commission",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "elected",
+     "url": "https://www.sf.gov/departments--board-supervisors",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://www.facebook.com/SFPD",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://x.com/SFPD",
+     "source_url": "https://www.sanfranciscopolice.org/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/SF",
+     "source_url": "https://www.sf.gov/departments--department-police-accountability",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://x.com/sfgov",
+     "source_url": "https://www.sf.gov/departments--department-police-accountability",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://twitter.com/SFPDCommission",
+     "source_url": "https://www.sf.gov/departments--police-commission",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.sanfranciscopolice.org/news/media-relations",
+     "role": "pio",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    }
+   ]
+  },
+  {
+   "id": "fbi-ucr",
+   "name": "FBI Uniform Crime Reporting (UCR) Program / CJIS Division",
+   "jurisdiction": "United States",
+   "emails": [],
+   "phones": [
+    {
+     "value": "(202) 324-3000",
+     "role": "contact_form",
+     "context": "rmation: fbijobs.gov The National Press Office (news media):",
+     "source_url": "https://www.fbi.gov/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact_form",
+     "url": "https://www.fbi.gov/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://www.facebook.com/FBI",
+     "source_url": "https://www.fbi.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://x.com/FBI",
+     "source_url": "https://www.fbi.gov/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/ucr",
+     "role": "homepage",
+     "error": "HTTPError:HTTP Error 403: Forbidden"
+    },
+    {
+     "url": "https://www.fbi.gov/contact-us/fbi-headquarters/national-press-office",
+     "role": "pio",
+     "error": "HTTPError:HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fbi.gov/how-we-can-help-you/records-management/freedom-of-information-privacy-act",
+     "role": "records",
+     "error": "HTTPError:HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  {
+   "id": "ag-tx",
+   "name": "Texas Attorney General",
+   "jurisdiction": "Texas",
+   "emails": [],
+   "phones": [
+    {
+     "value": "(800) 252-8014",
+     "role": "state_ag",
+     "context": "eral would like to hear from you. Child Support Chat With Us",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(800) 983-9933",
+     "role": "state_ag",
+     "context": "es You can get help from CVC staff: Mon. - Fri. 8am - 5pm CT",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(512) 936-1200",
+     "role": "state_ag",
+     "context": "help from CVC staff: Mon. - Fri. 8am - 5pm CT (800) 983-9933",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(877) 673-6839",
+     "role": "state_ag",
+     "context": "36-1200 Help Center Open Government Open Government Hotline:",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(512) 463-2100",
+     "role": "state_ag",
+     "context": ": (877) 673-6839 Reach Us By Phone or Email Main Switchboard",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(800) 252-8011",
+     "role": "state_ag",
+     "context": "r Email Main Switchboard 512-463-2100 or Constituent Affairs",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "state_ag",
+     "url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://twitter.com/TXAG",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://www.facebook.com/TexasAttorneyGeneral",
+     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": []
+  },
+  {
+   "id": "ag-ma",
+   "name": "Massachusetts Attorney General",
+   "jurisdiction": "Massachusetts",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "social": [],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.mass.gov/orgs/office-of-the-attorney-general",
+     "role": "state_ag",
+     "error": "HTTPError:HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  {
+   "id": "ag-la",
+   "name": "Louisiana Attorney General",
+   "jurisdiction": "Louisiana",
+   "emails": [
+    {
+     "value": "publicrecords@ag.louisiana.gov",
+     "role": "state_ag",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "(225) 326-6079",
+     "role": "state_ag",
+     "context": " Rouge, LA 70802 Post Office Box 94005 Baton Rouge, LA 70804",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(877) 297-0995",
+     "role": "state_ag",
+     "context": "802 Post Office Box 94005 Baton Rouge, LA 70804 225-326-6079",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(225) 588-9756",
+     "role": "state_ag",
+     "context": "ne 225-326-6200 FAX 225-326-6297 Communications Office Phone",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(225) 326-5784",
+     "role": "state_ag",
+     "context": "AX 225-326-6297 Communications Office Phone 225-588-9756 FAX",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(225) 326-6712",
+     "role": "state_ag",
+     "context": "TobaccoDOJ@ag.louisiana.gov Public Records Coordinator Phone",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(318) 487-5944",
+     "role": "state_ag",
+     "context": "ds@ag.louisiana.gov Regional Offices Alexandria Office Phone",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "state_ag",
+     "url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "http://twitter.com/AGLizMurrill",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "http://www.facebook.com/AGLizMurrill",
+     "source_url": "https://www.ag.state.la.us/Contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": []
+  },
+  {
+   "id": "ag-fl",
+   "name": "Florida Attorney General",
+   "jurisdiction": "Florida",
+   "emails": [],
+   "phones": [],
+   "pages": [],
+   "social": [],
+   "checked": "2026-12-04",
+   "failed": [
+    {
+     "url": "https://www.myfloridalegal.com/contact",
+     "role": "state_ag",
+     "error": "HTTPError:HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  {
+   "id": "ag-ca",
+   "name": "California Attorney General",
+   "jurisdiction": "California",
+   "emails": [
+    {
+     "value": "eerroffice@doj.ca.gov",
+     "role": "state_ag",
+     "source_url": "https://oag.ca.gov/contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "(916) 210-6276",
+     "role": "state_ag",
+     "context": "the Department of Justice contact Public Inquiry Unit Voice:",
+     "source_url": "https://oag.ca.gov/contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "state_ag",
+     "url": "https://oag.ca.gov/contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "role": "oversight",
+     "url": "https://oag.ca.gov/ab953",
+     "checked": "2026-12-04"
+    }
+   ],
+   "social": [
+    {
+     "value": "https://www.facebook.com/AGRobBonta",
+     "source_url": "https://oag.ca.gov/contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://twitter.com/AGRobBonta",
+     "source_url": "https://oag.ca.gov/contact",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "https://x.com/AGRobBonta",
+     "source_url": "https://oag.ca.gov/contact",
+     "checked": "2026-12-04"
+    }
+   ],
+   "checked": "2026-12-04",
+   "failed": []
+  }
+ ]
+}

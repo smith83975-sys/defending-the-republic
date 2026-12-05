@@ -1,0 +1,662 @@
+{
+ "last_updated": "2026-12-05T00:16:41Z",
+ "feeds": [
+  {
+   "outlet_id": "ap",
+   "outlet": "Associated Press",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:apnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "reuters",
+   "outlet": "Reuters",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "upi",
+   "outlet": "UPI",
+   "kind": "rss",
+   "url": "https://rss.upi.com/news/top_news.rss",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "abc",
+   "outlet": "ABC News",
+   "kind": "rss",
+   "url": "https://abcnews.go.com/abcnews/topstories",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "cbs",
+   "outlet": "CBS News",
+   "kind": "rss",
+   "url": "https://www.cbsnews.com/latest/rss/main",
+   "status": "ok",
+   "items": 30,
+   "error": null
+  },
+  {
+   "outlet_id": "nbc",
+   "outlet": "NBC News",
+   "kind": "rss",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "pbs",
+   "outlet": "PBS NewsHour",
+   "kind": "rss",
+   "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "npr",
+   "outlet": "NPR",
+   "kind": "rss",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "status": "ok",
+   "items": 10,
+   "error": null
+  },
+  {
+   "outlet_id": "cnn",
+   "outlet": "CNN",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:cnn.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "fox",
+   "outlet": "Fox News",
+   "kind": "rss",
+   "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "msnow",
+   "outlet": "MS NOW (formerly MSNBC)",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:ms.now+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "cnbc",
+   "outlet": "CNBC",
+   "kind": "rss",
+   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+   "status": "ok",
+   "items": 30,
+   "error": null
+  },
+  {
+   "outlet_id": "newsmax",
+   "outlet": "Newsmax",
+   "kind": "rss",
+   "url": "https://www.newsmax.com/rss/Newsfront/16/",
+   "status": "fail",
+   "items": 0,
+   "error": "TimeoutError: The read operation timed out"
+  },
+  {
+   "outlet_id": "newsmax",
+   "outlet": "Newsmax",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:newsmax.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "nyt",
+   "outlet": "The New York Times",
+   "kind": "rss",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+   "status": "ok",
+   "items": 16,
+   "error": null
+  },
+  {
+   "outlet_id": "wsj",
+   "outlet": "The Wall Street Journal",
+   "kind": "rss",
+   "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "wapo",
+   "outlet": "The Washington Post",
+   "kind": "rss",
+   "url": "https://feeds.washingtonpost.com/rss/politics",
+   "status": "ok",
+   "items": 34,
+   "error": null
+  },
+  {
+   "outlet_id": "wapo",
+   "outlet": "The Washington Post",
+   "kind": "rss",
+   "url": "https://feeds.washingtonpost.com/rss/national",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "usatoday",
+   "outlet": "USA Today",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:usatoday.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "latimes",
+   "outlet": "Los Angeles Times",
+   "kind": "rss",
+   "url": "https://www.latimes.com/world-nation/rss2.0.xml",
+   "status": "ok",
+   "items": 93,
+   "error": null
+  },
+  {
+   "outlet_id": "politico",
+   "outlet": "Politico",
+   "kind": "rss",
+   "url": "https://rss.politico.com/politics-news.xml",
+   "status": "ok",
+   "items": 30,
+   "error": null
+  },
+  {
+   "outlet_id": "thehill",
+   "outlet": "The Hill",
+   "kind": "rss",
+   "url": "https://thehill.com/news/feed/",
+   "status": "ok",
+   "items": 15,
+   "error": null
+  },
+  {
+   "outlet_id": "axios",
+   "outlet": "Axios",
+   "kind": "rss",
+   "url": "https://api.axios.com/feed/",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "dailywire",
+   "outlet": "The Daily Wire",
+   "kind": "rss",
+   "url": "https://www.dailywire.com/feeds/rss.xml",
+   "status": "ok",
+   "items": 50,
+   "error": null
+  },
+  {
+   "outlet_id": "breitbart",
+   "outlet": "Breitbart News",
+   "kind": "rss",
+   "url": "https://www.breitbart.com/feed/",
+   "status": "ok",
+   "items": 49,
+   "error": null
+  },
+  {
+   "outlet_id": "huffpost",
+   "outlet": "HuffPost",
+   "kind": "rss",
+   "url": "https://www.huffpost.com/section/front-page/feed",
+   "status": "ok",
+   "items": 0,
+   "error": null
+  },
+  {
+   "outlet_id": "huffpost",
+   "outlet": "HuffPost",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:huffpost.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 99,
+   "error": null
+  },
+  {
+   "outlet_id": "vox",
+   "outlet": "Vox",
+   "kind": "rss",
+   "url": "https://www.vox.com/rss/index.xml",
+   "status": "ok",
+   "items": 10,
+   "error": null
+  },
+  {
+   "outlet_id": "federalist",
+   "outlet": "The Federalist",
+   "kind": "rss",
+   "url": "https://thefederalist.com/feed/",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "nypost",
+   "outlet": "New York Post",
+   "kind": "rss",
+   "url": "https://nypost.com/feed/",
+   "status": "ok",
+   "items": 22,
+   "error": null
+  },
+  {
+   "outlet_id": "examiner",
+   "outlet": "Washington Examiner",
+   "kind": "rss",
+   "url": "https://www.washingtonexaminer.com/feed/",
+   "status": "ok",
+   "items": 10,
+   "error": null
+  },
+  {
+   "outlet_id": "washtimes",
+   "outlet": "The Washington Times",
+   "kind": "rss",
+   "url": "https://www.washingtontimes.com/rss/headlines/news/",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "dailycaller",
+   "outlet": "The Daily Caller",
+   "kind": "rss",
+   "url": "https://dailycaller.com/feed/",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "newsweek",
+   "outlet": "Newsweek",
+   "kind": "rss",
+   "url": "https://www.newsweek.com/rss",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "newsweek",
+   "outlet": "Newsweek",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:newsweek.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "time",
+   "outlet": "TIME",
+   "kind": "rss",
+   "url": "https://time.com/feed/",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "atlantic",
+   "outlet": "The Atlantic",
+   "kind": "rss",
+   "url": "https://www.theatlantic.com/feed/all/",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "bloomberg",
+   "outlet": "Bloomberg",
+   "kind": "rss",
+   "url": "https://feeds.bloomberg.com/politics/news.rss",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "bloomberg",
+   "outlet": "Bloomberg",
+   "kind": "rss",
+   "url": "https://feeds.bloomberg.com/markets/news.rss",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "forbes",
+   "outlet": "Forbes",
+   "kind": "rss",
+   "url": "https://www.forbes.com/business/feed/",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "bi",
+   "outlet": "Business Insider",
+   "kind": "rss",
+   "url": "https://feeds.businessinsider.com/custom/all",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "csm",
+   "outlet": "Christian Science Monitor",
+   "kind": "rss",
+   "url": "https://rss.csmonitor.com/feeds/usa",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "semafor",
+   "outlet": "Semafor",
+   "kind": "rss",
+   "url": "https://www.semafor.com/rss.xml",
+   "status": "ok",
+   "items": 230,
+   "error": null
+  },
+  {
+   "outlet_id": "nationalreview",
+   "outlet": "National Review",
+   "kind": "rss",
+   "url": "https://www.nationalreview.com/feed/",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "reason",
+   "outlet": "Reason",
+   "kind": "rss",
+   "url": "https://reason.com/feed/",
+   "status": "ok",
+   "items": 48,
+   "error": null
+  },
+  {
+   "outlet_id": "dailysignal",
+   "outlet": "The Daily Signal",
+   "kind": "rss",
+   "url": "https://www.dailysignal.com/feed/",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "blaze",
+   "outlet": "TheBlaze",
+   "kind": "rss",
+   "url": "https://www.theblaze.com/feeds/feed.rss",
+   "status": "ok",
+   "items": 30,
+   "error": null
+  },
+  {
+   "outlet_id": "motherjones",
+   "outlet": "Mother Jones",
+   "kind": "rss",
+   "url": "https://www.motherjones.com/feed/",
+   "status": "ok",
+   "items": 10,
+   "error": null
+  },
+  {
+   "outlet_id": "intercept",
+   "outlet": "The Intercept",
+   "kind": "rss",
+   "url": "https://theintercept.com/feed/?lang=en",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "propublica",
+   "outlet": "ProPublica",
+   "kind": "rss",
+   "url": "https://www.propublica.org/feeds/propublica/main",
+   "status": "ok",
+   "items": 20,
+   "error": null
+  },
+  {
+   "outlet_id": "newyorker",
+   "outlet": "The New Yorker",
+   "kind": "rss",
+   "url": "https://www.newyorker.com/feed/news",
+   "status": "ok",
+   "items": 25,
+   "error": null
+  },
+  {
+   "outlet_id": "salon",
+   "outlet": "Salon",
+   "kind": "rss",
+   "url": "https://www.salon.com/feed/",
+   "status": "ok",
+   "items": 30,
+   "error": null
+  },
+  {
+   "outlet_id": "oan",
+   "outlet": "One America News",
+   "kind": "rss",
+   "url": "https://www.oann.com/feed/",
+   "status": "ok",
+   "items": 6,
+   "error": null
+  },
+  {
+   "outlet_id": "epoch",
+   "outlet": "The Epoch Times",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:theepochtimes.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "bostonglobe",
+   "outlet": "The Boston Globe",
+   "kind": "rss",
+   "url": "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "inquirer",
+   "outlet": "The Philadelphia Inquirer",
+   "kind": "rss",
+   "url": "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "seattletimes",
+   "outlet": "The Seattle Times",
+   "kind": "rss",
+   "url": "https://www.seattletimes.com/feed/",
+   "status": "ok",
+   "items": 33,
+   "error": null
+  },
+  {
+   "outlet_id": "startribune",
+   "outlet": "Minnesota Star Tribune",
+   "kind": "rss",
+   "url": "https://www.startribune.com/rss/?sf=1&s=/",
+   "status": "ok",
+   "items": 12,
+   "error": null
+  },
+  {
+   "outlet_id": "tbtimes",
+   "outlet": "Tampa Bay Times",
+   "kind": "rss",
+   "url": "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml",
+   "status": "ok",
+   "items": 37,
+   "error": null
+  },
+  {
+   "outlet_id": "chicagotribune",
+   "outlet": "Chicago Tribune",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:chicagotribune.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "denverpost",
+   "outlet": "The Denver Post",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:denverpost.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "orlandosentinel",
+   "outlet": "Orlando Sentinel",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:orlandosentinel.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "sfchronicle",
+   "outlet": "San Francisco Chronicle",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:sfchronicle.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "houstonchronicle",
+   "outlet": "Houston Chronicle",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:houstonchronicle.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "dallasnews",
+   "outlet": "The Dallas Morning News",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:dallasnews.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "ajc",
+   "outlet": "The Atlanta Journal-Constitution",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 81,
+   "error": null
+  },
+  {
+   "outlet_id": "miamiherald",
+   "outlet": "Miami Herald",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:miamiherald.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "freep",
+   "outlet": "Detroit Free Press",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:freep.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "azcentral",
+   "outlet": "The Arizona Republic",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:azcentral.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "baltsun",
+   "outlet": "The Baltimore Sun",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:baltimoresun.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "sdut",
+   "outlet": "The San Diego Union-Tribune",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:sandiegouniontribune.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "jaxtu",
+   "outlet": "The Florida Times-Union",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:jacksonville.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 100,
+   "error": null
+  },
+  {
+   "outlet_id": "staugrecord",
+   "outlet": "The St. Augustine Record",
+   "kind": "gnews-site",
+   "url": "https://news.google.com/rss/search?q=site:staugustine.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "status": "ok",
+   "items": 44,
+   "error": null
+  }
+ ]
+}
