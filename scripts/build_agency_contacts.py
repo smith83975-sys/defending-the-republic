@@ -37,3 +37,7 @@ for aid, name, jur, pages in AGENCIES:
     print(aid, "pages", len(a["pages"]), "emails", len(a["emails"]), "phones", len(a["phones"]), "social", len(a["social"]), "failed", [f["url"] for f in a["failed"]], flush=True)
 json.dump(dict(note="Official published agency contact points only, scraped from each agency's own website. Every value lists its source_url and the date checked. No personal or home information.",
                checked=TODAY, agencies=out), open(os.path.join(HERE, "..", "data", "agency_contacts.json"), "w"), indent=1)
+
+# re-apply hand-verified contacts after any regeneration
+import subprocess as _sp, sys as _sys, os as _os
+_sp.run([_sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "apply_verified_contacts.py")], check=False)

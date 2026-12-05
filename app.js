@@ -28,7 +28,7 @@ async function load(first) {
     J0("feed_status.json", { feeds: [] }), J0("blackout/index.json", { dates: [] })]);
   S.cases = (await J0("case_studies.json", { cases: [] })).cases; S.caseById = Object.fromEntries(S.cases.map(c => [c.id, c]));
   S.intel = await J0("intel_press.json", null); if (S.intel) S.intel.events.forEach(e => { S.histById[e.id] = e; });
-  S.photos = (await J0("photo_credits.json", { photos: {} })).photos; S.cc = await J0("contact_cards.json", { cards: {}, people: {} });
+  S.photos = (await J0("photo_credits.json", { photos: {} })).photos; S.cong = (await J0("congress.json", { members: [] })).members; S.cc = await J0("contact_cards.json", { cards: {}, people: {} });
   S.boDays = (await Promise.all((bi.dates || []).slice(-30).map(d => J0("blackout/" + d + ".json", null)))).filter(Boolean);
   const jr = await J0("jfk_research.json", null);
   S.jfkMeta = jr; S.jfkR = (jr?.items || []).filter(e => e.id && e.title && e.summary && ["DOCUMENTED", "REPORTED", "UNPROVEN"].includes(e.status) && e.sources?.length)
@@ -130,10 +130,7 @@ function outletRebut(o, m) {
   const pg = (r) => (o.pages || []).filter(p => p.role === r).slice(0, 2).map(p => `<a href="${esc(p.url)}" ${NEWTAB}>${esc(p.url.replace(/^https?:\/\//, "").slice(0, 60))}</a>`).join("<br>");
   const ph = (o.phones || []).map(p => `<a href="tel:${esc(p.value)}">${esc(p.value)}</a> (${esc(p.role)}) <span class="src">[<a href="${esc(p.source_url)}" ${NEWTAB}>source</a>]</span>`).join("<br>");
   const row = (l, v) => v ? `<dt>${l}</dt><dd>${v}</dd>` : "";
-  return `<div id="return-fire"><dl class="kv">${row("Corrections / standards", em("corrections") || pg("corrections"))}${row("Letters to the editor", em("letters") || pg("letters"))}
-    ${row("News tips", em("tips") || pg("tips"))}${row("Newsroom feedback", em("feedback") || em("general"))}${row("Newsroom phone", ph)}${row("Contact page", pg("contact"))}
-    ${row("Official X account", o.x_handle ? `<a href="https://x.com/${esc(o.x_handle)}" ${NEWTAB}>@${esc(o.x_handle)}</a>` : "")}</dl>
-    ${!o.emails?.length && !o.phones?.length ? `<p class="notice">No desk email could be machine-verified for this outlet (its site blocks automated checks). Use its contact page or homepage.</p>` : ""}
+  return `<div id="return-fire">${outletBox(o, o.name)}${(o.pages || []).length ? `<p class="src">Official pages: ${o.pages.slice(0, 4).map(p => `<a href="${esc(p.url)}" ${NEWTAB}>${esc(p.role)}</a>`).join(" · ")}</p>` : ""}
     <textarea class="tmpl rebut-text" aria-label="Your response">${esc(tmpl)}</textarea>
     <p><a class="btn btn-red rebut-mail" href="${esc(mailto(to?.value, subject, tmpl))}" data-act="rebut" data-toast="Sent to your email app">✉ Email ${to ? esc(to.value) : "(add recipient)"}</a>
     <button class="btn btn-ghost" data-copy-prev2 data-act="rebut">Copy text</button>
@@ -162,13 +159,9 @@ function goalChips(m) {
 }
 function agencyBlock(aid) {
   const a = S.agencies[aid]; if (!a) return "";
-  const row = (l, v) => v ? `<dt>${l}</dt><dd>${v}</dd>` : "";
-  const em = a.emails.map(e => `<a href="mailto:${esc(e.value)}">${esc(e.value)}</a> (${esc(e.role)}) <span class="src">[<a href="${esc(e.source_url)}" ${NEWTAB}>source</a>, checked ${esc(e.checked)}]</span>`).join("<br>");
-  const ph = a.phones.slice(0, 4).map(p => `<a href="tel:${esc(p.value)}">${esc(p.value)}</a> <span class="src">(${esc(p.context.slice(-40))}) [<a href="${esc(p.source_url)}" ${NEWTAB}>source</a>]</span>`).join("<br>");
-  const pages = a.pages.map(p => `<a href="${esc(p.url)}" ${NEWTAB}>${esc(p.role.replace("_", " "))}</a>`).join(" · ");
-  const soc = a.social.slice(0, 4).map(s => `<a href="${esc(s.value)}" ${NEWTAB}>${esc(s.value.replace(/^https?:\/\/(www\.)?/, ""))}</a>`).join(" · ");
-  return `<div class="agency"><h4>${esc(a.name)} <span class="tag">${esc(a.jurisdiction)}</span></h4><dl class="kv">${row("Email (official)", em)}${row("Phone (official)", ph)}${row("Official pages", pages)}${row("Official social", soc)}</dl>
-    ${a.failed?.length ? `<p class="src">Could not verify ${a.failed.length} page(s) on ${esc(a.checked)}: ${a.failed.map(f => esc(f.role)).join(", ")}.</p>` : ""}</div>`;
+  const pages = (a.pages || []).map(p => ({ label: (p.role || "page").replace(/_/g, " "), url: p.url }));
+  const soc = (a.social || []).slice(0, 2).map(x => ({ label: x.value.replace(/^https?:\/\/(www\.)?/, ""), url: x.value }));
+  return cbox({ title: a.name, sub: a.jurisdiction, emails: a.emails, phones: a.phones, links: [...pages, ...soc], formUrl: a.emails?.length ? null : (pages.find(p => /form|contact|public/.test(p.label)) || pages[0])?.url });
 }
 function imgFig(key) {
   const im = S.imgs[key]; if (!im) return "";
@@ -243,19 +236,36 @@ function ownerFaceName(oid) {
   return names.find(n => photoOf(n)) || names[0] || null;
 }
 const telDigits = (p) => String(p).replace(/[^\d+]/g, "");
+const telHref = (p) => { const d = String(p).replace(/[^\d]/g, ""); return "tel:" + (d.length === 10 ? "+1" + d : d.length === 11 && d[0] === "1" ? "+" + d : d); };
+const cpB = (txt, what) => `<button class="cp" type="button" data-copy="${esc(txt)}" data-toast="${esc(what)} copied" aria-label="Copy ${esc(what)}">Copy</button>`;
+const srcL = (u) => u ? `<a class="srcl" href="${esc(u)}" ${NEWTAB} aria-label="Official source page">source</a>` : "";
+/* One contact box for everything: EMAIL and PHONE are the big actions; website, form, address and sources are small and secondary. */
+function cbox(o) {
+  const E = (o.emails || []).filter(e => e && e.value), P = (o.phones || []).filter(p => p && p.value);
+  const eRow = E.slice(0, o.maxE || 3).map(e => `<div class="cl"><a class="cbtn mail" href="mailto:${esc(e.value)}"><span class="cic" aria-hidden="true">✉️</span><span class="ctx"><b>${esc(e.value)}</b>${e.role ? `<i>${esc(e.role)}</i>` : ""}</span></a>${cpB(e.value, "email")}${srcL(e.source_url)}</div>`).join("")
+    || `<div class="cl"><span class="cbtn off"><span class="cic" aria-hidden="true">✉️</span><span class="ctx"><b>${o.formUrl ? "Web form only" : "No public email"}</b><i>${o.formUrl ? "no email address is published; use the official form" : "none published on its official pages"}</i></span></span>${o.formUrl ? `<a class="srcl" href="${esc(o.formUrl)}" ${NEWTAB}>open form</a>` : ""}</div>`;
+  const pRow = P.slice(0, o.maxP || 3).map(p => `<div class="cl"><a class="cbtn tel" href="${esc(telHref(p.value))}"><span class="cic" aria-hidden="true">📞</span><span class="ctx"><b>${esc(p.value)}</b>${p.role ? `<i>${esc(p.role)}</i>` : ""}</span></a>${cpB(p.value, "phone")}${srcL(p.source_url)}</div>`).join("")
+    || `<div class="cl"><span class="cbtn off"><span class="cic" aria-hidden="true">📞</span><span class="ctx"><b>No public phone</b><i>none published on its official pages</i></span></span></div>`;
+  const links = [...(o.links || []).filter(l => l && l.url).map(l => `<a href="${esc(l.url)}" ${NEWTAB}>${esc(l.label)}</a>`),
+    o.web ? `<a href="${esc(o.web)}" ${NEWTAB}>website</a>` : "", o.formUrl && E.length ? `<a href="${esc(o.formUrl)}" ${NEWTAB}>official form</a>` : "",
+    o.x ? `<a href="https://x.com/${esc(o.x)}" ${NEWTAB}>@${esc(o.x)}</a>` : "", ...((o.sources || []).slice(0, 2).map((u, i) => `<a href="${esc(u)}" ${NEWTAB}>source ${i + 1}</a>`))].filter(Boolean);
+  return `<div class="cbox" role="group" aria-label="Official contacts: ${esc(o.title)}"><div class="cbox-h">${esc(o.title)}${o.sub ? ` <span class="tag">${esc(o.sub)}</span>` : ""}</div>
+    <div class="cbox-grid"><div class="ccol">${eRow}</div><div class="ccol">${pRow}</div></div>
+    ${o.address ? `<div class="cmini">📍 ${esc(o.address)} ${cpB(o.address, "address")}</div>` : ""}${links.length ? `<div class="cmini">${links.join(" · ")}</div>` : ""}${o.note ? `<div class="cmini note">${esc(o.note)}</div>` : ""}</div>`;
+}
+const EPRI = { tips: 0, corrections: 1, feedback: 2, letters: 4, press: 5 };
+const sortE = (E) => [...(E || [])].sort((a, b) => (EPRI[a.role] ?? 3) - (EPRI[b.role] ?? 3));
+function outletBox(oc, name) {
+  oc = oc || {}; const pg = (r) => (oc.pages || []).find(p => p.role === r)?.url;
+  const form = pg("tips") || pg("contact") || (oc.pages || [])[0]?.url || null;
+  return cbox({ title: name + ": newsroom", emails: sortE(oc.emails), phones: oc.phones, formUrl: oc.emails?.length ? null : form, web: oc.homepage, x: oc.x_handle, maxE: 4 });
+}
 function contactRow(card, label) {
   if (!card) return "";
-  const c = (txt, what) => `<button class="cp" type="button" data-copy="${esc(txt)}" data-toast="${esc(what)} copied" aria-label="Copy ${esc(what)}">Copy</button>`;
-  const bits = [];
-  if (card.phone) bits.push(`<span class="ci"><a href="tel:${esc(telDigits(card.phone))}" title="Call (official number)"><span aria-hidden="true">📞</span> ${esc(card.phone)}</a>${c(card.phone, "phone")}</span>`);
-  if (card.email) bits.push(`<span class="ci"><a href="mailto:${esc(card.email)}"><span aria-hidden="true">✉️</span> ${esc(card.email)}</a>${c(card.email, "email")}</span>`);
-  if (card.press_email) bits.push(`<span class="ci"><a href="mailto:${esc(card.press_email)}"><span aria-hidden="true">✉️</span> press: ${esc(card.press_email)}</a>${c(card.press_email, "press email")}</span>`);
-  if (card.form) bits.push(`<span class="ci"><a href="${esc(card.form)}" ${NEWTAB}><span aria-hidden="true">📝</span> Official contact form</a></span>`);
-  if (card.address) bits.push(`<span class="ci"><span aria-hidden="true">📍</span> ${esc(card.address)}${c(card.address, "address")}</span>`);
-  if (card.website) bits.push(`<span class="ci"><a href="${esc(card.website)}" ${NEWTAB}><span aria-hidden="true">🌐</span> Official site</a></span>`);
-  if (card.x) bits.push(`<span class="ci"><a href="https://x.com/${esc(card.x)}" ${NEWTAB}><span aria-hidden="true">𝕏</span> @${esc(card.x)}</a></span>`);
-  if (!bits.length) return "";
-  return `<div class="crow" role="group" aria-label="Official contacts: ${esc(label || card.name)}"><div class="crow-h">${esc(label || card.name)}</div>${bits.join("")}<span class="ci src">Official source: ${card.sources.slice(0, 2).map((u, i) => `<a href="${esc(u)}" ${NEWTAB}>${i + 1}</a>`).join(" · ")}</span></div>`;
+  const E = [card.email && { value: card.email, role: "contact", source_url: card.email_source || card.sources?.[0] }, card.press_email && { value: card.press_email, role: "press", source_url: card.press_source || card.sources?.[0] }].filter(Boolean);
+  const P = card.phone ? [{ value: card.phone, role: card.office ? "DC office" : "main / HQ", source_url: card.phone_source || card.sources?.[0] }] : [];
+  if (!E.length && !P.length && !card.form && !card.website) return "";
+  return cbox({ title: label || card.name, emails: E, phones: P, formUrl: card.form, web: card.website, address: card.address || card.office, x: card.x, sources: card.sources, note: card.note });
 }
 const PEOPLE_DET = [[/Oswald/, "Lee Harvey Oswald"], [/Helms/, "Richard Helms"], [/Angleton/, "James Angleton"], [/Joannides/, "George Joannides"], [/Dulles/, "Allen Dulles"], [/\bRuby\b/, "Jack Ruby"],
   [/Tunheim/, "John R. Tunheim"], [/\bLuna\b/, "Anna Paulina Luna"], [/Comer/, "James Comer"], [/Ratcliffe/, "John Ratcliffe"], [/Gabbard/, "Tulsi Gabbard"], [/Bolden/, "Abraham Bolden"]];
@@ -304,11 +314,7 @@ function scoreCard(o) {
       ${o.late.map(s => row("lt", `Covered ${s.days} day${s.days === 1 ? "" : "s"} later`, s, s.url ? ` · <a href="${esc(s.url)}" ${NEWTAB}>first story found</a>` : "")).join("")}
       ${o.same.map(s => row("sm", "Covered same day", s, s.url ? ` · <a href="${esc(s.url)}" ${NEWTAB}>story</a>` : "")).join("")}</ul>
       <p class="src">Method: a story counts as "did not cover" only when we could not find it in the outlet's RSS/top feeds or a targeted Google News site search for the window shown. Feeds miss articles, so this is a data point. It says nothing about why.</p></details>
-    <div class="crow-wrap">${[oc.emails.length ? `<div class="crow"><div class="crow-h">${esc(o.name)}: official desks</div>${oc.emails.slice(0, 4).map(e => `<span class="ci"><a href="mailto:${esc(e.value)}"><span aria-hidden="true">✉️</span> ${esc(e.value)}</a> <span class="src">(${esc(e.role)})</span><button class="cp" type="button" data-copy="${esc(e.value)}" data-toast="email copied" aria-label="Copy email">Copy</button></span>`).join("")}
-      ${oc.phones.slice(0, 1).map(p => `<span class="ci"><a href="tel:${esc(telDigits(p.value || p))}"><span aria-hidden="true">📞</span> ${esc(p.value || p)}</a><button class="cp" type="button" data-copy="${esc(p.value || p)}" data-toast="phone copied" aria-label="Copy phone">Copy</button></span>`).join("")}
-      ${oc.pages.slice(0, 2).map(p => `<span class="ci"><a href="${esc(p.url)}" ${NEWTAB}><span aria-hidden="true">🌐</span> ${esc(p.role)} page</a></span>`).join("")}${oc.x_url ? `<span class="ci"><a href="${esc(oc.x_url)}" ${NEWTAB}><span aria-hidden="true">𝕏</span> @${esc(oc.x_handle)}</a></span>` : ""}</div>`
-      : `<div class="crow"><div class="crow-h">${esc(o.name)}</div>${oc.homepage ? `<span class="ci"><a href="${esc(oc.homepage)}" ${NEWTAB}><span aria-hidden="true">🌐</span> Official site</a></span>` : ""}${oc.pages.slice(0, 2).map(p => `<span class="ci"><a href="${esc(p.url)}" ${NEWTAB}><span aria-hidden="true">🌐</span> ${esc(p.role)} page</a></span>`).join("")}${oc.x_url ? `<span class="ci"><a href="${esc(oc.x_url)}" ${NEWTAB}><span aria-hidden="true">𝕏</span> @${esc(oc.x_handle)}</a></span>` : ""}<span class="ci src">No desk email could be verified from this outlet's own pages.</span></div>`,
-      cc ? contactRow(cc, "Parent company headquarters") : ""].join("")}</div>
+    <div class="crow-wrap">${outletBox(oc, o.name)}${cc ? contactRow(cc, "Parent company headquarters") : ""}</div>
     <div class="ask"><b>Ask them why</b> <span class="src">A polite message you review and send yourself.</span>
       ${em ? `<a class="btn btn-red sm" href="${esc(mailto(em.value, "Question about coverage: " + o.skipped.concat(o.late)[0]?.title, msg))}" data-act="rebut" data-check="correction" data-toast="Opening your email app">✉ Email ${esc(em.role)} desk</a>` : (oc.pages[0] ? `<a class="btn btn-navy sm" href="${esc(oc.pages[0].url)}" ${NEWTAB}>Open contact page</a>` : "")}
       <button class="btn btn-ghost sm" type="button" data-copy="${esc(msg)}" data-toast="Message copied: paste it into their contact form" data-act="rebut">Copy message</button></div>
@@ -342,7 +348,7 @@ const POP = {
       <p class="src">${esc(c.method)}</p>
       ${skip.length ? `<h3>Who owns the outlets that waited ${th}+ days, or never appear</h3><ul class="mini">${skip.map(x => `<li><button class="linklike" data-open="owner/${esc(x.o.owner_id)}">${esc(S.own.owners[x.o.owner_id].name)}</button>${x.o.foreign ? ' <b class="red">⚑</b>' : ""}: ${x.outlets.map(esc).join(", ")}</li>`).join("")}</ul>` : ""}
       <h3>${c.times ? "Dated timeline" : "What happened next"}</h3><ul class="timeline">${c.developments.map(d => `<li><span class="yr">${esc(d.date)}</span>${esc(d.text)} <a href="${esc(d.url)}" ${NEWTAB}>[source]</a></li>`).join("")}</ul>
-      ${c.contacts ? `<h3>Official contacts</h3><ul class="plist">${c.contacts.map(k => `<li class="pl"><div><b>${esc(k.org)}</b><br>${k.phone ? `☎ ${k.phone.split(" · ").map(p => { const d = (p.match(/[\d-]{10,}/) || [""])[0]; return d ? `<a href="tel:${esc(telDigits(d))}">${esc(p)}</a>` : esc(p); }).join(" · ")}<br>` : ""}${k.email ? `✉ <a href="mailto:${esc(k.email)}">${esc(k.email)}</a><br>` : ""}${k.address ? `📍 ${esc(k.address)}<br>` : ""}${k.web ? `🌐 <a href="${esc(k.web)}" ${NEWTAB}>official page</a> ` : ""}<span class="src">[<a href="${esc(k.source)}" ${NEWTAB}>source</a>]</span></div></li>`).join("")}</ul>` : ""}
+      ${c.contacts ? `<h3>Official contacts: email and phone</h3>${c.contacts.map(k => cbox({ title: k.org, emails: k.emails, phones: k.phones, formUrl: k.form_only ? k.web : null, links: !k.form_only && k.web ? [{ label: "official page", url: k.web }] : [] })).join("")}` : ""}
       ${c.action ? `<div class="act-box"><h4>Lawful civil action</h4><p>${esc(c.action.text)}</p><p>${c.action.links.map(l => `<a class="btn btn-navy" href="${esc(l.url)}" ${NEWTAB} data-act="reps">${esc(l.label)}</a>`).join(" ")}</p></div>` : ""}
       <h3>Media-coverage reporting and commentary</h3><ul>${c.commentary.map(x => `<li><a href="${esc(x.url)}" ${NEWTAB}>${esc(x.label)}</a>${x.note ? ` <span class="src">${esc(x.note)}</span>` : ""}</li>`).join("")}</ul>
       ${clauseBlock(c.clauses)}${actBar(it, { clauses: c.clauses })}` };
@@ -430,7 +436,7 @@ const POP = {
     const covered = s.covered.map(c => `<tr><td><b>${esc(c.outlet)}</b></td><td>${c.items.slice(0, 2).map(i => `<a href="${esc(i.url)}" ${NEWTAB}>${esc(i.title || "article")}</a> <span class="src">(${esc(i.via)})</span>`).join("<br>")}</td></tr>`).join("");
     const nf = s.not_found.map(n => { const o = S.outletById[n.outlet_id]; const tip = o && (o.emails.find(e => e.role === "tips") || o.emails.find(e => e.role === "feedback" || e.role === "general"));
       return `<tr><td><b>${esc(n.outlet)}</b></td><td>${n.status === "not found" ? `Not found in ${esc(n.outlet)}'s RSS/top feeds or Google News index (${esc(n.checked)})` : esc(n.status)}<br><span class="src">Coverage pattern (our data): ${esc(n.pattern)}</span></td>
-      <td>${tip ? `<a class="btn btn-ghost" href="${esc(mailto(tip.value, "Story tip: " + s.headline, `Your newsroom may want to cover this story, which other outlets have reported:\n\n${s.headline}\n${s.covered.slice(0, 3).map(c => c.outlet + ": " + c.items[0].url).join("\n")}\n\nThank you.`))}" data-act="rebut" data-toast="Sent to your email app">Ask them to cover it</a>` : ""}</td></tr>`; }).join("");
+      <td>${o && o.phones?.[0] ? `<a class="btn btn-ghost callb" href="${esc(telHref(o.phones[0].value))}">📞 ${esc(o.phones[0].value)}</a> ` : ""}${tip ? `<a class="btn btn-ghost" href="${esc(mailto(tip.value, "Story tip: " + s.headline, `Your newsroom may want to cover this story, which other outlets have reported:\n\n${s.headline}\n${s.covered.slice(0, 3).map(c => c.outlet + ": " + c.items[0].url).join("\n")}\n\nThank you.`))}" data-act="rebut" data-toast="Sent to your email app">Ask them to cover it</a>` : ""}</td></tr>`; }).join("");
     const det = (s.details || []).map(d => { const om = d.by_outlet.filter(b => b.status === "omitted");
       return `<li><b>${esc(d.label)}</b> <span class="src">[<a href="${esc(d.source_url)}" ${NEWTAB}>source</a>]</span>${om.length ? `<br>Detail omitted by: ${om.map(b => `<a href="${esc(b.url)}" ${NEWTAB}>${esc(b.outlet)}</a>`).join(", ")}` : "<br>Included by every covering article we could read."}</li>`; }).join("");
     return { title: s.headline, html: `${s.id.startsWith("liang") ? `<div class="memorial pop">${portrait("Jacky Jie Cai Liang", 110)}<p class="src">Victim named by the Brooklyn DA. We looked for a family-released photo and found no verified one, so initials are shown. No photos of the minors charged are used.</p></div>` : ""}<p class="kicker">What They Didn't Tell You · report of ${esc(rep.date)} · first report ${esc(fmtET(s.first_report))}</p>
@@ -595,7 +601,7 @@ function jfkMission() {
   return `<div class="act-box jfk-mission"><div class="kicker">Today's Mission · Honor the Record</div><div class="pfaces">${["Anna Paulina Luna", "James Comer", "John Ratcliffe", "Tulsi Gabbard"].map(n => `<figure class="pf">${face(n, 52)}<figcaption><b>${esc(n)}</b>${faceCredit(n)}</figcaption></figure>`).join("")}</div><h3>Ask your representatives to act on the House JFK report: recommendations 1, 3, 5 and 7</h3>
     <p>Use only your representatives' official contact pages. Congressional offices take messages through their official web forms, so copy the letter and paste it there.</p>
     <p><a class="btn btn-red" href="${HOUSE}" ${NEWTAB} data-act="reps" data-check="reps">1 · Find your House member</a> <a class="btn btn-navy" href="${SENATE}" ${NEWTAB} data-act="reps" data-check="reps">2 · Contact your Senators</a> <a class="btn btn-ghost" href="https://oversight.house.gov/contact/" ${NEWTAB} data-act="reps">House Oversight Committee (official)</a> <a class="btn btn-ghost" href="${JFK_PDF}" ${NEWTAB}>Read Chapter 7 (PDF) ↗</a></p>
-    ${["rep-luna", "rep-comer", "house-oversight", "congress-find"].map(k => contactRow(S.cc?.cards?.[k])).join("")}
+    ${["rep-luna", "rep-comer", "house-oversight", "congress-find"].map(k => contactRow(S.cc?.cards?.[k])).join("")}${congressBox()}
     <textarea class="tmpl" aria-label="Letter to your representatives about the House JFK report">${esc(letter)}</textarea><button class="btn btn-ghost" data-copy-prev data-act="reps">3 · Copy the letter</button>${truthSeal(2)}</div>`;
 }
 const CHECK = [["share", "Share 1 buried story"], ["correction", "Send 1 correction or tip"], ["reps", "Contact your representatives"], ["donate", "Donate"], ["signup", "Sign up for updates"]];
@@ -719,23 +725,29 @@ function renderAll() {
         <p><button class="btn btn-ghost" data-area="${a.id}">See coverage on this front ↑</button></p></div>`).join("")}
       <p class="notice">The site's own analysis through Bezmenov's lens. Data are public statistics, including counter-trends. None of this claims any outlet, journalist or person is a foreign agent.</p>`),
     sec("return-fire", "Hall of Contacts", "Summon the Press: know who to contact", `Official, published business contacts for ${S.outlets.length} US news outlets, each with the page where it is published. Engage with courage, honor and the law.`,
-      `<div class="filters"><label>Search outlets <input type="search" id="osearch" placeholder="e.g. Times, Fox, Tribune"></label></div><div id="olist">${outletRows("")}</div>`),
+      `${congressBox()}<h3>Outlets and owners</h3><div class="filters"><label>Search outlets <input type="search" id="osearch" placeholder="e.g. Times, Fox, Tribune"></label></div><div id="olist">${outletRows("")}</div>`),
     sec("intel", "Our Methods", "Check our work: methodology and sources", "", intelHTML()),
     sec("enlist", "Take Your Stand", "Stand With the Republic", "", enlistHTML()),
   ].join("");
   $("#app").innerHTML = html; renderChecklist(); renderTally(); renderMission();
 }
 
+function congressRows(q) {
+  q = (q || "").trim().toLowerCase(); if (!q) return `<p class="src">Type your two-letter state (for example TX) or a member's last name. Phone numbers come straight from the official Senate and House Clerk directories.</p>`;
+  const M = S.cong || []; const st = q.length === 2 ? q.toUpperCase() : null;
+  const hit = M.filter(m => st ? m.state === st : m.name.toLowerCase().includes(q)).sort((a, b) => (a.chamber === b.chamber ? a.name.localeCompare(b.name) : a.chamber === "Senate" ? -1 : 1));
+  if (!hit.length) return `<p class="src">No member found for "${esc(q)}".</p>`;
+  const row = (m) => cbox({ title: `${m.chamber === "Senate" ? "Sen." : "Rep."} ${m.name} (${m.party}-${m.state}${m.district ? ", " + m.district : ""})`, emails: [], phones: [{ value: m.phone, role: "DC office", source_url: m.source }], formUrl: m.form || HOUSE, address: m.office, maxP: 1 });
+  return `${hit.slice(0, 14).map(row).join("")}${hit.length > 14 ? `<p class="src">Showing 14 of ${hit.length}. Add a last name to narrow it.</p>` : ""}<p class="src">Members of Congress take email only through official web forms, so each shows "Web form only". Source: <a href="https://www.senate.gov/general/contact_information/senators_cfm.xml" ${NEWTAB}>senate.gov</a> and <a href="https://clerk.house.gov/xml/lists/MemberData.xml" ${NEWTAB}>House Clerk</a>.</p>`;
+}
+function congressBox() { return `<div class="cg"><h3>☎ Call your members of Congress</h3><div class="filters"><label>State or name <input type="search" id="cgsearch" autocomplete="off" placeholder="TX, or Cruz"></label></div><div id="cglist">${congressRows("")}</div></div>`; }
 function outletRows(q) {
   q = q.toLowerCase();
   return S.outlets.filter(o => !q || o.name.toLowerCase().includes(q) || o.type.includes(q)).map(o => {
-    const to = o.emails.find(e => e.role === "corrections") || o.emails.find(e => e.role === "letters") || o.emails[0];
-    const page = (o.pages || []).find(p => p.role === "contact") || (o.pages || [])[0];
-    const recent = S.matches.filter(m => m.outlet_id === o.id).length;
-    return `<div class="outlet-row"><div><h4>${esc(o.name)} <span class="tag">${esc(o.type)}</span>${o.x_handle ? ` <a class="tag" href="https://x.com/${esc(o.x_handle)}" ${NEWTAB}>@${esc(o.x_handle)}</a>` : ""}</h4>
-      <div class="meta">${o.emails.map(e => `${esc(e.role)}: <a href="mailto:${esc(e.value)}" data-act="rebut">${esc(e.value)}</a>`).join(" · ")}${o.phones.length ? " · ☎ " + o.phones.map(p => `<a href="tel:${esc(p.value)}">${esc(p.value)}</a> (${esc(p.role)})`).join(", ") : ""}</div>
-      <div class="src">${(o.pages || []).slice(0, 5).map(p => `<a href="${esc(p.url)}" ${NEWTAB}>${esc(p.role)}</a>`).join(" · ")}${o.emails.length || o.phones.length ? "" : " · " + esc(o.verified_note || "")} · ${recent} matched headlines</div></div>
-      <div class="actions"><a class="btn btn-red" href="${esc(to ? "mailto:" + to.value : page ? page.url : o.homepage)}" ${to ? 'data-toast="Sent to your email app" data-act="rebut"' : NEWTAB}>Contact this outlet</a>${recent ? `<button class="btn btn-ghost" data-outlet="${o.id}">Its headlines ↑</button>` : ""}</div></div>`;
+    const recent = S.matches.filter(m => m.outlet_id === o.id).length; const own = S.ownByOutlet?.[o.id]; const cc = own && S.cc?.cards?.["co-" + own.owner_id];
+    return `<div class="outlet-row"><div class="orow-main"><h4>${esc(o.name)} <span class="tag">${esc(o.type)}</span>${o.x_handle ? ` <a class="tag" href="https://x.com/${esc(o.x_handle)}" ${NEWTAB}>@${esc(o.x_handle)}</a>` : ""}</h4>
+      ${outletBox(o, o.name)}${!o.phones?.length && cc?.phone ? `<div class="cmini">No newsroom phone is published by this outlet. Parent company HQ: <a href="${esc(telHref(cc.phone))}"><b>${esc(cc.phone)}</b></a> ${cpB(cc.phone, "phone")} ${(cc.sources || [])[0] ? srcL(cc.sources[0]) : ""}</div>` : ""}
+      <div class="src">${recent} matched headlines${o.emails?.length || o.phones?.length ? "" : " · " + esc(o.verified_note || "")}${recent ? ` · <button class="linklike" data-outlet="${o.id}">Its headlines ↑</button>` : ""}</div></div></div>`;
   }).join("");
 }
 function intelHTML() {
@@ -922,6 +934,7 @@ document.addEventListener("input", (e) => {
   if (f) { F[f] = f === "days" ? +e.target.value : e.target.value; F.limit = 30; F.area = ""; $("#feed").innerHTML = feedHTML(); }
   if (e.target.id === "own-q") { const q = e.target.value.toLowerCase(); $$("#own-tbl tr[data-own]").forEach(tr => tr.hidden = q && !tr.dataset.own.includes(q)); }
   if (e.target.id === "osearch") $("#olist").innerHTML = outletRows(e.target.value);
+  if (e.target.id === "cgsearch") { const l = e.target.closest(".cg")?.querySelector("#cglist"); if (l) l.innerHTML = congressRows(e.target.value); }
   if (e.target.classList.contains("rebut-text")) { const a = e.target.closest("#return-fire").querySelector(".rebut-mail"); a.href = a.href.replace(/body=[^&]*/, "body=" + enc(e.target.value)); }
 });
 document.addEventListener("change", async (e) => {

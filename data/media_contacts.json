@@ -23,7 +23,8 @@
      "url": "https://www.ap.org/about/news-values-and-principles/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "reuters",
@@ -35,10 +36,18 @@
    "x_handle": "Reuters",
    "x_url": "https://x.com/Reuters",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "tips@reuters.com",
+     "role": "tips",
+     "source_url": "https://www.reuters.com/investigates/special-report/usa-bodies-head/",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "upi",
@@ -55,7 +64,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "abc",
@@ -69,13 +79,20 @@
    "x_handle": "ABC",
    "x_url": "https://x.com/ABC",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "news.tips@abc.com",
+     "role": "tips",
+     "source_url": "https://abcnews.com/US/tip-share-abc-news/story?id=61304290",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [
     {
      "value": "212-456-2828",
      "role": "tips",
      "source_url": "https://abcnews.com/US/tip-share-abc-news/story?id=61304290",
-     "context": "es that may be in the public interest. You can reach us via email at news.tips@abc.com news.tips@abc.com or by phone at (212) 456-2828 with the understanding th"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -92,7 +109,8 @@
      "url": "https://abcnews.com/US/tip-share-abc-news/story?id=61304290"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "cbs",
@@ -106,7 +124,14 @@
    "x_handle": "CBSNews",
    "x_url": "https://x.com/CBSNews",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "investigates@cbsnews.com",
+     "role": "tips",
+     "source_url": "https://help.cbsnews.com/s/article/How-can-I-suggest-a-story-to-CBS-News",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -114,7 +139,8 @@
      "url": "https://www.cbsnews.com/newsletters"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "nbc",
@@ -133,9 +159,22 @@
      "value": "tips@nbcuni.com",
      "role": "tips",
      "source_url": "https://www.nbcnews.com/tips/"
+    },
+    {
+     "value": "contact.nbcnews@nbcuni.com",
+     "role": "feedback",
+     "source_url": "https://www.nbcnews.com/information/nbc-news-info/contact-us-n1232521",
+     "checked": "2026-12-04"
     }
    ],
-   "phones": [],
+   "phones": [
+    {
+     "value": "212-413-6142",
+     "role": "press",
+     "source_url": "https://www.nbcnews.com/information/nbc-news-info/contact-us-n1232521",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "contact",
@@ -154,7 +193,8 @@
      "url": "https://www.nbcnews.com/newsletters"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "pbs",
@@ -173,9 +213,22 @@
      "value": "viewer@pbs.org",
      "role": "feedback",
      "source_url": "https://www.pbs.org/about/about-pbs/contact-information/"
+    },
+    {
+     "value": "viewermail@newshour.org",
+     "role": "feedback",
+     "source_url": "https://www.pbs.org/newshour/about/contact-us",
+     "checked": "2026-12-04"
     }
    ],
-   "phones": [],
+   "phones": [
+    {
+     "value": "703-998-2170",
+     "role": "NewsHour (WETA)",
+     "source_url": "https://www.pbs.org/about/about-pbs/contact-information/pbs-program-contacts/",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "contact",
@@ -194,7 +247,8 @@
      "url": "https://www.pbs.org/newshour/newsletters"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "npr",
@@ -211,7 +265,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "cnn",
@@ -237,7 +292,8 @@
      "url": "https://www.cnn.com/tips/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "fox",
@@ -252,7 +308,14 @@
    "x_url": "https://x.com/FoxNews",
    "x_source": "curated: outlet's official account",
    "emails": [],
-   "phones": [],
+   "phones": [
+    {
+     "value": "888-369-4762",
+     "role": "viewer line",
+     "source_url": "https://www.foxnews.com/contact",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "contact",
@@ -287,7 +350,8 @@
      "url": "https://www.foxnews.com/entertainment/princess-anne-admits-hospital-staff-had-fill-the-blanks-after-suffering-concussion-memory-loss"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "msnow",
@@ -299,7 +363,20 @@
    "x_handle": "MSNOW",
    "x_url": "https://x.com/MSNOW",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "msnowinfo@ms.now",
+     "role": "feedback",
+     "source_url": "https://www.ms.now/information/msnow-info/contact-us-n1301857",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "msnowpress@ms.now",
+     "role": "press",
+     "source_url": "https://www.ms.now/information/msnow-info/contact-us-n1301857",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -311,7 +388,8 @@
      "url": "https://www.ms.now/msnow/msnbccom-digital-contacts-rcna53317"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "cnbc",
@@ -325,10 +403,25 @@
    "x_handle": "CNBC",
    "x_url": "https://x.com/CNBC",
    "x_source": "curated: outlet's official account",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "CNBCtipline@versantmedia.com",
+     "role": "tips",
+     "source_url": "https://www.cnbc.com/news-tips/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "201-735-2622",
+     "role": "main (Englewood Cliffs, NJ)",
+     "source_url": "https://www.cnbc.com/about/",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "newsmax",
@@ -343,9 +436,17 @@
    "x_url": "https://x.com/newsmax",
    "x_source": "curated: outlet's official account",
    "emails": [],
-   "phones": [],
+   "phones": [
+    {
+     "value": "561-686-1165",
+     "role": "company HQ (Boca Raton, FL, SEC filing)",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000121390025018833/ea0232205-1aa1_newsmax.htm",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "nyt",
@@ -359,7 +460,20 @@
    "x_handle": "nytimes",
    "x_url": "https://x.com/nytimes",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "corrections@nytimes.com",
+     "role": "corrections",
+     "source_url": "https://help.nytimes.com/115003870867-Reader-Submissions/115014925288-Submit-a-Letter-to-The-Editor",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "nytnews@nytimes.com",
+     "role": "feedback",
+     "source_url": "https://www.nytimes.com/2025/08/26/pageoneplus/corrections-aug-27-2025.html",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -367,7 +481,8 @@
      "url": "https://www.nytimes.com/tips"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "wsj",
@@ -381,8 +496,28 @@
    "x_handle": "WSJ",
    "x_url": "https://x.com/WSJ",
    "x_source": "curated: outlet's official account",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "wsjcontact@wsj.com",
+     "role": "corrections",
+     "source_url": "https://www.wsj.com/about-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "wsj.ltrs@wsj.com",
+     "role": "letters",
+     "source_url": "https://www.wsj.com/about-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "888-762-5450",
+     "role": "corrections line",
+     "source_url": "https://www.wsj.com/about-us",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "tips",
@@ -393,7 +528,8 @@
      "url": "https://customercenter.wsj.com/contact"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "wapo",
@@ -409,9 +545,17 @@
    "x_url": "https://x.com/washingtonpost",
    "x_source": "curated: outlet's official account",
    "emails": [],
-   "phones": [],
+   "phones": [
+    {
+     "value": "800-477-4679",
+     "role": "reader help line (not the newsroom)",
+     "source_url": "https://helpcenter.washingtonpost.com/hc/en-us/sections/207384087-Contact-the-Newsroom",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "usatoday",
@@ -431,7 +575,8 @@
      "url": "https://cm.usatoday.com/ethical-conduct/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "latimes",
@@ -452,7 +597,14 @@
      "source_url": "https://www.latimes.com/tips/"
     }
    ],
-   "phones": [],
+   "phones": [
+    {
+     "value": "213-237-5000",
+     "role": "main",
+     "source_url": "https://www.latimes.com/about",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "letters",
@@ -499,7 +651,8 @@
      "url": "https://www.latimes.com/newsletters/essential-arts-sign-up"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "politico",
@@ -513,10 +666,31 @@
    "x_handle": "politico",
    "x_url": "https://x.com/politico",
    "x_source": "curated: outlet's official account",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "contactpolitico@politico.com",
+     "role": "corrections",
+     "source_url": "https://www.politico.com/faq",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "newsrelease@politico.com",
+     "role": "press",
+     "source_url": "https://www.politico.com/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "703-647-7999",
+     "role": "main (Arlington, VA)",
+     "source_url": "https://www.politico.com/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "thehill",
@@ -530,10 +704,18 @@
    "x_handle": "thehill",
    "x_url": "https://x.com/thehill",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "editor@thehill.com",
+     "role": "tips",
+     "source_url": "https://support.thehill.com/support/solutions/articles/39000015467-how-do-i-submit-a-correction-request-contact-a-reporter-editor-or-submit-a-news-tip-",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "axios",
@@ -547,10 +729,18 @@
    "x_handle": "axios",
    "x_url": "https://x.com/axios",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "news@axios.com",
+     "role": "tips",
+     "source_url": "https://help.axios.com/hc/en-us/articles/36222531657883-How-can-I-report-an-issue-with-an-Axios-article-or-content",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "dailywire",
@@ -564,7 +754,14 @@
    "x_handle": "realDailyWire",
    "x_url": "https://x.com/realDailyWire",
    "x_source": "https://www.dailywire.com",
-   "emails": [],
+   "emails": [
+    {
+     "value": "press@dailywire.com",
+     "role": "press",
+     "source_url": "https://www.dailywire.com/legal",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -572,7 +769,8 @@
      "url": "https://www.dailywire.com/standards-policies"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "breitbart",
@@ -610,7 +808,8 @@
      "url": "https://www.breitbart.com/send-a-tip/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "huffpost",
@@ -642,7 +841,8 @@
      "url": "https://www.huffpost.com/newsletters"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "vox",
@@ -710,7 +910,8 @@
      "url": "https://www.vox.com/2018/12/7/18113237/ethics-and-guidelines-at-vox-com"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "federalist",
@@ -755,7 +956,8 @@
      "url": "https://thefederalist.com/2026/12/02/chuck-schumer-crushes-democrat-leadership-rebellion/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "nypost",
@@ -788,22 +990,16 @@
    ],
    "phones": [
     {
-     "value": "800-552-7678",
-     "role": "corrections",
-     "source_url": "https://nypost.com/contact/",
-     "context": "indlehelp@nypost.com kindlehelp@nypost.com Home Delivery: customerservice@nypost.com customerservice@nypost.com or call 800-552-7678 PressReader e-Edition: Clic"
-    },
-    {
      "value": "212-930-8288",
      "role": "tips",
      "source_url": "https://nypost.com/contact/",
-     "context": "eader e-Edition: Click here to contact NewspaperDirect Newsroom News Tips: Email tips@nypost.com tips@nypost.com , call 212-930-8288, or use our anonymous form "
+     "checked": "2026-12-04"
     },
     {
      "value": "646-357-3838",
-     "role": "tips",
+     "role": "online editorial",
      "source_url": "https://nypost.com/contact/",
-     "context": "tips@nypost.com , call 212-930-8288, or use our anonymous form Online Editorial: online@nypost.com online@nypost.com or 646-357-3838 Letters to the Editor: lett"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -824,7 +1020,8 @@
      "url": "https://nypost.com/editorial-standards/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "examiner",
@@ -868,7 +1065,8 @@
      "url": "https://www.washingtonexaminer.com/staff-2/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "washtimes",
@@ -883,9 +1081,17 @@
    "x_url": "https://x.com/WashTimes",
    "x_source": "curated: outlet's official account",
    "emails": [],
-   "phones": [],
+   "phones": [
+    {
+     "value": "202-636-3000",
+     "role": "main",
+     "source_url": "https://www.washingtontimes.com/contact-us/",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "dailycaller",
@@ -940,7 +1146,8 @@
      "url": "https://dailycaller.com/contact/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "newsweek",
@@ -964,6 +1171,12 @@
      "value": "feedback@newsweek.com",
      "role": "feedback",
      "source_url": "https://www.newsweek.com/contact"
+    },
+    {
+     "value": "media.inquiries@newsweek.com",
+     "role": "press",
+     "source_url": "https://www.newsweek.com/contact",
+     "checked": "2026-12-04"
     }
    ],
    "phones": [
@@ -971,7 +1184,7 @@
      "value": "646-867-7100",
      "role": "newsroom",
      "source_url": "https://www.newsweek.com/contact",
-     "context": "lly within 48 hours. Questions can also be sent by mail to Newsweek, One World Trade, New York, NY 10007 or by phone at +1.646.867.7100. Editorial Team Editoria"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -992,7 +1205,8 @@
      "url": "https://www.newsweek.com/turning-point-usa-denies-mass-layoffs-as-multiple-staffers-announce-exit-12794764"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "time",
@@ -1032,7 +1246,8 @@
      "url": "https://time.com/time-masthead/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "atlantic",
@@ -1046,10 +1261,25 @@
    "x_handle": "theatlantic",
    "x_url": "https://x.com/theatlantic",
    "x_source": "https://www.theatlantic.com/press-releases/",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "letters@theatlantic.com",
+     "role": "letters",
+     "source_url": "https://cdn.theatlantic.com/media/magazine/pdfs/202609.pdf",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "202-266-6000",
+     "role": "main / general inquiries",
+     "source_url": "https://support.theatlantic.com/hc/en-us/articles/360011517854-How-to-contact-The-Atlantic-about-print-magazine-delivery-and-subscriptions",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "bloomberg",
@@ -1064,7 +1294,20 @@
    "x_handle": "business",
    "x_url": "https://x.com/business",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "standards@bloomberg.net",
+     "role": "corrections",
+     "source_url": "https://www.bloomberg.com/help/question/submit-feedback-news-coverage/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "inquiry1@bloomberg.net",
+     "role": "press",
+     "source_url": "https://www.bloomberg.com/company/press-contacts/",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -1072,7 +1315,8 @@
      "url": "https://www.bloomberg.com/tips/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "forbes",
@@ -1086,15 +1330,36 @@
    "x_handle": "Forbes",
    "x_url": "https://x.com/Forbes",
    "x_source": "curated: outlet's official account",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "corrections@forbes.com",
+     "role": "corrections",
+     "source_url": "https://help.forbes.com/support/solutions/articles/73000602658-corrections",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "PR@forbes.com",
+     "role": "press",
+     "source_url": "https://help.forbes.com/support/solutions/articles/73000602668-journalists-working-on-a-story-about-forbes-",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "212-620-1887",
+     "role": "press / media inquiries",
+     "source_url": "https://help.forbes.com/support/solutions/articles/73000602668-journalists-working-on-a-story-about-forbes-",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "contact",
      "url": "https://www.forbes.com/contact/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "bi",
@@ -1120,7 +1385,14 @@
      "source_url": "https://www.businessinsider.com/secure-news-tips"
     }
    ],
-   "phones": [],
+   "phones": [
+    {
+     "value": "646-376-6000",
+     "role": "main",
+     "source_url": "https://www.businessinsider.com/contact",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "contact",
@@ -1151,7 +1423,8 @@
      "url": "https://www.businessinsider.com/category/corrections"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "csm",
@@ -1175,9 +1448,9 @@
    "phones": [
     {
      "value": "617-450-2300",
-     "role": "newsroom",
+     "role": "editorial feedback",
      "source_url": "https://www.csmonitor.com/About/Contact",
-     "context": "ll us at 1-800-456-2220 (Monday-Friday, 9:00 a.m. to 5:30 p.m. ET); for editorial feedback and site access issues, call 617-450-2300 (during the summer through "
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -1198,7 +1471,8 @@
      "url": "https://www.csmonitor.com/World/Middle-East/2026/1204/turkey-erdogan-regional-power-leadership-iran"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "semafor",
@@ -1212,7 +1486,14 @@
    "x_handle": "semafor",
    "x_url": "https://x.com/semafor",
    "x_source": "curated: outlet's official account",
-   "emails": [],
+   "emails": [
+    {
+     "value": "newsroom@semafor.com",
+     "role": "feedback",
+     "source_url": "https://www.semafor.com/about",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -1220,7 +1501,8 @@
      "url": "https://www.semafor.com/newsletters"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "nationalreview",
@@ -1234,8 +1516,28 @@
    "x_handle": "NRO",
    "x_url": "https://x.com/NRO",
    "x_source": "https://www.nationalreview.com",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "webmaster@nationalreview.com",
+     "role": "feedback",
+     "source_url": "https://helpcenter.nationalreview.com/hc/en-us/articles/53396636920212-How-do-I-contact-National-Review-by-email",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "letters@nationalreview.com",
+     "role": "letters",
+     "source_url": "https://helpcenter.nationalreview.com/hc/en-us/articles/53396636920212-How-do-I-contact-National-Review-by-email",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "212-679-7330",
+     "role": "New York editorial office",
+     "source_url": "https://www.nationalreview.com/masthead",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "letters",
@@ -1258,7 +1560,8 @@
      "url": "https://www.nationalreview.com/the-morning-jolt/john-wayne-airport-renaming-a-monument-to-the-left-s-double-standards"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "reason",
@@ -1294,7 +1597,8 @@
      "url": "https://reason.com/media-contact/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "dailysignal",
@@ -1311,7 +1615,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "blaze",
@@ -1349,7 +1654,8 @@
      "url": "https://www.theblaze.com/u/theblazestaff"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "motherjones",
@@ -1368,9 +1674,22 @@
      "value": "press@motherjones.com",
      "role": "press",
      "source_url": "https://www.motherjones.com/contact/"
+    },
+    {
+     "value": "standards@cir.org",
+     "role": "corrections",
+     "source_url": "https://www.motherjones.com/about/editorial-standards-and-practices/",
+     "checked": "2026-12-04"
     }
    ],
-   "phones": [],
+   "phones": [
+    {
+     "value": "415-321-1700",
+     "role": "main office",
+     "source_url": "https://www.motherjones.com/contact/",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "contact",
@@ -1401,7 +1720,8 @@
      "url": "https://www.motherjones.com/about/staff/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "intercept",
@@ -1420,6 +1740,12 @@
      "value": "tips@theintercept.com",
      "role": "tips",
      "source_url": "https://theintercept.com/source/"
+    },
+    {
+     "value": "press@theintercept.com",
+     "role": "press",
+     "source_url": "https://theintercept.com/about/",
+     "checked": "2026-12-04"
     }
    ],
    "phones": [],
@@ -1433,7 +1759,8 @@
      "url": "https://theintercept.com/newsletter/?campaign=web_footer"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "propublica",
@@ -1447,13 +1774,26 @@
    "x_handle": "propublica",
    "x_url": "https://x.com/propublica",
    "x_source": "https://www.propublica.org/contact",
-   "emails": [],
+   "emails": [
+    {
+     "value": "feedback@propublica.org",
+     "role": "corrections",
+     "source_url": "https://www.propublica.org/contact",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [
     {
+     "value": "212-514-5250",
+     "role": "main",
+     "source_url": "https://www.propublica.org/contact",
+     "checked": "2026-12-04"
+    },
+    {
      "value": "917-512-0201",
-     "role": "tips",
+     "role": "tips (Signal / call)",
      "source_url": "https://www.propublica.org/tips/",
-     "context": "location. One or more of your responses was too long. Reach Out to Us Using Signal Our general tips number on Signal is 917-512-0201 . Signal is a messaging app"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -1502,7 +1842,8 @@
      "url": "https://www.propublica.org/code-of-ethics"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "newyorker",
@@ -1550,7 +1891,8 @@
      "url": "https://www.newyorker.com/newsletter"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "salon",
@@ -1564,7 +1906,14 @@
    "x_handle": "Salon",
    "x_url": "https://x.com/Salon",
    "x_source": "https://www.salon.com",
-   "emails": [],
+   "emails": [
+    {
+     "value": "readermail@salon.com",
+     "role": "corrections",
+     "source_url": "https://www.salon.com/about/contact",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [],
    "pages": [
     {
@@ -1576,7 +1925,8 @@
      "url": "https://www.salon.com/about/staff"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "oan",
@@ -1593,7 +1943,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "epoch",
@@ -1605,13 +1956,20 @@
    "x_handle": "EpochTimes",
    "x_url": "https://x.com/EpochTimes",
    "x_source": "https://www.theepochtimes.com",
-   "emails": [],
+   "emails": [
+    {
+     "value": "inquiries@epochtimes.com",
+     "role": "press",
+     "source_url": "https://www.theepochtimes.com",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [
     {
      "value": "929-206-4742",
-     "role": "newsroom",
+     "role": "tips (Signal)",
      "source_url": "https://www.theepochtimes.com/tips",
-     "context": "tact us. There are several ways to get information and documents to our editorial team. Signal App Add The Epoch Times: 929-206-4742 Signal is a text messaging "
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -1644,7 +2002,8 @@
      "url": "https://www.theepochtimes.com/bright/leadership"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "bostonglobe",
@@ -1668,14 +2027,20 @@
      "value": "communications@bostonglobemedia.com",
      "role": "press",
      "source_url": "https://www.bostonglobe.com/contact/?p1=BGMenu_Sections"
+    },
+    {
+     "value": "feedback@boston.com",
+     "role": "feedback",
+     "source_url": "https://www.bostonglobe.com/about/",
+     "checked": "2026-12-04"
     }
    ],
    "phones": [
     {
      "value": "617-929-3100",
-     "role": "tips",
+     "role": "tips / newsroom",
      "source_url": "https://www.bostonglobe.com/contact/?p1=BGMenu_Sections",
-     "context": "Not every idea will receive a response, but every submission is reviewed. Get in Touch Email: newstip@globe.com Phone: 617-929-3100 Reporter Directory: Find a r"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -1708,7 +2073,8 @@
      "url": "https://www.bostonglobe.com/newsletters/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "inquirer",
@@ -1754,7 +2120,8 @@
      "url": "https://www.inquirer.com/confidential-tips/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "seattletimes",
@@ -1773,26 +2140,32 @@
      "value": "letters@seattletimes.com",
      "role": "letters",
      "source_url": "https://www.seattletimes.com/opinion/letters-to-the-editor/"
+    },
+    {
+     "value": "corrections@seattletimes.com",
+     "role": "corrections",
+     "source_url": "https://www.seattletimes.com/help/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "newstips@seattletimes.com",
+     "role": "tips",
+     "source_url": "https://www.seattletimes.com/help/",
+     "checked": "2026-12-04"
     }
    ],
    "phones": [
     {
-     "value": "206-464-2558",
-     "role": "newsroom",
-     "source_url": "https://www.seattletimes.com/newsroom-staff/",
-     "context": ".464.2450. achristnovich@seattletimes.com achristnovich@seattletimes.com . Twitter: @anne_c_1234 . Newsroom Producers , 206.464.2558. Jeff Albertson , metro pro"
-    },
-    {
-     "value": "206-464-2304",
-     "role": "newsroom",
-     "source_url": "https://www.seattletimes.com/newsroom-staff/",
-     "context": "istnovich@seattletimes.com . Twitter: @anne_c_1234 . Newsroom Producers , 206.464.2558. Jeff Albertson , metro producer 206.464.2304. jalbertson@seattletimes.co"
-    },
-    {
      "value": "206-464-2204",
-     "role": "newsroom",
+     "role": "metro desk",
      "source_url": "https://www.seattletimes.com/newsroom-staff/",
-     "context": "er anlim@seattletimes.com anlim@seattletimes.com . Local News LOCAL NEWS HOME | TRANSPORTATION | EDUCATION Metro Desk , 206.464.2204. Zachariah Bryan , law and "
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "206-464-2558",
+     "role": "newsroom producers",
+     "source_url": "https://www.seattletimes.com/newsroom-staff/",
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -1813,7 +2186,8 @@
      "url": "https://www.seattletimes.com/newsroom-staff/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "startribune",
@@ -1827,10 +2201,25 @@
    "x_handle": "StarTribune",
    "x_url": "https://x.com/StarTribune",
    "x_source": "curated: outlet's official account",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "corrections@startribune.com",
+     "role": "corrections",
+     "source_url": "https://www.startribunecompany.com/contact-us/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "612-673-4414",
+     "role": "general news",
+     "source_url": "https://www.startribunecompany.com/contact-us/",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": false
   },
   {
    "id": "tbtimes",
@@ -1868,7 +2257,8 @@
      "url": "https://www.tampabay.com/send-us-your-news-tips/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": true
   },
   {
    "id": "chicagotribune",
@@ -1898,7 +2288,8 @@
      "url": "https://www.chicagotribune.com/opinion/letters-to-the-editor/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "denverpost",
@@ -1925,21 +2316,15 @@
    "phones": [
     {
      "value": "303-954-1010",
-     "role": "newsroom",
+     "role": "switchboard",
      "source_url": "https://www.denverpost.com/contact-us/",
-     "context": "Rodgers? Holiday Lights map: Submit your home \ud83c\udf84 Home Contact Us How to contact The Denver Post Denver Post Switchboard: 303-954-1010 Toll-free number: 1-800-336"
+     "checked": "2026-12-04"
     },
     {
      "value": "800-336-7678",
-     "role": "newsroom",
+     "role": "toll-free",
      "source_url": "https://www.denverpost.com/contact-us/",
-     "context": "bmit your home \ud83c\udf84 Home Contact Us How to contact The Denver Post Denver Post Switchboard: 303-954-1010 Toll-free number: 1-800-336-7678 Denver Post Membership an"
-    },
-    {
-     "value": "303-832-3232",
-     "role": "newsroom",
-     "source_url": "https://www.denverpost.com/contact-us/",
-     "context": "Post Denver Post Switchboard: 303-954-1010 Toll-free number: 1-800-336-7678 Denver Post Membership and Delivery Issues: 303-832-3232 Denver Post Newsroom: 303-9"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -1972,7 +2357,8 @@
      "url": "https://www.denverpost.com/ethics-policy/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "orlandosentinel",
@@ -1994,9 +2380,9 @@
    "phones": [
     {
      "value": "407-420-5000",
-     "role": "tips",
+     "role": "general newsroom",
      "source_url": "https://www.orlandosentinel.com/contact-us/",
-     "context": "com classified_legal@orlandosentinel.com or 407-420-5160 Place an Ad Newsroom Directory The general telephone number is 407-420-5000. Have a tip for a good news"
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -2021,7 +2407,8 @@
      "url": "https://www.orlandosentinel.com/news-tip/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "sfchronicle",
@@ -2069,7 +2456,8 @@
      "url": "https://www.sfchronicle.com/standards/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "houstonchronicle",
@@ -2088,14 +2476,7 @@
      "source_url": "https://www.houstonchronicle.com/newsroom_contacts/"
     }
    ],
-   "phones": [
-    {
-     "value": "713-362-7211",
-     "role": "newsroom",
-     "source_url": "https://marketing.houstonchronicle.com/contact/",
-     "context": "learn more Houston chronicle newsroom: CLICK HERE for newsroom contacts houston chronicle subscription questions: Call: 713-362-7211 Email: help@houstonchronicl"
-    }
-   ],
+   "phones": [],
    "pages": [
     {
      "role": "contact",
@@ -2142,7 +2523,8 @@
      "url": "https://www.houstonchronicle.com/standards/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "dallasnews",
@@ -2206,7 +2588,8 @@
      "url": "https://www.dallasnews.com/business/local-companies/2017/09/01/have-a-news-tip-for-us-submit-it-here/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "ajc",
@@ -2221,7 +2604,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "miamiherald",
@@ -2236,7 +2620,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "freep",
@@ -2251,7 +2636,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "azcentral",
@@ -2266,7 +2652,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "baltsun",
@@ -2298,21 +2685,9 @@
    "phones": [
     {
      "value": "410-332-6100",
-     "role": "tips",
+     "role": "news tips",
      "source_url": "https://www.baltimoresun.com/contact/",
-     "context": "hone numbers. To give The Sun newsroom a general tip, email newstips@baltimoresun.com newstips@baltimoresun.com or call 410-332-6100. To submit a news release, "
-    },
-    {
-     "value": "410-539-7700",
-     "role": "newsroom",
-     "source_url": "https://www.baltimoresun.com/contact/",
-     "context": "r listed in this directory, or send the newsroom a fax to 410-332-6455. To submit a classified ad or death notice, call 410-539-7700. To license Sun content suc"
-    },
-    {
-     "value": "443-692-9011",
-     "role": "corrections",
-     "source_url": "https://www.baltimoresun.com/contact/",
-     "context": "ther customer service issues, including questions about your subscription or delivery or website technical issues, call 443-692-9011. Corrections and feedback: "
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -2341,7 +2716,8 @@
      "url": "https://www.baltimoresun.com/2026/12/04/inner-harbor-development-letter/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "sdut",
@@ -2363,6 +2739,12 @@
      "value": "readers.rep@sduniontribune.com",
      "role": "corrections",
      "source_url": "https://www.sandiegouniontribune.com/contact-newsroom/"
+    },
+    {
+     "value": "local@sduniontribune.com",
+     "role": "feedback",
+     "source_url": "https://www.sandiegouniontribune.com/about/",
+     "checked": "2026-12-04"
     }
    ],
    "phones": [
@@ -2370,19 +2752,19 @@
      "value": "619-293-1211",
      "role": "newsroom",
      "source_url": "https://www.sandiegouniontribune.com/about/",
-     "context": "8 a.m. \u2013 11 a.m. Sunday Contact Customer Service Online self-service: Manage your account To contact the newsroom Call: (619) 293-1211 Email: local@sduniontribu"
-    },
-    {
-     "value": "619-299-3131",
-     "role": "newsroom",
-     "source_url": "https://www.sandiegouniontribune.com/about/",
-     "context": ": classifieds@sduniontribune.com classifieds@sduniontribune.com Hours: 8:30 a.m.-5 p.m. Monday-Friday Main office Call: (619) 299-3131 Email: customer.service@s"
+     "checked": "2026-12-04"
     },
     {
      "value": "619-293-1525",
-     "role": "corrections",
+     "role": "readers' rep (corrections)",
      "source_url": "https://www.sandiegouniontribune.com/contact-newsroom/",
-     "context": ": (619) 293-1211 Corrections, complaints E-mail: readers.rep@sduniontribune.com readers.rep@sduniontribune.com | Phone: (619) 293-1525 Editor\u2019s Office Lora Cica"
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "619-299-3131",
+     "role": "main office",
+     "source_url": "https://www.sandiegouniontribune.com/about/",
+     "checked": "2026-12-04"
     }
    ],
    "pages": [
@@ -2411,7 +2793,8 @@
      "url": "https://www.sandiegouniontribune.com/2024/07/17/corrections-heres-how-to-report-an-error-in-the-san-diego-union-tribune/"
     }
    ],
-   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url."
+   "verified_note": "Contacts machine-extracted from the outlet's own pages listed in source_url.",
+   "form_only": false
   },
   {
    "id": "jaxtu",
@@ -2426,7 +2809,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   },
   {
    "id": "staugrecord",
@@ -2441,7 +2825,8 @@
    "emails": [],
    "phones": [],
    "pages": [],
-   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly."
+   "verified_note": "Outlet's site blocks automated checks; use its homepage/contact page directly.",
+   "form_only": true
   }
  ]
 }

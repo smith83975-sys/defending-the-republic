@@ -502,6 +502,88 @@
    "clauses": [
     "preamble",
     "am14"
+   ],
+   "contacts": [
+    {
+     "id": "cmpd",
+     "org": "Charlotte-Mecklenburg Police Department",
+     "emails": [
+      {
+       "value": "CMPDPIO@cmpd.org",
+       "role": "public information office",
+       "source_url": "https://www.charlottenc.gov/cmpd/Our-Organization",
+       "checked": "2026-12-04"
+      }
+     ],
+     "phones": [
+      {
+       "value": "704-336-7600",
+       "role": "headquarters",
+       "source_url": "https://www.charlottenc.gov/cmpd/Our-Organization",
+       "checked": "2026-12-04"
+      }
+     ],
+     "web": "https://www.charlottenc.gov/cmpd",
+     "form_only": false
+    },
+    {
+     "id": "meck-da",
+     "org": "Mecklenburg County District Attorney's Office (NC Prosecutorial District 26)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "704-686-0700",
+       "role": "main",
+       "source_url": "https://charmeckda.com/",
+       "checked": "2026-12-04"
+      }
+     ],
+     "web": "https://charmeckda.com/",
+     "form_only": true
+    },
+    {
+     "id": "usao-wdnc",
+     "org": "U.S. Attorney's Office, Western District of North Carolina",
+     "emails": [],
+     "phones": [
+      {
+       "value": "704-344-6222",
+       "role": "Charlotte main",
+       "source_url": "https://www.justice.gov/usao-wdnc/contact-us",
+       "checked": "2026-12-04"
+      },
+      {
+       "value": "828-271-4661",
+       "role": "Asheville main",
+       "source_url": "https://www.justice.gov/usao-wdnc/contact-us",
+       "checked": "2026-12-04"
+      }
+     ],
+     "web": "https://www.justice.gov/usao-wdnc/contact-us",
+     "form_only": true
+    },
+    {
+     "id": "cats",
+     "org": "Charlotte Area Transit System (CATS)",
+     "emails": [
+      {
+       "value": "telltransit@charlottenc.gov",
+       "role": "customer service",
+       "source_url": "https://www.charlottenc.gov/CATS/Get-to-Know-CATS",
+       "checked": "2026-12-04"
+      }
+     ],
+     "phones": [
+      {
+       "value": "704-336-7433",
+       "role": "customer service call center",
+       "source_url": "https://www.charlottenc.gov/CATS/Get-to-Know-CATS/Customer-Service",
+       "checked": "2026-12-04"
+      }
+     ],
+     "web": "https://www.charlottenc.gov/CATS",
+     "form_only": false
+    }
    ]
   },
   {
@@ -1010,30 +1092,81 @@
    ],
    "contacts": [
     {
-     "org": "NYPD, Office of the Deputy Commissioner, Public Information (media and records of the case)",
-     "phone": "646-610-6700",
-     "email": "dcpi@nypd.org",
+     "id": "nypd-dcpi",
+     "org": "NYPD, Deputy Commissioner, Public Information (DCPI)",
+     "emails": [
+      {
+       "value": "dcpi@nypd.org",
+       "role": "media",
+       "source_url": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page",
+       "checked": "2026-12-04"
+      }
+     ],
+     "phones": [
+      {
+       "value": "646-610-6700",
+       "role": "media",
+       "source_url": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page",
+       "checked": "2026-12-04"
+      },
+      {
+       "value": "646-610-5000",
+       "role": "general",
+       "source_url": "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page",
+       "checked": "2026-12-04"
+      }
+     ],
      "web": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page",
-     "source": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page"
+     "form_only": false
     },
     {
-     "org": "NYPD general inquiries and Crime Stoppers",
-     "phone": "646-610-5000 · Crime Stoppers 800-577-TIPS",
-     "web": "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page",
-     "source": "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page"
-    },
-    {
-     "org": "Brooklyn District Attorney's Office (Eric Gonzalez)",
-     "phone": "718-250-2000 · Action Center 718-250-2340",
-     "address": "350 Jay Street, Brooklyn, NY 11201",
+     "id": "bk-da",
+     "org": "Brooklyn District Attorney's Office",
+     "emails": [
+      {
+       "value": "PressOffice@brooklynda.org",
+       "role": "media",
+       "source_url": "https://www.brooklynda.org/socialmedia/",
+       "checked": "2026-12-04"
+      },
+      {
+       "value": "DAAction@brooklynda.org",
+       "role": "action center",
+       "source_url": "https://www.brooklynda.org/das-action-center/",
+       "checked": "2026-12-04"
+      }
+     ],
+     "phones": [
+      {
+       "value": "718-250-2300",
+       "role": "media",
+       "source_url": "https://www.brooklynda.org/newsroom/",
+       "checked": "2026-12-04"
+      },
+      {
+       "value": "718-250-2340",
+       "role": "action center",
+       "source_url": "https://www.brooklynda.org/newsroom/",
+       "checked": "2026-12-04"
+      }
+     ],
      "web": "https://www.brooklynda.org/",
-     "source": "https://a856-gbol.nyc.gov/GBOLWebsite/GreenBook/Details?orgId=43"
+     "form_only": false
     },
     {
-     "org": "MTA (New York City Transit): report an unsafe condition or give feedback",
-     "phone": "511 (say \"Subways and Buses\")",
-     "web": "https://www.mta.info/safety-and-security",
-     "source": "https://www.mta.info/contact-us"
+     "id": "mta",
+     "org": "MTA Media Relations",
+     "emails": [],
+     "phones": [
+      {
+       "value": "212-878-7440",
+       "role": "media relations (24/7)",
+       "source_url": "https://www.mta.info/agency/media-relations",
+       "checked": "2026-12-04"
+      }
+     ],
+     "web": "https://www.mta.info/contact-us",
+     "form_only": true
     }
    ],
    "action": {

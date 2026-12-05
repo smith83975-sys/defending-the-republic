@@ -6,8 +6,28 @@
    "id": "tx-dps",
    "name": "Texas Department of Public Safety",
    "jurisdiction": "Texas",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "media@dps.texas.gov",
+     "role": "media",
+     "source_url": "https://www.dps.texas.gov/news/press-releases",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "(512) 424-2080",
+     "role": "media",
+     "source_url": "https://www.dps.texas.gov/news/press-releases",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "(512) 424-2000",
+     "role": "headquarters",
+     "source_url": "https://www.dps.texas.gov/section/media-and-communications-office/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "homepage",
@@ -55,8 +75,22 @@
    "id": "austin-pd",
    "name": "Austin Police Department",
    "jurisdiction": "Austin, TX",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "police3@austintexas.gov",
+     "role": "public information office",
+     "source_url": "https://www.austintexas.gov/police/public-information-office",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "512-974-5017",
+     "role": "public information office",
+     "source_url": "https://www.austintexas.gov/police/news/austin-police-ask-community-help-addressing-vehicle-burglaries-east-austin",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "homepage",
@@ -107,45 +141,15 @@
    "emails": [],
    "phones": [
     {
-     "value": "(781) 231-4010",
-     "role": "records",
-     "context": "- SueAnn Cheung. VSO Admin - Nancy Stead. Office telephone -",
-     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "value": "781-941-1199",
+     "role": "police business / non-emergency",
+     "source_url": "https://sauguspd.com/contact-us/",
      "checked": "2026-12-04"
     },
     {
-     "value": "(978) 542-1704",
-     "role": "records",
-     "context": " Plot Plan? Please contact the Registry of Deeds in Salem at",
-     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(781) 231-4135",
-     "role": "records",
-     "context": "water bills? Please call the Collectors/Treasurers office at",
-     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(781) 231-4137",
-     "role": "records",
-     "context": "ease call the Collectors/Treasurers office at 781-231-4135 /",
-     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(781) 231-4104",
-     "role": "records",
-     "context": "ntact Us Ellen Schena Town Clerk Contact Ellen Schena Phone:",
-     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(781) 231-4103",
-     "role": "records",
-     "context": "ie Hardy Assistant Town Clerk Contact Stephanie Hardy Phone:",
-     "source_url": "https://www.saugus-ma.gov/184/Town-Clerk",
+     "value": "781-231-4037",
+     "role": "anonymous tip line",
+     "source_url": "https://sauguspd.com/",
      "checked": "2026-12-04"
     }
    ],
@@ -175,8 +179,28 @@
    "id": "jpso",
    "name": "Jefferson Parish Sheriff's Office",
    "jurisdiction": "Jefferson Parish, LA",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "pio2@jpso.com",
+     "role": "public information office",
+     "source_url": "https://jpso.com/m/directory",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "504-363-5641",
+     "role": "public information office",
+     "source_url": "https://jpso.com/m/directory",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "504-363-5500",
+     "role": "administrative",
+     "source_url": "https://www.jpso.com/304/Addresses-Emails",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
    "social": [],
    "checked": "2026-12-04",
@@ -213,7 +237,20 @@
    "name": "Louisiana State Police",
    "jurisdiction": "Louisiana",
    "emails": [],
-   "phones": [],
+   "phones": [
+    {
+     "value": "225-925-6202",
+     "role": "public affairs",
+     "source_url": "https://lsp.org/about/leadershipsections/superintendent/strategic-support/public-affairs-section/public-affairs-staff/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "225-925-6006",
+     "role": "headquarters",
+     "source_url": "https://lsp.org/about/contact-info/",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [
     {
      "role": "homepage",
@@ -260,13 +297,25 @@
    "id": "pasco-so",
    "name": "Pasco Sheriff's Office",
    "jurisdiction": "Pasco County, FL",
-   "emails": [],
+   "emails": [
+    {
+     "value": "pio@pascosheriff.org",
+     "role": "public information office",
+     "source_url": "https://news.pascosheriff.com/contact-us/",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [
     {
-     "value": "(727) 847-5878",
-     "role": "homepage",
-     "context": "istration Office 8661 Citizens Dr. New Port Richey, FL 34654",
-     "source_url": "https://pascosheriff.com/",
+     "value": "727-847-5878",
+     "role": "non-emergency",
+     "source_url": "https://pascosheriff.com/contact/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "1-800-706-2488",
+     "role": "crime tips line",
+     "source_url": "https://pascosheriff.com/contact/",
      "checked": "2026-12-04"
     }
    ],
@@ -314,52 +363,17 @@
    "jurisdiction": "Los Angeles County, CA",
    "emails": [
     {
-     "value": "inspectorgeneral@oig.lacounty.gov",
-     "role": "oversight",
-     "source_url": "https://oig.lacounty.gov/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "executiveoffice@bos.lacounty.gov",
-     "role": "elected",
-     "source_url": "https://bos.lacounty.gov/",
+     "value": "SHBNewsroom@lasd.org",
+     "role": "sheriff's information bureau (newsroom)",
+     "source_url": "http://shq.lasdnews.net/content/uoa/SDM/SDMCalling911.pdf",
      "checked": "2026-12-04"
     }
    ],
    "phones": [
     {
-     "value": "(213) 974-6100",
-     "role": "oversight",
-     "context": "Office of Inspector General Skip to main content",
-     "source_url": "https://oig.lacounty.gov/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(213) 253-5678",
-     "role": "oversight",
-     "context": "th respect to the Sheriff\u2019s Department. Skip to main content",
-     "source_url": "https://coc.lacounty.gov/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(213) 974-1411",
-     "role": "elected",
-     "context": "Los Angeles Board of Supervisors > Home Skip to main content",
-     "source_url": "https://bos.lacounty.gov/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(213) 620-0636",
-     "role": "elected",
-     "context": "Los Angeles, CA 90012 Phone: (213) 974-1411 Main Fax Number:",
-     "source_url": "https://bos.lacounty.gov/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(213) 974-1471",
-     "role": "elected",
-     "context": "11 Main Fax Number: (213) 620-0636 Assessment Appeals Board:",
-     "source_url": "https://bos.lacounty.gov/",
+     "value": "213-229-1700",
+     "role": "sheriff's information bureau (newsroom)",
+     "source_url": "http://shq.lasdnews.net/content/uoa/SDM/SDMCalling911.pdf",
      "checked": "2026-12-04"
     }
    ],
@@ -437,53 +451,23 @@
    "jurisdiction": "San Francisco, CA",
    "emails": [
     {
-     "value": "sfpd.commission@sfgov.org",
-     "role": "oversight",
-     "source_url": "https://www.sf.gov/departments--police-commission",
+     "value": "sfpdmediarelations@sfgov.org",
+     "role": "media relations",
+     "source_url": "https://www.sanfranciscopolice.org/media-relations-unit",
      "checked": "2026-12-04"
     }
    ],
    "phones": [
     {
-     "value": "(415) 553-0123",
-     "role": "homepage",
-     "context": "r Medical Emergencies within San Francisco) Non-Emergency 1-",
-     "source_url": "https://www.sanfranciscopolice.org/",
+     "value": "1-415-837-7395",
+     "role": "media relations",
+     "source_url": "https://www.sanfranciscopolice.org/media-relations-unit",
      "checked": "2026-12-04"
     },
     {
-     "value": "(415) 575-4444",
-     "role": "homepage",
-     "context": "ints). City Services & Questions 3-1-1 Anonymous Tip Line 1-",
-     "source_url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(415) 671-2300",
-     "role": "homepage",
-     "context": "community. Learn more Contact Your Police Station Bayview 1-",
-     "source_url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(415) 315-2400",
-     "role": "homepage",
-     "context": "ontact Your Police Station Bayview 1-415-671-2300 Central 1-",
-     "source_url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(415) 837-7000",
-     "role": "homepage",
-     "context": "reet San Francisco, CA 94158 Get Directions General Phone 1-",
-     "source_url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(415) 837-7070",
-     "role": "oversight",
-     "context": "sco , CA 94158 Get directions Phone Police Commission Office",
-     "source_url": "https://www.sf.gov/departments--police-commission",
+     "value": "1-415-553-0123",
+     "role": "non-emergency",
+     "source_url": "https://www.sanfranciscopolice.org/strategic-communications",
      "checked": "2026-12-04"
     }
    ],
@@ -554,13 +538,19 @@
    "id": "fbi-ucr",
    "name": "FBI Uniform Crime Reporting (UCR) Program / CJIS Division",
    "jurisdiction": "United States",
-   "emails": [],
+   "emails": [
+    {
+     "value": "ucr@fbi.gov",
+     "role": "UCR program",
+     "source_url": "https://ucr.fbi.gov/ucr-program-contacts",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [
     {
-     "value": "(202) 324-3000",
-     "role": "contact_form",
-     "context": "rmation: fbijobs.gov The National Press Office (news media):",
-     "source_url": "https://www.fbi.gov/contact-us",
+     "value": "304-625-4830",
+     "role": "UCR program (CJIS)",
+     "source_url": "https://ucr.fbi.gov/ucr-program-contacts",
      "checked": "2026-12-04"
     }
    ],
@@ -606,48 +596,31 @@
    "id": "ag-tx",
    "name": "Texas Attorney General",
    "jurisdiction": "Texas",
-   "emails": [],
+   "emails": [
+    {
+     "value": "communications@oag.texas.gov",
+     "role": "press",
+     "source_url": "https://www.texasattorneygeneral.gov/newsroom",
+     "checked": "2026-12-04"
+    }
+   ],
    "phones": [
     {
-     "value": "(800) 252-8014",
-     "role": "state_ag",
-     "context": "eral would like to hear from you. Child Support Chat With Us",
+     "value": "512-463-2050",
+     "role": "press office",
+     "source_url": "https://www.txdirectory.com/online/abc/detail.php?id=67",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "512-463-2100",
+     "role": "main switchboard",
      "source_url": "https://www.texasattorneygeneral.gov/contact-us",
      "checked": "2026-12-04"
     },
     {
-     "value": "(800) 983-9933",
-     "role": "state_ag",
-     "context": "es You can get help from CVC staff: Mon. - Fri. 8am - 5pm CT",
-     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(512) 936-1200",
-     "role": "state_ag",
-     "context": "help from CVC staff: Mon. - Fri. 8am - 5pm CT (800) 983-9933",
-     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(877) 673-6839",
-     "role": "state_ag",
-     "context": "36-1200 Help Center Open Government Open Government Hotline:",
-     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(512) 463-2100",
-     "role": "state_ag",
-     "context": ": (877) 673-6839 Reach Us By Phone or Email Main Switchboard",
-     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(800) 252-8011",
-     "role": "state_ag",
-     "context": "r Email Main Switchboard 512-463-2100 or Constituent Affairs",
-     "source_url": "https://www.texasattorneygeneral.gov/contact-us",
+     "value": "877-673-6839",
+     "role": "open government hotline",
+     "source_url": "https://www.txdirectory.com/online/abc/detail.php?id=67",
      "checked": "2026-12-04"
     }
    ],
@@ -677,8 +650,28 @@
    "id": "ag-ma",
    "name": "Massachusetts Attorney General",
    "jurisdiction": "Massachusetts",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "agorecordsaccessofficer@mass.gov",
+     "role": "records access officer",
+     "source_url": "https://www.mass.gov/how-to/submit-a-public-records-request-with-the-attorney-generals-office",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "617-727-2543",
+     "role": "press office",
+     "source_url": "https://www.mass.gov/news/ag-campbell-secures-16-million-for-massachusetts-in-multi-state-settlement-with-pharmaceutical-company",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "617-727-2200",
+     "role": "main / records",
+     "source_url": "https://www.mass.gov/how-to/submit-a-public-records-request-with-the-attorney-generals-office",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
    "social": [],
    "checked": "2026-12-04",
@@ -696,53 +689,29 @@
    "jurisdiction": "Louisiana",
    "emails": [
     {
+     "value": "constituentservices@ag.louisiana.gov",
+     "role": "constituent services",
+     "source_url": "https://ag.louisiana.gov/Contact",
+     "checked": "2026-12-04"
+    },
+    {
      "value": "publicrecords@ag.louisiana.gov",
-     "role": "state_ag",
-     "source_url": "https://www.ag.state.la.us/Contact",
+     "role": "public records",
+     "source_url": "https://ag.louisiana.gov/",
      "checked": "2026-12-04"
     }
    ],
    "phones": [
     {
-     "value": "(225) 326-6079",
-     "role": "state_ag",
-     "context": " Rouge, LA 70802 Post Office Box 94005 Baton Rouge, LA 70804",
-     "source_url": "https://www.ag.state.la.us/Contact",
+     "value": "225-326-6079",
+     "role": "main",
+     "source_url": "https://ag.louisiana.gov/Contact",
      "checked": "2026-12-04"
     },
     {
-     "value": "(877) 297-0995",
-     "role": "state_ag",
-     "context": "802 Post Office Box 94005 Baton Rouge, LA 70804 225-326-6079",
-     "source_url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(225) 588-9756",
-     "role": "state_ag",
-     "context": "ne 225-326-6200 FAX 225-326-6297 Communications Office Phone",
-     "source_url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(225) 326-5784",
-     "role": "state_ag",
-     "context": "AX 225-326-6297 Communications Office Phone 225-588-9756 FAX",
-     "source_url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(225) 326-6712",
-     "role": "state_ag",
-     "context": "TobaccoDOJ@ag.louisiana.gov Public Records Coordinator Phone",
-     "source_url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
-    },
-    {
-     "value": "(318) 487-5944",
-     "role": "state_ag",
-     "context": "ds@ag.louisiana.gov Regional Offices Alexandria Office Phone",
-     "source_url": "https://www.ag.state.la.us/Contact",
+     "value": "877-297-0995",
+     "role": "communications",
+     "source_url": "https://ag.louisiana.gov/Division/Communications",
      "checked": "2026-12-04"
     }
    ],
@@ -772,8 +741,22 @@
    "id": "ag-fl",
    "name": "Florida Attorney General",
    "jurisdiction": "Florida",
-   "emails": [],
-   "phones": [],
+   "emails": [
+    {
+     "value": "Press@MyFloridaLegal.com",
+     "role": "communications",
+     "source_url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-stands-federal-immigration-enforcement-officers",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "850-245-0150",
+     "role": "communications",
+     "source_url": "https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-stands-federal-immigration-enforcement-officers",
+     "checked": "2026-12-04"
+    }
+   ],
    "pages": [],
    "social": [],
    "checked": "2026-12-04",
@@ -791,18 +774,17 @@
    "jurisdiction": "California",
    "emails": [
     {
-     "value": "eerroffice@doj.ca.gov",
-     "role": "state_ag",
-     "source_url": "https://oag.ca.gov/contact",
+     "value": "agpressoffice@doj.ca.gov",
+     "role": "press office",
+     "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-california-department-justice-public-safety-job-number",
      "checked": "2026-12-04"
     }
    ],
    "phones": [
     {
-     "value": "(916) 210-6276",
-     "role": "state_ag",
-     "context": "the Department of Justice contact Public Inquiry Unit Voice:",
-     "source_url": "https://oag.ca.gov/contact",
+     "value": "916-210-6000",
+     "role": "press office",
+     "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-california-department-justice-public-safety-job-number",
      "checked": "2026-12-04"
     }
    ],
@@ -837,6 +819,212 @@
    ],
    "checked": "2026-12-04",
    "failed": []
+  },
+  {
+   "id": "cmpd",
+   "name": "Charlotte-Mecklenburg Police Department",
+   "jurisdiction": "Charlotte, NC",
+   "emails": [
+    {
+     "value": "CMPDPIO@cmpd.org",
+     "role": "public information office",
+     "source_url": "https://www.charlottenc.gov/cmpd/Our-Organization",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "704-336-7600",
+     "role": "headquarters",
+     "source_url": "https://www.charlottenc.gov/cmpd/Our-Organization",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.charlottenc.gov/cmpd"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "meck-da",
+   "name": "Mecklenburg County District Attorney's Office (NC Prosecutorial District 26)",
+   "jurisdiction": "Mecklenburg County, NC",
+   "emails": [],
+   "phones": [
+    {
+     "value": "704-686-0700",
+     "role": "main",
+     "source_url": "https://charmeckda.com/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://charmeckda.com/"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "cats",
+   "name": "Charlotte Area Transit System (CATS)",
+   "jurisdiction": "Charlotte, NC",
+   "emails": [
+    {
+     "value": "telltransit@charlottenc.gov",
+     "role": "customer service",
+     "source_url": "https://www.charlottenc.gov/CATS/Get-to-Know-CATS",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "704-336-7433",
+     "role": "customer service call center",
+     "source_url": "https://www.charlottenc.gov/CATS/Get-to-Know-CATS/Customer-Service",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.charlottenc.gov/CATS"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "usao-wdnc",
+   "name": "U.S. Attorney's Office, Western District of North Carolina",
+   "jurisdiction": "Federal, W.D.N.C.",
+   "emails": [],
+   "phones": [
+    {
+     "value": "704-344-6222",
+     "role": "Charlotte main",
+     "source_url": "https://www.justice.gov/usao-wdnc/contact-us",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "828-271-4661",
+     "role": "Asheville main",
+     "source_url": "https://www.justice.gov/usao-wdnc/contact-us",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "public affairs form",
+     "url": "https://www.justice.gov/usao-wdnc/contact-us"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "nypd-dcpi",
+   "name": "NYPD, Deputy Commissioner, Public Information (DCPI)",
+   "jurisdiction": "New York, NY",
+   "emails": [
+    {
+     "value": "dcpi@nypd.org",
+     "role": "media",
+     "source_url": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "646-610-6700",
+     "role": "media",
+     "source_url": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "646-610-5000",
+     "role": "general",
+     "source_url": "https://www.nyc.gov/site/nypd/about/about-nypd/contact-us.page",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.nyc.gov/site/nypd/bureaus/administrative/public-information.page"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "bk-da",
+   "name": "Brooklyn District Attorney's Office",
+   "jurisdiction": "Brooklyn, NY",
+   "emails": [
+    {
+     "value": "PressOffice@brooklynda.org",
+     "role": "media",
+     "source_url": "https://www.brooklynda.org/socialmedia/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "DAAction@brooklynda.org",
+     "role": "action center",
+     "source_url": "https://www.brooklynda.org/das-action-center/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "phones": [
+    {
+     "value": "718-250-2300",
+     "role": "media",
+     "source_url": "https://www.brooklynda.org/newsroom/",
+     "checked": "2026-12-04"
+    },
+    {
+     "value": "718-250-2340",
+     "role": "action center",
+     "source_url": "https://www.brooklynda.org/newsroom/",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "homepage",
+     "url": "https://www.brooklynda.org/"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mta",
+   "name": "MTA Media Relations",
+   "jurisdiction": "New York, NY",
+   "emails": [],
+   "phones": [
+    {
+     "value": "212-878-7440",
+     "role": "media relations (24/7)",
+     "source_url": "https://www.mta.info/agency/media-relations",
+     "checked": "2026-12-04"
+    }
+   ],
+   "pages": [
+    {
+     "role": "contact form",
+     "url": "https://www.mta.info/contact-us"
+    }
+   ],
+   "social": [],
+   "checked": "2026-12-04"
   }
  ]
 }

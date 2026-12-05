@@ -51,3 +51,7 @@ json.dump(dict(note="Official, published business contacts only (desk/role email
                outlets=out), open(os.path.join(DATA, "media_contacts.json"), "w"), indent=1)
 print("outlets", len(out), "emails", sum(len(o["emails"]) for o in out), "phones", sum(len(o["phones"]) for o in out),
       "pages", sum(len(o["pages"]) for o in out), "with_any_direct", sum(1 for o in out if o["emails"] or o["phones"]))
+
+# re-apply hand-verified contacts after any regeneration
+import subprocess as _sp, sys as _sys, os as _os
+_sp.run([_sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "apply_verified_contacts.py")], check=False)

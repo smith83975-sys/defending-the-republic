@@ -8,11 +8,15 @@
     "https://luna.house.gov/contact",
     "https://luna.house.gov/"
    ],
-   "phone": "202-225-5961",
+   "phone": "(202) 225-5961",
    "address": "226 Cannon House Office Building, Washington, DC 20515",
    "website": "https://luna.house.gov",
    "form": "https://luna.house.gov/contact",
-   "x": "RepLuna"
+   "x": "RepLuna",
+   "phone_source": "https://clerk.house.gov/xml/lists/MemberData.xml",
+   "office": "226 Cannon House Office Building, Washington, DC 20515",
+   "email": null,
+   "form_only": true
   },
   "rep-comer": {
    "name": "Rep. James Comer (R-KY), chairman, House Oversight Committee",
@@ -20,11 +24,15 @@
    "sources": [
     "https://comer.house.gov/contact"
    ],
-   "phone": "202-225-3115",
+   "phone": "(202) 225-3115",
    "address": "2410 Rayburn House Office Building, Washington, DC 20515",
    "website": "https://comer.house.gov",
    "form": "https://comer.house.gov/contact",
-   "x": "RepJamesComer"
+   "x": "RepJamesComer",
+   "phone_source": "https://clerk.house.gov/xml/lists/MemberData.xml",
+   "office": "2410 Rayburn House Office Building, Washington, DC 20515",
+   "email": null,
+   "form_only": true
   },
   "house-oversight": {
    "name": "House Committee on Oversight and Government Reform",
@@ -116,7 +124,9 @@
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001744489&type=10-K",
     "https://www.sec.gov/edgar/search/"
    ],
-   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR).",
+   "press_email": "TWDC.pressinquiries@Disney.com",
+   "press_source": "https://thewaltdisneycompany.com/contact-us/"
   },
   "co-nytco": {
    "name": "NEW YORK TIMES CO",
@@ -152,7 +162,9 @@
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001142417&type=10-K",
     "https://www.sec.gov/edgar/search/"
    ],
-   "note": "Corporate headquarters, as filed with the SEC (EDGAR)."
+   "note": "Corporate headquarters, as filed with the SEC (EDGAR).",
+   "email": "communications@nexstar.tv",
+   "email_source": "https://www.nexstar.tv/contact/"
   },
   "co-thomson": {
    "name": "THOMSON REUTERS CORP /CAN/",
