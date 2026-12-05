@@ -1,13 +1,953 @@
 {
 "meta": {
-"last_updated": "2026-12-05T03:45:00Z",
-"items": 811,
-"articles_scanned": 3370,
-"feeds_ok": 71,
-"feeds_failed": 2,
+"last_updated": "2026-12-05T12:15:00Z",
+"items": 893,
+"articles_scanned": 3684,
+"feeds_ok": 69,
+"feeds_failed": 4,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
+{
+"id": "9e5b0d25d09f",
+"title": "Police attend Manchester United training ground protest hours before Coventry game",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2VBM0Q0UkJNMVFKXzEyajUwYWx2cXdDeUhuSU9Zd21XTHVKZmx6eEc3WDFscDlQSTlibGZuOXliTTgzYUo3bkgtcVpGSWJwaV8tWl85VDM5bVU4NjBROFBqeVU5VVpMT014ZG5zT25YcS1SbWJtZWdNWV9pQkxOZVlmTy1QU3NURnNjVk1GbUlUVmItRzFOSTVsRTltMFZ4clhn?oc=5",
+"time": "2026-12-05T12:02:31Z",
+"summary": "Police attend Manchester United training ground protest hours before Coventry game The New York Times",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "276cb0355950",
+"title": "Today in Supreme Court History: December 5, 1933",
+"outlet": "Reason",
+"outlet_id": "reason",
+"url": "https://reason.com/volokh/2026/12/05/today-in-supreme-court-history-december-5-1933-8/",
+"time": "2026-12-05T12:00:49Z",
+"summary": "12/5/1933: The 21st Amendment is ratified. The post Today in Supreme Court History: December 5, 1933 appeared first on Reason.com.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
+{
+"id": "16716885fc2e",
+"title": "virginia-democrats-collective-bargaining-spanberger",
+"outlet": "Reason",
+"outlet_id": "reason",
+"url": "https://reason.com/2026/12/05/virginia-democrats-want-to-undo-2-major-labor-laws-taxpayers-and-workers-could-pay-the-price/",
+"time": "2026-12-05T12:00:11Z",
+"summary": "The state's collective bargaining ban for government employees has saved a lot of money, while its right-to-work law fuels stronger labor markets. How will Gov. Abigail Spanberger respond?",
+"goal_ids": [
+"cpusa-unions"
+],
+"area_ids": [
+"dm-labor"
+],
+"terms": [
+"collective bargaining",
+"right-to-work"
+],
+"via": "rss"
+},
+{
+"id": "8b4d2f15222e",
+"title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+"outlet": "CNBC",
+"outlet_id": "cnbc",
+"url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+"time": "2026-12-05T12:00:01Z",
+"summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"community"
+],
+"via": "rss"
+},
+{
+"id": "33e468da5ad3",
+"title": "Minnesota Republicans rally behind Klobuchar — at least on taxes",
+"outlet": "Minnesota Star Tribune",
+"outlet_id": "startribune",
+"url": "https://www.startribune.com/minnesota-gop-klobuchar-taxes/601936918",
+"time": "2026-12-05T12:00:00Z",
+"summary": "GOP legislators are hoping the DFL governor-elect will side with them as Democrats float a tax on social media companies.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"social media"
+],
+"via": "rss"
+},
+{
+"id": "3877bd8731e1",
+"title": "This man is combating loneliness in Minneapolis — with PowerPoint presentations",
+"outlet": "Minnesota Star Tribune",
+"outlet_id": "startribune",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPalpmZ2tvZ0RtQVNyT1RTa2JzUER6LVlkaHJob2dVYkdiZklaN1UyV003TE1pdFZMTlBZaFVza00tVXZLWF9LcGFXblhxSjMwS1g3M2h5RWRIamlYSjFjNE5aS2pKUzd6WlFIdUg2Z0RmUFBfNU1lYmxYUEE1RVBaU3ZCNjAxU2RmbnQ3NmZqQUp6MWVIbVhaSnoxcDlHRlExMHE3S0ZGbkVZVDV5SW14ejBpTmpfQQ?oc=5",
+"time": "2026-12-05T12:00:00Z",
+"summary": "This man is combating loneliness in Minneapolis — with PowerPoint presentations Star Tribune",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"community",
+"loneliness"
+],
+"via": "gnews-search"
+},
+{
+"id": "2f1d9eec0b66",
+"title": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing",
+"outlet": "Vox",
+"outlet_id": "vox",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
+"time": "2026-12-05T12:00:00Z",
+"summary": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing Vox",
+"goal_ids": [
+"ccp-mic2025",
+"ccp-anti-hegemony"
+],
+"area_ids": [],
+"terms": [
+"manufacturing",
+"tariffs",
+"trade war"
+],
+"via": "gnews-search"
+},
+{
+"id": "a5ccaa113fab",
+"title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+"outlet": "The Philadelphia Inquirer",
+"outlet_id": "inquirer",
+"url": "https://www.inquirer.com/wires/ap/leaders-doha-forum-voice-frustration-us-iran-war-gaza-strikes-drag-20261205.html",
+"time": "2026-12-05T11:50:12Z",
+"summary": "Regional and international leaders have expressed concern over the lack of a clear exit strategy in the U.S.-Iran war",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
+],
+"via": "rss"
+},
+{
+"id": "e0a2788d19a2",
+"title": "'I blame us': GOP vows to fight socialism into classrooms with communism re-education",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0JVRGlDRXJqZ1QwVHlHUWJ5UXc2cUltYXFQRGctS0RPMDJqTkRyWklwYmpDUmFJRTNzUmtWN3JwY0J5R2dlZlRYR0w4emlXd3ZIRmZwSV9YekpuWFdPTWNiQ2tBdnhOdkVDVW1ySEdjMkFoMGZpUE92ZlVRSndwUUtGVnFQMGlpenpmb0xvNHh5QUpnVnIxQWl3dDkzVWpCWG5rMNIBqgFBVV95cUxNdjR0M0owOFR1dGk0cGRoU1hRU211V0dIVUVXQjl4bHhJYUhsb3RwQWhrUkp3VXNuV096dW1ZRDFCUml6bmF3Z3JVRHJzcDA4RVBxNlJwbWZqcGgwbmJQTjlJZXZIcWNDZXNmdnpsMXp4cmwwdGQ0VDNXTWE4ZTlIQmtnNUtTMUgtZGFRTGlXYjk0dXVGc19kZDBwSndnYUR4bTBpa1lmS0twZw?oc=5",
+"time": "2026-12-05T11:21:02Z",
+"summary": "'I blame us': GOP vows to fight socialism into classrooms with communism re-education Fox News",
+"goal_ids": [
+"cpusa-socialism"
+],
+"area_ids": [
+"dm-education"
+],
+"terms": [
+"communism",
+"public schools",
+"socialism"
+],
+"via": "gnews-search"
+},
+{
+"id": "9559c7be7745",
+"title": "Clergy in Congress: A surprising number are on the Democratic side of the aisle",
+"outlet": "Washington Examiner",
+"outlet_id": "examiner",
+"url": "https://www.washingtonexaminer.com/opinion/4821305/clergy-in-congress/",
+"time": "2026-12-05T11:10:36Z",
+"summary": "The Constitution contains a single reference to religion outside the First Amendment’s protections for free exercise and against establishment. Article VI, Clause 3 declares that “no religious Test shall ever be required as a Qualification to any Office or public Trust under the United States.” The ",
+"goal_ids": [],
+"area_ids": [
+"dm-religion"
+],
+"terms": [
+"religion",
+"religious"
+],
+"via": "rss"
+},
+{
+"id": "fabbc3d7eb92",
+"title": "Grilling of tech powerhouse draws ‘political theater’ scrutiny as expert claims ‘nothing will happen’",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://www.foxnews.com/politics/grilling-tech-powerhouse-draws-political-theater-scrutiny-expert-claims-nothing-will-happen",
+"time": "2026-12-05T11:00:43Z",
+"summary": "Nvidia CEO Jensen Huang admitted chips are being smuggled into China as Sen. John Kennedy mocked his claim he never suspected Alice Huang of spy ties.",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chips",
+"spy"
+],
+"via": "rss"
+},
+{
+"id": "3c326ebd4570",
+"title": "He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings.",
+"outlet": "Business Insider",
+"outlet_id": "bi",
+"url": "https://www.businessinsider.com/microsoft-layoffs-big-tech-job-search-retirement-savings-hiring-economy-2026-11",
+"time": "2026-12-05T11:00:01Z",
+"summary": "Steven Fielding has experienced more than five layoffs during his career, including twice by Microsoft. He's struggled to find work since losing his latest job in April. Steven Fielding Steven Fielding has experienced more than five layoffs during his career, including two at Microsoft. Now in his l",
+"goal_ids": [
+"cpusa-jobs-guarantee"
+],
+"area_ids": [
+"dm-labor"
+],
+"terms": [
+"layoffs"
+],
+"via": "rss"
+},
+{
+"id": "263e670ff7be",
+"title": "Jensen Huang divides Silicon Valley from Congress",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide/",
+"time": "2026-12-05T11:00:00Z",
+"summary": "The divide between Silicon Valley and Congress was on full display this week, when Nvidia CEO Jensen Huang's Capitol Hill appearances drew opposite reactions among lawmakers and the tech community. While Huang's brutal grilling left lawmakers with more questions than answers, it only furthered his s",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"community"
+],
+"via": "rss"
+},
+{
+"id": "a6487d789073",
+"title": "3 ways Congress can avoid a holiday government shutdown",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline/",
+"time": "2026-12-05T11:00:00Z",
+"summary": "Congress is facing a deadline of 11:59 p.m. Friday to pass some form of a government funding measure to prevent agencies from running out of money. With both parties united in their desire to prevent a holiday-season shutdown, lawmakers are scrambling to make the most out of a bipartisan deal. The p",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"government shutdown"
+],
+"via": "rss"
+},
+{
+"id": "d0fd432158e0",
+"title": "Reports of the death of ‘Woke 1’ are greatly exaggerated",
+"outlet": "Washington Examiner",
+"outlet_id": "examiner",
+"url": "https://www.washingtonexaminer.com/in_focus/4823536/reports-woke-1-death-greatly-exaggerated/",
+"time": "2026-12-05T11:00:00Z",
+"summary": "“Woke 1 was crazy!” That was the assessment from the godmother of the woke movement, Rep. Alexandria Ocasio-Cortez (D-NY) before the midterm elections in an interview with ABC News’s Jonathan Karl. This was unintentionally hilarious, of course, because it was Ocasio-Cortez who once loudly led the ch",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
+"id": "0ce94516707f",
+"title": "Washington state cuts parents out of their children’s sex-change decisions",
+"outlet": "Washington Examiner",
+"outlet_id": "examiner",
+"url": "https://www.washingtonexaminer.com/restoring-america/fairness-justice/4823481/washington-state-cuts-parents-out-children-sex-changes/",
+"time": "2026-12-05T11:00:00Z",
+"summary": "Washington state can irreparably harm runaway children without their parents’ consent or even knowledge. That might sound like a dystopian work of fiction, but it’s a real-life scenario. Washington parents are fighting back to protect their children. On Monday, the Supreme Court will hear oral argum",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
+{
+"id": "64bba487e0cf",
+"title": "Russia hammers Ukrainian civilians, and NATO’s credibility",
+"outlet": "Washington Examiner",
+"outlet_id": "examiner",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSi1mYkNteC05QWRlSm1ZUFpVMjNkejZHZzZaWkctRHhLT3oxaEhpLVJidXZiaGtKUk5ialdIVGV6T2ZYNDlvajJrelV0VUFKMFhHdmpVYm43dTI3amdzY2ZZYm9qQUVOZUZfVklMWlFlNVFWampYbEdid0VFWHNTb2pnRWQ0VmVJRVhqZWJ6RndJYm1GM0p1dVBTSFRlRlZwYUtrbTcta1AzNTVFSkFjejRTV1RodkZIMVo1SVo3ai1nOHBtTmtSaG9JVUo0V3VkVWs5ZVo4MTNjbWZsd2QtdjNzbw?oc=5",
+"time": "2026-12-05T11:00:00Z",
+"summary": "Russia hammers Ukrainian civilians, and NATO’s credibility Washington Examiner",
+"goal_ids": [
+"cpusa-nato"
+],
+"area_ids": [],
+"terms": [
+"NATO"
+],
+"via": "gnews-search"
+},
+{
+"id": "0893b94da6b0",
+"title": "Nvidia: Capitalism with Chinese Characteristics",
+"outlet": "National Review",
+"outlet_id": "nationalreview",
+"url": "https://www.nationalreview.com/article/nvidia-capitalism-with-chinese-characteristics",
+"time": "2026-12-05T11:00:00Z",
+"summary": "How corporate financing, engineered demand, technological dependence, and government intervention are undermining the principles of American capitalism.",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia"
+],
+"via": "rss"
+},
+{
+"id": "2df4c58512f2",
+"title": "Joy Reid Peddles Nonsense: ‘There Is No Liberal Media’",
+"outlet": "The Daily Signal",
+"outlet_id": "dailysignal",
+"url": "https://www.dailysignal.com/2026/12/05/joy-reid-liberal-media/",
+"time": "2026-12-05T11:00:00Z",
+"summary": "The elitist media never stop lecturing us about “election denial.” They insist that election deniers (just about 2020, not 2016) should be censored, de-platformed and exiled. But what about media bias denial? Joy Reid’s recent claim that “there is no liberal media” is an enormous denial of an obviou",
+"goal_ids": [],
+"area_ids": [
+"dm-media"
+],
+"terms": [
+"media bias"
+],
+"via": "rss"
+},
+{
+"id": "bf48d32b7288",
+"title": "Minneapolis could become first Minnesota city to go into a government shutdown",
+"outlet": "Minnesota Star Tribune",
+"outlet_id": "startribune",
+"url": "https://www.startribune.com/minneapolis-government-shutdown-budget/601936268",
+"time": "2026-12-05T11:00:00Z",
+"summary": "If the City Council and Mayor Jacob Frey can’t agree on a budget by the end of the year, the city could shut down non-essential services.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"government shutdown"
+],
+"via": "rss"
+},
+{
+"id": "bd5f79d16739",
+"title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
+"outlet": "Tampa Bay Times",
+"outlet_id": "tbtimes",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmMxMVhBcnFTbktpaWFHTWZUVEF0cWRjUzNWS3lUSDkxcE5oX0hNWDZmdVFHQ1BjSFU0TVBpN0xXVU5Pc3FUVUFKdnpoS2JwckJnVVQtaERTS1VPdTEtTGFZT3l1Qi1jZ1lJbVJZOFFfVXBudnZDRFJSVndFUUpra1ZVRW9jMzRadVNOd2xLMk1FNTh0M2Z2dzg4MGVQTUt6MzFj?oc=5",
+"time": "2026-12-05T11:00:00Z",
+"summary": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys Tampa Bay Times",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Havana"
+],
+"via": "gnews-search"
+},
+{
+"id": "1866b93c1dc1",
+"title": "First round of December Social Security payments goes out in four days",
+"outlet": "Washington Examiner",
+"outlet_id": "examiner",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTZTU0pqbU1JbnJ2YkNtakF1Z0RQTlFLVjZPa0psaWdHN3NsWjJLZ0RKbTFvSHFxZ0h2NmprRnBzVVhxdzE5dW5QS3k1djIyWjFXZHFhUjcwd1JpdHFqRnd3QWhOQXVLQlVLR1NUVTBRTmhldTNzd0VJSFExaU51Wl9YVFFHY1JKTVlablRRdlgzU2Y0dnJXcEt5UGtvUjhueUw0X0JoNktBNm5ZM3c?oc=5",
+"time": "2026-12-05T11:00:00Z",
+"summary": "First round of December Social Security payments goes out in four days Washington Examiner",
+"goal_ids": [
+"cpusa-social-security"
+],
+"area_ids": [],
+"terms": [
+"Social Security"
+],
+"via": "gnews-search"
+},
+{
+"id": "ab323af159a8",
+"title": "Luigi Mangione suggests 25-year sentence for health insurance CEO killing",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5",
+"time": "2026-12-05T10:53:58Z",
+"summary": "Luigi Mangione suggests 25-year sentence for health insurance CEO killing Reuters",
+"goal_ids": [
+"cpusa-m4a"
+],
+"area_ids": [],
+"terms": [
+"health insurance"
+],
+"via": "gnews-site"
+},
+{
+"id": "ba28a20abf89",
+"title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+"outlet": "The Washington Post",
+"outlet_id": "wapo",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFBEUkNpcHpVcEo3WUN0ZnJ1bG1ldTdjS296OC1fMnBzYWNiSWdLSTBtOVdwUDNkQV8taWc2NkZRZFZSQVBCaVdkTkpJN0JwYjAtSTNHWVhya3BqWnRPOFBkbUxVc0ExYWxESFdtbkVQTGFNSC05cHBjTFI3NTRScUJGSzNrS0R0Z3Y0endPb3JUcWNIT25NQmp1TVpVeFhBSUhZeTlTMm5qOFhkcVBoanhYa3lBY0RhSTg1WEJfM0NUQ3JVZUMyd2pB?oc=5",
+"time": "2026-12-05T10:46:12Z",
+"summary": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on The Washington Post",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
+],
+"via": "gnews-search"
+},
+{
+"id": "b6aa4530d686",
+"title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+"outlet": "Bloomberg",
+"outlet_id": "bloomberg",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
+"time": "2026-12-05T10:42:41Z",
+"summary": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review Bloomberg",
+"goal_ids": [
+"ccp-taiwan",
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"Taiwan",
+"chip"
+],
+"via": "gnews-search"
+},
+{
+"id": "4f15287dd129",
+"title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+"outlet": "The Seattle Times",
+"outlet_id": "seattletimes",
+"url": "https://www.seattletimes.com/nation-world/leaders-at-doha-forum-voice-frustration-as-us-iran-war-and-gaza-strikes-drag-on/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+"time": "2026-12-05T10:31:07Z",
+"summary": "Regional and international leaders have expressed concern over the lack of a clear exit strategy in the U.S.-Iran war.",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
+],
+"via": "rss"
+},
+{
+"id": "5b1b5852dac8",
+"title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+"time": "2026-12-05T10:02:35Z",
+"summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
+{
+"id": "304a5f6a9c6b",
+"title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+"outlet": "NPR",
+"outlet_id": "npr",
+"url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+"time": "2026-12-05T10:00:00Z",
+"summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+"goal_ids": [
+"cpusa-social-security"
+],
+"area_ids": [],
+"terms": [
+"Medicaid",
+"Medicaid cuts"
+],
+"via": "rss"
+},
+{
+"id": "b5af65c35a8c",
+"title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+"outlet": "NPR",
+"outlet_id": "npr",
+"url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+"time": "2026-12-05T10:00:00Z",
+"summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"deportation"
+],
+"via": "rss"
+},
+{
+"id": "405f5c464538",
+"title": "Bezos awards $6 million to Atlanta nonprofits that help homeless families",
+"outlet": "The Atlanta Journal-Constitution",
+"outlet_id": "ajc",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TXzNESmZPYXhIZ1dLelVBYkd2RDFfU05rUGt5TFBmRDZvV2NCeDFvWF9ROHYwVlZuVUY2NW5KTUNMZjhZVjJnNTNMaEo3M25YOTNVQXJIalhiazZTTFFCUXNqMGt6Y0IyT1dVT0pqTWlYVWVDak50ZVctVWQ?oc=5",
+"time": "2026-12-05T10:00:00Z",
+"summary": "Bezos awards $6 million to Atlanta nonprofits that help homeless families The Atlanta Journal-Constitution",
+"goal_ids": [
+"cpusa-housing"
+],
+"area_ids": [],
+"terms": [
+"homeless"
+],
+"via": "gnews-site"
+},
+{
+"id": "c3ed9a6787d0",
+"title": "Donald Trump’s Approval Rating Shifts With Youngest Americans",
+"outlet": "Newsweek",
+"outlet_id": "newsweek",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVBLWWZqR1k3OHo3R252TkVBTGdFaGdsa0RyeGwzdkp4bllzZy1RamxuRWE3ZlBta2VjSHdBN1lmeDhJby1zd2gxQkpvWmJBcHI3Tm5MVDVQLUMzY0dqQ2FXN0p5QmdQSThkVGEwZkc0SklOUEhzV29NM2dpdWZQektNZV9DQWVD?oc=5",
+"time": "2026-12-05T10:00:00Z",
+"summary": "Donald Trump’s Approval Rating Shifts With Youngest Americans Newsweek",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"approval rating"
+],
+"via": "gnews-search"
+},
+{
+"id": "9d768a6de056",
+"title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+"time": "2026-12-05T09:55:43Z",
+"summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"chip"
+],
+"via": "rss"
+},
+{
+"id": "1b04186b913a",
+"title": "Dear Abby: I caused an ‘irreparable’ rift between my cousin for asking about her dead son",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/05/lifestyle/dear-abby-i-caused-an-irreparable-rift-between-my-cousin-for-asking-about-her-dead-son/",
+"time": "2026-12-05T09:51:53Z",
+"summary": "Dear Abby advises a person who caused an \"irreparable\" family rift by asking about their cousin's late son.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "rss"
+},
+{
+"id": "141ccc57e1a3",
+"title": "Bomb threat forces evacuation of NYC Jewish school just hours before Hanukkah",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/05/us-news/nyc-jewish-school-evacuated-after-bomb-threat-hours-before-hanukkah/",
+"time": "2026-12-05T07:03:50Z",
+"summary": "The NYPD announced an increased presence around synagogues and \"other cultural and religious sites across the city.\"",
+"goal_ids": [],
+"area_ids": [
+"dm-religion"
+],
+"terms": [
+"religious"
+],
+"via": "rss"
+},
+{
+"id": "9389574dd270",
+"title": "North Carolina driver dragged from home by police for flashing headlights won’t face charges, fires back over blame",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/05/us-news/north-carolina-driver-hailey-brown-has-charges-dropped-after-she-was-dragged-out-of-home/",
+"time": "2026-12-05T06:26:43Z",
+"summary": "The North Carolina driver who claimed police dragged her out of her home because she had flashed her headlights to warn other motorists of the officers won't face any charges after footage of her arrest went viral.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
+"id": "aea5783b1390",
+"title": "Trump Honors John Wayne, Family During Address at Reagan National Defense Forum",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa1U4Rmo0TkJ6b0k3dzBVeG9MTnhhenhUc0NjbFRlbGE1YnZMME9HUHNKbWtEZTFVSVVoNmVOODBNRVlYSVN6Y0k3TEpJazRsc2ZEZ00yYkY1b2llcE16NGtpSlB1c0xtTC1UNi1JQ0M2dUtTcDBIMDdRTlhBaDZkUmVaN29jUUY3TUJwRUs3SjhsdjFHR0s1NFhhdjRaTUpnLWVPalhYNlU4WUVsN0NZOUxIUDZGaHJTZ1Jz?oc=5",
+"time": "2026-12-05T06:20:56Z",
+"summary": "Trump Honors John Wayne, Family During Address at Reagan National Defense Forum The Epoch Times",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "gnews-site"
+},
+{
+"id": "fb8a3c6cc37b",
+"title": "Low-flying plane drops 'counter-revolutionary' pamphlets over Cuban capital",
+"outlet": "USA Today",
+"outlet_id": "usatoday",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZFdtbm9aYlBYZnNfMmxmQnl1MjdaVUVqOXlHa2NfZFhUVFdlTDVpRm9veEp2QmRuX2prUDloUWZsZDNGVEFfdXZHVDk2a2M2aWpXTExSeDZxWXYxQTBPVzhuSDl4WUVvekFHSmdtUFlicHhRR1BybmpITk1odDUtWWJmc3ZPZl93U083emxrTFlqNlkxal9qcTQzU0tkVlZGX0d2V2tLY2xINFNLcVBCamF5ZlpJVkFwa25lSzlYYlV5akQxUDk3Q01jX0Q4RTlmdmV0MXA0dw?oc=5",
+"time": "2026-12-05T06:13:14Z",
+"summary": "Low-flying plane drops 'counter-revolutionary' pamphlets over Cuban capital USA Today",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuban"
+],
+"via": "gnews-search"
+},
+{
+"id": "a7d0e1b7db45",
+"title": "Asking Eric: Grandchildren want to invite grandmother’s abusive ex-husband to family event",
+"outlet": "Chicago Tribune",
+"outlet_id": "chicagotribune",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXgtMGRwRGM4MkpmNlRJQXc3UGlnX2ZuV2JRbTR6aTFPUUhQVGxkN040MjctRzZzd0MzVmJTMlotelBnX01xUWU2X2JIVjZpUGE2RVYtWGZyblA0dklxeGZNNjhYQ1ZMb1o3MkgzZHh1UjF0SVN5Q3ZHS2RxQzhKeFlXMk9sU3RsSXI0YkJqM0NtN09TMDRMUTFvYXYzVEs2XzhPNEcweFBPMzRFM0NKVVNfWnM0SUhMSW1BSXNyak1hanZfX1pJSFJINA?oc=5",
+"time": "2026-12-05T06:01:23Z",
+"summary": "Asking Eric: Grandchildren want to invite grandmother’s abusive ex-husband to family event Chicago Tribune",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "gnews-site"
+},
+{
+"id": "5f799b2773f4",
+"title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+"outlet": "CNBC",
+"outlet_id": "cnbc",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
+"time": "2026-12-05T06:00:01Z",
+"summary": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles CNBC",
+"goal_ids": [
+"ccp-carbon"
+],
+"area_ids": [],
+"terms": [
+"carbon emissions",
+"emissions"
+],
+"via": "gnews-search"
+},
+{
+"id": "1a5bd1929749",
+"title": "'I made the first move' Jensen Huang says of Chinese spy",
+"outlet": "USA Today",
+"outlet_id": "usatoday",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW94U1NMQmdLNGFtX0lGV3ZFaHQtQTVBYS1CcDUzWFZ1V3laYTdURFItaWkxY2lVcEZaWDRaNnJZeWF6aVhXb1pveFBEQkZFaGFaZUZvazEzeTctQ1pwTmdUTWdvOWZPbEhwdGRTUU1DMFM4UFRUTVptVXpqZUJFZmQ4SU9TVlVRRlVvTVlUdk1nRUZRd29aaDVZYjNwa05DUmhrSndOT3kyaEszaEVBQkVGdTk0Zk1sWC1KbzBmczFMTjJLU19tZlhYLVFpY1l3VjdB?oc=5",
+"time": "2026-12-05T05:16:00Z",
+"summary": "'I made the first move' Jensen Huang says of Chinese spy USA Today",
+"goal_ids": [
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"spy"
+],
+"via": "gnews-search"
+},
+{
+"id": "85081b3c0c1c",
+"title": "Florida Key residents describe witnessing the landing of plane that went to Cuba dropping leaflets",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTBWWmpGR05zVnNpbU5EU19yUnVwSHpkSjdreFpPYUZ6SHhMazJWd0FuZVNteTVzX09aRFYxcmhRMG9ZNzRXMXJCZ20xWm1aVFBxQzJCQWpCcnlUNm9wUlcwTmRTSnpETzJEY2kxUmtsdnZ5ODFCLU9IamlXaXluYjBPTUhoZVlWNldPWW1ZSExnVXd6YVpyMUFKQW04TXl2MGJsOTNaQXRQcmtIaWhEOTJrbm9ZZnNrOVJBZTBPSnJ1ZjVaT3ViWWlRZUl6c3U5?oc=5",
+"time": "2026-12-05T05:09:00Z",
+"summary": "Florida Key residents describe witnessing the landing of plane that went to Cuba dropping leaflets CBS News",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba"
+],
+"via": "gnews-search"
+},
+{
+"id": "3ba717e4e032",
+"title": "Myanmar TPS: Her biggest fear was a genocidal army. Now it’s ICE, too",
+"outlet": "CNN",
+"outlet_id": "cnn",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcl92YmViU3JYWF9ETjZzRzE3dm1JdXNQdzBKdWF6UnI5dEhVM0hPdS1lRkoyRjA2TUVKWlhLcURoeFA1b0NKTUNoeWN1TFBrXzdabnUxc0ZTM0xkcE9wOENBVlp5aVN4VWlaLS1pV1ozYUhucFJQRExTdllSZnNjZnRB?oc=5",
+"time": "2026-12-05T05:01:15Z",
+"summary": "Myanmar TPS: Her biggest fear was a genocidal army. Now it’s ICE, too CNN",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "gnews-site"
+},
+{
+"id": "d2be09f8e73d",
+"title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+"time": "2026-12-05T05:01:08Z",
+"summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+"goal_ids": [
+"cpusa-china-cold-war"
+],
+"area_ids": [],
+"terms": [
+"U.S.-China"
+],
+"via": "rss"
+},
+{
+"id": "b0f6845d208b",
+"title": "U.S.-China A.I. Race Creates a World of Nervous Spectators",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjdRNHh1bVY1QjFJcWZjZVlGWi1fVVpreVp2MGphZ2JxMy1GeUthcmNkZWVxalNIRUdjQUcxSHNraXZ1SzFobTk3ZG02N243ZDZ6d0M3dnRvcnNoMW5Mc2JaLVpXWW11Njd4dFJrQXg3WTR5ZHRISG9vZVB0ajNpWGRXT1pUQnRNajc5ZnhpRQ?oc=5",
+"time": "2026-12-05T05:01:08Z",
+"summary": "U.S.-China A.I. Race Creates a World of Nervous Spectators The New York Times",
+"goal_ids": [
+"cpusa-china-cold-war"
+],
+"area_ids": [],
+"terms": [
+"U.S.-China"
+],
+"via": "gnews-search"
+},
+{
+"id": "2f8706798807",
+"title": "What we know about Friday’s shooting death of a police chief",
+"outlet": "Minnesota Star Tribune",
+"outlet_id": "startribune",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQWF5SDlTNFBvcEJ5aHpoMVhSM1hnR04zTjRXRDlxLXp3MERSaXRkY0xrZVVBUUlaNVJ4VmxYLXNoSGx2ckZ5MDh5VXh0VlRHV1NhSDNDNjB1NGxCYkRockFOT0hBT2JkWXc?oc=5",
+"time": "2026-12-05T04:53:36Z",
+"summary": "What we know about Friday’s shooting death of a police chief Star Tribune",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "be73e20a7bde",
+"title": "Minnesota mourns police chief gunned down in Minneapolis",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWTdnM3l0YmZtU25XakpVeVFUZW1ZU2hjVzlaOHpTVEE3dDV4cmRfZENSdDVfb2l3amE4YnJzd05FY05wXzMzZTlaa1BKdk9ZRmxxQTUyYlFUOHI0T1otNTEtOTNIaVF6eWtDZmZyWXFpSmw5S0JPSHdMUDBkZ2pkY0lSQ2pwTzROdExFRTJwU3hvVW05TUN4dUpYRTFPdw?oc=5",
+"time": "2026-12-05T04:52:00Z",
+"summary": "Minnesota mourns police chief gunned down in Minneapolis CBS News",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "556b92c1a365",
+"title": "WATCH: David Muir shares pure joy when student is accepted to Wharton School of Business",
+"outlet": "ABC News",
+"outlet_id": "abc",
+"url": "https://abcnews.com/video/138678672/",
+"time": "2026-12-05T04:23:28Z",
+"summary": "Prince, who was offered a full ride, will be the first in his family to go to college.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "rss"
+},
+{
+"id": "9227ef0f0a5e",
+"title": "Police searching for Leonard Clarkson, 55, last seen leaving Fridley's Mercy Hospital",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXNtSXFFSjcySE9mZkhpc0ljT3J2NXZsRzU5UTVrbXFOUm1VZGxFaGE2Ym9EYWNkUWZXT21yMjQ2cnVnYnZlTS11VFZjdHNwZ1dFSGt3NWxOX3pwdEgydHpwWl9xV1RqMWt5WkJsc3l3dlBnLW1UYzJuMkhESFktMC01WmF5a3hUTFRjWGstakZOSVpXSlUyYXh0VTJSSGhvamNJWkY0MlI1OUtyeHRYeTUyZVBMaFVtaEJJ?oc=5",
+"time": "2026-12-05T04:16:52Z",
+"summary": "Police searching for Leonard Clarkson, 55, last seen leaving Fridley's Mercy Hospital CBS News",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "c22ad45d364c",
+"title": "Baltimore Police tracked \"Most Wanted\" suspect through video and location data before he turned himself in",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTDkzdDZKZVpMRWYyRnZWM0ZYUXZvVy0xRWZhNmFKcmVrajF6TmVnQzUwWUljeFhNdzFCMlFQOUFkMW1IcWlqMFZ0SVFVNzU2bDlPT0FlVUR1WWlFeERkc0s2US1DWjY0TkVVUkdFenc2STJ5VHZzVHUwNWtpY0VkdldHeG8xeTYtV1JBQ1FITXVpdw?oc=5",
+"time": "2026-12-05T04:13:00Z",
+"summary": "Baltimore Police tracked \"Most Wanted\" suspect through video and location data before he turned himself in CBS News",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "fb75df226a77",
+"title": "Hillary Clinton Says Biden Rejected Huang’s China Chip Request. Then Trump ‘Comes In.’",
+"outlet": "HuffPost",
+"outlet_id": "huffpost",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOczZySElTUWdXbTVmSzhZVmd6ZWhBYUtMazhTOWE4OFVzN3Z4QXNDM2ZnU1F5TkZMQXlsbG9sOTRmcWVvSVJWWmM3UGJDVnhmTkUxYTNSUXpRQXpkc2o5ZkVYVTNORzlmbnpoMEI1bzdTa0hGLTFGS3l4WEQ5eG5nQ2xIRjAwZUdCZEdEenhxc0RqZjZwbVhkMFVtTmpaSWZ2R0dr0gGoAUFVX3lxTE9zMWM3bHBvbnhKcF9LSThHUkJJYURKOFg0V09Qa1lTekMtS3pucVVMWXcxUVl6elZDNHRVUXM0WFIxdk1lTW9SUlppV1RzQkwwd3NySXZzZ28wTHVQUEJvM3BVN0RPWU5oMFlKMWowbndmN0NnS2FYeEptbFNXUVZTX1RQZ2FKT3ZHRUw2VTh4S0FhNmxCOG1IMEIxd0VDajhCcWJ5LTdyTg?oc=5",
+"time": "2026-12-05T04:07:32Z",
+"summary": "Hillary Clinton Says Biden Rejected Huang’s China Chip Request. Then Trump ‘Comes In.’ HuffPost",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"chip"
+],
+"via": "gnews-search"
+},
+{
+"id": "e51441e64786",
+"title": "ICE agent shoots man in Texas, leaving him hospitalized",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmw1aG43NmNlSmsza0NWa1ZlMFBzcjhoTGx2ci1VQ25SNG1HY1lUTU5CY2xFYTN0aXBVdVgyeWx2S2tlN3QwRTRab3J3OHpzaDBaZ3duWDhRTjBqWDZfUjhBMDZEUmR2RUtlektJakxVQmd5YW5wU24xYjlUbGlnd19HU2ZQQjRmeF80UVhYT1J5YWhKV01aMldvMjY?oc=5",
+"time": "2026-12-05T04:07:12Z",
+"summary": "ICE agent shoots man in Texas, leaving him hospitalized Reuters",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "gnews-site"
+},
+{
+"id": "c042fbdb25c9",
+"title": "Fragile tents, little clothing and barely enough food for some Gaza residents as temperatures plunge",
+"outlet": "Associated Press",
+"outlet_id": "ap",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU0NHMEs0c00tdW9IaHVoRGpPbjZ4YlRqcjd2VlNOS1pfczdzOFo4a0FiWkNPaHNUb3dVci1qaVNvLTVuT1hGY05CX3JnVktFVlJMLVdmWkU5WlhRVzdfVm1lR0s5al9kbEJiOGZJRV9vNkJhUXgxQWpUY0ZhMm04b01wQ3I1Vi1QQmlrYm1ZUUVtdmhCLXFGN2pMaVlJWGtzWm1qY0wxMVBkVzc5WWpBNmNrUzViQm15Rnp4WVNHekNadHBqUWVzdDRaSll5QTQ2emxzdk1jT2NyZVpIWllMazlPZGJJNkpkeW1fOHRR?oc=5",
+"time": "2026-12-05T04:03:00Z",
+"summary": "Fragile tents, little clothing and barely enough food for some Gaza residents as temperatures plunge AP News",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
+],
+"via": "gnews-search"
+},
+{
+"id": "5660304964ad",
+"title": "Police officer injured in crash in West Philly",
+"outlet": "The Philadelphia Inquirer",
+"outlet_id": "inquirer",
+"url": "https://www.inquirer.com/news/philadelphia/west-philly-police-crash-injured-officer-20261204.html",
+"time": "2026-12-05T03:54:30Z",
+"summary": "The officer was transported to Penn Presbyterian Medical Center and was listed in stable condition.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
+"id": "d62d9dbe579b",
+"title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+"time": "2026-12-05T03:37:41Z",
+"summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia"
+],
+"via": "rss"
+},
 {
 "id": "7ab7042fafb7",
 "title": "East Chicago, Indiana, police officer charged with sexual battery",
@@ -41,6 +981,23 @@
 "executive order"
 ],
 "via": "rss"
+},
+{
+"id": "9df81f5b5c6f",
+"title": "Alberta Passes Legislation Restructuring Sheriffs Police Service",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmpCekhXRHJBWk50SlpYaEJRYnRMT1EzNGQwelNVUDRrNkptTTVBX2tHRU96aXg5dTd3WWVRSTF1RDBCa09BZmxXQ19ObWJQdVY5SmI4WGZiSi1KUXpfT1VFR1RCSGJiV2NxZGVIZGhLOE5pdERpTGZqekQtZFgxQmlPUFRReW1iSDhONnJHVzFBdVFGSlppbGZxd1ZHcmlONG1rajRrNFp5TzJw?oc=5",
+"time": "2026-12-05T02:48:54Z",
+"summary": "Alberta Passes Legislation Restructuring Sheriffs Police Service The Epoch Times",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
 },
 {
 "id": "31326f9d0e62",
@@ -77,6 +1034,23 @@
 "via": "gnews-site"
 },
 {
+"id": "28f1c43283a5",
+"title": "Rohnert Park officers thought it was a street takeover. Instead, it was ICE agents",
+"outlet": "San Francisco Chronicle",
+"outlet_id": "sfchronicle",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObjdISTFEOHpBNEdfcGkxRE5GM2l0YVFxbkVzNU5KdV9rR1dqYUtuYVRQOFN5RGZNTEZ6dzZxWTRPbllYbGdMbHJIeE4wbTh6YUxQZWQ0YkJ4OHFIRWtfSFJjeHhDZTBBenVKeUtlZjA1SzczQTd5MVB0Sjkzc3FxY0ZINy1JSHUtN0hINUVTOTdMdnc?oc=5",
+"time": "2026-12-05T02:38:50Z",
+"summary": "Rohnert Park officers thought it was a street takeover. Instead, it was ICE agents San Francisco Chronicle",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "gnews-site"
+},
+{
 "id": "51cba1b4059e",
 "title": "Trump Renames Forest, Mountain for John Wayne After Airport Snub",
 "outlet": "Bloomberg",
@@ -109,6 +1083,23 @@
 "ICE"
 ],
 "via": "rss"
+},
+{
+"id": "a511b82bae39",
+"title": "The filibuster: Yea or nay?",
+"outlet": "The Boston Globe",
+"outlet_id": "bostonglobe",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdDlPY2pMZUNmbDZjaExTWktmTEtEbzFmaXRlRmJxRE01Y09QWHBJSTRScE9aYk5RdUJEX1RUdnFLY3BWWHZ4eDUwcFpGdFM2bl9qUXdUT0pwZ25zbHBlOUxHb2VST2VWNWJ3WDFxNk1BQmNyNmJvZQ?oc=5",
+"time": "2026-12-05T02:30:00Z",
+"summary": "The filibuster: Yea or nay? The Boston Globe",
+"goal_ids": [
+"cpusa-filibuster"
+],
+"area_ids": [],
+"terms": [
+"filibuster"
+],
+"via": "gnews-search"
 },
 {
 "id": "3ed3034bd602",
@@ -340,7 +1331,7 @@
 "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
 "outlet": "The Philadelphia Inquirer",
 "outlet_id": "inquirer",
-"url": "https://www.inquirer.com/wires/ap/fire-breaks-out-chinese-traffic-tunnel-killing-22-20261204.html",
+"url": "https://www.inquirer.com/wires/ap/fire-breaks-out-chinese-traffic-tunnel-killing-26-20261205.html",
 "time": "2026-12-05T01:49:08Z",
 "summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people",
 "goal_ids": [
@@ -550,7 +1541,7 @@
 },
 {
 "id": "605aae229f4c",
-"title": "Skeletal remains linked to 1990 California murder suspect who was on ‘America’s Most Wanted’",
+"title": "Skeletal remains linked to 1990 murder suspect who was on ‘America’s Most Wanted’",
 "outlet": "NBC News",
 "outlet_id": "nbc",
 "url": "https://www.nbcnews.com/news/us-news/skeletal-remains-linked-1990-california-murder-suspect-americas-wanted-rcna612923",
@@ -629,8 +1620,8 @@
 "time": "2026-12-05T01:11:14Z",
 "summary": "China reportedly fired a space weapon at an Earth-launched missile during an October test, a notable revelation as the U.S. pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes ",
 "goal_ids": [
-"ccp-national-security",
 "ccp-aerospace",
+"ccp-national-security",
 "cpusa-military-budget"
 ],
 "area_ids": [],
@@ -659,11 +1650,28 @@
 "via": "gnews-site"
 },
 {
+"id": "ab4cc45c46f0",
+"title": "Christmas 'elf,' 64, allegedly nearly hits holiday revelers, then gives cop head-scratching explanation after low-speed chase",
+"outlet": "TheBlaze",
+"outlet_id": "blaze",
+"url": "https://www.theblaze.com/news/christmas-elf-police-chase",
+"time": "2026-12-05T01:05:00Z",
+"summary": "A Massachusetts woman dressed as a Christmas elf may have earned herself a spot on Santa's naughty list after police accused her of driving drunk , nearly hitting holiday revelers, and leading officers on a strange low-speed chase amid an outdoor holiday celebration. Officers with the Barnstable Pol",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
 "id": "edc4295a6923",
 "title": "ICE officer shoots man near a San Antonio strip mall",
 "outlet": "The Philadelphia Inquirer",
 "outlet_id": "inquirer",
-"url": "https://www.inquirer.com/wires/ap/ice-officer-shoots-injures-man-san-antonio-20261204.html",
+"url": "https://www.inquirer.com/wires/ap/ice-officer-shoots-man-near-san-antonio-strip-mall-20261204.html",
 "time": "2026-12-05T01:03:46Z",
 "summary": "Officials say an ICE officer shot a man he was pursuing near a San Antonio strip mall",
 "goal_ids": [
@@ -730,6 +1738,24 @@
 "area_ids": [],
 "terms": [
 "Havana"
+],
+"via": "gnews-site"
+},
+{
+"id": "8b9b26aa4ba2",
+"title": "Sen. Cramer Warns Nvidia's Huang Underplays China Chip Risks",
+"outlet": "Newsmax",
+"outlet_id": "newsmax",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbF9GYU9VVzR5Q1ZCOElvemp2ZXFmMHdaTWh6ZDZKZGNiYUkzcGliRnpENW1FS3R2T0V2YXF4ZS11dkNRaUhKdjZERDJpMGtoOHk4VVpBNWVaSlJxZGVMclUzdXF4b0o2QXpOeTF6N3ZQQlhVcmZoOFJHMWdZT2hIX3RuaFRzOFlpdDdoTERlVVp6Zw?oc=5",
+"time": "2026-12-05T01:00:06Z",
+"summary": "Sen. Cramer Warns Nvidia's Huang Underplays China Chip Risks Newsmax",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chip"
 ],
 "via": "gnews-site"
 },
@@ -1379,9 +2405,9 @@
 "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWVmSzJqeDRwX0FCcHdrTlhaWFQ2VnpsZ1hhTzFaSjB1bkRSZ01PZW1zQUZpMWZCS3gzZ3JaeUY4X1F5aUw5UnNLem41UzBFQzdra0dVUmxGckVka3poTzBRRklhWVBIUGpxeG5RT2x2MmRCRkNOT1U1TmNicFJUYTl0NFNoSjFSQ2doNzU0TWtjaTRCU2lUNHRPMHQyUQ?oc=5",
+"url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
 "time": "2026-12-04T23:45:03Z",
-"summary": "Why the U.S. wants to keep advanced AI chips out of China's hands PBS",
+"summary": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy and faced bipartisan criticism of the company's c",
 "goal_ids": [
 "ccp-chips",
 "ccp-future-industries",
@@ -1397,7 +2423,7 @@
 "manufacturing",
 "spy"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "15a164acdbde",
@@ -1478,7 +2504,7 @@
 "title": "Gaza's suffering deepens as heavy rains flood tent camps",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85TGdTbU5TeGI0TkRNdWFpejJRdjBqSTU0UFRzWjgxWnNxR19QZEpmQzE5X1FKVVZlUzJFZFdTMlhNeDhHZ1RrTEYwRUFVWHRLUkIwa09hbU9kODJ6R0Jzcw?oc=5",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW9tRG9SS0tLWGdfMFhKMzJmVEJBajZfTHJZUDZoMHZSUlExeklHRURyaVJ6eUJQSXlUOUhaQjg2dEc5a0ZGR29POXhYTFozMk1YZ3FEcno4bHV5NDlPQVNaOVRyOXVEZVhXbW8wbFVpbW4xZmZIbmFBVFBUYzI2eEZvcHhlRmM5VEN6OEV6dVMybG8?oc=5",
 "time": "2026-12-04T23:40:55Z",
 "summary": "Gaza's suffering deepens as heavy rains flood tent camps PBS",
 "goal_ids": [
@@ -2283,7 +3309,7 @@
 "ICE",
 "police"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "5ea264073b15",
@@ -2549,6 +3575,23 @@
 "via": "rss"
 },
 {
+"id": "afc1471ed157",
+"title": "ICE Officer Shoots Man Near A San Antonio Strip Mall",
+"outlet": "HuffPost",
+"outlet_id": "huffpost",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlNQenBYMk9tSmc5WlVrN3RRaVRzVk1zMDdWd0xqQTlVX1ZpVjRkcmZDWmhfQ0NmeXg1TUt2XzVjOGJsaXFZQVgwa1F4d3lDMHlXY1JoaHpBbkRiLXZ5TnJvcHRWbHhfVWhTTjFmV2x2SVFfcXp4Um1URzFMMHRnNUhsVVJwOGhvSUHSAY8BQVVfeXFMTlUzZVN3bGp5anVjQlNhbG1lUHhWUTFacHBvZVQyT0tsS2RqdmN0U2k4ZnloYnVjcmRCMS11eXVqU0dETjdGRDV6cTdYdlR6QktNUUhrWkYtWWFFS3J4azFzZDI3Qk0zZmtrREJKdVIxb3F6TC00X3Rjd2pkRzFkS0lDUkFvUFVlb1EzTFNzbUU?oc=5",
+"time": "2026-12-04T22:11:17Z",
+"summary": "ICE Officer Shoots Man Near A San Antonio Strip Mall HuffPost",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "gnews-site"
+},
+{
 "id": "f0957b4cc62c",
 "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
 "outlet": "The New York Times",
@@ -2626,7 +3669,7 @@
 "title": "ICE officer shoots man at San Antonio shopping center, police say",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSlhMQ2otblExZlVvcGRoS3RuUDdlOUEtUWd1SF83RmNaT1Rkckl4dHRNTkRtanJOZS1vTE9JSXJoU0tmNjhLcmgwWWlJQjRkMGZnbzFQbEt3TTdPNUJyRjI1UFpqN2N1bDJhR3pubzZsQQ?oc=5",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUkhzMm1tV01rQktQa3Y3dUlwcG1PVzU3c1lrTHQycDY2SXNaSkVwSjJGd2pING01RGVwTk5SZUtNR3RWUDMxOEctQk96MXl1UlE1ekU0TUhDOFF6NVQxbmVuNy1UYVFJUy1Ic1pNQnM2bnZpTThF?oc=5",
 "time": "2026-12-04T22:06:03Z",
 "summary": "ICE officer shoots man at San Antonio shopping center, police say CNN",
 "goal_ids": [
@@ -2697,9 +3740,9 @@
 "title": "Cuban fighter jet scrambles after plane drops leaflets over Havana",
 "outlet": "UPI",
 "outlet_id": "upi",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWtMVmp6cmlEQlYycjBUTnRBcDNsN3VITHpJV00wcWJBT0lpeW9mamFacGVvcVhkQnJPT1BNcFNWaEg3enpEUHZ1TVk5UHVocEJraTZpUDNFZFZ3Sl9GOW1fUFpaT3FXSHVSNjNWdXpGdHFJMUw4M3VQbE5ZVGVMYnpFdzJDR24tM3ZXa1hxMzR1d3NCTl80M3ZMY9IBoAFBVV95cUxOZ1BEX0lHRjdNWUpvV01qbEFvMzNvMWxscFZJTjhONENub0MzUDJkUk9FbU0tWWFDQTJlVktLU0ViaVFvOGVzUEp0WFVLc3M1R2hLNncyZzdFUy1aSUMtam5YOFU5cjNYWU4taTlSUG5QQVppOXZIVE96SzlmLVJ2VUMxX0pMeVB2OEJrUDQ3MHhTdmF6TUZfSG1uRjl2R1JX?oc=5",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/04/latam-cuba-jet-leaflet-flight/4091796407850/",
 "time": "2026-12-04T22:01:48Z",
-"summary": "Cuban fighter jet scrambles after plane drops leaflets over Havana upi",
+"summary": "A small plane dropped leaflets calling for free elections over Havana before a military jet appeared, independent Cuban media reported Friday.",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -2708,7 +3751,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "9625dee8d906",
@@ -3055,9 +4098,9 @@
 "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTk3WGlRVVlJR0ttZWRFOEs5c1VOeFg2RnozZFBhUDZONnMtS1h1QVNhdG1CQVBVcHlGMXkyOFlndk8zZW5yenJzWVoteTFpcTNFVWJ6X0dPQV9EM1h0WDlXSlRfZXphZVpHTFQ5eWNOaWlxQk1BclFTeDZMT0U0WS1YQTE1NjFCQ1hudlJqY1YzNlU0T0pzLWN4aG9zdHlWNjhqODMwbUxFTEx30gGyAUFVX3lxTE5LSS1NZ1FZWnJFcjU5WnFoS29Ja2E1OTBhaFJOa00yVG4zeXpzOFh2V2gyN2I0T2NmbEhkYlM1b3hnMUEwZENCMzJFamxDMlRxdkdESXFhQWFOcXJHVEpfdnBQQjZLS3Q5TmxxemF3UkZDbUJNSk90aEZ5czMtNEpwSzlZUVN0WmNTZHhYaDhsQUxRaUVDSTZRV3Jod2ljU3JKU1IzdUFpN1pLaFFPVnRZQnc?oc=5",
+"url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
 "time": "2026-12-04T21:40:52Z",
-"summary": "Small plane drops leaflets over Havana calling for free elections in Cuba PBS",
+"summary": "A small plane dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -3067,7 +4110,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "70402e0071d9",
@@ -3123,12 +4166,12 @@
 },
 {
 "id": "67e493ee14a8",
-"title": "China-linked hackers used AI to breach US agencies, NYT reports",
+"title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
 "outlet": "Reuters",
 "outlet_id": "reuters",
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
 "time": "2026-12-04T21:34:46Z",
-"summary": "China-linked hackers used AI to breach US agencies, NYT reports Reuters",
+"summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports Reuters",
 "goal_ids": [
 "ccp-future-industries",
 "ccp-national-security"
@@ -3425,6 +4468,23 @@
 "Havana"
 ],
 "via": "rss"
+},
+{
+"id": "e86a2e2e9a7c",
+"title": "Texas Supreme Court leaves Tarrant County statehouse candidate eligibility to state secretary",
+"outlet": "The Dallas Morning News",
+"outlet_id": "dallasnews",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNm8tM3hCeURIeTBZcHdabFNJYTBIWUlNaDlXZnIyNHNCMU1aTFY4T3ZLTVp6M1phZDFDRzYtWU1nODF0bVdDaVBMSXBiV19hQkhyZjV5SnVhcW1PQVZNelVDU3hlMWI1MFlNZWNqSE9EU29OSkNHdXhQN2E3ZW1ULVZZRUlZOVhDcWVrVTY5VDZMRXhuQUdVWjJfMk5vRmctdlNJaTA4ZlpFRDQ?oc=5",
+"time": "2026-12-04T21:16:33Z",
+"summary": "Texas Supreme Court leaves Tarrant County statehouse candidate eligibility to state secretary Dallas News",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "gnews-site"
 },
 {
 "id": "b7021ab89fff",
@@ -3761,7 +4821,7 @@
 "terms": [
 "Gaza"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "9123f66cb02a",
@@ -4361,6 +5421,23 @@
 "via": "rss"
 },
 {
+"id": "0d0674d2a6d1",
+"title": "How to Make Health Insurance Affordable",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2NEZFJLdFc1bHpVckJoM3JKRlc0by04eTYzMjctNHlieW1NUUl3bV9nRlBnQ1lFcXZBaXIwWUU1M01wSWl3eTR0SGdhRWZtdDJiNmdqN0YyeDg0Tl9seWtJQmFNMGJ0VHB4RXN2M19Xc1oxX1RkTDBaRlZMVTBwQ2NFcnhRSnR6VEplVkZR?oc=5",
+"time": "2026-12-04T19:56:56Z",
+"summary": "How to Make Health Insurance Affordable The Epoch Times",
+"goal_ids": [
+"cpusa-m4a"
+],
+"area_ids": [],
+"terms": [
+"health insurance"
+],
+"via": "gnews-site"
+},
+{
 "id": "f30ef209158a",
 "title": "Daily on Energy, presented by PAGE: Interior teases public land sales for affordable housing",
 "outlet": "Washington Examiner",
@@ -4845,12 +5922,12 @@
 },
 {
 "id": "f2f734bd8260",
-"title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+"title": "Supreme Court and lower court decline to pause firing squad execution of Fort Hood shooter Nidal Hasan",
 "outlet": "CNN",
 "outlet_id": "cnn",
 "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
 "time": "2026-12-04T19:20:30Z",
-"summary": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan CNN",
+"summary": "Supreme Court and lower court decline to pause firing squad execution of Fort Hood shooter Nidal Hasan CNN",
 "goal_ids": [],
 "area_ids": [
 "dm-power"
@@ -4962,7 +6039,7 @@
 "terms": [
 "religious"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "ddb40d1f98e9",
@@ -5037,9 +6114,9 @@
 "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd09PNXRhMTFzWXZNcERqR2p5ZVg1UWJtMXNCNFFHdlZ3aUN0cm9HajlJSGxHZWhkOTRWS2VCSUM2NGdBSlg3bVk4YTMxMHJoNlNoTFQ4VkY0MGJ4UTBpNWFSNldjY2MwWXZFejJTVUo0b05wcktLVzJTWlRxS3FuY29fbnVqZHM1a2dZMldjeVJ4V09OMGFSc05iMGdwblNYcVVKX25GUC0wM2xJUzM5blR2Zm51WmlCcU00YVVJeEJXcFRoZjNkSy16NNIBywFBVV95cUxNd09PNXRhMTFzWXZNcERqR2p5ZVg1UWJtMXNCNFFHdlZ3aUN0cm9HajlJSGxHZWhkOTRWS2VCSUM2NGdBSlg3bVk4YTMxMHJoNlNoTFQ4VkY0MGJ4UTBpNWFSNldjY2MwWXZFejJTVUo0b05wcktLVzJTWlRxS3FuY29fbnVqZHM1a2dZMldjeVJ4V09OMGFSc05iMGdwblNYcVVKX25GUC0wM2xJUzM5blR2Zm51WmlCcU00YVVJeEJXcFRoZjNkSy16NA?oc=5",
+"url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
 "time": "2026-12-04T18:52:56Z",
-"summary": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements PBS",
+"summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
 "goal_ids": [],
 "area_ids": [
 "dm-power",
@@ -5049,7 +6126,7 @@
 "Supreme Court",
 "religious"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "e6d8abf167e5",
@@ -5607,9 +6684,9 @@
 "title": "Planes drop leaflets over Havana calling for free Cuban elections",
 "outlet": "NPR",
 "outlet_id": "npr",
-"url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fTXFfZ3RfanliNEJKQVRYSFN0WmlRV2YxNkNQTkhqei1OWlB4YjRHN191cU9PaTBiOVJDYmszZkN5RXZSaThnLTNmVFFSQnRzRTRNX0YyVGJpeEdSb0F2Nm9xcm8wWGZva3I1ZEQyTGVSMkFTV2FtM1J3?oc=5",
 "time": "2026-12-04T17:45:22Z",
-"summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+"summary": "Planes drop leaflets over Havana calling for free Cuban elections NPR",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -5618,7 +6695,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "9d36989e4ae3",
@@ -5668,6 +6745,23 @@
 "area_ids": [],
 "terms": [
 "homeless"
+],
+"via": "gnews-site"
+},
+{
+"id": "f0132302e641",
+"title": "Hunt family gives $5 million for UTEP law school and other philanthropy news",
+"outlet": "The Dallas Morning News",
+"outlet_id": "dallasnews",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlRuWHptNWxWXzhDUzg3bm5IY0pKWWEyOEhMQWFvTVpGaFBsMDVhU2RteDY4T0NEczZtS3Z2T3JmNUJOM1lNcFJNbzV6MFVBZU50LUlZZ1o0TDNLZXlaWDZsRndCRWJscWtvSm5NTjcwa2gzZ3hyTUNjNTYxM1d3c2oyYm1PaEpkWGNqOXdTNUZ4bjliS2JPN0V5akNTQjFLM0EzV2t6Z3d0Zi1xVEhoUEgzTU81Zw?oc=5",
+"time": "2026-12-04T17:37:24Z",
+"summary": "Hunt family gives $5 million for UTEP law school and other philanthropy news Dallas News",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
 ],
 "via": "gnews-site"
 },
@@ -5793,7 +6887,7 @@
 "terms": [
 "NATO"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "d1f156e12cb8",
@@ -5905,7 +6999,7 @@
 "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFME83c3lsa2xwbDFqaVJWV2xlX0xqWTdBNjFSRmw2XzI3aklSazhaRENnTmtmcERZbnBBQmUwNXJUNWpsc2xKdDA2VnFqY0FWLUM2NjhQYmxkTldZQUs1bmZ5N04xeEJBdnJ2aHcwbEpSMGFpeHFQd1N2YmRicW8?oc=5",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjhWY0JkdU1DUUp4d3NGTDE4VHFJYWhsQXgyLW1CdHhxMkJfN1E2UDA4OUVSYjJqbEhlMGhzUEhTVS10Ml9xRTRsakdPckFnbTRrUW9QOU1FSTkxX1RJbUdGbDZob19HSElrMGMtbE5tZDFzbHdfNDc4X2ZmV3dYa1UwTTE?oc=5",
 "time": "2026-12-04T17:12:18Z",
 "summary": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana CNN",
 "goal_ids": [
@@ -6228,7 +7322,7 @@
 "outlet_id": "bloomberg",
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOam1JbzR0b2Q0RmVfUlNnZlpxUnJLdjQ2RHJjRDBhZ3BDT1NtZVh4YkZ6WHZ5Q0lYVUI1V0xSNE9kbkRnOHMyaFpYSGVSTkg4eUVZVENUbXh6UVZ0X09VT01ES0c3RWZxOExrWnViamRheldvejJnbV83ZGM5Z2Z1aDFpZG9tVlVRSWk0WVBWSzV4YjJJdEFTRnBUSzFZZjRqLTZDUEktS3puelNPRHc?oc=5",
 "time": "2026-12-04T16:35:47Z",
-"summary": "Cuban Leader Denounces Plane Dropping Leaflets Over Havana Bloomberg.com",
+"summary": "Cuban Leader Denounces Plane Dropping Leaflets Over Havana Bloomberg",
 "goal_ids": [
 "cpusa-cuba",
 "cpusa-socialism"
@@ -6400,6 +7494,23 @@
 "renewable energy"
 ],
 "via": "gnews-site"
+},
+{
+"id": "6da33a60a2ec",
+"title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+"outlet": "Orlando Sentinel",
+"outlet_id": "orlandosentinel",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZmZRRlRSMVlWWkFSd2JWaEtwYkViTjFVcVJnWEFudUJSZFBjdk9YdU9lMU9pdUd6X2RMZi0wejFjZDUxbEV3N2YyMzFza3FoSDI0LUNlck5SYVp3WjhCNUNnYW5qVG9uZlN6eUdlUWxXVU5pbjdvZ1FQYW1xeW5TNFZ3?oc=5",
+"time": "2026-12-04T16:26:08Z",
+"summary": "Renewable energy is still growing globally, despite collapse of UN climate talks Orlando Sentinel",
+"goal_ids": [
+"cpusa-climate"
+],
+"area_ids": [],
+"terms": [
+"renewable energy"
+],
+"via": "gnews-search"
 },
 {
 "id": "3dd66a8f512e",
@@ -6792,6 +7903,23 @@
 "via": "rss"
 },
 {
+"id": "c35fca36dbdd",
+"title": "Ex-Husband and Former In-laws of Hong Kong Socialite Abby Choi Found Guilty of Murder",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmZqR19XUlQtaVpDRWFDaG9NREVzdE5WaURlX1dEbVg3RWZHd1BNczFJaXJzSDNfSy1WOWFLR19rellhOW1HZXBnUVJDMnNRdHFjUGt0bUVJaXJEeGllUW90bDlqVXpDbG54VFZRQ3hNRHJoaUVnaGk2aE1rVWVnSHd5SXpmSnMzeEk4R0FFbFpZVFVMcDdDMzZ0d1c3M3VpWkRYTmdvNGFEdFlvVHFtRFdVZk1UTjFiMTFHX3FUak0tampycHBQTw?oc=5",
+"time": "2026-12-04T15:11:19Z",
+"summary": "Ex-Husband and Former In-laws of Hong Kong Socialite Abby Choi Found Guilty of Murder The Epoch Times",
+"goal_ids": [
+"ccp-hong-kong"
+],
+"area_ids": [],
+"terms": [
+"Hong Kong"
+],
+"via": "gnews-site"
+},
+{
 "id": "2c245f82da76",
 "title": "Mullin Challenges Dem Governor Over Illegal Immigrant Crime: ‘You Have My Number’",
 "outlet": "The Daily Wire",
@@ -6911,7 +8039,7 @@
 "terms": [
 "super PAC"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "7b678b57c92e",
@@ -6980,7 +8108,7 @@
 "terms": [
 "Gaza"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "0e5b20d66368",
@@ -7332,6 +8460,23 @@
 "student loans"
 ],
 "via": "gnews-search"
+},
+{
+"id": "f237c6caf9dd",
+"title": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9uSVc2SktiSmt5QllNd2RiaE43VTlHV3RpWC1FTWpHRFBwS3ZDMjEtVFdvbWJwQVRyX2NSZ3FOekNGSTU5YlZ1b01uQjhNWGUzclY1dk1tby1mQ2k0Z0RZM2F0aFpZazdvQ3dmbF9SdXhXcVZoVTdhN3NGTDBQTmd2RW9NV3dxNHBXVmVPQnNHcGlmOFduN1RZZUw2RFNYVEhCbUNIRXhxTVZta3VVbGZlaWt0eTAzWHBUckJ3?oc=5",
+"time": "2026-12-04T13:21:13Z",
+"summary": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country Reuters",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "gnews-site"
 },
 {
 "id": "033a223b2c0e",
@@ -8223,7 +9368,7 @@
 "title": "Woman recalls her friendship with 'America’s littlest diplomat' during the Cold War",
 "outlet": "NPR",
 "outlet_id": "npr",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVdVa0JYWTRzSm8xb2RqUjFpUEFYcWRBenN2MVJRQ3FYVEhnTmJwTk0tWDB0Q0xqcTRDNmFRQUNsaVpGcE80MUI3a1ZCMERscS04M1BwbVZQYml2bWxJalA0MGROMjJBSU9lMEFwLVVsM0dXbXNNVW1MX2paeWswUTFJQk11OFBuZF9rMU5XVGg3MURfTlY1T21iOEg1R01BOFlsYnZXbUFFWmVwTmxkUExxS1B5VkZMMF9VblVYclNZSWM?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3SFBqTjFmazBEUHN3QTJXUkV6YXp5Xzl5aXBWY1gtVDRlNzlsWm9SSzFyb3l6YmY5bkl3N2l4TW9vejRZRkRsSGtoWTBuS00wZ3FiczNnUHM?oc=5",
 "time": "2026-12-04T09:41:13Z",
 "summary": "Woman recalls her friendship with 'America’s littlest diplomat' during the Cold War NPR",
 "goal_ids": [
@@ -8335,7 +9480,7 @@
 "terms": [
 "robot"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "5bf5577d5c92",
@@ -8681,6 +9826,26 @@
 "Supreme Court"
 ],
 "via": "rss"
+},
+{
+"id": "c6e29a815eab",
+"title": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
+"time": "2026-12-04T03:56:48Z",
+"summary": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails Reuters",
+"goal_ids": [
+"ccp-chips",
+"ccp-scitech"
+],
+"area_ids": [],
+"terms": [
+"Chinese tech",
+"Nvidia",
+"chip"
+],
+"via": "gnews-search"
 },
 {
 "id": "63e962548d86",
@@ -9130,6 +10295,23 @@
 "via": "rss"
 },
 {
+"id": "b83967d1f926",
+"title": "USAID Worked With Tech Giants to Identify ‘Disinformation,’ Documents Show",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTZ3UWJhTVpaMnViTk9YLTRzeW1qMzgwMlBoRURtU1FPNmFKOXBSb3V0SnN6V3VkNDM1dzdITTJqQTAxNk0tR0R2bzcyZFR2alp2V2hFdE43QXhodVNBZnprQTJZMnVxaUpTWGdjYWpadExsN2lOWnl2cUppYVZRVlJCQ2VSeEU2Vk56THh6djZ2S01Oc29UMlByTkdSZHo1WGwxbTNmRFFvVTU1MnZDbTlB?oc=5",
+"time": "2026-12-03T22:49:28Z",
+"summary": "USAID Worked With Tech Giants to Identify ‘Disinformation,’ Documents Show The Epoch Times",
+"goal_ids": [],
+"area_ids": [
+"dm-media"
+],
+"terms": [
+"disinformation"
+],
+"via": "gnews-site"
+},
+{
 "id": "e140e04d86ef",
 "title": "Senators grill Nvidia's CEO about his affair with alleged Chinese spy",
 "outlet": "CBS News",
@@ -9220,6 +10402,23 @@
 "via": "gnews-search"
 },
 {
+"id": "3828a283586f",
+"title": "‘Extraordinary Personal Risk’: Virginia Police Officers Commended for Rescuing Man Accused of Starting House Fire",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa2lxenNIUkE0SFpTNkI2TFNRbFNhUDY1Mmp6dDhITE1xQXlmMzkxQzM1WDYwdERPbW1VRFhwNlhmc2tGSER5YUp4d2xXdmZGWHRQa0Y1ZU1ueVBSTXdBdTZwTVlieER6d0tERUZFbk5UdUxSOWZWMElxeHpaRVlLUW1WUlFWNDQ3cVVlbmRtM24xcE9SdmNaUnlQRkhpXzZwelRRNE5EdHpQYnZic2pWb1l2SjJyTldqdTRkbC0zRUhVR1F5ZElCbEdXQnpNeUE5dU9mci0zRWx4WkE0eDRFMG1WRW5McDV4QkIw?oc=5",
+"time": "2026-12-03T22:24:01Z",
+"summary": "‘Extraordinary Personal Risk’: Virginia Police Officers Commended for Rescuing Man Accused of Starting House Fire The Epoch Times",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
+},
+{
 "id": "6fad4110d865",
 "title": "Mississippi lawmakers approve new state Supreme Court voting districts ahead of 2027 elections",
 "outlet": "Associated Press",
@@ -9271,6 +10470,23 @@
 "via": "gnews-site"
 },
 {
+"id": "822411c555eb",
+"title": "Man shoots woman and her teenage son before dying by suicide, police say",
+"outlet": "The Atlanta Journal-Constitution",
+"outlet_id": "ajc",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11Zk8wTkR3ZHYtUF9ESDBCaTU2bEdoWmdva0VIWldqMzF1b0RaVXhEUjduNGxReGNwM2xQZjd6aGY2X05XT1k3YURxYXo0M182UVVBT0tKd2hKSDVhODhNS1dkREJtNVlUNnVSeVRINnR1Nno1ZFNuQWVMWQ?oc=5",
+"time": "2026-12-03T22:09:09Z",
+"summary": "Man shoots woman and her teenage son before dying by suicide, police say The Atlanta Journal-Constitution",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
+},
+{
 "id": "43dbfd315af1",
 "title": "Jensen Huang Flashes Notes During Hearing, And Social Media Can’t Believe What He Wrote",
 "outlet": "HuffPost",
@@ -9284,6 +10500,23 @@
 ],
 "terms": [
 "social media"
+],
+"via": "gnews-site"
+},
+{
+"id": "3b9b794e0fc7",
+"title": "Orchard Falls makes it three office foreclosures in a row in DTC",
+"outlet": "The Denver Post",
+"outlet_id": "denverpost",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15WEpvcWZyMkxXTjQxcDJxaXlhM1FjNUl3VWNrRW1ES0RIblZKTUFLWWs1M1JfNVVndTBIbkdVM1JwWkVVQUMtWGlRcElQc1R0VjlFUm85SkNpdjhJTUF0aEZoQ3JxdmMtdlNnbHk1Y3hPRkQ1V3BEazVVdw?oc=5",
+"time": "2026-12-03T22:01:58Z",
+"summary": "Orchard Falls makes it three office foreclosures in a row in DTC The Denver Post",
+"goal_ids": [
+"cpusa-housing"
+],
+"area_ids": [],
+"terms": [
+"foreclosures"
 ],
 "via": "gnews-site"
 },
@@ -9617,6 +10850,23 @@
 "via": "gnews-search"
 },
 {
+"id": "2e796f6d099c",
+"title": "Trump’s Immigration Policies Challenged at Supreme Court",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUtfLWJXeU1WT2VnUy1GUFFKTllzM3pMZ21FMG85Qk1uYzU0QVIzWUJDLUpzUFdtN21FNFBDQ0Y3LXVjQjF5NG9zNEJmZ001ZURURmhyWlNlMk1oWnhSTldNV1pCZXp5SndValNnUU9PdjhKZVpQYnBMc1NlaUp5ZVQwdU5iYXRDcG13VC1LRHFDN3JCZWZHMUlvSlQyNTEwVFVv?oc=5",
+"time": "2026-12-03T21:05:08Z",
+"summary": "Trump’s Immigration Policies Challenged at Supreme Court The Epoch Times",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "gnews-site"
+},
+{
 "id": "998a36adfc5a",
 "title": "Viral Los Angeles River rafter reportedly taken into ICE custody after storm rescue",
 "outlet": "San Francisco Chronicle",
@@ -9696,7 +10946,7 @@
 "outlet_id": "bloomberg",
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUHFidlJ6OGZDMGpscW9tWnhMYmRtRnVpTU9OUjBYVHlRZFk2QnR6RGFfMDlxOXVlMHJtQVlNZHl6eXdqZDNKQVpmWUs0WnlkZHJQOWhFbzl6b0ZjS2NtT1hycDQwVHRvVXpEbk1EaEdzSUpxcl9RdEZ6eVF0TW5EeTJESlV0N2tETGNRbjJxM2wzSGc4d2txTnVJNU5QeWFGNm9WUjd2MTZGamhpLTg5SVlfek8?oc=5",
 "time": "2026-12-03T20:58:48Z",
-"summary": "Rubio Told NATO Allies Russia Isn’t Serious About Ukraine Peace Bloomberg.com",
+"summary": "Rubio Told NATO Allies Russia Isn’t Serious About Ukraine Peace Bloomberg",
 "goal_ids": [
 "cpusa-nato"
 ],
@@ -10403,6 +11653,24 @@
 "via": "gnews-search"
 },
 {
+"id": "ba22356f842f",
+"title": "DOJ sent Nvidia subpoenas as part of probe into China chip smuggling: reports",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0NnYmZyMjZEdVBfcjljTmJrdXF0Y0VjQy1OQTRVSFBfWC1mRi1OZjM4YnVLOFplWUR0blRqb2ZBdkdRQlFCTXF1ODhxYU0xczhOcEtEOUZOaTIxSjRuWU9hejloS1BuNTFQc0V5RnNHOFBSeVp4LXZnQTcwU2VJQmhCNFV2NWtBcU1KZk1wY190VDl1SUJiTDc3WlpJLW85M2hhRmh2Ui1TX2FUU012RGJ2cHV3LVk?oc=5",
+"time": "2026-12-03T18:08:00Z",
+"summary": "DOJ sent Nvidia subpoenas as part of probe into China chip smuggling: reports New York Post",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chip"
+],
+"via": "gnews-search"
+},
+{
 "id": "712fc6500c8b",
 "title": "Dems Rethink Redistricting After GOP Plan Fizzles",
 "outlet": "Newsmax",
@@ -10751,6 +12019,23 @@
 "via": "gnews-site"
 },
 {
+"id": "5623e0dc37c1",
+"title": "Chinese AI models help find encryption flaws as global security fears mount",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjc0MmRaTGdnTW1LTDVHWWxvQUdxcml5Q1lUV25RV19PMnF4aHdxZ1dpbXFpQTNvMGYxOHhBeFAyYjlfU3d0ZnZIY1poR0JDSmE3dFV3b1BMY1g4ZzdET1VGMGVURzE2XzdMN21ENDJJbkhQV3I1b2NhcWk4SnY3V053RW1HRURVNDhuTElRVUk0b0Z1Wms3Tzh5Q3RqZXdnN244T1I0OVRoeHBJUjN2MFhNVGFzRFFnLTFZOFdSYlFQLXc?oc=5",
+"time": "2026-12-03T17:02:00Z",
+"summary": "Chinese AI models help find encryption flaws as global security fears mount Reuters",
+"goal_ids": [
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI"
+],
+"via": "gnews-search"
+},
+{
 "id": "0a7fcf1e3dc5",
 "title": "Sen. John Kennedy grills Nvidia CEO over alleged Chinese spy ties",
 "outlet": "Detroit Free Press",
@@ -10852,6 +12137,24 @@
 ],
 "terms": [
 "DEI"
+],
+"via": "gnews-site"
+},
+{
+"id": "2da397a3fe7f",
+"title": "Jensen Huang, Elizabeth Warren clash over Nvidia chips in China",
+"outlet": "Detroit Free Press",
+"outlet_id": "freep",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdXFjc2ZEcFlPRUczZS1SLWhyNHhURjhWUVBheVNrN1pKYjBuN09tY0JORENFNk95cWJFc1F6UEhmLXJoMTN1QnlKcDdmSThIY2xlSEF5cDFLWkdiS1hRdVMyTWhkcmpOeWV1ODJGSFhzN3VQdjR2UjBqZEExVmIwLVU3aUlfRHFEV0szOVdhREFOUTJXeVdsdDhHa0VpV3Rwc1k2X2xxODRpWmtYOWQ5blBHM004aXN0ZzJIbGtyeWNjeGJSR0U2MU51MA?oc=5",
+"time": "2026-12-03T16:45:50Z",
+"summary": "Jensen Huang, Elizabeth Warren clash over Nvidia chips in China Detroit Free Press",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chips"
 ],
 "via": "gnews-site"
 },
@@ -10975,6 +12278,23 @@
 "via": "rss"
 },
 {
+"id": "a751418b7fbf",
+"title": "Best Low-Interest Student Loans Of 2026",
+"outlet": "Forbes",
+"outlet_id": "forbes",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzdOLWRNd3M0cV9qZXMwV2NPd21wZ3l5WnRnRXRFaGdwLUdNZS1IT3FVVGhZMzRwSTVBMjBFZjVCRTZINWlydnloZ1FER1JkMWh1SXZ2OURZSXg2am5oZDU2TElidlZCeGZ1U3dqMDJIN2R4OXF5M2dfMDJ1YTl5MzVnUQ?oc=5",
+"time": "2026-12-03T16:05:00Z",
+"summary": "Best Low-Interest Student Loans Of 2026 Forbes",
+"goal_ids": [
+"cpusa-student-debt"
+],
+"area_ids": [],
+"terms": [
+"student loans"
+],
+"via": "gnews-search"
+},
+{
 "id": "9be9f6468b18",
 "title": "Michigan's minimum wage to increase in 2027. See how much it is going up.",
 "outlet": "CBS News",
@@ -10992,6 +12312,23 @@
 "via": "gnews-search"
 },
 {
+"id": "ad0bac60ee66",
+"title": "House Education and Workforce Committee Holds Hearing on PRO Act",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTjhNWVVMTlA4LWYzYVUwWHFEcjJQaW9YMVctWTBUQ0Q5d1FFWHZQa2hpQ2ZNajd6OU5EVHhaVG5XbklrR19xdzB6SnlEZ3FEQWtPRXNWaGRiQlhmTnNTLUxtTGdlTmlSYTBaV1A1bXBjOFFyRmRVY2dCQ0w3dzJZZ3VUY2F4bGdacXVHOTR0YkVIbWZxS0V2OUJwSHp2NFFEUHJYVjJzS0VNb3NzVEhjVzlBSmpUOEM1ZTdr?oc=5",
+"time": "2026-12-03T15:46:40Z",
+"summary": "House Education and Workforce Committee Holds Hearing on PRO Act The Epoch Times",
+"goal_ids": [
+"cpusa-unions"
+],
+"area_ids": [],
+"terms": [
+"PRO Act"
+],
+"via": "gnews-site"
+},
+{
 "id": "7bab4ad75b48",
 "title": "Is San Francisco’s infamous ‘fentanyl fold’ reversible?",
 "outlet": "San Francisco Chronicle",
@@ -11007,6 +12344,23 @@
 "fentanyl"
 ],
 "via": "gnews-site"
+},
+{
+"id": "84ceb56c847d",
+"title": "Huang does not believe Megaspeed diverted chips to China",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEhGOTZoLVMwbXpOMmFwUnBBdGRKMXM0SXMxSHhKd2tNS1N4MWhEalZjal9fSVJXNkdMNVZ6NUlwY3NVSGFOSUdHYWZhYm8ySkRfSE5oS1ZBODBpRUd6S1FpeHBiSzlFTVU2SEVGSmllLWY4OWlDLVlURnlJcmVHNHYzaHRaTXBldUgzSzNOY2loclh1OWNnektVcU1zcGZJ?oc=5",
+"time": "2026-12-03T15:41:18Z",
+"summary": "Huang does not believe Megaspeed diverted chips to China NBC News",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"chips"
+],
+"via": "gnews-search"
 },
 {
 "id": "39fc90977904",
@@ -11042,6 +12396,24 @@
 "area_ids": [],
 "terms": [
 "Chinese military",
+"Nvidia",
+"chips"
+],
+"via": "gnews-search"
+},
+{
+"id": "4dcc63f6b7a6",
+"title": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc0pwNndobmtZc0RWamtuU19CSFdndm5QNVB4UVBwUU8wODdnOFdpb1ZnSGJNRmhaRnNKZkJJdzF4ZTVlX3E5VHpVYnQ5S1FUQ2p0eE55MnhUN05WOFhZTmU5Qy1RWDhuMXNKNVVhMWJwaWhjUGhXN2t5RXhhX1FZSHFLTTRYbXVXSklaNWx4U0IxMlBIZGFld3h2aTY3UjRVWDR2bGFKczVVd1ZE?oc=5",
+"time": "2026-12-03T15:29:00Z",
+"summary": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China CBS News",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
 "Nvidia",
 "chips"
 ],
@@ -11203,6 +12575,26 @@
 "via": "gnews-search"
 },
 {
+"id": "4ec35afe26ea",
+"title": "US unemployment claims tumble to 181,000 as layoffs remain scarce",
+"outlet": "Orlando Sentinel",
+"outlet_id": "orlandosentinel",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5enVXeGNxdHE1cDBPWHBXa0NWWFNaSGdTQldqeG81X3U1Z1JPSkRQbzNpTUEzd2FLWDRKbFAwRko4WmFXd1h3S1IyeVR0bHlHbjdfSXFGcnhnVUxNWVJJd0Z4RnYxM2wzLUYyQlM4R012cG0waWdlaQ?oc=5",
+"time": "2026-12-03T15:01:30Z",
+"summary": "US unemployment claims tumble to 181,000 as layoffs remain scarce Orlando Sentinel",
+"goal_ids": [
+"cpusa-jobs-guarantee"
+],
+"area_ids": [
+"dm-labor"
+],
+"terms": [
+"layoffs",
+"unemployment"
+],
+"via": "gnews-site"
+},
+{
 "id": "0ea30e31dfa2",
 "title": "Hear 911 calls when help arrived too late",
 "outlet": "The Washington Post",
@@ -11251,7 +12643,7 @@
 "terms": [
 "religious"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "0e4becb21ee4",
@@ -11587,6 +12979,23 @@
 "via": "gnews-search"
 },
 {
+"id": "83b3e7a759f0",
+"title": "Officer, 2 children killed in Ocean County; suspect dead in police shootout",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://www.cbsnews.com/news/officer-shot-barnegat-township-new-jersey/",
+"time": "2026-12-03T13:06:00Z",
+"summary": "A violent spree across Stafford, Barnegat and Lacey townships left two children and a police officer dead, four officers injured and the suspect killed in a police shootout.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
 "id": "00cdf0c5f423",
 "title": "Inside Democrats’ Plan To Blow Up The Electoral College And Rig The 2028 Election",
 "outlet": "The Federalist",
@@ -11689,6 +13098,23 @@
 "Supreme Court"
 ],
 "via": "gnews-site"
+},
+{
+"id": "3c118b98d526",
+"title": "Too big to fail? Manchester United's alarming slide sparks relegation talk",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcnB6V1BRazJYYXRUa1pOdFFxV3RhNFRYUWFwckJrZTVTWWZzYnFDRUNGekxIVmdzQjg4a3hkdE5JajJvQjcxbVR1Wm5JdVdiMHkwU1FkakJ5eUlSckhnSTFSTi15M2FIcjhuSloxQXJKYVJlNE5wREhtWDhFOGFBMHZaVHhvNEFUbDBVU1VrSS16QXZMT21vdW9QZ0tiNjZzZ0NPZTJzNllJdlY1UDhNSG5JT1BhREx6SnMw?oc=5",
+"time": "2026-12-03T12:27:36Z",
+"summary": "Too big to fail? Manchester United's alarming slide sparks relegation talk Reuters",
+"goal_ids": [
+"cpusa-public-ownership"
+],
+"area_ids": [],
+"terms": [
+"too big to fail"
+],
+"via": "gnews-search"
 },
 {
 "id": "70d2899b75dc",
@@ -11794,12 +13220,12 @@
 },
 {
 "id": "62d5b047449d",
-"title": "Europe hits out at Washington’s China tech curbs",
+"title": "Europe hits out at Washington's China tech curbs",
 "outlet": "Semafor",
 "outlet_id": "semafor",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUVZSGJCUTBPbV9RM3ZBNDFhbldVRGFKd2FlX1ZpNkNhcHhqZWhjME9KQ3hlX2JhNnljNGpYOUhZanJQdnRWRzRBQ3hUZS1uRG8tVG4wU1liYmtXcEs2NjJDWTFIdlRxeXc3OE83bDducHVFQzVTU3NnenBFNmVFRklzT00zMzlkRG5DRHBTWWNFYWVH?oc=5",
+"url": "https://www.semafor.com/article/12/03/2026/europe-hits-out-at-washingtons-china-tech-curbs",
 "time": "2026-12-03T11:33:21Z",
-"summary": "Europe hits out at Washington’s China tech curbs Semafor",
+"summary": "Dutch Prime Minister Rob Jetten said curbs on ASML — the manufacturer of advanced chip-making technology — risked pushing China to develop its own.",
 "goal_ids": [
 "ccp-chips",
 "ccp-scitech"
@@ -11809,7 +13235,7 @@
 "China tech",
 "chip"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "a295cb36f1a9",
@@ -11940,9 +13366,9 @@
 "title": "The Supreme Court Should Strike Down AR-15 Bans",
 "outlet": "National Review",
 "outlet_id": "nationalreview",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUFxazF2azJpcDhwTFNUcllHVHRtQjhySG9GZU1JWW9xbldMc0NRV2U5NWhXZGs5NXhrNFZtTE5vcVhUZUwyNmJqWExEU0NnR2l6R0NpcmY5ald2QzNhbkdLTEdjNDFBVG8ybXhWUjNsWGdIZ1lWMGFpRzVkeFdERFhSbjMtUERrbGhIbzBpcw?oc=5",
+"url": "https://www.nationalreview.com/article/the-supreme-court-should-strike-down-ar-15-bans",
 "time": "2026-12-03T11:00:00Z",
-"summary": "The Supreme Court Should Strike Down AR-15 Bans National Review",
+"summary": "The right of the people to keep and bear arms includes the right to keep and bear the most commonly owned rifle in the United States.",
 "goal_ids": [],
 "area_ids": [
 "dm-power"
@@ -11950,7 +13376,7 @@
 "terms": [
 "Supreme Court"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "ba7c0ef0ed80",

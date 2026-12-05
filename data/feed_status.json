@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T03:45:00Z",
+ "last_updated": "2026-12-05T12:15:00Z",
  "feeds": [
   {
    "outlet_id": "ap",
@@ -25,7 +25,7 @@
    "kind": "rss",
    "url": "https://rss.upi.com/news/top_news.rss",
    "status": "ok",
-   "items": 25,
+   "items": 24,
    "error": null
   },
   {
@@ -88,7 +88,7 @@
    "kind": "rss",
    "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
    "status": "ok",
-   "items": 0,
+   "items": 25,
    "error": null
   },
   {
@@ -133,7 +133,7 @@
    "kind": "rss",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
    "status": "ok",
-   "items": 15,
+   "items": 13,
    "error": null
   },
   {
@@ -151,7 +151,7 @@
    "kind": "rss",
    "url": "https://feeds.washingtonpost.com/rss/politics",
    "status": "ok",
-   "items": 33,
+   "items": 34,
    "error": null
   },
   {
@@ -160,7 +160,7 @@
    "kind": "rss",
    "url": "https://feeds.washingtonpost.com/rss/national",
    "status": "ok",
-   "items": 26,
+   "items": 22,
    "error": null
   },
   {
@@ -196,7 +196,7 @@
    "kind": "rss",
    "url": "https://thehill.com/news/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 15,
    "error": null
   },
   {
@@ -205,7 +205,7 @@
    "kind": "rss",
    "url": "https://api.axios.com/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 100,
    "error": null
   },
   {
@@ -241,7 +241,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:huffpost.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 100,
+   "items": 99,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
    "kind": "rss",
    "url": "https://www.vox.com/rss/index.xml",
    "status": "ok",
-   "items": 0,
+   "items": 10,
    "error": null
   },
   {
@@ -259,7 +259,7 @@
    "kind": "rss",
    "url": "https://thefederalist.com/feed/",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -277,7 +277,7 @@
    "kind": "rss",
    "url": "https://www.washingtonexaminer.com/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 10,
    "error": null
   },
   {
@@ -331,7 +331,7 @@
    "kind": "rss",
    "url": "https://www.theatlantic.com/feed/all/",
    "status": "ok",
-   "items": 0,
+   "items": 25,
    "error": null
   },
   {
@@ -385,7 +385,7 @@
    "kind": "rss",
    "url": "https://www.semafor.com/rss.xml",
    "status": "ok",
-   "items": 0,
+   "items": 228,
    "error": null
   },
   {
@@ -394,7 +394,7 @@
    "kind": "rss",
    "url": "https://www.nationalreview.com/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 20,
    "error": null
   },
   {
@@ -403,7 +403,7 @@
    "kind": "rss",
    "url": "https://reason.com/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 48,
    "error": null
   },
   {
@@ -421,7 +421,7 @@
    "kind": "rss",
    "url": "https://www.theblaze.com/feeds/feed.rss",
    "status": "ok",
-   "items": 0,
+   "items": 30,
    "error": null
   },
   {
@@ -430,7 +430,7 @@
    "kind": "rss",
    "url": "https://www.motherjones.com/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 10,
    "error": null
   },
   {
@@ -439,7 +439,7 @@
    "kind": "rss",
    "url": "https://theintercept.com/feed/?lang=en",
    "status": "ok",
-   "items": 0,
+   "items": 20,
    "error": null
   },
   {
@@ -448,7 +448,7 @@
    "kind": "rss",
    "url": "https://www.propublica.org/feeds/propublica/main",
    "status": "ok",
-   "items": 0,
+   "items": 20,
    "error": null
   },
   {
@@ -492,9 +492,9 @@
    "outlet": "The Boston Globe",
    "kind": "rss",
    "url": "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml",
-   "status": "ok",
-   "items": 100,
-   "error": null
+   "status": "fail",
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "outlet_id": "inquirer",
@@ -511,7 +511,7 @@
    "kind": "rss",
    "url": "https://www.seattletimes.com/feed/",
    "status": "ok",
-   "items": 33,
+   "items": 34,
    "error": null
   },
   {
@@ -520,7 +520,7 @@
    "kind": "rss",
    "url": "https://www.startribune.com/rss/?sf=1&s=/",
    "status": "ok",
-   "items": 12,
+   "items": 11,
    "error": null
   },
   {
@@ -529,7 +529,7 @@
    "kind": "rss",
    "url": "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml",
    "status": "ok",
-   "items": 36,
+   "items": 35,
    "error": null
   },
   {
@@ -592,7 +592,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 81,
+   "items": 77,
    "error": null
   },
   {
@@ -636,9 +636,9 @@
    "outlet": "The San Diego Union-Tribune",
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:sandiegouniontribune.com+when:2d&hl=en-US&gl=US&ceid=US:en",
-   "status": "ok",
-   "items": 100,
-   "error": null
+   "status": "fail",
+   "items": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "outlet_id": "jaxtu",

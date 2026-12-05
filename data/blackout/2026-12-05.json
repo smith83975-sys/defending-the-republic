@@ -1,0 +1,3736 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T12:16:55Z",
+ "title": "What They Didn't Tell You Today",
+ "method": "Stories carried by 3+ tracked outlets (or 2+ including a wire service) are checked against the major national outlets' RSS/top feeds and a targeted Google News site search. 'Not found' means it was not found in what we checked in the window shown. RSS feeds do not capture every article an outlet publishes, so absence is a data point, not proof, and never a claim about intent. Corrections: data/blackout_overrides.json.",
+ "stories": [
+  {
+   "id": "liang-subway-2026-12",
+   "headline": "Chinese immigrant chef Jacky Jie Cai Liang, 42, dies after Brooklyn subway beating; three minors charged",
+   "first_report": "2026-11-29T02:29:00Z",
+   "signature": [
+    "subway",
+    "chef",
+    "liang"
+   ],
+   "summary": "Jacky Jie Cai Liang, 42, a chef riding home from work, was attacked on a D train and the Fort Hamilton Parkway station platform in Brooklyn on Nov. 25, 2026, and died Dec. 4 (per Brooklyn DA). Three minors were arrested: a 12-year-old boy (who turned 13 on Dec. 3, per the DA via ABC News), a 17-year-old boy, and a girl reported as 15 (ABC News/ABC7) or 16 (NYPD via CBS New York; NBC News). The 17-year-old was indicted for second-degree attempted murder, and the DA will seek a second-degree murder charge after the medical examiner's report.",
+   "facts": [
+    {
+     "text": "Victim: Jacky Jie Cai Liang, 42, a Chinese immigrant chef. Per NYPD via CBS New York; ABC News.",
+     "url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/"
+    },
+    {
+     "text": "Died Dec. 4, 2026. A grand jury indicted the 17-year-old on second-degree attempted murder, and the DA will seek a second-degree murder charge. Per Brooklyn DA statement.",
+     "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+    },
+    {
+     "text": "The DA is not ruling out a hate crime but says there is not sufficient evidence at this time that bias was the motive. No hate-crime charges have been filed. Per ABC News / WABC; DA spokesperson via Newsweek.",
+     "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+    },
+    {
+     "text": "A cousin said the attackers objected that Liang did not respond in English. Council Member Susan Zhuang has called for a hate-crime investigation. Per CBS New York; NBC News.",
+     "url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/"
+    },
+    {
+     "text": "The two younger defendants' cases are in Family Court, where the maximum sentence is 18 months. Per DA via ABC7 New York.",
+     "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+    },
+    {
+     "text": "Suspects' race or ethnicity: not reported by police, the DA or the outlets checked. The site does not state or guess it.",
+     "url": ""
+    }
+   ],
+   "details": [
+    {
+     "id": "victim-chinese-immigrant",
+     "label": "Victim was a Chinese immigrant (per NYPD via CBS New York; ABC News)",
+     "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
+     "by_outlet": [
+      {
+       "outlet": "The Seattle Times",
+       "url": "https://www.seattletimes.com/nation-world/nation/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+       "status": "included"
+      },
+      {
+       "outlet": "The Philadelphia Inquirer",
+       "url": "https://www.inquirer.com/wires/ap/chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged-20261205.html",
+       "status": "included"
+      },
+      {
+       "outlet": "Associated Press",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "UPI",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+       "status": "unknown (page not readable)"
+      },
+      {
+       "outlet": "Breitbart News",
+       "url": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
+       "status": "included"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+       "status": "included"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16d010ZkYxdGlrd2F0cVVuYmpSU2ZSV0ItbTVNeENRaUdRdDhIZEtUcVNUOTZNNVl2Tll3WW1JSnpITlp2bkk3ZWhTQ0FMeVlCVHVVeXc5Q0ZLT08yd1o1aDFyRUtfa2UybHhYMEV2c1UtWEtia29ZMzlKb3E?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "The Daily Wire",
+       "url": "https://www.dailywire.com/news/exclusive-nyc-councilwoman-rips-mamdani-after-chef-dies-from-subway-beating",
+       "status": "included"
+      },
+      {
+       "outlet": "Newsweek",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclUtMzE0WTRGa3lmLWQzVXZ4cjNSdHN0bG1TNVFhaE55NEhaMDNSNlhnUEZXaGpxbWJaZmU1UjYzUDBKbkgxXzBpRTVxRm85Q3NIb1BjU1ZXWFFRVFd1QnB1N1JTUENGR3J0NXFOLURTYnpPVHhKWHo5UDloZWZ0emFHZ1JOaWJJZEV6czY5YnRGQWpkeFBoOQ?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "status": "included"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/news/us-news/new-york-city-subway-rider-dies-alleged-brutal-subway-attack-12-year-o-rcna612901",
+       "status": "included"
+      },
+      {
+       "outlet": "New York Post",
+       "url": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/",
+       "status": "included"
+      },
+      {
+       "outlet": "The Guardian (US edition; not a tracked US outlet)",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+       "status": "included"
+      },
+      {
+       "outlet": "ABC7 New York / WABC (local; not tracked)",
+       "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+       "status": "included"
+      },
+      {
+       "outlet": "NBC New York (local; not tracked)",
+       "url": "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/",
+       "status": "included"
+      },
+      {
+       "outlet": "Gothamist (local; not tracked)",
+       "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
+       "status": "omitted"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "USA TODAY",
+       "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/",
+       "status": "unknown (page not readable)"
+      },
+      {
+       "outlet": "The Washington Times",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjdwUWRDNms1VVM2RXJ5eEpwdkZiMEhpT3Q5dWtvNHIzTlA5UG1Lc1Z5NTZSLVlKYzVqZVZYaHRPLWlvelpiMGpqZDJza2RKV21rRDdsUEFabXhWRnNvcmh5S1lmcEtydmVrdE9EWGpiZXdvZ3JweHRwR2UwSjk5NThkNl9IdF9lVnowTVg4SWRvNk5TQkZ1eVdoajdHaUVVbk5CYldDRExDc1hoaTZUd2M0MDAtMlVlZzBn0gHAAUFVX3lxTE81cjJ5Z1E2cnRHN3BJSFZFdjVVX1VWdk1sSGkzaEZZNl9vTGhUNWlLdzBSa2NoQTdZeWdmdHktYjhaWjhkaW1zY094YmNXamhKaURxWEJSMWI1S3M1U3dTX3cxb3huNndxcWxZeDIxYU1IZ3h2N05ia3NUb19WVi1xTnBTRklvM0xCUjFRNk5oWkFMUnJxRGJvYk84clRDNjVmREZFMTR0Y2FTMlJaa2xuU0g3VzByRUZHSU1PdTRsSg?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVlUeElNWnZ5ay1CWl9jeFdIRkswQTRjR1Zma3RZXzAxUDRnUmlNWHJSd281VkpleGhhSk1PdGg5MXlyeWt6WXZlak1wNWlDaElESmFDYWlyWE4xelJVT2ZCdzZOMDV3UURPMllDZXVDQWR2NGVNRldKTjFSMXk2bGx0ak9zdTZHUHBzS3phY1hvVUhnMGtGdzRvZ2RFMFd1VlNzeHZlZlhjc2NQQUlmQ2ZwbURxV1NsaWpHa3pEQkNBbWVUYmJzcG1sSjFfeEhL?oc=5",
+       "status": "unknown (Google News link)"
+      }
+     ]
+    },
+    {
+     "id": "language",
+     "label": "Family says the attackers reacted to Liang not speaking English (per CBS New York, NBC)",
+     "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
+     "by_outlet": [
+      {
+       "outlet": "The Seattle Times",
+       "url": "https://www.seattletimes.com/nation-world/nation/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+       "status": "omitted"
+      },
+      {
+       "outlet": "The Philadelphia Inquirer",
+       "url": "https://www.inquirer.com/wires/ap/chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged-20261205.html",
+       "status": "omitted"
+      },
+      {
+       "outlet": "Associated Press",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "UPI",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+       "status": "unknown (page not readable)"
+      },
+      {
+       "outlet": "Breitbart News",
+       "url": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
+       "status": "included"
+      },
+      {
+       "outlet": "CBS News",
+       "url": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+       "status": "omitted"
+      },
+      {
+       "outlet": "CNN",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16d010ZkYxdGlrd2F0cVVuYmpSU2ZSV0ItbTVNeENRaUdRdDhIZEtUcVNUOTZNNVl2Tll3WW1JSnpITlp2bkk3ZWhTQ0FMeVlCVHVVeXc5Q0ZLT08yd1o1aDFyRUtfa2UybHhYMEV2c1UtWEtia29ZMzlKb3E?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "The Daily Wire",
+       "url": "https://www.dailywire.com/news/exclusive-nyc-councilwoman-rips-mamdani-after-chef-dies-from-subway-beating",
+       "status": "omitted"
+      },
+      {
+       "outlet": "Newsweek",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclUtMzE0WTRGa3lmLWQzVXZ4cjNSdHN0bG1TNVFhaE55NEhaMDNSNlhnUEZXaGpxbWJaZmU1UjYzUDBKbkgxXzBpRTVxRm85Q3NIb1BjU1ZXWFFRVFd1QnB1N1JTUENGR3J0NXFOLURTYnpPVHhKWHo5UDloZWZ0emFHZ1JOaWJJZEV6czY5YnRGQWpkeFBoOQ?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "ABC News",
+       "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "status": "omitted"
+      },
+      {
+       "outlet": "NBC News",
+       "url": "https://www.nbcnews.com/news/us-news/new-york-city-subway-rider-dies-alleged-brutal-subway-attack-12-year-o-rcna612901",
+       "status": "included"
+      },
+      {
+       "outlet": "New York Post",
+       "url": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/",
+       "status": "omitted"
+      },
+      {
+       "outlet": "The Guardian (US edition; not a tracked US outlet)",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+       "status": "omitted"
+      },
+      {
+       "outlet": "ABC7 New York / WABC (local; not tracked)",
+       "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+       "status": "omitted"
+      },
+      {
+       "outlet": "NBC New York (local; not tracked)",
+       "url": "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/",
+       "status": "included"
+      },
+      {
+       "outlet": "Gothamist (local; not tracked)",
+       "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
+       "status": "omitted"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "USA TODAY",
+       "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/",
+       "status": "unknown (page not readable)"
+      },
+      {
+       "outlet": "The Washington Times",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "Fox News",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjdwUWRDNms1VVM2RXJ5eEpwdkZiMEhpT3Q5dWtvNHIzTlA5UG1Lc1Z5NTZSLVlKYzVqZVZYaHRPLWlvelpiMGpqZDJza2RKV21rRDdsUEFabXhWRnNvcmh5S1lmcEtydmVrdE9EWGpiZXdvZ3JweHRwR2UwSjk5NThkNl9IdF9lVnowTVg4SWRvNk5TQkZ1eVdoajdHaUVVbk5CYldDRExDc1hoaTZUd2M0MDAtMlVlZzBn0gHAAUFVX3lxTE81cjJ5Z1E2cnRHN3BJSFZFdjVVX1VWdk1sSGkzaEZZNl9vTGhUNWlLdzBSa2NoQTdZeWdmdHktYjhaWjhkaW1zY094YmNXamhKaURxWEJSMWI1S3M1U3dTX3cxb3huNndxcWxZeDIxYU1IZ3h2N05ia3NUb19WVi1xTnBTRklvM0xCUjFRNk5oWkFMUnJxRGJvYk84clRDNjVmREZFMTR0Y2FTMlJaa2xuU0g3VzByRUZHSU1PdTRsSg?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "The Washington Post",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVlUeElNWnZ5ay1CWl9jeFdIRkswQTRjR1Zma3RZXzAxUDRnUmlNWHJSd281VkpleGhhSk1PdGg5MXlyeWt6WXZlak1wNWlDaElESmFDYWlyWE4xelJVT2ZCdzZOMDV3UURPMllDZXVDQWR2NGVNRldKTjFSMXk2bGx0ak9zdTZHUHBzS3phY1hvVUhnMGtGdzRvZ2RFMFd1VlNzeHZlZlhjc2NQQUlmQ2ZwbURxV1NsaWpHa3pEQkNBbWVUYmJzcG1sSjFfeEhL?oc=5",
+       "status": "unknown (Google News link)"
+      }
+     ]
+    }
+   ],
+   "related": [
+    "dm-law",
+    "dm-social"
+   ],
+   "clauses": [
+    "preamble",
+    "am14",
+    "am4",
+    "am5-due",
+    "am6"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "tracked": true,
+     "items": [
+      {
+       "title": "Chef assaulted on New York City subway platform declared dead: Brooklyn DA",
+       "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "ABC News"
+      }
+     ]
+    },
+    {
+     "outlet_id": null,
+     "outlet": "ABC7 New York / WABC (local; not tracked)",
+     "tracked": false,
+     "items": [
+      {
+       "title": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
+       "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "ABC7 New York / WABC (local; not tracked)"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T06:42:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "Brooklyn Chef Beaten Unconscious by Minors on Subway Platform Dies",
+       "url": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
+       "via": "rss",
+       "time": "2026-12-05T00:22:46Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Chef brutally beaten in subway assault dies, his family announces",
+       "url": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+       "via": "rss",
+       "time": "2026-12-05T00:06:32Z"
+      },
+      {
+       "title": "16-year-old girl arrested in Brooklyn subway station attack",
+       "url": "https://www.cbsnews.com/newyork/news/brooklyn-subway-station-attack-3rd-suspect-arrested/",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "CBS News (CBS New York)"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "Brooklyn chef dies after brutal subway attack",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16d010ZkYxdGlrd2F0cVVuYmpSU2ZSV0ItbTVNeENRaUdRdDhIZEtUcVNUOTZNNVl2Tll3WW1JSnpITlp2bkk3ZWhTQ0FMeVlCVHVVeXc5Q0ZLT08yd1o1aDFyRUtfa2UybHhYMEV2c1UtWEtia29ZMzlKb3E?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T22:31:54Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjdwUWRDNms1VVM2RXJ5eEpwdkZiMEhpT3Q5dWtvNHIzTlA5UG1Lc1Z5NTZSLVlKYzVqZVZYaHRPLWlvelpiMGpqZDJza2RKV21rRDdsUEFabXhWRnNvcmh5S1lmcEtydmVrdE9EWGpiZXdvZ3JweHRwR2UwSjk5NThkNl9IdF9lVnowTVg4SWRvNk5TQkZ1eVdoajdHaUVVbk5CYldDRExDc1hoaTZUd2M0MDAtMlVlZzBn0gHAAUFVX3lxTE81cjJ5Z1E2cnRHN3BJSFZFdjVVX1VWdk1sSGkzaEZZNl9vTGhUNWlLdzBSa2NoQTdZeWdmdHktYjhaWjhkaW1zY094YmNXamhKaURxWEJSMWI1S3M1U3dTX3cxb3huNndxcWxZeDIxYU1IZ3h2N05ia3NUb19WVi1xTnBTRklvM0xCUjFRNk5oWkFMUnJxRGJvYk84clRDNjVmREZFMTR0Y2FTMlJaa2xuU0g3VzByRUZHSU1PdTRsSg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Third suspect arrested in Brooklyn subway beating that left chef paralyzed",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92aU14a3BYRFFVWXhkYWxTYThjLTRMajdIZmMwZlVrLWdLaGtLTUx2QXE1ZmozM3VRNnF6ZjlhX0U0bWNRNjE1UGFEMEJkQzF1RkZjMGd3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Gothamist (local; not tracked)",
+     "tracked": false,
+     "items": [
+      {
+       "title": "3rd suspect arrested in Brooklyn subway attack as victim unlikely to survive",
+       "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "Gothamist (local; not tracked)"
+      }
+     ]
+    },
+    {
+     "outlet_id": null,
+     "outlet": "NBC New York (local; not tracked)",
+     "tracked": false,
+     "items": [
+      {
+       "title": "Subway rider dies after alleged Brooklyn subway attack by 3 youths",
+       "url": "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "NBC New York (local; not tracked)"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "tracked": true,
+     "items": [
+      {
+       "title": "New York City subway rider dies after alleged brutal subway attack by 12-year-old and others",
+       "url": "https://www.nbcnews.com/news/us-news/new-york-city-subway-rider-dies-alleged-brutal-subway-attack-12-year-o-rcna612901",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "NBC News"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "tracked": true,
+     "items": [
+      {
+       "title": "NYC chef dies from vicious subway stomping, teens expected to face murder charges",
+       "url": "https://nypost.com/2026/12/04/us-news/nyc-chef-dies-from-vicious-subway-stomping-teens-expected-to-face-murder-charges/",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "New York Post"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "New York Subway Attack: Chef’s Cousin Speaks Out As Fundraiser Nears Goal",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclUtMzE0WTRGa3lmLWQzVXZ4cjNSdHN0bG1TNVFhaE55NEhaMDNSNlhnUEZXaGpxbWJaZmU1UjYzUDBKbkgxXzBpRTVxRm85Q3NIb1BjU1ZXWFFRVFd1QnB1N1JTUENGR3J0NXFOLURTYnpPVHhKWHo5UDloZWZ0emFHZ1JOaWJJZEV6czY5YnRGQWpkeFBoOQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T08:48:00Z"
+      },
+      {
+       "title": "Teens accused in subway attack should face 'hate crime' probe: councilwoman",
+       "url": "https://www.newsweek.com/teens-accused-in-subway-attack-should-face-hate-crime-probe-councilwoman-12791603",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "Newsweek"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "items": [
+      {
+       "title": "EXCLUSIVE: NYC Councilwoman Rips Mamdani After Chef Dies From Subway Beating",
+       "url": "https://www.dailywire.com/news/exclusive-nyc-councilwoman-rips-mamdani-after-chef-dies-from-subway-beating",
+       "via": "rss",
+       "time": "2026-12-04T19:46:00Z"
+      },
+      {
+       "title": "Urban Teens Beat Immigrant Chef To Death On NYC Subway Platform",
+       "url": "https://www.dailywire.com/news/urban-teens-beat-immigrant-chef-to-death-on-nyc-subway-platform",
+       "via": "rss",
+       "time": "2026-12-04T16:20:41Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The Guardian (US edition; not a tracked US outlet)",
+     "tracked": false,
+     "items": [
+      {
+       "title": "New York City chef dies after subway station attack",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "The Guardian (US edition; not a tracked US outlet)"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "tracked": true,
+     "items": [
+      {
+       "title": "Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "The New York Times"
+      }
+     ]
+    },
+    {
+     "outlet_id": "inquirer",
+     "outlet": "The Philadelphia Inquirer",
+     "items": [
+      {
+       "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+       "url": "https://www.inquirer.com/wires/ap/chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged-20261205.html",
+       "via": "rss",
+       "time": "2026-12-05T06:42:47Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "seattletimes",
+     "outlet": "The Seattle Times",
+     "items": [
+      {
+       "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+       "url": "https://www.seattletimes.com/nation-world/nation/a-chinese-immigrant-chef-dies-after-an-nyc-subway-attack-12-year-old-among-charged/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+       "via": "rss",
+       "time": "2026-12-05T06:43:03Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVlUeElNWnZ5ay1CWl9jeFdIRkswQTRjR1Zma3RZXzAxUDRnUmlNWHJSd281VkpleGhhSk1PdGg5MXlyeWt6WXZlak1wNWlDaElESmFDYWlyWE4xelJVT2ZCdzZOMDV3UURPMllDZXVDQWR2NGVNRldKTjFSMXk2bGx0ak9zdTZHUHBzS3phY1hvVUhnMGtGdzRvZ2RFMFd1VlNzeHZlZlhjc2NQQUlmQ2ZwbURxV1NsaWpHa3pEQkNBbWVUYmJzcG1sSjFfeEhL?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "tracked": true,
+     "items": [
+      {
+       "title": "NYC man dies after subway attack, youths face murder charges",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "The Washington Times"
+      }
+     ]
+    },
+    {
+     "outlet_id": "upi",
+     "outlet": "UPI",
+     "items": [
+      {
+       "title": "Brooklyn chef dies following brutal subway assault; 3 minors arrested",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+       "via": "rss",
+       "time": "2026-12-05T03:11:40Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA TODAY",
+     "tracked": true,
+     "items": [
+      {
+       "title": "Two youths, 12 and 17, charged in brutal NYC subway attack",
+       "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "USA TODAY"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "4 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 21,
+   "n_not_found": 17
+  },
+  {
+   "id": "0e45f62ee9",
+   "headline": "Nidal Hasan’s Texas execution set for this weekend at Fort Hood after appeals court overturns stay",
+   "first_report": "2026-12-03T00:44:39Z",
+   "signature": [
+    "execution",
+    "nidal",
+    "hood"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "dm-power"
+   ],
+   "clauses": [
+    "art4-s4",
+    "art1-s1",
+    "am10"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+       "via": "rss",
+       "time": "2026-12-04T21:09:26Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "The Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjRET3FCQWI5eXpnck1udzFSbVJGdFhDNkpMZGVVallmWUQzQWJaY1Nvc0ZicmJtT1NIRHFMUzU5Q3dFcHR3TUpjU094Rlo2YjhYQzBuWTBPREtkUnI0ZXUzYWVYMnBORUxnSDdHTVpYa2J1WmhaTFFwWVNyWTJ5TGJmOW41cURDME5tSlJDVDJOWTY0WnVja3ZyTy1XaTJORVJOdTVB?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T22:06:32Z"
+      },
+      {
+       "title": "Fort Hood shooter Nidal Hasan makes last-ditch legal attempt to block Saturday execution",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T00:08:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWN0RkhMZzgxVWdXMm9nVlNKSEZVUHhmZGxQb0ZKMHdtVmo4QldlNUdMUE5HLWhYWi0wOGNjbHAwUElnM1VpRlB1Z3BydEptYTJWZ2tEWmJkM0RvWkhGdXN1a3I4TXo0REFwd2dMMUlBZTF3bjk0WHFpdU9ZWnZRVkhSdG43el9TN3VweHA0MVFPZzVEeUJKUjZabmRjbEFLNjFOOEl6S0tSQmg0NkVJeXNkLVpmbWhGX2Nrbmk2dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nidal Hasan’s Firing Squad Execution Scheduled for Saturday",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3Y1UGYxZHl2Tk9JdVBaRUdEZWRpaV9OYm5rcG1UempTN0FLM2o4OXZabEF2Rk00UTNLSVYyNW5pOVZkZ2RNMlZMcmp2Q1BXNHdjY01sbk9tX2REeG9RTkJPM1hNckhXMHB4YWFOSldHTnRHZXZfXzhwTHJDeGZKZ2hMcHFtS29BdUF6MjMtN0d5TXRwd2wtSDdtZ1J5RUxVWHY4?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Supreme Court declines to stop execution of Fort Hood shooter, set for Saturday",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGNHVjVqOFh2MTF5NTNFRG9EUy1xTEd6R3JMUVBxM09qS1FWRVRqRDAwXzZqNHVIbW1nUTBjZ1B6ZURuT1NVWWJueUkwakM2M0tVc0l1cjZjaVFVQmJRT2VCaUlUZEdTT1BmU0t0bXlPVElIVEROdDFWMFZTT3ktNg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNlFmWm14Zm5MLWNaS0Mtak5uRmtfSlNSRkcxWnJNa2lPcnIzWlJWMUxTendybE9iMUxyVzY1SV9QU05JSkx4V1NFMFlkRmNOM3k1X3BVMU54ZXo4T204WmxFQ3JaSnZfam83RkJQNHljX090N1M3S0hZOHV0SWkxNlhvWjZDNUNQSjlnNktNc3hlZWNhc1RzUVJOXzB4cUtpTGZJbEZiWndNNTU2U0NScFYwU3RxQ1B5a0ZqeTYzNURybXBrNnc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T19:20:30Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "chicagotribune",
+     "outlet": "Chicago Tribune",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzB2TlpFLXhWVndPWlE2Z25GeG9WT0pOSkZycVVMUUFudFZPOC01c1R6OGxPY0ZpeXFJdkhSUkJtS1JNclFMYy00WXU2WS1RT29HVVoyc2FoOV9iQVNDQURocnNLcGdQV1RsakFIVmY5RXZzSWdjMENXQjFNdmswaE55Q2dNVXZGNTByalRRdUV2VWM5ajZ5NFZ3?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T19:27:48Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "Nidal Hasan’s ACLU lawyers file new Kansas execution stay bid after Supreme Court denial",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmFrQkpkZ21oNGllUE1qZjg1dWpiY2xVR1BDMzQ5alRWUFo5US1zYk1ycElFZjlGbkhEYTcxRlZoTFVkYmZNS25qQU9rMW15dzd5NVFBUEUxRzVLTmtqdnN1aDkzX0RSc1Q2cjZ3eXRQQlI0RGpQUnc4ZFpJZ1FTeGNRQ2NoQQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUtmMHR3cDlSV2daVWtGQnpMb20zWllOYjNtVnBJdEhaWExMNzYwb21ESW5vOFBJeDlqSzhnanZhVnptcF9tU3ItQTlWSWxTUkMtMGtUS05QQTNSQ3Y2TnZibldadHN5LVhyZkdUUWJmRTNSYXdwNl8wVjJvTzVscm83QVI2UXBBWEFMV181bGlKS0N2emJradIBngFBVV95cUxQMTRMaTBtOUhqZjdmZ1RkRkZqVVVqTGF2S1JyWEI1RzM5bFRhUThJYzIxYlVzbXJnUWk0cFFlYmd2SEV4UWs5UmVLem1iQWlFMG1qUzBCUUVqVUxZeVBzajZwLWx4c19JSDFjVjlkbWQ1aE5uLWRUQU9DQ0hqa2xHV1dqd2d4bzlDR2hVWS1rclAtX2V6d2tBUmxwclp4dw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "Fort Hood Shooter Nidal Hasan Makes Last-Ditch Legal Attempt To Block Saturday Execution",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS19jbHpKY0J5ZnVRVXZHcFBGSTB4RE1aMnRqeF9aQUQybm9oWmx0MXNBNC1kOVl3MW45dWw5Smp2ZnZmbEZQcm5uNkwzU29feVEzazdpOXlQcV9lU2o1blBKR2hkTGxrRFhYODNNRmtTaWVqWTRwTmlWdzhscFdkZXFDU3FmUTVtOW1BcVR0WdIBlAFBVV95cUxOc3Fpd0I2aGxQYkVWcGgyYk9NZGZVVHdiWG45eExOMGRfRV9uM0tiUF9hZ21lV1hnZ2VqcXM4LVZSQmRkSko3ZlpGUDdyNUZXUHFMZTVjMDlCU29GbF9wTzRkSnNQakQ1bzlqa01BMnViNUM5MG13bzFORWJ6TGM4U0tlSlFnVDFhY3ZyckVWOEJMUDRR?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood Shooter Asks SCOTUS To Delay His Execution That Army Says Will Happen Saturday",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnVZbWNEMXhvdF9JZW1Ecy1admF6WkxQZWE1cmM3OHdlY3R1UHJrc2g5SjBIQ25BRE5xdTF5UjJpTjU2UWFmWXI0NWNKNUYzTHMzT3BkVUZuMUd6WnJTQzlheXFVMkZkRmtVV05zbzBaMWRYd1JENnRSUWU5U3ktU0ZHSUNWTHdKeGJ4ZEJBamJ0Q2J5YnNiS1R3a21TMWdRd0poa3VRaVdhaXZWZDhmdUE0TdIBuAFBVV95cUxNR3J0OG5XMS1KbVJzUjFLTFVIYWtsTE1GMUx0dTlRV3B3d0s5LVZhYlB2RGVxUzFvZzRicTlhdHgxUDdaMjhveW1EZGNPcDk1MEpMY2dCZ1pteXJkSnYzQWlCVmdGeFdEQzBvTFM2RGY5V0RCbm9rZmNLTFpORkhob3lGUmwxMDItdVhGX1JaSWpYRjNXVW9QUHRvX1R4clFwTUlCbVBsSk1uQzRfa3Y4dy1jYWZZNEMw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQl81bW9IdDhrRWpPTENGLW5ZLTdGdk5wMW1ocVAwVGhwLVJjZEVmczN6LV94SGNrcVF1N0xZZTJxOFgzWFl2Z2JUN2lFWWNISm5Gb29pWHhCaGc1ZmtsdG9TdS1PbG96UmIwdnV2dFdqTWc0b3BldFJJcGtSSU9kMDhPZU94aVhxQkF2RzdaOGMzT2d3MGpJbjJZclFMN1UwRElOOG5GTlhwYnRnTTJHR3BCMGtZQWpybWF1LTBmeDROY3NrVEVJMFZ3a1U1TWRLYlVpS2EzdXdlWWQ2UkFuNFd5dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeF92aWp6LVd4NFBXMlBhUXFQdWZFMHRpYlNzU2Z1NXYxbnkwRUxVajJ0Uk1ma1d6bEVST3hxWEhaUVRzWXVLdzFrLURnWUFmRjFXWVR1UHZfS3Q2ejViTXdMX2phUTk4UXhQV21rU1dlZEJucjJkcVBmZW1IZGN4MTg3VVJnUk9mR0J1MkItLVR3YUNwVHpCVURoYVBJaG90dlVwSnFFemxybzJHUmUxRTF4N25aTW1xQ0pLUWpDRG1jNFA4SzkydnVPU2U0bmFfLTFWa0VlRm1nSlNvRUN0V3B3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "Supreme Court allows Fort Hood shooter’s execution to proceed",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUxOeEpGcUowcnZjYTNUSnRWa2RzeUIyYm5XVzhtQ1RYZFpuSjF1ZGUyaTVHbFJWSHVSbnY2czVfbUwtZVI2dnhuSzg5WGlPQ2ZZX3ZyU19jeXlMNGVfcWVwWmRfTkVfdVctOW9WdmJ0amVycWctR2E3SW1QQ2Fqa3hlOU9EQmdwVUJXeGxMaDNBTGFkYTI4bDJoRkFFQmExVF9ERXJ4NW1VSEsyMmpRY2lnOA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "U.S. appeals court clears way for execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXJFVnZxbmdTZGVqREE1dGlEZ2JUa3VNREd3N2JFZFMtQ3VhZF9pNzZMZEtVYUE5OHVUTFZqZzhXLWhpTEhaNkpvZF83ckRaNEdMZThWZER5UXBKRkJ2VVQwT2EwRVlCTExnQ2JyMlV1eE4zc2Fua3p4SGkxM1Y3N1FoWF9WWDIyVWZwWjRBS1Rrdw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "Supreme Court allows Fort Hood shooter’s execution to move forward",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEJGdFlLTUJJNEd6cXR5UnktQWJSYVd3S2Y3UXRlVjlfaV9jSFFURjYxSUljbWl0cHdsREtSNVh1SDJSMVRmbExVOGhGeTNwTzNrSjA5OGVDNG9ScTZSb1VxYjVsdFZZdWtJREZJVmZCOVNMZl84MHhIc1lEM1BXOW10anhKRVJpeUlSeXBuUHpHRUQ4dTBwTHVvSGJMR0U0WHh0b0xZZFdtckF0YVgteFU3NA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "items": [
+      {
+       "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+       "via": "rss",
+       "time": "2026-12-04T19:43:17Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGNvYTg4M1hJR09BbFpqOFpjc0lnVDhib2VYZEZnTWJBbnU4bmhPaG8yWnExWmV5T1VPLTkzTU53MmZIUmE5T0l1M2lYSl9nQ1pIaTZKc0c0QXBIZ0hnVVJmN213Wi1VM2xYVVhfU0hYUldTeGIyem5qSmJVNkEyXzJtVnU2MXZlenVhMndKazR4a3lvS3M5RVJPQUgwTzBoZ0s2azRMSGhmMnJ6ZlRLZFhJTHU2ZFBuaFBtQlY0NFdLdldEcXlWWm8yZU5XZWM?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood terrorist Nidal Hasan’s execution can carry on as planned, appeals court rules",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZnlWbm1URmVueTUxaVdIMnZqYWVqU3ZFX1BJVlBuU1FONmVYTVdHdTZ5RGl5SkhZbkw1YmxONnZCWXp4dlg0a1NScy14OTNFekJOSk00MXYxQzkzVW9qWk5LTlo3LU5kMFNPUjFiVkxPYlNJeVZ0dkhpNzdRdDV3M1k3Nlp5SW16WGc2RWZZSkdRbmdZcEQ0YmZUaFFZLVVSWUVPYzc2UlNqdzBaMGpBMUJ6YlpxVUZXaGI4?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Fort Hood Gunman Makes Last-Ditch Bid to Stop Execution",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3FWSWx4UE5rMzQtWXFuczVUdTJmMVlDXzRDVHJDUDBCUlpwYnltdXN3M1FVNXI1UzlpUDNwQ3pLUGh1bFp2LXA4bFRsVGdxVHVpaG1PVFFiU25GSnBEYnR5MzF6RHA5NGNtSDBnYnR4SS1zaDN3aGU3QnNjdkg5empTeXo?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court Won't Halt Firing Squad Execution of Nidal Hasan, Who Killed 13 People at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmNMMG1yU1FzYUxwVHhhLTZHTk1OTWxnOTZXNFMzbm9uTVZNSWFrcmFzSXpBSVRDNXBKRW55X2RzMU85cFFTQVYzSGhOWXBpTWh3dTFlWHhuVWFaM0Y0TURQMTBfV0RrYkhXRm5WNVFkSEZhSlR1VmNvUGc4R3pqWGtR?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "Supreme Court Clears Way for Execution of Fort Hood Shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTdzZDlCalk1cG5IT0JtZ3F1NDBYZFN4a2J2ajNZbGpLb0JPeU9JX3lfUXl5ODhTYXJpeTNzekc2MjV2UmN6SlNGVTRXTUZMR0VXS3ZEdVVHUzl3YVU2NEFKUzdXSHFXdDhFelctSk9DUVVGN1Fpd3N0YUJjZlVNNmpxdmpoOWV0VFB0MlFfODhQNnNObjRQV2JMX1laaS1JVXpmMw?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T10:28:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
+       "via": "rss",
+       "time": "2026-12-04T19:57:56Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "Supreme Court rejects stay of execution for Fort Hood shooter",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejhHYm5vVlZwVnlfRk9jYVBrNGZJMlRsMS1hdkxkM1dlam5ENG9aUGVfSU5PMGh3SDVVWUI3WVZmMXVHdi16OUFYVmRRdGJmV0V3dTl2ZGhjNVFXZVVsVlVMMGRPMnJDVlhtZHJTUFVzb05CUUdqNzRtaWh6ZWRWYjB2SVFXTjhxOTBvZ28wRUc3TFJmU2xreHdybjlJNndWUW5vdA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood shooter asks Supreme Court to halt execution",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFc2aGpaWWlTVVJIYkVoZHMwc05ZMnJQS0tMMlpZYWpDbE41UHNFdlB2aXJLQ0ZjeGV1Rnd1Nm1Lc0ViZXZTMnh0dlowTEg3blpYTlRMcVJmWGtKc1FGakJQT3dlOU00cEtJUWkzMW9GOTZxWnZuaGliN0pxLW1iTg?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "What to know about Fort Hood shooter Nidal Hasan's execution in US",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGFzMVEzQTE5NUNESl81NVl0a0RFTk1sMmtvQVVPWFBTdTVPazBkWjJfTUFKUXpLT3N0dm1LMUZXS0I2bjRZdFJyU0RXWXBHYWJuMWVxYUx4YVBGLU44cmJjUWhqN1lVbXpPZmJKWWFmRGFIWVB0Y08xZnE4RkxBaDYtTUlGYlVzcU5qTVVncUxLenFOLUFRUk9JZ2VoQmlaTllF?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T20:05:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dallasnews",
+     "outlet": "The Dallas Morning News",
+     "items": [
+      {
+       "title": "Nidal Hasan’s Texas execution set for this weekend at Fort Hood after appeals court overturns stay",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNem9haHVJQ3ZaV3pNZ0lQRnNkYmppLW14a2lFSHFzN3J5cmpMT0lnWVRJaXEzTEZFUzNqZHBKekZWQ1RoNDhQLWw3UXVzNGNqTGh0dzBWYVNlNVlZdU55LTVxRElRcjJKemwwSTlHM1JSRGM2OEEtSURPLUktSWYwWndtRGw5NG9qcFFjYnBOdnV2Zw?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T00:44:39Z"
+      },
+      {
+       "title": "Nidal Hasan appeals to SCOTUS to halt Fort Hood firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdE41MU1PYmM5RTVXTEdiQTRLWmZ5NE0xQWpSN1diSmp3cU1qV1A2MUVZUlFoUlcyOEdQMkpBbVhoa3gwakNfNnU1N2QzNVVLWHN1eENpbEhXTEhiSGNJekQtb2xSbTlSVW9JRDI2RzZwYWR0akV4cXFrcG5BaV9pYVp0c2h5ek4zWkcycjdtOExSdXVpRXd1MkRxb2g5QndfR3c4OVdNYnk?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T18:31:22Z"
+      },
+      {
+       "title": "Supreme Court rejects Nidal Hasan’s appeal, clearing way for Texas execution",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWQwN1Z5NHJ5dHF4YjlMT1YzaExITkNiUFhlN0tSME04VjNadzFhU0VEdU1qc2Z4ZVhaai1HRHVhc3BPWXRjeUd4bFRkaGdBWk03MUlBS2dWOFV5eGRfN29Ubm1ETzVfNmQ1RXIxYmw4a0NsNkdqaEo0eGdnVUZFbDZZOFl3Wnd6NTV0NWVTWFBDTjZZamNkcmk0YXBXZmZvalIzaW9SV29Ja1U?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T22:53:42Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "Supreme Court Allows Execution of Fort Hood Shooter to Proceed",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3RTZkREX19TR1FDcko0VHRRdFhqMS1vS0RmTW5QR2liTGpGRGg5MnlZRVA1VjM3WXgyT3l5V0N2QVY5emt4SGNMeWYxZzdsNFhDTmM2dEZQZ21OU2lVQzcwZXBSWHBvN2xWQ3VzVW4xcnMwRGpQX3lpWFBqLUFDZUkxdGpna1J6NFNNLWZ3Y0t4cmwtRWMwX2dZMEhzTVBIb05WYzNB?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood Shooter Asks Supreme Court to Halt Execution After Appeals Court Allows It to Proceed",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTN0Z1BkUlBWY0RBNm5YUXpudXA2M051eFhUTmotcU5jVlIza1VZX2Y3bFBVcFZRQ0gtS09xa18wNXpxUURKRTR1QmJmZkxYNkJKb1luU1djMGhsRmhGaFJqOS15V2Ewa3plVjJDZnVOaDZmUW5QZ1NHRzJ0VG56SnhpVWpoUERRN0Q4aFM4NTNzS1oxOWs0dlE4U1N0YXB0LTlCQlgwcUwtX3hBeHlpN19EaW5XYkE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZF9ubF9VZ1YxNFdrU2VnXzJhUGlhbVNqOXBCSDI2WVBnSVIyc0hqMTAtMmM0dThMSV96WmNhNVVRMEF1WkZha1dUVDBJUnNUMGVVSllyRjZKSDM0ZXliVnFEYUY2TFJMby1Lbm5nMGpLYlRwQzJOaUlKY3VnQ21xQVZEUlBKWUdSUUZlLS1obk5GMklxWDRZMTVTc1lJXzFyWjg3SjVJdk80QnZ2a0VQTHpXdzVjQ3FKc3d1ctIBwgFBVV95cUxNaDBtSGRXdjJKOXp6QzFOc013ems3Vllod0NocW4tYjFHQkJQVFpXUzZhd2ZqQmlMZ0ZRdkkyODFkQVRJVlZidnF4cXBuNE9GaE9ic2hLbE1RdFhibHFZQTRQMW1xTzF5MEpHamdoTHVWN0hLMEdRUmJhbHRPcmt0RXY0ZVo2aDE0MlFKa3FsU05aUUxGbHUwWjdOUW5TMTBzWV9qa3VENzlnX3ozVkFIVHJCeXpJbUJsUnByTnkxNFY0dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOck9wTkk1eDdTWkt0NlhMeGlwbzIzQVNORngwUlBCbldhWXlSSjlHOXJUMFQzSEdLS0dJUUxVOVZiczFLNGU3MjBiOGxvSmxEMl9TTi1Za2ZrZkJLT3BvR2pQSHh2SnZUQ1VGeEc5NU9fWkhqUXE4YWFWMTJURkg1anItVV9ZTFhwdU0tb1M4VTNZRVRPX0k5NlZ1Ukh4TjlY0gGmAUFVX3lxTE1JdGxYSHExRDZpR0UzckVlSG9iaHgtT1JZUERaemR6elBuNGo0OHg3QS1hcmRneUg0N3VxdkViWGNiajllNzFlQ2gzMzdPRW9FQ1JzRUpzOXJXZE1iZXV5TEotT2FnNjIzMl9BS1RKb0pOTmpYdzJrRWpYVWJEOXVTczlGcVBvdmQ0S1BxTlZRcy1meDViakFQZWZmaFpzUzZNMjlaNlE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxZUnBleGxTTEs1aVpFeXFoVUh4eWVwLWhmWEJOS3RfbndiekczU2t0VU5oSHBMdFN6VjZjTXRZaWQzR1ppVVlNRU80SnRkbW1pTzVTLUV3alZ1b0pDRVd0SzVRLTJDVjJMU25na1o2bmVDQjBqMWs4V2R0SmRQWV9LQUw0UkE3NW9zNWVoRW1FWFltWU1WMEtlYl8?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTUVLNXRybkZEZFhtNUY1S1RKUlFneHp6Y0hOcWY1MDgtQUpYelJ3UWkybDU4Z2w4bUtwQjBGRUR0aWk5TDVTcXRscGdQVVQ0R0hZcHRUbDJrbUJja0tRR3FPQUdtcEd3Q2ppUTE0THlMazhNdXVOUk5yU1lNUWg2bmNlQzZmNDhX?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "inquirer",
+     "outlet": "The Philadelphia Inquirer",
+     "items": [
+      {
+       "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.inquirer.com/wires/ap/army-still-mum-details-survivors-gather-execution-fort-hood-shooter-nidal-hasan-20261204.html",
+       "via": "rss",
+       "time": "2026-12-04T22:36:22Z"
+      },
+      {
+       "title": "Fort Hood shooter Nidal Hasan makes last-ditch legal attempt to block Saturday execution",
+       "url": "https://www.inquirer.com/wires/ap/fort-hood-shooter-nidal-hasan-makes-last-ditch-legal-attempt-block-saturday-execution-following-supreme-court-denial-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T00:08:38Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sdut",
+     "outlet": "The San Diego Union-Tribune",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGpNNm42cDdEME9ZWkxZV3ppMFBMckhLTW5jMTFQYV9CN0EzX3FQbFdObV9NZ0k2MEVlQ09pMUVoX3dlX3pHajRkQlhJdlBOWlYxMnZ2Wi1wYWc1VWJfYlVZSHRKY2tkdlhfQXRGLWtrQlR5NDhVVlJfLUhKb1VnX2VxbG5fQkVjbmw5dWpFaVdWN2VFLUE?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T22:18:58Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "items": [
+      {
+       "title": "Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzFGT050NHlKZm9OR3JreF9VdXg2OGtkUWwxaDhOOEx6M2l6akF4TTlDYjZPeGk0RjE2TnZfdXQ0UUdpQmJzd3UzOWF1Y05KLVpibWFSLVl4SU10VlE3cWZ4cnlkWHRVMnZfdkRMOGpXcDZ4SUpkM2FobUNtYV9xREpZN3pqSkNKajdUaVpBUExKNWZHMVpxSEd5QjNzbUVGZUxHd1pISHg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2h6bWVxb3ZIZGNXazBPejdFN3pLRXpFWFR5VW5EandSYnFmVHdMX2VyX1dCWXlVRDF6cXFxd0U4UUtWbkJZblVxWHFuTVVfZTZndy1ibm9qZDFVLXh3cWxtdXNjS2drblVGZTJVbmU0X0lEb0NtZWZZNHhtSXVLV0tmVWRiMjdnRzRRUWlvUzgyY1JFb1hBd1FCcXc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "The Fort Hood gunman faces execution. Families must decide whether to watch.",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNXzhwZUxaX2NmSUt6RVhSZmF2dlVaeWFTSjZYVnluUnhVM0dqZTV4ZDZOeVZCZ25LaGZKMDdmOC11OWJkQ1ZxRlM0WVYyU2hiRG1FTjh1eVQwRm94dWM4d3ZaeVlVMHNsbnhhZG1WNC11bFdNczdkVTk5aS1Sd3NGVF85R21SZHpEZjE3UVhmOUlJTHl4NDRsY2FCSVpHSC1COG1jTEp1VDhHNHp6XzNlVEZlQkh6QlJXN1BoNDhCTXd1LVdYMVlBN3JIdHRvVkxKaU5YMkQ5aw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood shooter asks Supreme Court to halt execution, set for Saturday",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUlKb2dsakNyaUY3Q0p1VXRIUEIyOEx3Q2NjWDVJaEtqRFBlY2FuZW9uNVRTNmI4UXU4SGVjWURnNHhwYUU4R19UdUlBVms0eG1PVUdLZ0J1dVJNWFZWcW0yY2FyakxKOS1hRG96TzRwTnhINDFvTVBnclBFSXd2OWxtLVFURDh4N080b0l5WGNqdWN0cjFwdW9QT1NqQkxNUTBRaE52WHB2ZnN1eGJkZ1VERDMycjNlRE9Rd0t3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "Supreme Court denies Fort Hood shooter Nidal Hasan’s bid to stop execution on Saturday",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUtlMUtmellQQVBSeC10Z2U3RVZwVzFwdWdBeDhTUi0wSnVFYVlCcEdYdmlaM0tPUWt0eEx6WVBYV3FQempyX1Bfb2lsR3BEV0M4eW9oT0t6SlRWYWVSWUJwbFg0WUhucUdWb2JwaVNveXgyNkc1YWY4bnNEZk8xMmRLMUFDQXk3MHZGMldQbmJQZF9uX1paVkxOV2VyTEVwT3YxZS1rQ1QtOVhJWGc?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Army says it will execute Nidal Hasan on Saturday for Fort Hood massacre",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2VoR2h6STBiaGdLcjd6SGRGTk9CRjdYSURpSnJiX2F1enJtMHE5d3pyVThBaXVfOHdRS3JBdzhNaThULXo5bVBqVnREYnJqYXZnc2RGV2xUa05OVktYNHE0SWtGQk9qWnFKazFFdkpwRTVoWmxsS0UxbF9TNGJXbk5nZFZ0b3ZLNE9JaU9rS1BOQlc1dFJyd0FSc1ZDRmk1bWJPQnVlTTBBZWsyd3VELUNNVQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "items": [
+      {
+       "title": "Supreme Court clears way for Fort Hood killer's firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2Vmal9PUk9LVV8tcGlrTmZPRFkzaUNGQVRuYkoxNUx1eEVlQnpmV1VGSk0wWkNEWFRXemZWNHlBdW9WcXJ1WXJZSE5yajJZdFFYdTFyT0VaVEJOVmo3T3I4WEhOdENjanJuUVNPenVWZnVrQms5M3JqeDFrWHh0T0pIUnVzaVU4MUJvem9EYndaem0wYklQbFlzMkRSdkozQ0VRdGdaWklYdEExQmlCZA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood shooter asks Supreme Court to halt firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFZXSFFJNnkzVU1Cc3hvVU1ZWlZuOUtQQW0zaVBscXlGLTc1STFCOVZzMko1TmxZQ1dsOGdXY05sWTRVNTdfV3llRE9ERnVMZnF4RS1xY01qU3RpNS1MZUJ0ZHV4WDhqWkl4SFlhbHhKN2lwSS1mOGdXRi0xRzlXc2dtWmJHaS1KdmZTb1Nla2gwRnhhTS00Mlh1RFpaTlBvb21xakxwVm1ObHJZbVpmMXJaNEs?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "items": [
+      {
+       "title": "The Nidal Hasan execution is back on",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGlKSkd3TlRDVXdBWjdlc3VyaU5aenNrMHEyOVRzNU1VVXVEWWNWZWlZY0EtdlF5Mm14cVhJTWQxdkRfM2VCc2s3N2pRNzBhdUZleU5Hck1CQ0VWV0RvX2ROeUdiYmFJNmNBMG1MTjVkMnpLb1NfNE0tR0VOdlQyVzdQdXYxREl3MlpSUw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nidal Hasan’s execution moved to Saturday after appeals court rules it can proceed",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOby1URHJESXNlaUNCaThtY3VybWZQM29jM01TdldzclNTb05taEV2Z3BHVkZlX0RYa1lOcS1Hd0ZsanBIeVJkWjZwNVFtb0JHRTVlZWdsWU4zemVBX0xrUmVta3VxbGRPb0pYYlJSNUJSOEpreFktT1h4a054UHp5SDVLV1RFUUIzR0Zzd2tmNjR6bVZpVDRDWU1hdHB0NTNncXc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:16 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:16 UTC",
+     "pattern": "5 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 30,
+   "n_not_found": 5
+  },
+  {
+   "id": "992488a598",
+   "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+   "first_report": "2026-12-03T19:17:02Z",
+   "signature": [
+    "jensen",
+    "nvidia",
+    "ceo"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "ccp-chips",
+    "ccp-future-industries",
+    "ccp-national-security"
+   ],
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip",
+    "am4",
+    "am5-due",
+    "am6"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "Transcript of Nvidia CEO Jensen Huang's closed-door testimony released",
+       "url": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086",
+       "via": "rss",
+       "time": "2026-12-05T00:42:20Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T23:23:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "items": [
+      {
+       "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Nvidia CEO Had Security Clearance Until November, Lawmaker Says",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbV95bnRfaWU3dnpsUHBBWUZNYUhqRW1DeVQ2SFZqLW1KUVdrNnpYbzdwSDFGZmRwZlc3SFZjLTJIYTQwNnRrQWR4eEZtdWUxWGpDTllwc1F0U21TMW9icUZyT0pYUDUxMzZlM1pab0xrRS1CRW16V0JNWEw0NmctTGREQWZadVh2S1JrOXQxcGQ5MTFUeUhuSkduTm5LSlhRLTRFMVhuRmszN2YySFM0Z3I5dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlZmaVRCTUpoYVRPd1RGeHJkZFRCSjZoR1JRWmo0Q2dsQlNjMlBQUUE3WkJWYUswcVZvVHA4cjJ4N1lJWWNxSEFMblRJVUZfUlVLSDVEQU9ZekJ6Z1pZam8zcDJFQnZpNUJndTI3Sjk5ZWI3Q1N6MllrYnpNaHlnaVB6WTZlSUU3ZXFfUUlaVXpobnpveWI3aXB1Mm00ZHU5N0d2N0xDV0lYa1JpQU5tdTlNMWU?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXk0c2tvQmVMYlpXN0VMZmlDaFNYdnFnRi1adENzY2VqU2tBc3M4bkZPOEhOZi1hT2FUVmNUTExIcDFiNWM3ejg3UEwybXkzWVhOZXBNanhQMzFjVjlBbVlkQVExd2oyU0lhYm1qSEVQTzRiaDd0RlFrSDNkb1hxTU5rRkhEX3VhVl93UHprN2o2eHpKMnR3Ug?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang Acknowledges Chips Were Smuggled into China",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnh0eHBjTFhma0wzdmFVdmR2TUNLWVRrX2d5TnNyUmdxS2VHY21xazlYcDE0OHhudnNQVXFwNjBxWEJhb3BBb1dta2FnY05obVg0czdRZnRlSzIwU3lBUHl2VEQ2bFBXdUFzMXZONjZyMVRiUmlKV1JyZmRwOE9yckJvZkQ4SklCY3ltMjNScWE4c19idVItZG50czVHaU5TcWZuVHY5RDVsSnQyLVBiQkh5d2xtMVVW?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "items": [
+      {
+       "title": "Alice Huang sought a job at Nvidia, CEO Jensen Huang says",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1FxSEFNLUdQUFo3NEUzRkpNQnc5MnhZcnZZNmphLTRjeFVEZlRrbF8wd0dUMUY2OF8zWEJGZHlMMjBCUWRnRXJVZDlxanNFUUxiWXVreEVmNExsUTZNNU1TdjE5T0dTZ2VNOHo3djFfNGFhUmM3XzJsOURZWkNPMmM5YWdMWVFVX3JQTEZSZFJ1bk1YcXZnR0RfbGZ4dUdRX1E?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1Z3Um00TlFtSERKeWk3bnhBdGZTdExVZEFFMm5WNUlHdDd6N3JoQTFsd0pUZ2ljbjdFV1NXNVM4QmpBMlpyaW43TzZzQWNSczVLNnNlV0ZvQzB2SjFuU0N0VHEyczhmZEpXcTRnS21zaml5SHJDUDJqUEJld3lvN3hfTHh2aUxNRjk0WkFxTmd0OEhfYUNSYnF6b1JmQk44eXFHSlFLZkVicWtVdFliWQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Highlights from Nvidia CEO Jensen Huang's 12-hour interview with House lawmakers",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNnhsTVg4c2FORzd1VEVia0VjbUstdHZfZnJOUTdCS21zWjNOYjBFbDNOeEQ2dzN6cVRHQmtubzBYSHZxaTNua3N4NkZUMmRaQ3JoZlJzeTFGUkI4U2hvZEFqMXMzWG4zeVAwcnV3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZDhsb1hlNlozRURNbzhYVnFfUGtlNVlzczR6MjRJb2RCajduRG5FRkpkN3pDbjZFWDJUbXliUlIybVRXelM4dmJ2TkRWbUhYSTlSRGtIOXZ3UmNKa0dJcmtRUF8yQ0dFZWxiNzBUeGNvY3Z1c1pTTldTV2puUXlJYy00dE9xSm8?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnbc",
+     "outlet": "CNBC",
+     "items": [
+      {
+       "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
+       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+       "via": "rss",
+       "time": "2026-12-05T00:15:34Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Behind the scenes with Kaitlan Collins: Trump voices support for Jensen Huang amid Nvidia scandal",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2ZfTFB0WGtIcGdNMWcyVnRRVy1BX3hSRU11ZUoxd3JBS3Q1aE5YS2hlbGJHYUkyWDU4X0s0NUhyNkRvOWFWMXdieG01a1ZvOXBpcGl0akJxal9VZFZmY0hXbFFrREVZWEhEQVJzUnZMY2pmdjZjMm9KQ0dNbG9NRU9PdHEwOWZHYVdPWkVzRC1RbXBhQVhaME90TXQwS1doM3h3cGg1c0l2d3NiSUI3eUk3bU43ejRUaGY2a3BUUkVNWlVHTC03cW1naURTSVhYTXdCcFVfalBBdm9xSWdCOGtOQQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "csm",
+     "outlet": "Christian Science Monitor",
+     "items": [
+      {
+       "title": "Nvidia’s Jensen Huang faces bipartisan pushback on chips, affairs, and national security",
+       "url": "https://www.csmonitor.com/USA/Politics/2026/1203/jensen-huang-testimony-congress-nvidia?icid=rss",
+       "via": "rss",
+       "time": "2026-12-03T22:59:14Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+       "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
+       "via": "rss",
+       "time": "2026-12-04T21:36:32Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "Bill O’Reilly Pops Off On ‘Weasel’ Nvidia CEO: ‘We Would Have Beaten Him Up’",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzZVdjUwM0paNTd3RzJPb3FHM0VMOEU0NXltYUQ0THpkYUNnbVV0WVV1MlB3SGRsUkp6TGRzaU5hcElNOFVRMnBOOUFWdTF1ZGQ0cjZxU1czZUtXakd3aGMxTld6NkxiTjZSbzdJRnpwZ1hCWk9Za2czZ2xFZEVmZ3AzMnpNeGVDN0JTSVdENHo5V2p6TzZKNmRkTTRKaWlOMlNqeG0yYlZINHZIV3U2Ml9wbTJwS2JvMlHSAb8BQVVfeXFMTkZMQjhKcmFXbWhvZzQzNi1GUTItZHM4M25GNXJYOVJJLWQxMGR5VnR3VjRzcEZfQWNieVl1VDlQZXdiMTRvWjJuU25kS0J6OHByajNaM0tQaGFRZGE4RjNJb2F1eEJzcGVkbmNTeEJ5VnpvOVZIRndlYm9XYnBBbjFMdzBYZHllYzR1ekR5TUs4bmlQY3REQkdLZHFCTDBjaGEyUzlTbmVlR2N6SjZ3NTYzTWcyTDNpS2NpXzJMeTg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Scott Galloway Makes Bleak Prediction About Jensen Huang’s Nvidia: ‘It’s Going To Get Worse’",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0YxOHRONzU5WjhQZVRPMVpaUW9majhUZ2xOU2ltZ2RiTUVkZDJxN09LY3BxOTk4bnA3SDFDS1F2UGh3WTljYjNaYTdyYjh5bW8xVGNyd3BMMVVzVEpZM05fcjQ5QkF4VDRFUGVSYnByME04MUl6MjJjTWxmTklGWDdpTDdGd1hjTktWNHRIY2ZvUlNWWGVYWU1UR2FhTUcyVGxWWFNKZjhTdUgtcVNfSXRIT1jSAboBQVVfeXFMUGNNTTZObFNIVUhsRVEzajcwbnJQVUhBdnlUd0FfUEFzT0lRTzlmNkRQRUdOVWJTTjJEX3NPVGRlRVhhSHpVa3FVYXd5UnI3ajNPOERhTklDRC1jWEFfZ2c5M1pzZFhqM1FrLXFxUVQ5TXFEeTBQTl85RjcxcGE0ZkF3ekRpQ3IxanRHWmV4amtLd2h4enVHQnVmVS1kVGtSQkF0MEdIOG5UYmJMMk5pclNqT3Vsc01kbFJR?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in House interview",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2NWemZXT3I3bEdJTEJJeGxtWm5GU0dPSTBMNHhqUmtTQlRnTzlKUXRGUFEyX3hKNTRxUmVYMWtUUzFsczdfNFZEVVlhSUI1dEVpdFloZm1Da0hTYS1IbzVwcjZET2l0R2hIY214dC12Y1dzeVNhMEk3alhnNGY0Nkt0WGpzYVl1ZHpfMENYRzRpYzZPamdQSkxDcUQ5SVZ4aGtzSVdVQXpsSVR5R0NXXzdPMTFaVDFmYmp0S1pNWVBYX3RFWG5QM2RyWWdJTkJQQ2dma1I1aUNKUjVOWHpn?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "Senators prepare to put Nvidia CEO Jensen Huang in the hot seat",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHTU9BVHF1WTFpREQyZzRxdGM1MXkteDUyd2hXMWhoZU5Sd25JVEdaYUVJSWI5VU9JcXdnek1SVG9ZVlF0ZDRzM2EwRTVKbDh2SnpTeWFtNjdmeTdDZlpROXBpNlpIT2lKdHBaamJ3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia stock down after CEO’s brutal week",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXzhlTDZ0TDQ3T0NKVHAtenZEbFMxeFJlenNOdDRMR0lsb2tHQXBmeEZkV3RiVUZabGdQTjF6NzJnTkhLX2U3Zk1YN21zMHFRTzZ4Q1ktdGJOX0VkbklCZEtUbktOUk0zVm11eDJucGo4amZfZTRXay1lejFRQVU4dy1kb3UzZ2hhU3UtVEVUbkp0cWhkLUR5UmhtSld0R3RMU1Rj?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "startribune",
+     "outlet": "Minnesota Star Tribune",
+     "items": [
+      {
+       "title": "Painter: Nvidia CEO Jensen Huang’s testimony raises alarms about U.S. national security",
+       "url": "https://www.startribune.com/nvidia-ceo-jensen-huang-testifies-congress-chinese-spy/601936815",
+       "via": "rss",
+       "time": "2026-12-04T15:46:01Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal",
+       "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+       "via": "rss",
+       "time": "2026-12-05T00:01:27Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "items": [
+      {
+       "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzdOMkYwN2h3OWFkSWxZVnoySFZETWdXYVdPb2xqS2NsMUU2akd3bVlVSmYtRW9kcG5Vd3ViaF92aTVOMUd3ZmxvUGhfRFVpaHkxS2g2SjlOZDJJek95TzMxald4R3Rfel9wRFo4SUh3X2xLeThHSmpaWGhxV2RRVGJPWEdJYzlVTHBmLVJGX1A1VmJ2Tmc?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-03T19:17:02Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Nvidia CEO Jensen Huang was asked if he had a ‘memory disorder’ during congressional hearing where he responded ‘I don’t know’ or ‘I do not recall’ 260 times",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU2dGaHlkMkZ5dVMxWWhtLTljR3JOUEJmS3U1eFljLUhJNFlCb0NXZllTS0NzZTQ1WWE1N2o5R2hSYmdQOUJWdkRXWGRsMmVqSzhjcHpfVFVXYUtOcE1DaGNNMkRQX1MzOHRScnR0aDEzbG1fZnlYUFc4ZUVBeW05ZENKaHFxanlHOGZYSWJBT0hWVXAtb3NZTEpWRS1MUTVlb1JITUpCV2pKUW5od2JaWVlvUTFibjNtMnlFdUgwUmVqMzZLbGFaN0VEYjZpV2M0MVdFM3dER1RNOWVGelJhT042c0JiUUVOeUFBVVkzRU4zR0ZMenFjaVNPTkFKSWRPc1NsaUN2UFBmbmNGRjlERkxKdmFyMlNW?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Coldplay kiss cam exec calls out double standard in Nvidia CEO Jensen Huang's return: 'Gender is certainly largely at play'",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWGxZVTlWQnA4Z01OU19xOEo5aXg1MzF4dnZwYlRJNG9nd2s4cS1MdU9DNk1SejhJTjBTVW9Zai1FalZMeXUxZ3NzbnMtd3ZGNjJoWS1SZ0lhTXlHMjRKR2Y5S25XNHFXOW9aSDh3b0FuVl9pYjIwWTM1bzU1WlhfUWJ3RFZfdDJVX25KV1ZCbjc1OGJsMEV6Q3RNR2JkLTBOYUdmalo4M3g4RkZqdndDam9DTFUwdjJNZE1OdjRQUkVNcE9RbEZzalBGLXQxOW9uM0Z0NnotSk5sSWpCRHlhTVYza3NqYlZPY3M2VA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Gordon Chang to Newsmax: Trump Admin Should Investigate Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXFBbjM2ME45WXFLWXJVSVRxWHFDWTNqT0sycEVCY3pZMWhWZ1VmazlDNVFBR3BpUjVmT3NqT1o5T09tMkl4d1VKZWhScVN1X005Y0d2ZjhZYzA0bkN1WGVLMVctc3dyNTIwWWVfcWdVLTFWcXY5alFNYWVmS3NDanM3UGg5YjBQb05XSnhod2FoTjRx?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Report: Nvidia CEO Held US Nuclear Security Clearance",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTZGUTJ2NnRfS1dYc3RjZnZZTDVnTkNxTkFlcGZJV0ItTG1SNFg2SVEwcUpJLXVFUGNfLWdIUVBhR01Mcnh4MWtZdUxOWVF0WkdrOWU4dnVwTFgwUlptVXdSNGVmZnVXa2tkRzgyeXFhdjlTd0I5Vmc3QS1tUURydXdnSFNaRVZNWDd2VVdCV3FZbkhkQnVlV0drZGtyai1QOUFCVg?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "Where Is Alice Huang? Nvidia CEO Jensen Huang’s Scandal Takes New Twist",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjB4NTI2ZDloQnc1N1ZjRmJqTFJBbGhtdGZrZVNfTkpVdGcxNk9PdXB0QUtxck56MmtJTTNvWDg3cDJ6bGlLb1BzN2lZMWtIS0poZUNUM2VxOUZsdWZyc1VPeFl2b2pyUFBUd0l1UElwT1JiYl95WWRGcHJnR1N5alFjdjU?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Jensen Huang Hearing: 7 Bombshell Moments as Senators Confronted Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWpTNjNxLU9NZERDNHpPM3NPMEhULVU3bHlVV0tJRjVPNWlRNTB3Z1pfakRoNkl4aktZVXZXZTJNVm5IV1hrYUZiNWRYZHl6Y1NTVEJKTkt3RmU5bVVCVWpfYkhJay16dllhRy11Ymg3VjBqTHRXMV9hZktaa19rdTNMZW5mSk84MWlVbkd1UlgzYTZON3pqaExhTmZaMzA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "orlandosentinel",
+     "outlet": "Orlando Sentinel",
+     "items": [
+      {
+       "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1FKZ0NpWlpoMFlxaTdBa1FpS3JmakthSE5qcTBLamdhY1RDUkZKand1b0pycWU0R3ZfYk1NVFVLUXFYa1kzSHBqZ1JOWUxib0wwNUJlN3lhWS02LTRBOHdjaGhtMzIzNmctR19jV0dYMkVHM0p2alZ0UDdMMTFkd0JZVE9LbmRI?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T21:32:32Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDBvNUhwT2JKT3RuR0hwQV9BblhvMmdOellkTHZzU2syd0dPTWsybHY0U2ZrNThrWTJuX3VhOFVUZUhtX0Flb05xVGdWUUNpRU1KNjNadGZ6Nm51WkhCa3VKV2I0TFJ5N3NsSkkzQXR0Rm5VOEVVR1ZGcVNYTVNfNTJHbktaRWxmSS1GLWFTcURXLXFZV0NaY2hIUGF6NGgxYjRveFpEanoyaENk0gGyAUFVX3lxTE5Mb0RDTTU5TmpTUmNnY3ZHUEluVFc0WHJ4MlJWU3F2b3FlZ0tET01HYld5QjZuWkxYZXdfLTFwREFZVWxFbjBUZzJNU1hUbFhKZFRsb25sMmlnSHBsbVZBeC13a2NJZTZnSDEwU3hvVW5RX01sdmhEcnAzV0ZrZ3d2bERWUzhOMHNhZl9RVUdTSFAxUGNjM3FwSGhLWFl3Wml0OEgzT0gtWVBZOWt0amltS3c?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-04T22:01:41Z"
+      },
+      {
+       "title": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG9EQ001OU5qU1JjZ2N2R1BJblRXNFhyeDJSVlNxdm9xZWdLRE9NR2JXeUI2blpMWGV3Xy0xcERBWVVsRW4wVGcyTVNYVGxYSmRUbG9ubDJpZ0hwbG1WQXgtd2tjSWU2Z0gxMFN4b1VuUV9NbHZoRHJwM1dGa2d3dmxEVlM4TjBzYWZfUVVHU0hQMVBjYzNxcEhoS1hZd1ppdDhIM09ILVlQWTlrdGppbUt30gGyAUFVX3lxTE5Mb0RDTTU5TmpTUmNnY3ZHUEluVFc0WHJ4MlJWU3F2b3FlZ0tET01HYld5QjZuWkxYZXdfLTFwREFZVWxFbjBUZzJNU1hUbFhKZFRsb25sMmlnSHBsbVZBeC13a2NJZTZnSDEwU3hvVW5RX01sdmhEcnAzV0ZrZ3d2bERWUzhOMHNhZl9RVUdTSFAxUGNjM3FwSGhLWFl3Wml0OEgzT0gtWVBZOWt0amltS3c?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-04T22:01:41Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "WATCH: Sen. Warren grills Nvidia CEO Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2lfcXRHUTE4NjBISjZIQTFKalg1cUJlRHlVV1BmVHgwNXRVeV9kU3puakFyX3FLdl9qRW1OZ2RPWXBKYkZFb2k5X1lRTlhPdk1IYVR1b1R1cHdSd2ZUa2w0TnA0XzZRS2I3c2NXejB0OTBNU3VSNzVROElqQzJNemZoc2NBNDlCQWFTaTNPN3ZRbnprSVBIUzR5alJwQQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T07:36:14Z"
+      },
+      {
+       "title": "Takeaways from Nvidia CEO Huang's US House testimony",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T02:16:24Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "items": [
+      {
+       "title": "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWdoaW10T3RhU2lYYUJRbWo0REhZUTRfdnBuVVoxWkJhdzlwSmhBQWJSSFVkQ201R0FMdkRLTmxUbTROaEU5Slo1WWhiM2ZWWGUyeU8weUI4NGlCNlNRcFNvM1FXdFRPMS1RNzBYZ3g2ZS1jRnNRTVRONVl1MVh2V1BYWXM?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc0hXdWZSbXhiUUlpR1ZRME1IZU5VS3NLQ3NGTElPS1V3eUlqSEoxZmhtQjc4ZkxheXllemp1SnJxUnRTbEtsZTh0UThHdzQyeWd1RC1aR0tLX0NJaVViaTlYc3g3MmpHQVNNSHl5MlNMc0gtNVB0aldnZi1nWkRDSlF0ck9EcVVjOXpsRHBGek10eFItQV94dnBhenA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bostonglobe",
+     "outlet": "The Boston Globe",
+     "items": [
+      {
+       "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+       "url": "https://www.bostonglobe.com/2026/12/02/business/nvidia-jensen-huang-widening-inquiry-lawmakers/",
+       "via": "rss",
+       "time": "2026-12-04T23:09:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "items": [
+      {
+       "title": "Something Went Huang: Nvidia CEO Says He Believes Smugglers Imported Chips Into China",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0lpWFcwdC1PdWtpZm1OUUtXU3pSaXdkOHIzQnpNUzJQdEF6WEtRRTBiQzhpaENvR0gzZ1RNWVo4czdMWEszUHl4WVlMaUw4SENvcHp6NkVsNnlmZlNnczJRRXhveFZhSVBxdGM3YjNhbEJBcTVmcENKUEdqV19pX3BzaUNCNEkzTW9hUWlYVlg3VTAxWFhZZDg5NF9qeEFicjczTlpYVF85dXlyM0ZFQ2w4OEEtVGJDcV8yNno5cUpKeU40LXc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "items": [
+      {
+       "title": "Trump Goes To Bat For Nvidia’s CEO With A Little Help From Babe Ruth",
+       "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOMTE3UXVyMWlubVlkUkIwWG53dUp2bm11NTd4YmNLVXNvRF9OejNDTkFoMzdDXzI1MEZGaHEwMTItYW80RmN1ajlJREExa0hLeE1ZcXA0SEdQRlJqUGxpUjBtUF8zOVBtWlJaUjNMUUxmLXhuVE1Hd1V4Vy1UZEhNcmxueHJpLUJNUEc5bVdic0prVk1UYi1kY2xDcmZpM2ZvSHFEVnNXWXF3TV9wWjdQeU9GMEVDc1JEcHJrZDB1dzYwVlVpMjAySS1fSkRvTXExSUpIRUo4UUtGS0ZpMGczd09RYm9HcnJLS2FUUTlxdU5JWmVIUnFobExkZ2Q1OTU3ZWlvMzdwRnp6VEx6VVE4RlNpQ2RNVzZPMEhZNm5CMFNzRjhrZGhIWlp3Z2Z4Tzk0QTlEMDh6UFJyME11S295YkM4amNUbWdGMGIyVnBNZVZwZWw2aTBlZ2w4bzZfU0lDSExHZmU1V25mUnhqWVl5cXVsYWM1SzFMOElaNDF0ODk5N1ZDai05TDBNZVcwamFDemwyNWxXY0x2MWVyNmkxT1ktZkl3dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Evening Wire: NVIDIA CEO Grilled By Congress & Character.AI's Buyer Revealed | 12.3.26",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xWXMxcmUyQm5EV3FLamU4Nzc5WU44REVvZno0OXRucFcxUHpLa3JseVl1WXJPRG1mdmRVNUZuUTRqTlV3TU1lZ1dESkZSZkcwWmtMRDR3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "Senators From Both Parties Grill Jensen Huang on Affairs, Nvidia Chips Diverted to China",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDVDNzRlb215SHN3THdRY3hiSVhqNFF6QmxHSGdnZ1NrdkR1cVp4Ny1mWkNxbDlNemRacldJM0gxRlBmUHRBbzR3b0VycjJYanhoUkIzbk5EcUdsU1dxMGtmQkNGRVB0ZGxhWko0eGQtUk5lbG9ZQ05xdzBjX2NuNUZRZXRKMWZsa18yVlRtX0loVXBJRlFMRS1ocEhtSzdON1ZsTlBiYzI1MWdka0JXdWN6N0dUOHZlbWJWN0tZaGZyUXBRQXVn?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia CEO Jensen Huang Returns to Capitol Hill for Open Hearing",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmpXUVpmWmVoVHNIWHFYTHFmRGM2Q3ExR1luYkNZaHRBVEs0T2VZZzJDWFNnaS1ibjdxTW1ZSHNFWUtzNGlMNUN2OTJnLVVKXzZmVlN4N0hpWXczUHVFM0wwUTItalpRQ1hNU3E5STQwaGQ1eVVoS01oNTk1WlBqVjNYa2FIMEplSUl1eUFLU1lmMWxiYjR3cGVlS3cwTVJvMnVoaTB1a3o?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "Watch: Jensen Huang faces Senate grilling amid Nvidia controversy",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbzlPempfX0ZZS3hhZU1FMDg5SFdpM1J1VDdEYldaa0NreEtZQ3FFUDZlZGQzdXZOQTBNRG0xMEQyU3I3QzVZcXJNNFU4cWJ5UF9XNDUxT0pRQ21PTWhqbTFPbWhkcDE5dzFQMGp4dGVPXzQ2dHUwMWtOMDduQTd6ZEx2b29ieS1NVGNua05SWmVORHVaa1o4MlEwRWlYdGRXcmh6a0wwS3pOVzcweWxhZXREX0RIYXI4ODdyMlc1ZlR6UdIBxwFBVV95cUxOVGh1Q1IzSG8xbElOOFNUMTdHdEdSdl9EYUNLZ3d2YmFBX1BBTTZTWWs5OVR6YWxvSWktMnMybEhGOW5Rd2Z2czNkNnpDaERGb0tvM2Z3aTdablZ6RHpTY0szb1JzRHViX3MxdVYzbGVWU2JIdG1XQkY4cGdzdEtpYkVwNW1qdWFsckY2RVluUTZZbzRYUDZQSEFEN1o2T2Z1OEZlWHp5dGZVME5yaFBNQkQyQjZxalJJY1pJb2RfSGNGbkI3dEhZ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdHhIalduVlpyRVpwQTVYNUJnQ1JGaTNROUNEYVhYVGpFQlhxX2ljYm9aV0NBZkh6SUpOajdiOFlzSW01OXNqbnlIYlk4Xy1oTDBPVlFESGoxT0twLThQMzBOaHVQN0NFNHhrWGVJQXFLZEE3ajdNOG9ZNV9iQWZpVU5pZlVUM09SdGhuaFVpYw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFFhcl9NYnI1MHhjelRDWWxQLXhrWFo1UWNoOFF3T05teURMZXJiajhxVDZOQmpKTnBzWnJlQmMxeVlsNllyd1BrN2ZKZzRSU1RYS0hra3Badm1yV1VHMXpSOVpuOXBNVlEtNkRjUV9xOTEzZEdYTWVvaXl1aTAzRng2Q0lnSTdpdEE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sdut",
+     "outlet": "The San Diego Union-Tribune",
+     "items": [
+      {
+       "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang’s testimony to Senate committee",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVXl3dW9wOEx3NnBLYk1mNVdaaHowV1dCaERKS2xqX0Jwa0JLYjEyVGNhU2YwZVFSd285Tkg3V3dmanhHOW12ZlV4VFNGenR4X2hRNUdzdlNwZDhuV180OG1DNUhDVG5nRkNHWnU1aWhRaUZPbVZtQ3FQTE54ck8ycDhhYnB0MWRDZTV1bzh5NXR6VEtMUUV3?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T23:21:05Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "items": [
+      {
+       "title": "Trump Defends Nvidia’s Jensen Huang After Rocky Senate Hearing",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHhsWTdLRHJmU2t2eVZwbDdReUJmWVFoSG1BSzdSUzF1Z0pUUEFjandGOXZ4YUlNQkFybFdBb2NnZ2xOZ0RISkZfT3FTSVJKak5pX2dFeHNvSWw5bGJodWNac1hJMTFuRjJzMmJ6N25qN1hKVWpwanZad0VaMG5MTjRROU1JNkVFaEFlY0lxdURxSW10X0lqVTlQSXJqMm1zVkZnZTZTYXpjUQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Analysis | Here’s why you should be worried about Nvidia. It’s not Jensen Huang.",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlBjTEJQemJaeV9zeDFrUWxEOVRIUzhheDByaEFTZWtLajFZTDJDRUFEa1hSUjJ3cmlYOUhsQ2FJMmFBYkJrQWtOLV83eWlNVURUOGhwdDVyaUlIUV9RaThhbTEtcXkxVjZwOXAwb0JjTXNGbXhsanFraGdqSE5rb0hxNkVYZ1JJWDJubndPUDBzb1lyOUJEejVJNkJhQ2tDV1NFWA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "Nvidia CEO Jensen Huang faces bipartisan scrutiny at Senate hearing",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEF6Q1VMcktLbXpRSDRBXzZiSi1OeTlyVjZGTlRnVzFVVFRnUVc4TW9VZ0JNRDdNQXhxanhSVlNSYTd6N05acWZpNDUyMDgycDREeTFoY3dIZ1BESVFIT3BfQzNrZmpidkxUamY2eUM3WnpySWFMclRpYm5FUWNtSGphQQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGItdWlJY1kxbEh3RWFLVFg2RnI1UFU2OU5ERk93UF9PaXZfWGRQVUR1ODBBZ3RPVHh3bGl1Tnh0NTBGZmZxUlNHZjc5YkVTN2dNSDJJTlhhY01rcnYtRXVIUTNGQ1lxNHhhQWtEQlNwb210RDZuZXVyMndZdWFZd2huR2wxSi1CVUg2dUo4U003WEx1RTZKQl8zZFAyR2dUMm5hcDV6UDhlRWl2RDhJUXhwaWhiUQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "blaze",
+     "outlet": "TheBlaze",
+     "items": [
+      {
+       "title": "Nvidia CEO faces a firestorm of questions at Senate hearing",
+       "url": "https://www.theblaze.com/tech/nvidia-senate-banking-committee-hearing",
+       "via": "rss",
+       "time": "2026-12-03T22:00:01Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "items": [
+      {
+       "title": "Senators grill Jensen Huang on Nvidia chips reaching China: 6 takeaways",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQU1uY0FZOEZFNTg5bGR5MXVKSXBkbEtKcy1XOTNaNUo4cnpDVGMzYTFFQU1oeHRQRTNyWTNtWFpoVnFmNmRPOVl5c0w2d0tpMnNlSzZtTTJjeHE1UXhDQndHOVB0Vk0wSEtzYzVWUFZMZzJ3endkZWd6THV1V0FRM0JIb2IzMW04T2g5X01KbDAxVWM0TElua1BhekVnSnpHNzVpU0w2X1pQUVU?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Coldplay kiss cam exec weighs in on Jensen Huang's return to Nvidia",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE1NVXFLWWI3Nld5UG1HNXE0bXNUSlRnYjlObGowTXBRQ2VidDdldFBxb2paVXFyZ3JXQWVhM0d1X2wtcVpfQnIzSVRxMl95Vkh4MlBlZ2ozZThUTndSSzdTaHBFOTlqNjk4czcyMHJtRk5vNjNmTzBsY1lQQklZTzZTeEhVWko2N19qTmc3bllsczRNR3ZnSUtISjlxRTZjNmljNzhveWlKTWJf?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "items": [
+      {
+       "title": "Five questions about the crisis around Jensen Huang and Nvidia before his public congressional testimony",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0UyZFVnZE1ZZUx4eDVPVkRxZVBFVVh4NVlseV9zcVo3N0NGRjBaSGlYV2plVEoxVmpVRjZJazh0YllmTFlaMkZYd3QzWW9xWGhTbE1VWF9vY2hMTTJzd1dZYk5TREJ5U3V3d0lmVWFUV3lHc0JXallYa0tibGRNZ1dwbFZsSkx6TXlmYUl6RXZQbDdZRU1Oazl0dUYwaEY3ekdjM1BVMDQ5azlBcFE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [],
+   "buried": false,
+   "n_covered": 38,
+   "n_not_found": 0
+  },
+  {
+   "id": "e31c5f8878",
+   "headline": "Judge allows Kennedy Center to close for two years for renovations",
+   "first_report": "2026-12-04T17:14:04Z",
+   "signature": [
+    "judge",
+    "kennedy",
+    "allows"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "dm-social"
+   ],
+   "clauses": [
+    "am1-assembly",
+    "am9"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazFVd3VUeVBDNUFvdlB3dmpMcVZSd3o0T1NJLVlFUi1zME41RmhnOXBVMUNCakhSZWR6MzFKQllpci13Sk5JdUVIcmJPM0hvNHprR3d2bE10QTNNVmxBMVVxTGJOdl9sdEpobXZwUV9lWWpKVG11OG5EeXFqd0d0U044ZG5YQ2xxZHlYRG9Genk5ZWJieDVDQ212LUxnUmpGQzRJQ9IBqgFBVV95cUxPUGVtaURJWE1KWjNhUURJVUZFOXZsTTluY1ROQTRzaFN6cEJhcHVRbHdfMzljWVlwZFBBalFfQm9TWmFxTmxla3JscUpERWtNX21wbXEyV3NLUk1ObldhdHotQ0pWLWwyaEt3dUpsNGFzUDVOdkNPaWtsRm85Mm9qVm1wX1FwTlM5ZXpldmJNc3czWDExTkM0bHpyR3ZNbUhvVGFKWjhxdU9uZw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Judge allows closure and renovation of Kennedy Center to proceed - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TX1lmOHVvQmlrdnJfLXloRUVKX2VodEN3Y3U4RUNKYV8zcnN2aVdUN2FVdm5LcmE1T3pYVVNOTjhYM0NfRmZJM1dBZVM?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHUyRy1LUUJ1bENyd2hfYi1RSFFFeUhfRFNneVNGRGZZRmNCVmRvRHdzbVo2RkFZa1ZzNzNQNnJoT0J0UEswX0hWWTI2QmloWTBZZ1JMR3cyXzl6aDh2MEN2QVZfNS1wcG0yRTVlOEtneTRfT3k5YU9lelFpS1NpSV9mdVdaTGVsa3ZrN1QwVEc?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T19:55:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Judge Allows Kennedy Center to Close For Two-Year Renovation",
+       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZnMzTW5OSGl0am9RcHdfMV90NUhDdkh0QlNEOUk3ajF3eWRNV29uc0pYa0ljTVVtUmJXYThVQTA5d2lNeGxrS0ZCMHhtZWptMWMtTnh6N0tpXzdIOUs0LUw1SHR2Q2xycTM4cXZxdWs4TEtTZmg5eEdZS0FONjFUM1JKaW1DSHNEVEIxTmQyeDlnVTRZS1FfaC0xWjh3allKZGJEaVAydmFjdFZ5YjFMTWFLRjg0RXQwYTRWNk52YnNvQnZDR3JfU1ZNM1d2Q0FJSjhUS2l6NTlEN3pRMmJKd2ZHR3RXb29NcHRKVFpmaUZobTRWZU1sR1pHX2hFd3drOVdLbXU2OHJCQnZWZ1lwd1kzdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Judge Allows Kennedy Center to Close for Two-Year Renovation",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZk4zUlZDTDZhX0JPUnB1OUdKRHItWFhrOVdlYm9zRDZYM0hOczUzZ19PcGNvWnd3cHZ6LXI4dUh6NXhCbUdFN1FSWGplRlc3RWtMYUpncGRrMHd3RXp2V1plSlFnbl9jdmhBRmpvRXdiUk5idGVmYkx3dDNLcy1xUFdib05rS1BfREVaREJIZW5IS3hMUzNOdmxTQzhDVlRqeWRrQVJhZDFtaFQybDBwVmhfNDc5VGFNdTlRSHJtT1N2bWdZQ1RMLXdRSjNKWmNBZUEtWG1feEdra09Ra0E4Y2txQWY4QkI3eHZxalVBeWJfS3Nx?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "Trump gets OK from judge to close Kennedy Center for repairs",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdS1TcEZ2Tm1IX3I5NXZfS3RDdjQ2SkhvUllCak55SHk4clAxUXlFc2NLQTBDbDJUdndjZ2N5ZkFhczR4UWVEaTdtaGNKZnk0d1AxWWY0YXJfbUluQVRpWVZDd1JsdFFuM0hNWHFfRFpfck9WeFdmaWhTdzA3TDR1M2dDU083b2FzSGZ5ZjV4bk9zcnlRXy1j?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2hoRlFBMnBrSEg0ejBIS2tsaGxsSWlyZ2ZBOXZUNEkxVk1yVVdHbkFrb1o1Tm9PUlBadXZlZncyX1IzNmtINUx0cUVHUnNxRlhjWHlPbHdIWUxEMWVBVGlFME41Ulk4THZvcDZKRDZ5TERkT0paZWRvWDUtN2Z2TGFRWDRIbDVUTnVUWno3VkFjUzdYazR4QTBqa21sdTZEX1Zyc2hzajU4V1RNNE4xaFBfajRqamlxOEY4eXpiNjBpZ1poRmhIWjYxRQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center's main building to temporarily close for 2 years for renovations",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbDNHTktKOEVJSmhOZUVWSlNHRzh5MXg2SkRMR09HLWdMSHk2bW45SFoyUWxCc2d6RDJzbjNEN0J3OUl2N0RxeHVNcHpIMGJjNWM3eGpaWFhQZXlBSjZycnV2ekh3NDBlY3RuU2c0bHdyTEdUdlI0?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Judge extends block on Trump's triumphal arch, siding with veterans and Kennedy family",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDhkb2VmZmRObGg5QzkxSWhKUXZSNUJiTVZRbm5qaDhWX0pqX1pCdHNVOWplTUp4UEFzSFVPZVNSaHpHaEN6ekdnZmpWQWJlWUxyWHVuZjlxMTRycXk1SDNnVlAzZDlHZDBQZmpsVklTMkFzNU11U2lHZ2Zxay1MenZhUUxPTXY5MEdUSDkwaTRhb04yUGZuWnBn?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "Judge allows Trump administration to close Kennedy Center for repairs",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGZ1X0lQQVVOYVVVNzluWUd2Tmw3akZ0aGdKekdObzVRb21ORXEzQ01HTjljM3ZSVThjRkxBZG8wSFByTG5fZTBfN0xtS0VqOElZRDZuVjNDUnhXLTJlUVhVdS1UQ1pEQmtuYjUtLWY5N0ZwRl9TcF82blZXR2tWSmsyOA?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T17:43:27Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "Judge Allows Kennedy Center Closure For Renovations",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNW1WcGFpZ3VPeWxmbEhqc3RIMGpqUnVTcTdDbGhXWmZIQm1ydF9zb2hRSkhXdmVJdDR6bmZRX1dtdnhyZlhpU2Q0VUZpdldNZ0NnT2xxTDE2R2tfVVVaUFg2QVRZdGJMaHhqWmxoT09wajMyMFVBMXIzQkZ0QkF3ZTFMNEFQdjRqekpYQUpYWWNhT1Ez0gGaAUFVX3lxTE43SkFzRjI5YkRONnA0UEZUX0NtS2pialZWSDZqY0tPNHNzN2VBd1NDcnNPXy0zaWhDWEdvSnRRbHpvdTJDUHhOZ3ZseFFBR1Q5akJMaUNPQW4tckxYNUV3ak1zMnYxMTJQZGhSZ0h3d25CdWhRWmRxYmdZNHdWLTh0UTFrUlU5c09EYVZPcDUxOWNwTUpGTXRheUE?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T17:20:14Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center to close for renovations, calls Trump 'splenetic uncle at Thanksgiving dinner'",
+       "url": "https://www.latimes.com/entertainment-arts/story/2026-12-04/kennedy-center-closure-renovations-judge-approval",
+       "via": "rss",
+       "time": "2026-12-04T18:44:43Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center to close main building for 2-year renovation",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2hUQ0tER21pZk9NVjVtclNvNTU2VFlBd2J3SjQ3TnlvSThJSmtRb2ZlYzREZFVTMTg2dkZrTFFDaFZObVBONS1vSTZMX2laN29rbjZhc01pYVNxaUR6ZjAzYVBHOF9Sak9VZENxeG54alMzQXJ5d25sTHc2OEZtM2Rn?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T17:55:54Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center to close for two years for renovations",
+       "url": "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+       "via": "rss",
+       "time": "2026-12-04T17:14:04Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "items": [
+      {
+       "title": "Federal court allows Kennedy Center's main building to close for renovations",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUlF6eWJ4Mjg2dzB4d3JnY3dYVkRHNTRuVUNuNHplUEVCeUItUGp1SEUzNm1iemJDaGF0VVFEc1VQZzVuX0xNbjFuZTZ5Vlk4TnBCeWRISUc2X2hJVWlSUm5WdGhGcHk3TjR5WUhIc3IwNHo4N1NoTmRfckdFRmN6NU45Ul9rdw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Trump gets partial win when judge rules Kennedy Center can close for two-year renovation project",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2tqdHZEQUFPd1ppRnNfV2lwZjk3cVU5V2IxWGVUeFBHUXZOU3B5bHJKVkFRY0ZOb3E1dG03U3JnM0lGNzdNMlVsZE01U2lZOHJsQXcyMDh6UW8tc01ZZ2E1LXpERUVrQVRrRTFsWWJyVk82c2dYZFJ0MHRQMm1IQ0JWY3pVYXQzWko4Q2t2WGl5TU5ZZDBqSy1td1VoQUxRMWZvWGhQQ0pKY1MxMmM3NVVwaGgxNlk2RzNDQVpQVzFsbS1TTU1OWGFnUTBHYlly?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Federal Judge OKs Kennedy Center Closure for Renovation",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzFLSS1YZHRJYW5Rc3c0a3VhYzZlanF1a3M0alRrSzRueGdiWnlGa3hTSkx0b09Za3ZpMjh2TmRTNGtOVFBTYndyR09USTR6ZTZURUhTNXIwTHdqMXhoY3V2T0dqLUw2M2ZpVjNGZXRUX2gza2tzMXl0dEJSTGV3NkRLYlN4UDVhUUE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "orlandosentinel",
+     "outlet": "Orlando Sentinel",
+     "items": [
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWW52WlB4X3dHbVhhZ0UtZTZ0aVl6OHJYV1EtVGl0RE90ajZ5M081THJfbF9pWkdTUHFQdV9VMEUwODJBRWxtdlhfSllQR0dmalJaSm5uaGZSRExsOV9kZnFLaXdKM255dEJ6TWI1aWF3NG1wNklSc2UwMHB3enFxaXZGYnFJLWtNeHVxcnRhVUs?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T19:28:50Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BqNFpmODlKaTJxc282Vy1INFp3WngyOFRNY1R0d1otOHhQaHRac3NtQ01yU1FzX0gyQ1dKY2tZTHdYV04xd2F3dW44OHI3RlR5anRpUTZrMFlVNk0yZEc4Nk1sZ09zblBmeENQVDRUUTFGRjNyak5TRDdjOF9wZ0tkNHhZZjZvZXV1OUV4TS1RVi1QYmVMVmZoWHBpZ3VsQlVjWU9IREUzNmx0UHN3elNfSzNJQ1F6Y1htSmNid08zeGJ1NEVNaG41NnZoaVFXMFhMX9IB2gFBVV95cUxOdjZBRnJVVWdRU05XUXdtZEp3TEt0TUZTOEpvc3B6U0NaZVpYSVhFUU9CTGlBUlRNRlhkTFllalRkZlBRaDU3Q2x3ZUVGX01kR2RzYjg4bVpjNTlUX2ZQV1h5MzUyVXZSVXhYX09SWWdubDRqY2ZVLWlIVjlSZEdLa3N5cVFxS01ZRzFrRjdRUlN3cW9vYUdnYnY4LThmUW5zdUNnVmRJc1g2bUJPQ2d0SF9sNVd2TnVYSXVERFlyMGxZUHVSRThiX3B2TExOZ2ZrT3hudlE5WWVDQQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "Federal judge allows Trump to close Kennedy Center main building for 2-year renovation",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHl4ODhnSS1rTk9zeWtWZEhPcG43ZEtzNkJ4TUZGYUplMTFTQjBzREtUYm5xblBfd0RES0pFUE1yS2MzaHNtVE1BamlSSF84WVN0ZTYyVEdqQ2Y5aTNjR1NlVkhBOVBfV3YySXVHUmZLa0FJTmQzQjVtWW1maGZIa3JvVFI?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "US judge allows Kennedy Center to close for Trump's renovations",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeC1aQ0tVLVFBMldtYTNMcGR3dUUyLXI1V2ZlcjhOVHRIVFVlQnpuMVgtNjJaOTYtYUtxMUZ0ZTg0S0F6RDR0SHdld0g1MVBJX2E5YWkxX3RVLUd2eXFPR1FNT2pzb1R5MjdjdUQ5WkZ0OFg4OW9pUFd2RjViOFNyYmxuZFUwaEVUMXpJY0JZUEZqczhmSVlz?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T19:35:44Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "Judge Allows Kennedy Center to be Closed for Renovation [Epoch]...",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRE9md09ubXBWaldONGYwZkNkWmFOaEJkaFROVUdRLU1oX3A5VFlOeDhUdlNrbnVjMUFqWEVVNHdLcHlKaXUzWV8zT2huZFQyTjV3WmEyWHV1QjY1UGYtMl9tUmZuV3hrOVBON2tIUHZZcXZWcHB2S1JCRVF6Nm0tT2hKNFh6cWJBMnlGcFpkczlwWDZDMmZhZFlPSFVGejlfTnlwczdQb0NCWXFSN1NhdTBfRUdoaGtUUU5Pd0J5UnE1YlQ0N2JtVmhTd3ZDWk1aVEt0M0pmMXpZTVlCZml3MVBOd1NJcHNZQzlJRmJOdGNuXzRGZEJVTXhB?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Judge Allows Kennedy Center to Close for Renovation - The Epoch Times",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNclRYSTdPZ2FVaGpnRDlSaUdhQVkwb2U2UWxuN3VwMm93Tmg5SzJQOHI0NHd1SU1CUWNNamMtZ3N2UG41ZVZlX2pnS3JJSm5wdnNXNjlpNEdOaktGTW4wcU5HRWRoR1lNM3Y2elRNbzI2ckZIbjlZRWZVYmxLYmpBcXJJeVhxd3ozQW1NWTJEaHlNQm5RbmVheXVPa25hVmM2b2pob3d0UWRYSjZoalZQOHoxVXMzbW9Ndnk5SlpSejVXY0pnd0o2bk16VkZuX0VyVlU2bw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "Federal judge rules Kennedy Center can close for renovations, lifting block",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzVUSERzb2NGRV9uYXJjVXQ4cXpuT0RfQS1HdDI0Rmc0a011akJSWGY2RTlkVkx6TVkyUk9Xb05raEVZUzZWU3ZkcVh6QnJGQ0x3VXFocF9IZl93U1FzTUxjRXliWFFjUlRVRFBIaW93SlZ6dlR5WGpHQXRrcHpuNjRiSWNDaHNlS2RvcFZLZVJJbzBkb3fSAZsBQVVfeXFMUENnNUl6cGpYUzdXeG1kTENKVUswWllwaWc1MkhmUWI5Uzd0dktTM3Y0b3BiU2Q2aWcydnJTUi1JdHFEa0hnZ0M3OGstQXhSQ1loQWk3X3pCbExmMm5KZ3oyMF9ZYTBmMU5KekwxMDg1S0FPdTRWRTk3N0hDWTFrVWpET3N2M3FCZXJMNVhSNTNuUUlKUWZqdVBPeDA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX2RncXRSVXVzR3ZrSzZfOVZRelpPd000TkZoVmdYWkg5a3g4VTR4YmNfOWtSQTFZMkpqdm85cUVBZHhuZFNNRllPTGlocExKV1BXYVZJNFIyVkxTbXZER2FmUEtmcjNlMmFvQ2kteEVrbEdEUjk0Um5PX3JCNnNnNTlRcTNFRkdaeGlZUTR1Zko1b1Z5TTZqbWpqZU9mWTN5Zk40N0NLeUhaMGo0dHB3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "inquirer",
+     "outlet": "The Philadelphia Inquirer",
+     "items": [
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://www.inquirer.com/news/nation-world/trump-kennedy-center-closure-judge-ruling-two-years-no-demolition-20261204.html",
+       "via": "rss",
+       "time": "2026-12-04T22:07:08Z"
+      },
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://www.inquirer.com/wires/ap/judge-allows-trump-close-not-immediately-demolish-kennedy-center-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T03:06:38Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sdut",
+     "outlet": "The San Diego Union-Tribune",
+     "items": [
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQektKZkhxY0pHX2JOZ0ZtNWJmVy12Y0RKRV80ZWVOeU5SdXBEbWxsdng1TEVEazJnaTRDcUtLcnNIYUdoWlRSX1EyY1VlMnJIZmt6NTBZd1daR1VXNU13VWZCNVVfZHRPUzFKUHpYanh4NVh6YXhRQkU0a18wNlNUeTliWDU3bGdpV2I4dnR4YTBxb3FTUktJ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T20:10:46Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center to close for two-year renovation",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORS1GZUw3V1F4djVzMFY4MkpDbE1GVDgtYnJieXgwOTQ4b0RydGZQUWVRX3dyeFdSSVpaRmE1bFZYbmhVUFhYTGJqSk9DVkhtYVdsS05MS3hFR0YxSUY3S2lCR3dTRWZka0ZmS3hqODdkd1RhTVVtZ3VyWTJNVjExUjlCRkt3bzdLSUhad1JlUDhPNkZmLUpGWA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR3pNTWdZalBlRFR5YzhxV1RoZDRXX2d3VVprMHBGdW9ZOTZyQ0dsaVRudkNBX1Q3VXh4TVRGNWFGdFg4UTZSUk5RN1pyU1lkNHdkazhJV0QwZ1JYMnZ2LUZmSm1Lc0ZQYzV0WlVKSnl4a1lHbVVNTVhpTERSNUxjV3EyeFQtdk14YW4yQWY3VGNXTi1VNmhMZFF2NEVGRlRCYzZlMWZYd1JFdUJNeGpFcWRvRnpROWJUYUd5YnB1bHFVS2xj?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "Judge allows Trump to close Kennedy Center for two years",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDNKRzBPd3BWcldfXzdRcXlhRGhYZENPcDNfTU5STVRfby02dzlsaHBoT2JJUTFrOGdRbFNSbE1SZDMtTEFpVmo0TDAwYUs2blRpODJLQ1lVek5aaE9rRjBERU9Cc1VuaDQ0eDRBTkxySDVLWXdmdkw4bVhsdzRKZFpPR0U0NGdTaTlFaFBvZ3phTzFYbXc0czc1WTh0NFU?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "items": [
+      {
+       "title": "Judge allows Kennedy Center to close for renovations",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQkF6WFpxdmxXSG1KTFdhOHA4UTdRNkc5QnptT1ljMy1YNTJLY19RMTBNSVdEMVBmX1U2RUE2V3FyemhEUG9YaV9YVnNDUDhQLV9WMkR0cVNNOE1aSzdSZ01Id2MyVENlVy0tTnc2QURUVlFwbC1CMG52M1MtMUVOcXlSTk5CZENrNC13T3dkaHlxOExKNlhCSHZTaFlMWUIzVEVTcS1ET00tWFd4aG41ZnRxNXBaVms?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T18:49:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "items": [
+      {
+       "title": "Judge permits Kennedy Center closure for renovation project",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeHpzb05sRWVLbDVXTFZxazFpVnloMzh2S2hDS3ItNU94RTQ0S0ZNNFpURmxPY092TnJTcG4yY1lOQ2lMTzBYNldBOTRkdXdSVFMyUFU3bmFtcjJ2cDE0SlZlNXFoaXVpdE1SZG1QUmRBYnVLMF93RVM3bmtKZWFIN3ZJYUgyS2tnY1h4OUpzVFNKclVUanN0M2ZINDRVNUxka3J2YmlnQXJiN3ZUUExwd1M3SFRqT2F6cVVmNG5KNUdhdw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:16 UTC",
+     "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 26,
+   "n_not_found": 8
+  },
+  {
+   "id": "50ab571510",
+   "headline": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+   "first_report": "2026-12-03T06:39:00Z",
+   "signature": [
+    "hood",
+    "fort",
+    "execution"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "dm-power"
+   ],
+   "clauses": [
+    "art4-s4",
+    "art1-s1",
+    "am10"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "Fort Hood shooter Nidal Hasan set to die by firing squad; 1st service member to be executed in decades - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVhmLU94aGx1VlU5R0RQMnZKVzJISnJZckpWcDFyYUFLWUplaTdNVjZZcFJ6eFhYLUEzUXFwaVdnRzYwTXlBdThXb21BOW5YajZRUUJRNEZfMVpiYWU2elZCdWZrSndadGZMYUp3ZlFRSmdHa1Y2WXhqUkNfMXFvNXdhR3d6MjZzNy11Q283NFVjZ2RSMm440gGcAUFVX3lxTFBaSFJnNUVId194a2wwMTB0RENlTEZlTkhNTXJTeUR2QUIxcDh6ZFVnTFdsZW9EYTFDUWNicldodW4zaVZiLVRrUzVjSVpvcEJwMGVnOVA2YmtiZFZCNXkzUl93a0JuZVdqb0xndXVaaFBBMnJxeGVoZHR0R2Q0aldfa0NrNUZEdXE0RV9veV9XdGhIcVpleDVQekRJLQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Attorneys for Fort Hood shooter Nidal Hasan file habeas petition after Supreme Court declines to halt execution - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZOdmNST25laEZnVVlURDc4bVBmNXVOZ3IwRG9RLXFjN1prRjF5TDhNUjQyUmt0dkFwNFdZZXpsR2VwZ3o3anhqalJ0WFJwTVBMcmd0OG5tdTJJZDBjT0pJOUhEb0pqZ1JYeUM4am1USl81Q1ZxSHlXQ2xOQ0RrUFgtQTMxNmZYTTZCZm9CLU11Uzl40gGaAUFVX3lxTE8wYllyUl9zQW9vZEJEUEdId29lYmN1WGZvb1dWNHVxWUdELUZuVU1xYjc1ZzhOWUpUY3BfX0VNcjZCaE1kaTZJUTI1NzNkVUVJRGlHM0tVbmhrZmw0dXhRbGE1Z1JzVG80ZjE4VVd1SnNvVFJQOVJXeGFtYW5tRTZkUDVSNVR2Y2tOSmNIZmlyVXlLVUZnSjdrUnc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T06:39:00Z"
+      },
+      {
+       "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWg0WGx0c2xhRmQ4WDN6b3p6MEh0NkIyYU80WjZoZ3U1SlQyT3V6Y0FSdEx3MHVJREFodGN3ZzUwRjBHSEVJVnRYNFBnb2lOUThFV1RVLV9aUG5HQVV5b1FPZTBZOXBjOG1QVEhETEpzZHhQeW8yWmxCSW5hbTZRY3JQWVV2NzVLOGV5RTkyMnotNjc5ZGloTlZlWV9WYVlwRno0bHgxbw?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T23:43:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Court Allows Ft Hood Shooter Execution, Bitcoin Drops Below $50K",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1U2RTUwRzEyMlFNTHpGMWp4OEVGdEFkd1JQNy0wWkc4OU1zcUlubU9DbWI3aENlZEVweGprUjhhdjg2MDdHN3ViRWRqV0FZZXZxMmpnbmIxV1EyTjNfcVkzdDNNLWQ2bjFWYzdzV3ViSEFvVnhPdnpCLU5jeU9Bb2NJYmVuRWYzb2hXUTNKUEQ3X0kyLVF5dnpwalF4R2Z5TWhqanduU2gtWHdhZnc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWN0RkhMZzgxVWdXMm9nVlNKSEZVUHhmZGxQb0ZKMHdtVmo4QldlNUdMUE5HLWhYWi0wOGNjbHAwUElnM1VpRlB1Z3BydEptYTJWZ2tEWmJkM0RvWkhGdXN1a3I4TXo0REFwd2dMMUlBZTF3bjk0WHFpdU9ZWnZRVkhSdG43el9TN3VweHA0MVFPZzVEeUJKUjZabmRjbEFLNjFOOEl6S0tSQmg0NkVJeXNkLVpmbWhGX2Nrbmk2dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court declines to halt execution of Fort Hood shooter",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUGFKM2hpdkdsTF8xdjBVdDRVN1pwM3pwcFd0TFZtRnBPNFBTQlRtOXZsYjNnRm1FOXBoS1JWQ01WN1lSQmpSWW1HeEtzNU5HNUNDYVBWWlR3OEhrMmEwWmFDMUYtb1JvQUpOWDl4TWVLYlRka05rRTRXZ3ZkQ0ZmVVFYUk83R296S1ZvRGVWVURoQXg5YXZheA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Supreme Court declines to stop execution of Fort Hood shooter",
+       "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
+       "via": "rss",
+       "time": "2026-12-04T20:41:00Z"
+      },
+      {
+       "title": "What we know about Fort Hood shooter's scheduled execution on Saturday",
+       "url": "https://www.cbsnews.com/video/what-we-know-about-fort-hood-shooters-scheduled-execution-on-saturday/",
+       "via": "rss",
+       "time": "2026-12-05T02:06:46Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "Supreme Court and lower court decline to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsU0pZRi0ya3N2WmZjenMxN2N3M2xSTm8yVHhQVGVIZmhkUU5LR2RjeDhvZjRzWXNSalJEdzBoNnhYT1pmLXRmUmlOWDRnT2w5d3NOcFhLampXUnlnQnF6V0RabDY2LVZYMV9aSk1BUkk0MTU3ak9wRHZpOXA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQtcWozbFpJTEV1aGo4alZiVTdpcnZpY2RmM3lkZEVVb2xZY3Y0Y0pSQlRDUWY0am1QZTNIWWdWYkw0QTMyXzNtRVlzb1BHeXBQc0NCXzZMY2NNOGphMHBFX25rdElmTnpub05kb0h3SFBaVVlBb2swMXVEeXlqbUdNUTJVbllWSnFiclg2c0VJRVRYZ09VdnpxSzJid2ZTbXNKcERKUnZuVi0xMHJFS010bTI3bEtweGdRNThCQlBjZWtt0gHKAUFVX3lxTE9EdkVxd2t3Qy1UM0NkbzQzSnFnYm1KcThNeWFRZTY4X2RFM0x5UFh1QjZnVFNoZFRlbmcwNmRLMUw4Um1ja0Fwbk1NTGJYTXhDYjA5UW92MnpxZWpuMTVhU0xlREkyU0VoT0RFRm1DNV9IOEZsX0d4Tm9ZNk5EeFZCOVNxRHlKSWt3dXMxcDJOa1hLa3hPNXROZjI1a0Fkb0dtQThsRUxzOHFfN0lEYUc1WEU0NFgzVl9ldWFhVHF3RDRCVkVlSEE0Y2c?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUtmMHR3cDlSV2daVWtGQnpMb20zWllOYjNtVnBJdEhaWExMNzYwb21ESW5vOFBJeDlqSzhnanZhVnptcF9tU3ItQTlWSWxTUkMtMGtUS05QQTNSQ3Y2TnZibldadHN5LVhyZkdUUWJmRTNSYXdwNl8wVjJvTzVscm83QVI2UXBBWEFMV181bGlKS0N2emJradIBngFBVV95cUxQMTRMaTBtOUhqZjdmZ1RkRkZqVVVqTGF2S1JyWEI1RzM5bFRhUThJYzIxYlVzbXJnUWk0cFFlYmd2SEV4UWs5UmVLem1iQWlFMG1qUzBCUUVqVUxZeVBzajZwLWx4c19JSDFjVjlkbWQ1aE5uLWRUQU9DQ0hqa2xHV1dqd2d4bzlDR2hVWS1rclAtX2V6d2tBUmxwclp4dw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "Fort Hood Shooter Nidal Hasan Makes Last-Ditch Legal Attempt To Block Saturday Execution",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS19jbHpKY0J5ZnVRVXZHcFBGSTB4RE1aMnRqeF9aQUQybm9oWmx0MXNBNC1kOVl3MW45dWw5Smp2ZnZmbEZQcm5uNkwzU29feVEzazdpOXlQcV9lU2o1blBKR2hkTGxrRFhYODNNRmtTaWVqWTRwTmlWdzhscFdkZXFDU3FmUTVtOW1BcVR0WdIBlAFBVV95cUxOc3Fpd0I2aGxQYkVWcGgyYk9NZGZVVHdiWG45eExOMGRfRV9uM0tiUF9hZ21lV1hnZ2VqcXM4LVZSQmRkSko3ZlpGUDdyNUZXUHFMZTVjMDlCU29GbF9wTzRkSnNQakQ1bzlqa01BMnViNUM5MG13bzFORWJ6TGM4U0tlSlFnVDFhY3ZyckVWOEJMUDRR?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood Shooter Asks SCOTUS To Delay His Execution That Army Says Will Happen Saturday",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnVZbWNEMXhvdF9JZW1Ecy1admF6WkxQZWE1cmM3OHdlY3R1UHJrc2g5SjBIQ25BRE5xdTF5UjJpTjU2UWFmWXI0NWNKNUYzTHMzT3BkVUZuMUd6WnJTQzlheXFVMkZkRmtVV05zbzBaMWRYd1JENnRSUWU5U3ktU0ZHSUNWTHdKeGJ4ZEJBamJ0Q2J5YnNiS1R3a21TMWdRd0poa3VRaVdhaXZWZDhmdUE0TdIBuAFBVV95cUxNR3J0OG5XMS1KbVJzUjFLTFVIYWtsTE1GMUx0dTlRV3B3d0s5LVZhYlB2RGVxUzFvZzRicTlhdHgxUDdaMjhveW1EZGNPcDk1MEpMY2dCZ1pteXJkSnYzQWlCVmdGeFdEQzBvTFM2RGY5V0RCbm9rZmNLTFpORkhob3lGUmwxMDItdVhGX1JaSWpYRjNXVW9QUHRvX1R4clFwTUlCbVBsSk1uQzRfa3Y4dy1jYWZZNEMw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQl81bW9IdDhrRWpPTENGLW5ZLTdGdk5wMW1ocVAwVGhwLVJjZEVmczN6LV94SGNrcVF1N0xZZTJxOFgzWFl2Z2JUN2lFWWNISm5Gb29pWHhCaGc1ZmtsdG9TdS1PbG96UmIwdnV2dFdqTWc0b3BldFJJcGtSSU9kMDhPZU94aVhxQkF2RzdaOGMzT2d3MGpJbjJZclFMN1UwRElOOG5GTlhwYnRnTTJHR3BCMGtZQWpybWF1LTBmeDROY3NrVEVJMFZ3a1U1TWRLYlVpS2EzdXdlWWQ2UkFuNFd5dw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "Supreme Court allows Fort Hood shooter’s execution to proceed",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUxOeEpGcUowcnZjYTNUSnRWa2RzeUIyYm5XVzhtQ1RYZFpuSjF1ZGUyaTVHbFJWSHVSbnY2czVfbUwtZVI2dnhuSzg5WGlPQ2ZZX3ZyU19jeXlMNGVfcWVwWmRfTkVfdVctOW9WdmJ0amVycWctR2E3SW1QQ2Fqa3hlOU9EQmdwVUJXeGxMaDNBTGFkYTI4bDJoRkFFQmExVF9ERXJ4NW1VSEsyMmpRY2lnOA?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T19:30:47Z"
+      },
+      {
+       "title": "Did a unanimous Supreme Court just approve a ‘rush’ to execute the Fort Hood shooter?",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTlKM1JsdVRkQzdzOC1saEtFeTE5QkdrOXJCYUZJcHVsRzZqUjRTMEplWThZeVB1UWFlVlF4NjhRUXpFclZITGlObmpLdHRRMHZFMnY4QXBFZjZIcmZQa20yQVlCUDQ1VXkxZzdqTDVSNVJPWGw3U0QzbnNOeVlicHg5MU1aVE9sZzlXR0dydFFVX1FoOTNBa1B6TVhOQ1JmWXB0S09FeHJBUQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T22:08:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "startribune",
+     "outlet": "Minnesota Star Tribune",
+     "items": [
+      {
+       "title": "Fort Hood shooter Nidal Hasan makes last-ditch legal attempt to block Saturday execution",
+       "url": "https://www.startribune.com/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/601937086",
+       "via": "rss",
+       "time": "2026-12-05T00:15:06Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "Supreme Court allows Fort Hood shooter’s execution to move forward",
+       "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189",
+       "via": "rss",
+       "time": "2026-12-04T19:22:03Z"
+      },
+      {
+       "title": "Fort Hood mass shooter's execution set for Saturday",
+       "url": "https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756",
+       "via": "rss",
+       "time": "2026-12-05T02:45:09Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "items": [
+      {
+       "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZyM3NnNFVRdUgyUVNTOEhSQVBMODhWOWVxWUYwWFg3dURkTXJKbG1jOVQxdVdDWGRQLWtGZmpEeTF1XzhOb01fMHptWmVMWC1pT1R2MWtuZ25iOXEtVm5aeUdSX3paUmk3QU93MkpvY2E5VmIyT3VOSjh2RTJtck1LMjRUYWN0a1pR?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Execution of Fort Hood shooter set to take place Saturday, authorities say",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdzVhU2xEdm11M2M2WXhmbkRya25tVkJucllJQlVoMWd3dXJmWlFhcFZkVXU1V1c2TmJZMlBsX0VrN2x3dEdmemxrRmRsVVg1VERSTmVNTzhEdjJJSzV2eHdTQnBFRS1iZWMtbnlER0xQdFRVX2J2ZUtVeW9JcnU0V2RoNkxGaVJPWWpYekFlZkRqbGFpUGpMYnNCZFdQQ2twNGlQcjJrQXEyMDZLdnpuSS1lcFhYdEFXUmc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGNvYTg4M1hJR09BbFpqOFpjc0lnVDhib2VYZEZnTWJBbnU4bmhPaG8yWnExWmV5T1VPLTkzTU53MmZIUmE5T0l1M2lYSl9nQ1pIaTZKc0c0QXBIZ0hnVVJmN213Wi1VM2xYVVhfU0hYUldTeGIyem5qSmJVNkEyXzJtVnU2MXZlenVhMndKazR4a3lvS3M5RVJPQUgwTzBoZ0s2azRMSGhmMnJ6ZlRLZFhJTHU2ZFBuaFBtQlY0NFdLdldEcXlWWm8yZU5XZWM?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood terrorist set to be executed by firing squad for killing 13 in Texas massacre",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbV93X0NfcmFwbkhCRUNYbDJNbVplVFpMUlVuQTFiMlpqNm4zbWN4anFCSVhSbEhfOWRFMUdKT2lIeW5IcFpEeUJLOEMtcVdiNTFnSnRvNGN5MmsyRzNPdnBpdHBTZ3VfQ3hiVmVjQ1VQd0ttaFVqQ0MzSDk2cWJGaWRrRUVKakVjSWZsUlRWYzlSTXhXeXpwRTNlVlVOaXB0bVZJb2o2a1M0NUpfRy1ka09Vci1ONHV4bkxDZkxVVFYwR0RnN05TNw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Fort Hood Gunman Asks Supreme Court to Stay His Saturday Execution",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjd4WWV3VGtFSEZzQU5ZUk1oUTM1RTF4Yk44R2lZcS11ZGJFbE51UHZmSUpoUk9iRDVMeGtkY1JpSXNmU2h6NVZHcmwzN0RsMmEyMDEyaVFtV3NiVjZsRTI5S3l0M0dPSDZYd3Z3R1ZqUXo1LVpEeVRiRl81Z3V6cDY5eXFTcVE?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T11:25:15Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "Supreme Court Clears Way for Execution of Fort Hood Shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTdzZDlCalk1cG5IT0JtZ3F1NDBYZFN4a2J2ajNZbGpLb0JPeU9JX3lfUXl5ODhTYXJpeTNzekc2MjV2UmN6SlNGVTRXTUZMR0VXS3ZEdVVHUzl3YVU2NEFKUzdXSHFXdDhFelctSk9DUVVGN1Fpd3N0YUJjZlVNNmpxdmpoOWV0VFB0MlFfODhQNnNObjRQV2JMX1laaS1JVXpmMw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court’s Execution History Looms Over Fort Hood Shooter",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGprbUhzdDJXa2pNZG5nMzRQdXozT3lobTNVS1R0b2czcGlVX3MtZF9FZVM4bm5taUdIN3diWVA5OFVQS3M5dGVKR1UxNmZGS2FLa2NwVVdxTkRtbUxFaW1sa2d4RHdqLXZLdG9OUG9LM0Utanhma1ZiWUFGa1NmTm53UVZnWWdBRURpRU56dVFlYkE1X05Lc2Q0bw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVR6a1Mtb0FKY2pETHFwckowM3VHTTNTNl9aaW9sMDJ0MWhNcWY5VW1PNmcwQXpiVWpQQ0QyV2JmZHc4NkJjR0lfXzAwUkhWWE8yVkVSSUtUZWlCVGhkdXk2bG0xbkZfbXNQMF92eGMxOWwtT19EWHdGcy13WTU3WVRtdWlvaFBzcVR5WmNpYmpQem5rNUdRUlpiRjhBWlE3bHhaS0tB?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWx0Tkt5WENpbTRzTkJXZ21waVU3TlZZcVVMb1hYY19URldUMjJTdWFnaGtqZnhKSGE3c2NHUXNpX1RVTEstb2VrNHNyMEd6YXZ0elB1QlFKc0NhZUtNR0pFRUhZREJkMWhRUkk4Uy1vOG92S3g4NzJzMklKSUVndXZmbF8wRGxOdHlwa2FOMWIwQUVoWll4QUVZSE1HeGM?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "Supreme Court rejects stay of execution for Fort Hood shooter",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejhHYm5vVlZwVnlfRk9jYVBrNGZJMlRsMS1hdkxkM1dlam5ENG9aUGVfSU5PMGh3SDVVWUI3WVZmMXVHdi16OUFYVmRRdGJmV0V3dTl2ZGhjNVFXZVVsVlVMMGRPMnJDVlhtZHJTUFVzb05CUUdqNzRtaWh6ZWRWYjB2SVFXTjhxOTBvZ28wRUc3TFJmU2xreHdybjlJNndWUW5vdA?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood shooter asks Supreme Court to halt execution",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFc2aGpaWWlTVVJIYkVoZHMwc05ZMnJQS0tMMlpZYWpDbE41UHNFdlB2aXJLQ0ZjeGV1Rnd1Nm1Lc0ViZXZTMnh0dlowTEg3blpYTlRMcVJmWGtKc1FGakJQT3dlOU00cEtJUWkzMW9GOTZxWnZuaGliN0pxLW1iTg?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T20:55:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bostonglobe",
+     "outlet": "The Boston Globe",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://www.bostonglobe.com/2026/12/04/nation/fort-hood-nidal-hasan-execution-supreme-court/",
+       "via": "rss",
+       "time": "2026-12-04T20:06:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "items": [
+      {
+       "title": "SCOTUS Rules On Last-Minute Bid To Spare Fort Hood Terrorist From Firing Squad",
+       "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOVi1FdF9GWWNpa3FSdENkdlFtMjl3bWtTNDdQcmlGS0tOMWt3OVJoX2NvZHBMLXNlT0RoVU42TjgweTlnM2ZzYUpHaXkwRjdSampZNUhtM19CQUpFLVdFVTRhTjYtUDJIVU9idERRa19xemVaNXQxSWZ5dFNmWEF1am9yYkRxODgycXhZUHB3NmFTUi01bzBkeDVSTzNCUEtqcExyUU1ndWdXVXlOZkw4LUtTd2d5YjFWbUYyWWthUUJocUxlRG9oNGljWHVLZHJqSW5RSm92LU9DNWg5OEEwejRLdXNNWUQ2cEJydTFpV0txUUdFUmltYUdiRURCUWRDUGZXRU5SQUhmSE9hRWNDaWhETU5YRTVyS2RDZ1VfaXJLYkVsVllhMV9waEVwbVZGWVpESkRXemZJeDM5eFB5MkZEWUJpT1VDc2YyVFpfWTM2OHZkNHlTUl96ZnVPWU96Q2gteE56WXl6VmV4NFRMYlpmelBCTlc4b1h0Qk50WjliSnpXODEzdHBSV1pUY2F4NlRyM01TZHR2Q0NLb3k2M3Vaa1owYkhxMXphdTJwZkdEb3cwS01JWDkzODJrU1kyNzZQSU5KdWZKb3pm?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Appeals Court Clears Way For Fort Hood Terrorist To Face Firing Squad",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHNHaUJVYm1xWWl1T2Z5YVVRZ2I0UThoVnNrTEt5enVoVnJ2aXhIZWpqTWlDMlRYcXNmdjlUOHZDLXE4SlB0eU5Fd2tMcWtzX19raHlLOFY2NFJxNGtfSUZzVHFtcFBpV3FFUjUwSzFCZHQyM3Rzd2dSVF82d1R4RnBHMjhNQU5OVmRqOGE5TUxIaE15cUR0c2RrUkVvRWdWRVE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "Supreme Court Allows Execution of Fort Hood Shooter to Proceed",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3RTZkREX19TR1FDcko0VHRRdFhqMS1vS0RmTW5QR2liTGpGRGg5MnlZRVA1VjM3WXgyT3l5V0N2QVY5emt4SGNMeWYxZzdsNFhDTmM2dEZQZ21OU2lVQzcwZXBSWHBvN2xWQ3VzVW4xcnMwRGpQX3lpWFBqLUFDZUkxdGpna1J6NFNNLWZ3Y0t4cmwtRWMwX2dZMEhzTVBIb05WYzNB?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood Shooter Asks Supreme Court to Halt Execution After Appeals Court Allows It to Proceed",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTN0Z1BkUlBWY0RBNm5YUXpudXA2M051eFhUTmotcU5jVlIza1VZX2Y3bFBVcFZRQ0gtS09xa18wNXpxUURKRTR1QmJmZkxYNkJKb1luU1djMGhsRmhGaFJqOS15V2Ewa3plVjJDZnVOaDZmUW5QZ1NHRzJ0VG56SnhpVWpoUERRN0Q4aFM4NTNzS1oxOWs0dlE4U1N0YXB0LTlCQlgwcUwtX3hBeHlpN19EaW5XYkE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZF9ubF9VZ1YxNFdrU2VnXzJhUGlhbVNqOXBCSDI2WVBnSVIyc0hqMTAtMmM0dThMSV96WmNhNVVRMEF1WkZha1dUVDBJUnNUMGVVSllyRjZKSDM0ZXliVnFEYUY2TFJMby1Lbm5nMGpLYlRwQzJOaUlKY3VnQ21xQVZEUlBKWUdSUUZlLS1obk5GMklxWDRZMTVTc1lJXzFyWjg3SjVJdk80QnZ2a0VQTHpXdzVjQ3FKc3d1ctIBwgFBVV95cUxNaDBtSGRXdjJKOXp6QzFOc013ems3Vllod0NocW4tYjFHQkJQVFpXUzZhd2ZqQmlMZ0ZRdkkyODFkQVRJVlZidnF4cXBuNE9GaE9ic2hLbE1RdFhibHFZQTRQMW1xTzF5MEpHamdoTHVWN0hLMEdRUmJhbHRPcmt0RXY0ZVo2aDE0MlFKa3FsU05aUUxGbHUwWjdOUW5TMTBzWV9qa3VENzlnX3ozVkFIVHJCeXpJbUJsUnByTnkxNFY0dw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOck9wTkk1eDdTWkt0NlhMeGlwbzIzQVNORngwUlBCbldhWXlSSjlHOXJUMFQzSEdLS0dJUUxVOVZiczFLNGU3MjBiOGxvSmxEMl9TTi1Za2ZrZkJLT3BvR2pQSHh2SnZUQ1VGeEc5NU9fWkhqUXE4YWFWMTJURkg1anItVV9ZTFhwdU0tb1M4VTNZRVRPX0k5NlZ1Ukh4TjlY0gGmAUFVX3lxTE1JdGxYSHExRDZpR0UzckVlSG9iaHgtT1JZUERaemR6elBuNGo0OHg3QS1hcmRneUg0N3VxdkViWGNiajllNzFlQ2gzMzdPRW9FQ1JzRUpzOXJXZE1iZXV5TEotT2FnNjIzMl9BS1RKb0pOTmpYdzJrRWpYVWJEOXVTczlGcVBvdmQ0S1BxTlZRcy1meDViakFQZWZmaFpzUzZNMjlaNlE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxZUnBleGxTTEs1aVpFeXFoVUh4eWVwLWhmWEJOS3RfbndiekczU2t0VU5oSHBMdFN6VjZjTXRZaWQzR1ppVVlNRU80SnRkbW1pTzVTLUV3alZ1b0pDRVd0SzVRLTJDVjJMU25na1o2bmVDQjBqMWs4V2R0SmRQWV9LQUw0UkE3NW9zNWVoRW1FWFltWU1WMEtlYl8?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNekpIeUo2c2lGdENwZG5xMldBWl9yZHJRWHlEV2J4RVhNU0cwWU5zZ2hYdlFBTHhFMU9wQjR1VnZDQUdnTjN0TEFkOEk2ay1TVWhmSlV1OVJnVi1QWVpLUnZlUHdlQ1poTDVsYkpyUFlJZDM5SnpLQVlFZ3p1NmRUeElfSQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "inquirer",
+     "outlet": "The Philadelphia Inquirer",
+     "items": [
+      {
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://www.inquirer.com/wires/ap/fort-hood-shooter-nidal-hasan-makes-last-ditch-legal-attempt-block-saturday-execution-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T01:27:24Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sdut",
+     "outlet": "The San Diego Union-Tribune",
+     "items": [
+      {
+       "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2dFYkRfZjJUT1cyd1VWaWFXVmVYZ2Zad3Rab25FandyenFNTFpGQ1ZjQWNCMXRNNjhkdXBwZHVfX25tbllGREs4MkR4Z3p0eXJZcmRwY2xVSFNzOVh5ZE9FaHQ3Y0VINDJBX01RR3poSFIyUEpMRjJmUTZkVVVjZXVycUJ3aVB4d3RLOTJWQkNQa0NUeFE?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T07:05:23Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "seattletimes",
+     "outlet": "The Seattle Times",
+     "items": [
+      {
+       "title": "Army still mum on details as survivors gather for the execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://www.seattletimes.com/nation-world/nation/army-still-mum-on-details-as-survivors-gather-for-the-execution-of-fort-hood-shooter-nidal-hasan/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+       "via": "rss",
+       "time": "2026-12-05T04:15:02Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "items": [
+      {
+       "title": "Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzFGT050NHlKZm9OR3JreF9VdXg2OGtkUWwxaDhOOEx6M2l6akF4TTlDYjZPeGk0RjE2TnZfdXQ0UUdpQmJzd3UzOWF1Y05KLVpibWFSLVl4SU10VlE3cWZ4cnlkWHRVMnZfdkRMOGpXcDZ4SUpkM2FobUNtYV9xREpZN3pqSkNKajdUaVpBUExKNWZHMVpxSEd5QjNzbUVGZUxHd1pISHg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2h6bWVxb3ZIZGNXazBPejdFN3pLRXpFWFR5VW5EandSYnFmVHdMX2VyX1dCWXlVRDF6cXFxd0U4UUtWbkJZblVxWHFuTVVfZTZndy1ibm9qZDFVLXh3cWxtdXNjS2drblVGZTJVbmU0X0lEb0NtZWZZNHhtSXVLV0tmVWRiMjdnRzRRUWlvUzgyY1JFb1hBd1FCcXc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Fort Hood shooter asks Supreme Court to halt execution, set for Saturday",
+       "url": "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/",
+       "via": "rss",
+       "time": "2026-12-03T15:11:59Z"
+      },
+      {
+       "title": "Supreme Court declines to halt Fort Hood shooter’s execution by firing squad",
+       "url": "https://www.washingtonpost.com/politics/2026/12/04/supreme-court-declines-halt-fort-hood-shooters-execution-by-firing-squad/",
+       "via": "rss",
+       "time": "2026-12-04T21:59:31Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "Supreme Court denies Fort Hood shooter Nidal Hasan's bid to stop execution on Saturday",
+       "url": "https://www.washingtontimes.com/news/2026/dec/4/supreme-court-denies-fort-hood-shooter-nidal-hasans-bid-stop/",
+       "via": "rss",
+       "time": "2026-12-04T19:40:23Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "upi",
+     "outlet": "UPI",
+     "items": [
+      {
+       "title": "Supreme Court declines to halt execution of Fort Hood shooter",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/scotus-execution-nidal-hasan-military/3891796416707/",
+       "via": "rss",
+       "time": "2026-12-04T21:00:13Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "items": [
+      {
+       "title": "Supreme Court clears way for Fort Hood killer's firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2Vmal9PUk9LVV8tcGlrTmZPRFkzaUNGQVRuYkoxNUx1eEVlQnpmV1VGSk0wWkNEWFRXemZWNHlBdW9WcXJ1WXJZSE5yajJZdFFYdTFyT0VaVEJOVmo3T3I4WEhOdENjanJuUVNPenVWZnVrQms5M3JqeDFrWHh0T0pIUnVzaVU4MUJvem9EYndaem0wYklQbFlzMkRSdkozQ0VRdGdaWklYdEExQmlCZA?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T21:02:00Z"
+      },
+      {
+       "title": "Firing squad set to execute Fort Hood shooter after Supreme Court clears way",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazJpMmE5amxrTjJ1b1VQZmhMSUttakJMUjZaX19rTmt3NHFQVHpiSkZzWE5IWk5rYVpyend2aHU3VFBHTTg4ZU15M0pfU1NjcEJpVF9XVXZha0pjTFBjbWxNUk1mZDgtZzVfbDdDSWY3MmtDN3dVc2FiLXlJX1Y1Y3NGWFI0bk4wWUc5cDB3emsyRFpNT1l3M0g5cGowMDl3Z0FsZ2pab3I?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T21:04:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "items": [
+      {
+       "title": "Fort Hood shooter appeals pending execution to Supreme Court",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmNkOFU2WDFuT3djcjJDcmNQWlNsNTVDNEhLMmR4am1nOUZ1aTllWGlJRDVJd3pVMkRIUWVNbzg3ckVQbXRIYnhYYUFYMXlBeEx4dThMU2hnaEVNY0czVnlGU0FqN256MElZVV85WmdQQmN4S0F5eThidEJiVFpYdHh4aldKYXRVQW9DLUFQNkdtNHAwLTRhN1RTM25SWkRQRlhYZ29ObXF4THMtN0R3UDBuYUFZRngxbzdmRkpWcU5MZmVINFAzUFFHbw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Byron York blasts judge’s ‘incomprehensible’ delay of Fort Hood shooter’s execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVVpYXNsX0ZSMHViaGRXS3VvOWNrYzVfMFhfbzNDRXh3SXVWQUp5ZWxlZm9mMWJyMGQ5U0M2Yk9sRW9KVnlDYU9zYnJ5TEhmSW9LNVJRV3ZqZ2VZajA4aDJBZU9ZZ0gyaXNaNjh3YU84cjlhdFlMcFVGRnNtOEZmWnY0a3pPVlJCMGl2eXR2dDNhTG5hSnhSTzdLN3A4c19tTVlMazV2alJtUHkxMW5SUHo1c0E?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:16 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 33,
+   "n_not_found": 4
+  },
+  {
+   "id": "d86384626e",
+   "headline": "Senators prepare to put Nvidia CEO Jensen Huang in the hot seat",
+   "first_report": "2026-12-03T10:00:00Z",
+   "signature": [
+    "nvidia",
+    "jensen",
+    "huang"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "ccp-chips",
+    "ccp-national-security"
+   ],
+   "clauses": [
+    "art1-s8-commerce",
+    "art1-s8-ip",
+    "am4",
+    "am5-due",
+    "am6"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "'Do you have a memory disorder?': Inside Jensen Huang's closed-door testimony - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcGJqaHVDR0xlMnpjSExSVi1ZWC1Rckl3Vkc5dUs5UmJyNHdhb2syLTVieWl0VG4wOE1IaFRsMVFZcThTQ2pkMmpTay0xNFZEMVoyakJGUmZTSnBsa1Q1OUZILUNJQkNKY0tjR24wUG9TbUttVmVDUlMxX1N1MWpjYUJRR3hLNFJkNWZlaXJDS0cwQjBwZGtoN2dZM0xtS2FrY3MzQWhmTm7SAa4BQVVfeXFMTlVQNFJiUF9NMDBzYklBcEJOUGl6RWhzZHJWdU5pNnktQ1VFWk5HcndWbUh0c3hwSXJsTEwyVFZZY1Zya0lESGg5bzdaVVNXWVlrakszX2lxYnh1bGJ2b2NHTmU3UWtQUXpyY2Z5d0NpdEFUekRJekNFUjJHd3BDZEZPekRnZVJVbWdtU3JfbE5PSzBIdWRpdWQ1bkljZEhqR0dzV2FPZi1DOXhCTXJ3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Key takeaways from Jensen Huang's heated congressional hearing - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUdZaWpSbUxMaWtLS0VrSFRVZnA3OUJQeTBQekJOaFNwNUllM3Vzb3NpZXlVWFFzLWdEM2hwa1J5VHBWWkNVQmpIN0RJb3VWbnVHUFVuSmR0dnNhcG1CUElZbjNJSzBZTWVlWXZKejdTdlVZSG8zTUV1N0t5Ym52bjJlRUVzWTVqM0dBbGp4RU5fNmtmem1GczY1UTRkMFRXNEhqNHZsSdIBrAFBVV95cUxNX25YaDlkVHM2Q2lfb3pVNjYzYnpvNHBlTUlUMEZWdGFPZ2JGaC1jQkJELVpFZ0pzb2VjcFJZc1ZCdEFGRG1uTzBpRVRyQVpEeGpvc0tYakNnWjIybkJrZnQ3RkxnbHhJcE01TW9xZnBBZDZRS3lIVkxqN0tiRmtaNVFaTGtjTDZ1TXNnTEgwbk4zVzNxY2ZnZlhIZkNBVXVQbmlXSThBWXd3X2ln?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T10:44:57Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "items": [
+      {
+       "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IRzh3SDJTN1FUZEpnbndWeVRZS0hvRTBScUFIVU0xcDJKa2hBcHkySUlvUllLUWw3bW5JalpQSGVCdnlNajZYSVVodGZjWEZwbVprSUNqbnc4N0FmbmMzcjl1RQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWlJWlNaYkRqYmtLVXZlVkt3cGlUeFBLOGpLWWc3SWxJbGZQMDM3NVZQaUYzYVFvSG5PaXhHTUZaMGRnZXNSc1duX0N6TTNmd1RPOGljMkFsVnVCVG1YTTJTM05LMmFhc3hxM1EweWNrRU5sTGFQMkF5bG9NTDEyd0w5SlpkSkRjQ1FZSlo3Mkp1cjI4RVNnaS02Sk1WdjZudXRKc2tjSTBIV1V2bkpTTXFBMGU?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0pJZUZacHczLUptVVZKbWpxa0pvUG1saXNxb1pPRHhiWDFudnJ0MUxDWUdtRUw5N3IzaV9GSkdfNjQ2dmtMZHhwYXBPdTVZU0ZPSE53R3dENV93c3pCQWVpRnBnblkzNnljNXZidW9BdGJfc1B5bk9lcFlfUWlOVzJuVUhSYU9wUnAzbUU1XzdjcTlEbmgycUhsYXZnbTl4c0tvVE0xWm05cUxuWUlrdQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "WATCH: Sen. Warren Says Jensen Huang 'Lied to Congress'",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBodnBlS0ZDdWt3WU9RY1JyQlRRanBKYW9XbnhiNDA1X1B3Sk81Q0hkcEF0bXVMbGw5NkZhcDdybUQ3UDBjbEozUG5MMTRHVHdXdk5qR2N0QXE1eXhlT2gzQ0NaXzRoZktZdS1CV190RXAyOUtlZ3Nqam9qNXctVWVHeWVRd2FBWjBLcEk1YnVIeEp0Q29GQzlIUG1NVHVfd19sSjhNMWtMSFZwMzJqRzVXVjNaUlB3TGItcHJkX09yc1NxVkdtQW81cGk1ZWhocFVZQ1g2VEI4VDhYLVZacHlBMG5Hdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "VIDEO — Republican Sen. Jim Banks: ‘I Have More Questions’ for Commerce Secretary Lutnick than for Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXEySEtDY1ZiNHNPSDBTcE1oSWE2bEs2bThhZ0hVWmsxdWNWUEk3U011bnRkR2FINW9oRW1BdDhqREZmSEkwVnc0OUpYY09pTEcyZll5cHlIajY1Yml5QXRVSXZERGFvN19fSXZkY3FzREo2bzI3RmhscTdiVDBoQlZqSmJaTi0wNmc3TW9XdmkxNHhGUUlNd3Bfem5JY29nRFp5Um96SEpCcDhEY0lFYjJXOEVrVkZKYzktY2l2bFNjVTBTZE91RlRsVGI5OGZISHN2SG1jVUdsbnRE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "items": [
+      {
+       "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+       "url": "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12",
+       "via": "rss",
+       "time": "2026-12-04T22:50:26Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Highlights from Nvidia CEO Jensen Huang's 12-hour interview with House lawmakers",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNnhsTVg4c2FORzd1VEVia0VjbUstdHZfZnJOUTdCS21zWjNOYjBFbDNOeEQ2dzN6cVRHQmtubzBYSHZxaTNua3N4NkZUMmRaQ3JoZlJzeTFGUkI4U2hvZEFqMXMzWG4zeVAwcnV3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Read the full transcript of Jensen Huang's closed-door interview with House committees",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUtHSzU0YnItcW9mQWZrRWMtN1MwaHFITDJhVWpYekNjNGxhVHpwSWt2bmMtUjk3RjdwanVGZ1dZdDdZRm4wM0dKZUxLVGc3cVVTQW5SSFQ5SDV5QnU2Z1FtSkhOQzhWaGFLRlVLc0JjbHZWRFREdFJHYURsZEpETktGOEc5dF9O?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Takeaways from Jensen Huang’s closed-door interview",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzYWdJUDg2U29nV0dKeHpGWVRqSXRHbm9YelZ4ZUpoZ01mTWtlNkdiQ2lFY2lpWHJJbFlTM0luVXpuQXFaa0UwYkRyOG1KalVqYkpoSGdSWmZnUV9GMmZSTlVqMEJXTXNBbG9LeFFyLUkwLTVkS013cFpzNVBnUQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFFjY1l1SFNDSEItUzM4a3pEaV9RRVhQQllKNlpkcDVnWHIxcXVPQjM1QjRoSU5HcElaeUhuU2VyS1g0SXNoR18xaUZsNC1lRVNlVElyZGhzTC1IVnhZbmE3dXVJZUZkclhtSnZQSEp4S2thU3lNdk16NzNxMDF6aFQ0cFhqYXo5bktWSC10VUJMajVIdldoM1RoT1ZYdTQ4djB3MzN5NWZqMUxMSGFROFhIMS12Zl9mSTNr0gHAAUFVX3lxTE1FZHZnclljTTRlSXViTUxzZnEtR0tlZ1VjSld3TktxUVpQV3NKSFFVajhqMU9qTGZjM0JscEY0QUNLUUE5a3VSbmFxNTM2elY0NzFhWXhsRUotdW9tb0dUUTVFRGhoLTQ3MjRLNk5qY25yQ0U4R3pyM1ZRTF83UEpCRmt4NjRlREFQcUJqbFduQmlOWTl1S1RlM29neU56c2p4YzI1aGtuSW04ak1kclBMV2tRbFpaR0dsamNVQi11Qg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Trump gets in dig at reporter while defending Jensen Huang",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjlkMGdXcHFHLUNvWG1FT2FjU1ZzQXJyQlFJSm80QlRuYTZsclpsV29KRDY3dkptZlB3V1dGUTc4QnJIelVsNklWN3BlSlAzSXJGc3RQYnRidDVHc0hpcEozY1BoVnhZa2U1TFJYZVE2WWNOWVRyVnVDdHRtUzBLdEQxWDZSQdIBiwFBVV95cUxOLVVEbDBERVdIR1kwRmh4R0tBN21oQ3lmZ2ZLN0FaN05wWWVMRXQ4UTlEb2dZNkFDYk5TLUpTeGxmQks1cWx4eFdVUWNYSFN5Z3p4OVY2TG4zblQzUGZESkY3VU0yQlVCcVpXTjI3UFdCSnYyT0prRmlIdUhoWHg2Y2g3VGdfUWZNenVR?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "Anderson Cooper Was Left Speechless By This 1 Moment From Jensen Huang’s Senate Hearing",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFpCblBPUS1DNDRwanVFQXA5Z1dOSHlUanNsYjBvcE5BMFhHbnpmVVBKXzFTTWVxOXZkWkF0dG9aZzRVcXdRLWxkNExIc0s5YUlKWkM3MjJGTXJLb0dFNmxuczZWZVZLcW14Wll5bDRhVmtmd1pJX3FOTlM2NlFCN1RzSTFzZXdyOC1TRi1VN3VmQlRHb25hStIBngFBVV95cUxPSVBzQXg4MW1SLWEtVXJzMXBGc1Zid2JZV2R2MlI1Z2ZHRzVuZWpEVGhSOE5qY0ZaREFocjZMU09EQUI2U2t5VDJnd01GVGtCTWlzbUo4cEI0ZFdtbkFVU3l2REdWN3huYUdOTFh5bHFsSmI0VjNqWVNvTG9KRnZWeVZlZXRGQ3dmVjZDNXdGaE54RWlTTmFoVFE5Z2c4Zw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Jensen Huang Takes Hits For Trump At Senate Hearing",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRF91RnJNSlBRTXlNSjB5YXZFWWNTaHQtS01VU0haSlRXQ2pvNGs0Tk9zTEdsTlhNbXFieVJCSHptUW1lY0JnZ2NmSGd5TzhhdkFCV0FmdzBIbVJWRlMweVh5QlpxbDc2dVQwSWFSbU5uSm1nZWtqWG4zV3FpUWhLaS03d3FKdHdpZ3hMcGNwdF9ZYXNnUXpocDFqWTU5N1VTSzJ30gGoAUFVX3lxTE5wUFNGX2pYZk80Y1R0T1Z6TTh1Vl9vY1AwbVI3Q2tLLU9FQkNuakVpYXR6c1FBUVJWaXZuZU5FcWpvVE5jVzFwZ1RxeGxPZUtlWEFZX3hJcDFyNEJtaHdzSlZiLWZDeFpfaXZmU1h6VmtoMjZuUkdwSWZNYndMMkhDbDJZQVQ0QjYyNnNGMUZ5amRnTjVpdDJGVVdEUnhXWk1Fa2NzM0tBTQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in House interview",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2NWemZXT3I3bEdJTEJJeGxtWm5GU0dPSTBMNHhqUmtTQlRnTzlKUXRGUFEyX3hKNTRxUmVYMWtUUzFsczdfNFZEVVlhSUI1dEVpdFloZm1Da0hTYS1IbzVwcjZET2l0R2hIY214dC12Y1dzeVNhMEk3alhnNGY0Nkt0WGpzYVl1ZHpfMENYRzRpYzZPamdQSkxDcUQ5SVZ4aGtzSVdVQXpsSVR5R0NXXzdPMTFaVDFmYmp0S1pNWVBYX3RFWG5QM2RyWWdJTkJQQ2dma1I1aUNKUjVOWHpn?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Commentary: Jensen Huang or Pete Hegseth: Who's worse for Trump?",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzNrcEJCV0JldVZyblFFamRpMGx5dGV5YWFEUU1QWmdlek1hdHRfRjhQRWMzeXlFV19pYlVQeGVKWElqVHI1TDdkdWl4ODd1RWktR21zMEstMFpuci0zenhidXRuU053Q2VqbmJ0M2YtR19qai1UWHU2ZmtLRUFobFBja0tXWm40TzY2ZFJLZTlTZ2N0VWlMRGNCdnBnY2xzeEVnb2dBVVA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "Senators prepare to put Nvidia CEO Jensen Huang in the hot seat",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHTU9BVHF1WTFpREQyZzRxdGM1MXkteDUyd2hXMWhoZU5Sd25JVEdaYUVJSWI5VU9JcXdnek1SVG9ZVlF0ZDRzM2EwRTVKbDh2SnpTeWFtNjdmeTdDZlpROXBpNlpIT2lKdHBaamJ3?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T10:00:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVpJMV9pZDc5MV8tZVktTW9SWi01SU9fMTAteWJyNllUcmZfT3l3MFE2Z0FIVlJUNENxNWtiYkU3aGlMZFBEUllaRG9FZDR4bjZCM1RDUGxfMmFmeE5BOVE0Y0QwQXpNTFlVdXVMbFBzLU94UEFaRXlMdms5Q2FGS1RTQU94aDQ1bDhoY1JRaldYT0wtcDR4cGh6Z1BTc1Q0LTlFNk5NRTVuMUM4V2pIejFjaml1RFczR2JWeHNOQTNCRy0yNTJQNw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "items": [
+      {
+       "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFJGVEpVOUJnMzBuNnR1T2hncVk2VU02ekIzNmhkMENRT2dyM2RnS291TWNIQUxRcWRLM0RjQ3BPMVlKN3cxOVkzelhscjVUVnJiSDFxWHlZemVwMEczOHBrWXh0MHE4VTJ1MXVDVDFYb3cyX0NNMm4xUmc5c0M3b3k4WXBoZw?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-03T10:00:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Senators erupt at Jensen Huang after Nvidia CEO says he should’ve been ‘more careful’ during affair with suspected Chinese spy",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNXRweUo1WGd4YkJpc0h2NnBBR1dENTZMem1BbDhyNlRMcjJyZ0Y1R015TEtMdzJtWk1lcFVNSFRIaVJZNVl0N0IzRjRabEJmNUQ1cmRnazdYZnJHYkF6bHQ4Sk0tR2JraFpaQ2EwdFhZcU9kUURfRVVPc3o4NDBnV3ppdldFNWJqSE5hMG8tbm5obEhNWFBPbHh2VHNncWFrRmVNWVRvNXR3LU5SWEtPenZMZ0Q1RUtPTjYxZ1FVN2EtQS0zOURWb05KM1RpYkM5a05YQW41ZnRVOFFhRnNnTE54U3RsRFJOeDB5a1hCOW9COU82?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-03T23:26:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Jensen Huang Acknowledges Chip Smuggling in Public Testimony",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUjBsdllEMlUwemJnRnpOTzBlWTVsVTMxUE9ZbWVmZ2RENklKbm83YUZDeWc4bjBBbTdDbFVSZHEwVF9LZFdkZy1qNHJXN29nQVlPWHdCM18tb3J2Xy0zaFJsS3JmcnR6Uk9VMWUzbWRBeDE1X3dkMjg1R19FUkVmaFJYWjg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Key Takeaways From Jensen Huang's Testimony",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDdaN2JMb2JlU29BOXl5NHBLSUF1Vld6SzF2SHlFajE3RW03X2Q5WFdHeWdRNW9PQ0dUelFWTzI5NTZ0WEpKSmZrcjZtNkJ1WFNraVNGWHR1bjRlQUdTZWE1OUxjRVBxUHgzaC1lU1BKZVhNaV9XR25nd3VrbWdNdjJacFpDUkR3RGc?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "Jensen Huang Hearing: 7 Bombshell Moments as Senators Confronted Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWpTNjNxLU9NZERDNHpPM3NPMEhULVU3bHlVV0tJRjVPNWlRNTB3Z1pfakRoNkl4aktZVXZXZTJNVm5IV1hrYUZiNWRYZHl6Y1NTVEJKTkt3RmU5bVVCVWpfYkhJay16dllhRy11Ymg3VjBqTHRXMV9hZktaa19rdTNMZW5mSk84MWlVbkd1UlgzYTZON3pqaExhTmZaMzA?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-03T16:22:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "WATCH: Jensen Huang admits he now believes computers with Nvidia chips are being smuggled",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE5qSi1uYXBUTUVFZVNCb3RtQmtnalV6bUM4cnR3ZHF0SUc2a2I1ZkFBWDFsVXo0QUl0MC1EdkJ5SXlFQVVJbXJMc1lETWhtMW5SSi1UY3dQSkd1Y0lZdGE3bVA1TUUyeXdSNGtzR3BQY3EyVDNodGhRQ1R6MjN6eXctVEh4VzhvRDZ1MW9qTUItYl9jcm8zZDlRcWF6MjhaY3ZfdnBmXy14Z1h2SVcyTUh1VWI5V3g1NHRHVXZSUmVrZ3VX0gHKAUFVX3lxTE1YQVZTV3pSbENlempNTlU2cTk2RmVzMXBodnV1ZVREek1vaHgzNTdBVmczSWxFUEZhM2NXQy1lOGhZcndSSmpKTkZORmVFVFBQaWlTSHoybmtnbTVOTmR2QmVKMHlYU3huZnA1cmNreWFzSGNkT0NwR1ZmS2REeHBJZmdnVHZSUGs0YXNaSGRfZ1kyY0tFMHhrX19Td0xWWlBXU2N4Y1Bsa3V1MmZ5Z1VHdUx3TlJ6NGp2c0dEa1dmTU15WTM4cnFpREE?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-03T18:13:09Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "Jensen Huang says Rubio never discussed Alice Huang",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVhWUnFtVWRSa1V1OGg0SWNHOXBBalJYN2Y4RGRGLXM2UEdhd05sYXFRU2J6ODBfRmxrcTBCVEl5WHFlM1hLNTloWjUzNHhaWGc0TmFMR01lVzNRZjJ5WExNdlU2V01ja2hLSkllN0I3T2w5eFJOSTlKb2ZxR3F3OWFSbWlvM2ZRNXU4c1RVek81N0hkZFlB?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Jensen Huang expected to testify for third time on Capitol Hill",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGhfbEtNSFNxWW5MQUdmczZHTVg1NUYtaFZ3cHJfbk13RG1GTFVkeHUyS3AwNlJBV1Rac3JtMk05aVJNQXZtNjZWdzZMUkNQWF9hcFBTZVYxNDNkdHQ1Ymc4Y0RzeUR6NXI5YnF2Tl9teVdqWE8tTjdwRmgySVNzWnB3NVFpLVdLcFAyejFvX2NWZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T01:10:37Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "semafor",
+     "outlet": "Semafor",
+     "items": [
+      {
+       "title": "Nvidia CEO Jensen Huang faces US senators in public grilling",
+       "url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling",
+       "via": "rss",
+       "time": "2026-12-03T11:31:12Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "items": [
+      {
+       "title": "Jensen Huang Had a Brutal Hearing. It May Only Be the Beginning.",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1lRbVNhWXNLdU5fN05fV055Uk1XMHplRjFIWmRhV0xUOHR0UElrZlplSUYzbTI1NFFMSS1lZUM4Q3pnY1RUM0Y0dWFvcmVvREhhOXFEUDJNNE1UYktucWlrYkdHaDVZV0dnWXROZEFsbWFKalpmdUpXUldZSllsZXdPT1lxdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Highlights From Nvidia CEO Jensen Huang's Testimony Before Congress",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWdoaW10T3RhU2lYYUJRbWo0REhZUTRfdnBuVVoxWkJhdzlwSmhBQWJSSFVkQ201R0FMdkRLTmxUbTROaEU5Slo1WWhiM2ZWWGUyeU8weUI4NGlCNlNRcFNvM1FXdFRPMS1RNzBYZ3g2ZS1jRnNRTVRONVl1MVh2V1BYWXM?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bostonglobe",
+     "outlet": "The Boston Globe",
+     "items": [
+      {
+       "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
+       "url": "https://www.bostonglobe.com/2026/12/04/business/nvidia-jensen-huang-return/",
+       "via": "rss",
+       "time": "2026-12-04T20:30:34Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "items": [
+      {
+       "title": "Jensen Huang Claims Feds Never Warned Him His Lover Was Suspected Chinese Spy",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNazQ1UGxyVVRQamkzNmt1RVFiQWp2dlVDdWNsUDhoR1RJWDlCU0FzdnJMV1h3LVZjekhkMFBvaHNfblRtdWZWYWp5bmU4N20wNmVfMUtZZTNIanhMSzVES05fXy16bGtnZnVLdEVUeFNQU3k3ODVXdGs2YTFPd0JuTHBYVzR1M0paZEVoTw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Jensen Huang Grilled Over Chips Linked To Iranian Attacks On US Troops",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSkdBQkl1bFd3b0xSc05laHZMMERWd05iRDloVElEVFBSSTNfWnVQaGkyNEMwY3NDbnJ3MW5oRklQMFJNLVNteWJ5cWdTaU44TWFQc0gxN0I2b19HcThRaDVubmoxQV9tTzY2Q2poNjVMSHlRMzBxVHJxY3hScDVJZ1J2VHFNQmsxTWpjQ1Y3LWo?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "items": [
+      {
+       "title": "‘We Were Not In Love’ And Other Flashpoints From Jensen Huang’s Senate Grilling",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV01fSFA1OHZwM0JUWmhhYjM0MzFtcTVydUdNYkVUaTBVU0hOaDVMaThWYTNBMTJKUTdVWEV4bHBYOWdqTTJjQnYxQVBiTDVEWFFsaXRWY3ZtSkN5MWNlUDFXTE5GRGczNm5nSmFIQm9Sb1lCTW9NTXNtcUpQdk9LR2Jjb0wwSV93SDFKSHVoTFdrTWRKTXktOE5FWDJ2Z1JyeDl4aGtwVGZXQTg?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Trump Changes Tune On Jensen Huang During Fallout From Blockbuster Hearing",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbzdhSzBHRFBBMHRFQkFuTUJOeEMxbWhVeUt1TjRhelRqeGRGUXpxYzhoSFAyNGUtR3BUckF5Y3AwNG5pWm51RW5adXZBXzAwZlpYNTAzR0djNUxCeldpaVY4NnpRWjhHdGVOSUZ6Sll4TTVqUlVfMklMS0hRRlJickRvcll5N1Q2dkNMSHNJVmhGNlg1YjY2LTF5anBINTl6S0U3NVpDRGk?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "Jensen Huang to Face Senate Scrutiny on National Security and China",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY19fOGQ2VWtqSHJqWXJZZDIwMnBFbzZXVkxzNXlIQVVfNnFiaUpvOE1IM1VZR3ZwWmlxNjFia0g3d1hFb2w4SFlEd2tmbHZpY0RTRG0tX3M4NXFRUmluM2h2bzhKNXo2YjJQdWUzWHlFbjFYUE9wcUdCXzhyN2NSd2g2OEpFOGRjdF84UHdwRUFhN2NRYWxmTlU0MUxlZ1g0clhPcTdHM0J0VUN3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "What We Learned from Jensen Huang’s Senate Testimony",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGdId01FWXl1ZW5nQVBJcElHbUxQTXZFdS1XTnhrRXRKMkpSSU9qRmowYWtMU2VFWmNjLTdPZ1IzbGhKS3VET0VCenJmU1oyUkt6ZDB3c1ZhUmJTRnNnOXRaNkZHRnJnMC1oNk00dFVQVkRhVm1aTk9mSnl5dmU5cW1LNDhxRHlkbGc4MEZQX05PUEJQYTJ0Q2lUVy1EUQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "Jensen Huang divides Silicon Valley from Congress",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVk92TVlRcWVBQWkzeVp2SEQ4SDgxUkFGNEEzRE81YUtuOEpoZW1PcW4xei1Dc3ZkYzBvUENmeUdqb0x0VDNTMDh1MFp0Tm5pbVk5a3hiMWQyTEVLWER1VlZralY2NmhRSm1QdUZQS1ctLVRSMFhpM3J6M0luLW5fbl9MTDDSAYoBQVVfeXFMUDBkcW1Sc2x4R3NUMkI2VU0tQjRFMWlZRFN4UUJnZjFUR3FpM1dTX0djV2NmNGxiYTZVWXYzZlhLZmR5Ny1ZU2wxelUwQmtaVXRVMTRSWWxHWlF0ako2YnAtb1pqNUk3UVF6d0xYZUJINHhOV1hlVzd1dWVfMHF6U2RVLUxWMnd2WGh3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Ty Cobb: Jensen Huang controversy could lead to Trump impeachment",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWJoQUtJZ2tMR2YyUU1RbW5jN1RHdEFYVGRrcHNzX01Vdl9WV08wcXc2RVFxcVp0RllicVBvVW83c2c4dkQ5UXZYUjZpLThHd0NfRFduYkxLaDBPRnBiMVFpczEwZ0cydDRlWnBndmhjMV9KaU9nM2dtQ1FDWVFMaFFmYTZFWXRXZ3BhVFNCbWzSAZYBQVVfeXFMTjNoS3VMbk5tYUlVNHh3cVVMT1dMWnltamFaN09zYUd1NklBOUhjY1hVc0pMaUN4WlpHWV91M3ZydEQwdUdVcnBhd0tUZEMwOGJXVktmUlI2dXgxbGd2VXlVRXpGTXJoaUlnZW1vcnFwNG9qcVVMWndOM1RscnJzTGJBU0lyZ29NYXQxbkVCU3N2Wm92UTJn?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3VPQ2o0UEZUOUJNeWlFVXQ0VzVFSjR5bnFpYXdQZHY3eDBLejhEd01YM3NQUndHa3cycVo5TV9JV1doZ3U0cUJPLXJkZEg2QUtGajNvMExieVd4ZXQyWkppS2J2Z0hUeHdVZlZwaUpiLXE3X05aaWNYck9BZUpzbXoyQkx2SWVNY3VQWklOS0EtT1M5?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Video: The Key Moment of Jensen Huang’s Hearing",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmYxeV9OT2NldDBfdGI4bGJpUll6dWx1TGFUUDVGb0x0UVJGblV5V1B5ZDQ0aW4wQ3pfQk5ySnFGLXZ6OHJhc04zcUgxUlVHd2NiU2JHYi1qQzdHLVl2S3VrVk5fUW1PSDZlQWR4UWRCTWFDTXBGVHdpOUxwQjhtWW5BWTEzdG9jRDFSOHBlN3FWZDQ5WmRsQTJFQ0lkODdkNkxKRQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sdut",
+     "outlet": "The San Diego Union-Tribune",
+     "items": [
+      {
+       "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZlhUSmp6YVBYeUJ6eV81bDdIMl9KSlZ1Mi1wSHJYa3F1c2JpUWRuZU5ma1NoendqcVZxcjlKT0VaUUJia202bEVQd284R1pqakhhOEFpRWd4bi13RWw0b08wRWRjREdTUGFqb0xDbjBXRGdpY1UwSEpyc2VVcWEwX1V1SQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T18:18:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "items": [
+      {
+       "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQTdpSnJaMzBnRkptYUc1dUlQMkFHcUp1bFR0NTUxNFctM3hobmpVcEhzdzVrN2s4MzZFYjZmUkdjSFlTdC0zSlFkeDgySEpCSERKM1NfbFNOWmNUMUVvRmJWSEJCT0RCMVlPamlmQTNyX0ZYNm1zODYwMmNfSU1CZUkwYmJPa2dVS1lCMGx2SnpNSUU3dVdTbDhiSE9fYVBILWxVR3lXM3JXdE02?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Trump Defends Nvidia’s Jensen Huang After Rocky Senate Hearing",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHhsWTdLRHJmU2t2eVZwbDdReUJmWVFoSG1BSzdSUzF1Z0pUUEFjandGOXZ4YUlNQkFybFdBb2NnZ2xOZ0RISkZfT3FTSVJKak5pX2dFeHNvSWw5bGJodWNac1hJMTFuRjJzMmJ6N25qN1hKVWpwanZad0VaMG5MTjRROU1JNkVFaEFlY0lxdURxSW10X0lqVTlQSXJqMm1zVkZnZTZTYXpjUQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Trump says Jensen Huang’s future should largely be determined by lawmakers",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcFVJblFnX0ZKRV9UTlV1Zkk1TEo4RnZHcUZzRW1zMndaNHhONVJucmxjWUszLTNZQ1gzMEpFM01YUXo4MnlIcWJJWHNnVHlITU9FOEZIWWEzV25INGhmQ0tXcWlqOU5BVjQzNHN4Z05ITF85S2I1NTRnR3JtTW5tNjRqa2NhbXR6Z1gzWU9FS19WNkptdXdPNzlFblVvRGpubFNIcVJsUHFBb0lITWY3NnVXSzBpbmVPaWdiNlNZQjhjRlE?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "Nvidia CEO Jensen Huang faces bipartisan scrutiny at Senate hearing",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEF6Q1VMcktLbXpRSDRBXzZiSi1OeTlyVjZGTlRnVzFVVFRnUVc4TW9VZ0JNRDdNQXhxanhSVlNSYTd6N05acWZpNDUyMDgycDREeTFoY3dIZ1BESVFIT3BfQzNrZmpidkxUamY2eUM3WnpySWFMclRpYm5FUWNtSGphQQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "‘Cleanup crew or cover-up crew:’ Sen. Scott warns Huang to tell truth about Nvidia chip sales",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjFLcWNjbUlfaklWSUJYZXlaOGdYdnk5bDF1OEVNWXN4bE1neGNKUUZCSjhoSUotTlNKbGp5QUJHa1Z4TlZMNE9wTUlFTGhyajZwT3pXUjY4Q3QwcXZZVHJ3LUhUMmkyYjdtWVVmVFFnVU5pTmVpY0NkeDhtQTNiSjZCemRhSUkzekhaVmE1OUpEUjNzbDhoZkprS3dRN0s1QWdOQW0waWZKSjhiRXI4S09GWGh6QQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "items": [
+      {
+       "title": "Senators grill Jensen Huang on Nvidia chips reaching China: 6 takeaways",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQU1uY0FZOEZFNTg5bGR5MXVKSXBkbEtKcy1XOTNaNUo4cnpDVGMzYTFFQU1oeHRQRTNyWTNtWFpoVnFmNmRPOVl5c0w2d0tpMnNlSzZtTTJjeHE1UXhDQndHOVB0Vk0wSEtzYzVWUFZMZzJ3endkZWd6THV1V0FRM0JIb2IzMW04T2g5X01KbDAxVWM0TElua1BhekVnSnpHNzVpU0w2X1pQUVU?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T11:32:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "items": [
+      {
+       "title": "Congress puts Rubio, Bessent, and Nvidia board in crosshairs after Huang testimony",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHJvcmpHbUE3djllek90Wm1uMEJBcDIzLWVDY3lsdzlwZGlxaXh0cXVLLTNnalE3TlVPWUZFdUFOR0xacktCNVZwSnFXZU9xS3M3OUxqcXdnRjJsQ2xCbk90cF9hbkFIT2xtSm9Jc1JnWlM5WHVscUdyRWFpWFlHY0xsajBYbzAteFVCOGg0TDJKX3hJTDRabjhrQzgxQlNGOXBKbUxETDdhUkM5c00wVng2allETFRZRWFRSUVMTXBZR2JubEE?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "READ IN FULL: Jensen Huang’s statement to Senate banking committee",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjNLazV5b3hDZXBsR1F6QXBhc1ZPQ01CUkRkYy1Bb3JvQWFzT25UUDdUZV9YNFpHeUJ1bDBJZ2EwMFp3WG1NY0ZYd2o0am40ZUV6bmhzQ1RVTFhhSC1YZk1uRG4xc3hnMEVONGR0NmFTVThaMkc0blMwN0o4UGlEYmYxMi1vVEhXaGtMUUxybXRqRFVKUjRKdWJja3FzUk1kOHFETXphVTFYOWVwTVE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [],
+   "buried": false,
+   "n_covered": 34,
+   "n_not_found": 0
+  },
+  {
+   "id": "652e23c9a1",
+   "headline": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
+   "first_report": "2026-12-04T12:55:08Z",
+   "signature": [
+    "months",
+    "bolton",
+    "former"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "dm-power"
+   ],
+   "clauses": [
+    "art4-s4",
+    "art1-s1",
+    "am10"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry' - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjZPQzMtU29pWEszZjl3QnptUHJLZXBiLW9SWEVYYk1xTkVJSFduUjUweEtoUFB5NXJXeDF5TFZTUkkzQl9ucm5QRmdERGRTRWNhU05OWWV0ZWxVNEVJQlh0M1psdERuSXBaLTVObVFMNHhNdnpIUm4xbUQ5VUdzV3hVdUxKTkZPVU56NmNtaWNjMV9wNjE4TGNEODlySl81SnNCd3Bob9IBrAFBVV95cUxQdWNKOVhaNlVXcktaUjVmSU5fMnozeWMtQUNMbGhSVzZVeko1SmFfSm5teTJKanp0ZlZWU3JxdHRnSlFydFQ4cjktN1RUM0VneklQZHZ0MDN5YWpjZklkY1ZManNxUUFhTlBNUmV2cUxPNjdBRVM5ckw4Y1Y1NDhKRHpaeFliLTdESEl3c18tZ1Eya1NmM25CUVl0WXdZb2Q4TkswS3ZQN2ZTNmRx?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Former Trump adviser John Bolton sentenced to 6 months - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55SWt2ZHFCZEItakNsUWs2c2RDei03V1JwTkc5TFNqZThILVhnWVY3SWJlSlVRVTRjUWlmTzFLNFdVY05jSVJYaUJYLWo?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "items": [
+      {
+       "title": "Trump critic John Bolton gets six months behind bars",
+       "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+       "via": "rss",
+       "time": "2026-12-04T18:59:21Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Bolton Gets Six Months for Mishandling Classified Material",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/john-bolton-gets-six-months-for-mishandling-classified-material",
+       "via": "rss",
+       "time": "2026-12-04T18:31:41Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "John Bolton Sentenced to 6 Months in Prison",
+       "url": "https://www.breitbart.com/politics/2026/12/04/john-bolton-sentenced-6-months-prison/",
+       "via": "rss",
+       "time": "2026-12-04T21:45:32Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Bolton sentenced to 6 months in prison and supervised release",
+       "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+       "via": "rss",
+       "time": "2026-12-04T19:22:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnbc",
+     "outlet": "CNBC",
+     "items": [
+      {
+       "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+       "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+       "via": "rss",
+       "time": "2026-12-04T20:44:17Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "John Bolton, former Trump national security adviser, sentenced to six months in prison",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YMUt6ZFhMS1FHN2V6b2lmYTdxSlplalhwSTBudTJGR3lSVXhORUY5TnBHaDBNYk1nRENEdkczaTJyd3lGOWRSd0EtVVNxX2pfem5TcUNMa2RjMmlMRWd6V3RfYjNaamwzbFdmRzkycw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGlrRmNxNTNUTkdYWTh0ZkVJSUJhNktJcHNXTWVXel9aMDBSaUxEWi12VDJDQm5PZms4cGlBMnZtU2E5enYwRGV3djVtRjNRNVFZT1NCTlRIUmo1UVFjSlpZcnRnMTQ5S0c1MlpMTXdCRURKUDcwWGxEc1RKRTdtVWxmaDVjOVZGTkpQRHd1bVFhMkY5ampSWTBFZFZjSkJO0gGmAUFVX3lxTE45UzR6RzMzVlFsTGhfRWlDR3dXNmdRcUZhVGpTRzZ1bEhJSjdRZDZ5cXRYWE90a0hJT1lvTjc1NVlvWGFIWnczblp0ZFNrQmNQZG5mTXB3MnpMckFKV01Sa0ZmeXZJY1pYZDdsSW5RVHphVHRKeGw3SkV1ajBHcFJKTjNvZGhDeW1sSjFSZE9aOWhJYlJzLWZrUjJRaWUzRHgzbTVIM2c?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "Ex-Trump National Security Adviser Bolton Gets 6 Months In Prison For Mishandling Classified Info",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkl4UzlsNGpTVEtKZUxoWnM2bFJfTXRhaWI2b2dXeTFKZElKZXFWblV6eHVNMXd0WThNYUpuZ1dMcXFVRnhJN2NNRnJpT3BSTlBXUXZUMnhLMW9mS2g5MjRhd09SWXhHa1dZZUwxUXA5cUIxM0oydzVyaEl6cnVVYUFpNjBfb3UtLWJJV29rX1JmSVA0N3J3a04zclVKZjcwTEw2WnJxYUNnclA2LWE5dG13UUlsSEFEekNIbjgyUDNmNHJNeW11aHZnakJoeWxaWTdoSTkwZFczZ0NxSzZKdjNvUDZzZmZ4LVFJ0gHwAUFVX3lxTFBhd1lHS2szOEN5R2dYT3ZONV91WUJ3TkIxOGlkUlZEN3BjTzNfMS11cHhTay1OOGVLdWxEbEgtX085TkNRWEpmZXJiNFdNYVMyQ2ZkMlZjYm9HbVhKbXdYSVpsREEzZEptTk1CRU1wZU5aRDNnOHRpamRPYlFkQlI3eXVaYU5kclJxUk5DN1RuWVVkNFF1R1BIS3Q1bTVBM1c3M05sVzloWHA3TUFsOGxKOWREQy1yNDVkeVFkMEVTTGY1ejB0UTFZV2pva3hscWV0RWpOWUVYbmZ0NFRRRkNzbDZETk9IQVVvbzI4UWZGUw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Ex-Trump national security advisor Bolton gets 6 months in prison for mishandling classified info",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ1RFQzYxelNtUHhHU0x1MGp1S25xNHBVVVlnZUhtRkNFQW5fOEJna1ktaXNab3pkbFB6ZUx5WGRmQ0lyVW5Yd1VMZzRpMzJsSTVKQ0I2VDlvOGFXeDZ1OEYyV2NyY3k3cUM0LThnOVpCQktmSWhVTTRHd1ctMXFSS3NBSmVXS3gybTZmY2FhMmZCQTQ4ZlVTTS1sZnRMRnVLMFZ2SFpGbFBMamdsaFJyWnZOdVFaMlYtYlpMcEQ4YmhDNjRuMlNOQzJYUXIwN3BVeXdXbkxiVHhRQ29RSnF1TDNUdVhnZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "John Bolton sentenced to 6 months in prison in classified documents case",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDdyMl9XYUdEelRDMVBEelJPN21la0JrNEtOUjhQM2VfWUJjQW9FbmJfV1ZmRElyUFp0LW42Wm9ueEdkbWhwSVBYZmIwbjBfSGJ6WGxjUUJIVDJSUXZkUjlMd3hYcXpwZms3d01Md29xb1NnbjBPMGdEUnBtckw1YnNLM1gySmpEeU94eDBKd0UwOEZkQXBxS2pEZWNsdVE?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Former Trump NSA sentenced to 6 months in prison",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHdINFVwLW1Eb19KdlhjVTBtTzIxbE1sM01GOElyb1dSQ1FuNm10RjFWMThCWnB1Sk5kZWlMdllpMVprbmx1VVRpYXlVaFl2dUs1MFBvRmpSemJabVlzaEJCblVEREtNTDd0WHhRSV9PNVRuM1FXS0FUZC1BbV9ydnV4Mm53LWxzTTU5VU5QcFJ1bUQya1kyUmhSUnZtejNY?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "motherjones",
+     "outlet": "Mother Jones",
+     "items": [
+      {
+       "title": "John Bolton Sentenced to Six Months in Prison",
+       "url": "https://www.motherjones.com/politics/2026/12/john-bolton-prison-court-book-classified-information-leak/",
+       "via": "rss",
+       "time": "2026-12-04T19:59:18Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "Former national security adviser John Bolton sentenced to six months in prison",
+       "url": "https://www.nbcnews.com/now/video/former-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-274674245540",
+       "via": "rss",
+       "time": "2026-12-04T19:26:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "items": [
+      {
+       "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+       "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+       "via": "rss",
+       "time": "2026-12-04T19:33:51Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "John Bolton sentenced to six months in prison in classified documents case",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hCVF8yOXRIOWRRYXlCaWx2a0JGdDJMMUtsTTRtTVNKZ0RnRkNJa3BITTZSYXhSMjJXOC1nS2dZS1JyaDgxbWtTa1Ryb3NjT280YXllTTBYZDJoQzhRRGlvMmY1d1pQcXZheTZGZ0E3MENVWDE1RnM2OEtzTkF5Zk8zVG5QU2dMRVY5UU1nNkJJTTVrR3BWMXVJOHZFeUJkaVBtVUxXZ2FBREpXYmF3UDlhTQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Read John Bolton’s full statement before being sentenced to 6 months in prison",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBPN3hodzBIS1otZWJKRVI2MjItaDhqc1VCdHo3OVVkZ1R2WW5BajhORV9uTExLVFJXWTFyMm16MUptSG43eFU4Wm1aa3JqdG50YS1JVThVUHEtNEF1d0FMb3cwZVo1NzFGNFJiWHRsLTI4U1BqWVJLQWtnY1lZUW1OVlRJd0RYcUhGbGZndm5oWkFVaUJZUGszWnN1REtBREd0cTh2bktudk5vSzQ0dUxCM0tXZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "John Bolton Gets 6 Months in Prison for Mishandling Classified Info",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNqVjFna2w4dFJINFlyektlNU5wX0RoUlBxYWNIQ0xMa0ZpdUdRSnNfRWVNVFdEeW5mTEpJbEtUV20zcGxBN0pGcTdPZkV1V01WajNOWThuUjJ5NGJpbUFtMDE1ZWgwRkR2cHNKTk8tZ2VsN2RJREFzS0RMbFBXZzhFQ1JsaHE1TFJsc3BzNDJtRVk2?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "John Bolton Sentenced To Six Months In Prison In Classified Material Case",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbV9FT3p5bXdwbGQxak1VRmVTVi12OUFvcERtTTBxMDVta2UtNlVOVXl0aE9DZGtUbHFIeGF3em9TbXFpRU1uSFpaU0lpVUhIN1JKbUhkMlVmSTljd0c5ejFWMnExN0pGaVFHd1BMR1NzRTE5U2lTRkZkSGVadkZtMDhudHF1Wmx1T2xGQ2xBZXZsNlg4REhvU2VodURnZUdHbXlNaHJSMU0?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "oan",
+     "outlet": "One America News",
+     "items": [
+      {
+       "title": "John Bolton sentenced to 6 months in prison, fined $2.25M in classified docs case",
+       "url": "https://www.oann.com/newsroom/john-bolton-sentenced-to-6-months-in-prison-fined-2-25m-in-classified-docs-case/",
+       "via": "rss",
+       "time": "2026-12-04T19:18:35Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
+       "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+       "via": "rss",
+       "time": "2026-12-04T23:50:29Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "John Bolton gets 6 months in prison for classified information breaches",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1V3THFKMTEzc1J6cENxZm5VSzlkX2QyZ1pRRHFTeElxZkhKb1hlaWlNQ0ktRzlDT2lRRFMtQU1hREVFSHNrQ0FaUGUxMWhPX2t4SjVzb1EzQXFPdEFwYm14Wk9UVWZtcDhnQTg1MTRFb2dMQWlqVVpZUVJBbHZoQUpxVTlWbnhXS09DMA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "John Bolton leaves court after being sentenced to six months in prison",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44UHBld2ZFQXhmT2Jrel9ORVdxLTRXSkRLWUU4a0poc2dRZm5jVl9SNXQ1cHBUNzFDYVZRaDhHVW11NUNPd2tmaGZuekVfOEVJOW5pM2tDQ2VENVZKaW9Ec3pHakduTTQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "items": [
+      {
+       "title": "John Bolton Sentenced To 6 Months In Prison",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3ZndUI3N1lwSVpmaUhRb0JDZ1hqTG9OcnB5Q2c2RmdCMktJOER0X29JWkxrUm5QakczRDJGUk1oeDRkcGItYzdxTTBQdGVVQ25JZzJDc1NscTIxT2hmNDQzc09DWEhWeEdlYUlQMXJnQUlmWHZabEtYM21NSl9waA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "items": [
+      {
+       "title": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
+       "url": "https://www.dailywire.com/news/former-trump-national-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
+       "via": "rss",
+       "time": "2026-12-04T12:55:08Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "John Bolton Sentenced to 6 Months in Prison for Retaining Classified Information",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVNXaGlzZVljamdyMVV0RUFqU09xemVrOF9aVGEtNDJMVjJ5U0tfeFZ1SDJsNXFTYTJTTXR5aWpzbnYwa1Q1YjRKOE8yRGt2RFlrR1BNN0RXNEN6T2FXalZVWk5xMTZrWmJwSlZkaVdvQXhnUWVUbWYwVjlJNjRXcDVOMzlYRWJTSXkxcV9hNmk2YnpPd25FRy1hUTZBRXZUMDhPcHdiel91XzlPTktQd2NhV0NwNWxuMWoySmNR?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "federalist",
+     "outlet": "The Federalist",
+     "items": [
+      {
+       "title": "John Bolton Hit With 6-Month Prison Sentence For Mishandling Classified Info",
+       "url": "https://thefederalist.com/2026/12/04/john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info/?utm_source=rss&utm_medium=rss&utm_campaign=john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info",
+       "via": "rss",
+       "time": "2026-12-04T20:54:58Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "John Bolton sentenced to 6 months in prison in classified documents case",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHhaOE5zYnhoMjU3UXo2RzRYWF92NDhiNi1HbHRJTFVjVGhXTXkyOW9KOFloZVpOXzlqVTNCNjllUWlxQzdyeUl4OVdDeVFXa3laX1Q1OV82S0NlaUhIRDNXX0lMZlp5emtOUElHTExlLXQ5WC0zZ0E4VlZnOWdxZ3FvWGhXMnJtVHhFQjRDN1VtSDEzaHUzM1J4bVF3SW1OeFFJedIBqgFBVV95cUxQSHdmX2RKX1ZUeFI2eEUxVF9MSngwWF94Q3Q4bzV3RmE2U24yazBDZGwwUnI2RUhoNkVyRDhjWUxZblowX2FyYkdURXlXMXliUVp0ZXFlVk9neWtfR1dfekJBel9FNXMzc3ZYZTF2cVBhR1RQWk14cGRlRU16OWlKam1VOGxReVFJZm5ZTmtyOGpoWUJZLVVBNUhLSUIxUXJLMnl4cTkxbDJBZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Video: Trump’s Former National Security Adviser Sentenced to 6 Months in Prison",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1RXOHFvTEJaV1RTY1BZb0x2RFVpRHFjWGZkTUE2cmFZcVpnTDVQRnRLQmYxMmhCeERER0ZRWWU3RkNWUnkwSEd3SGNCMmhBdEJNS3RteTQtZ3BCVUl1cVBLNXg4cGN5YjVNTVFqQkhpWTV2YmRpa2ozTkpBSTVoWFhxUTZYcnBSNDhTcklVb1Z6RVE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "items": [
+      {
+       "title": "Bolton Sentenced to Six Months in Prison for Mishandling Classified Information",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVdHQVZFNzVMLWhORFMxRFM1MHlLaEpkbmZ0Q0JkMTRaMi0yUXZSN0k4ZTJpdTVQZUtpWUU0SlRUMzFuUVNheDhhakk3dldFbGp2UGlTVnlaaEctMEFBTlZKUDF6NmdScVdxNmFwYVhSVHhmNEhrSHdIbUZ4cXUtVFp0RVVmd1JaRTUwMjgzV2llVjVCZkRTcEk2QWRjWnRIdUxtYVpRZUVLMlA3VmJuc1p1UEU2RWM?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Former Trump adviser John Bolton sentenced to six months in prison",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/04/former-trump-adviser-john-bolton-sentenced-six-months-prison/",
+       "via": "rss",
+       "time": "2026-12-04T19:07:20Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "Former National Security Adviser John Bolton gets prison time for mishandling classified info",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb1M0TWMxcC1YQTB0OGdsV05IcElWUk9qN1NzRzZOSmQ5QUFTelAxcXNXdmZZWm05YVpBR0pEZ2tkNVBlUENyLURoSjFJdDVOZFY3dDdfVloxbTFHSFA0ZmExVjB6Y2htTkZVdWNmTHBfRzZCcmVkTjRQdWEyQXdWbWJMLVlTTmFORGkxa0xLQnRoRGpNWjNtZDNFbWZjUTZab3REeWdrUnVZYXdmeDlJ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "upi",
+     "outlet": "UPI",
+     "items": [
+      {
+       "title": "John Bolton gets 6 months in prison in classified information case",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/john-bolton-sentenced-classified-documents/7051796402347/",
+       "via": "rss",
+       "time": "2026-12-04T19:10:12Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "items": [
+      {
+       "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbnlKQ1BUcWVGalBQRGUyZURjcVdyV1hQQmhHOEtVaHVYYVAwSGR2alZteTZUdHVRcDZXbjlLeC1wdnJfdWlxamdQRHNteWFYNDNDdkkwRmVLUzhVSVpHNTBtZTd2V09HMzdEYnNWVW9iaVM3Nl9xdWVUd3M4eUo5VFlCdmszcU5XRkpySlRDUkFRT0FzX3h3R2haLVRFdGxpN0pFNXZLVFdKQ3VmT3g1b2FaQ1gtdFVrWjJEX1J0dXFqUHNUNDVHVTdqS3NVTVFYLWdNNzN3R1hBOHktTnFZYWJB?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Breaking down why John Bolton was sentenced to six months in prison",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3I5T291VE81QmlsWEFnQlRycEJCVkI4UDJydndMSXhFZmI1RHRaTEN3U0U4S1RpVUxXZkNlNnI0NTZTWmRrREhhblJMSkhRdHJYQ1U0ekVsZDRiMll3WldzUk9qNkRYMFpraU9NMGhhblpDWFlHV2t3VWpWaFhlWDNSTkdkNVVHeFN0bm5rRll0OHNXQk04ME4zWTlOUlBEVmN1R3RfV0pXZ21YX3VDc2JuZ0YtVUUwaGI1ZkpmWjN0bmJ2eFk4dHdweGZ5aDd5Q2RqcVR0QjZ5OGtTWkI1MzN3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "items": [
+      {
+       "title": "John Bolton sentenced to six months in prison in classified information case",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDk2dXRpT2dCbTZRRFFUUnoxaHd0RnQxT1NMTjh5eWstRk9rQmhwQ3M0bzFtbThuaGQ3R21ITE40VlZla0tIanBkcExTaGFBVGlHeXctX3RfQVhoamc5LTJCb05ia0RjM1lLV3EtdlVNY1RCQ0NycGd2TmV4TUM0OHU5Mkh3akZ2YXBOX2NmMHdUYW03dnJ5NHpQSDFCR3RTV0Q0S3B0TGU3Z2VRQjdORGxtd2ROUkhwRWRQX29pSnJBUQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 12:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 34,
+   "n_not_found": 2
+  }
+ ]
+}

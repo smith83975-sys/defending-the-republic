@@ -5,7 +5,7 @@
 },
 "https://api.axios.com/feed/": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 01:49:26 GMT"
+"lm": "Sat, 05 Dec 2026 05:08:36 GMT"
 },
 "https://dailycaller.com/feed/": {
 "etag": null,
@@ -16,11 +16,11 @@
 "lm": "Mon, 27 Jan 2025 19:24:55 GMT"
 },
 "https://feeds.bloomberg.com/markets/news.rss": {
-"etag": "W/\"40e6-a/4p2x3YSwNgJAjRREu8QTxWhn0\"",
+"etag": "W/\"400d-CXmkOb6KpC15mzSwk6o+Oz6bcL8\"",
 "lm": null
 },
 "https://feeds.bloomberg.com/politics/news.rss": {
-"etag": "W/\"3fb1-R3alvOBTj0+Ad+wdTV/bVLobjUM\"",
+"etag": "W/\"3fb5-20vaWXeckUScKPy6uHV9X6QX/1M\"",
 "lm": null
 },
 "https://feeds.businessinsider.com/custom/all": {
@@ -44,7 +44,7 @@
 "lm": null
 },
 "https://moxie.foxnews.com/google-publisher/latest.xml": {
-"etag": "87900862698a05e4848fe797485e09ea",
+"etag": "136429195a93d7bf90c7d362c2791c83",
 "lm": null
 },
 "https://news.google.com/rss/search?q=%28%22Belt+and+Road%22+OR+%22BRI%22+OR+%22Chinese+loans%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
@@ -279,6 +279,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -328,6 +332,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -407,6 +415,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aaxios.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aaxios.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -455,6 +467,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Abloomberg.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -500,6 +516,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abreitbart.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -556,6 +576,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abusinessinsider.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -639,6 +663,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Acnn.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Acnn.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -688,6 +716,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Adailycaller.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -747,6 +779,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Adailywire.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Adailywire.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -796,6 +832,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Afoxnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -859,6 +899,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ahuffpost.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -916,6 +960,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Alatimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1139,6 +1187,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsweek.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1176,6 +1228,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anpr.org+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1228,6 +1284,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anypost.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1287,6 +1347,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anytimes.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anytimes.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1332,6 +1396,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apbs.org+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1388,6 +1456,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apolitico.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1487,6 +1559,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Atheepochtimes.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1551,6 +1627,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Athehill.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Athehill.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1612,6 +1692,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Atime.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1728,6 +1812,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1891,6 +1979,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Awsj.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Awsj.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -2028,12 +2120,12 @@
 "lm": null
 },
 "https://nypost.com/feed/": {
-"etag": "\"1ce5333d8e287e9be54e69c64f529f68\"",
-"lm": "Sat, 05 Dec 2026 03:45:01 GMT"
+"etag": "\"164ba74000a0a172508b6394635e712c\"",
+"lm": "Sat, 05 Dec 2026 12:13:26 GMT"
 },
 "https://reason.com/feed/": {
-"etag": "\"2ccc3b4dd2c95dd4c607b1ec2e9fb057\"",
-"lm": "Fri, 04 Dec 2026 21:55:32 GMT"
+"etag": "\"33f94442468cc3fcc6db6f28281c7a82\"",
+"lm": "Sat, 05 Dec 2026 12:00:49 GMT"
 },
 "https://rss.csmonitor.com/feeds/usa": {
 "etag": null,
@@ -2045,11 +2137,11 @@
 },
 "https://rss.politico.com/politics-news.xml": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:44:19 GMT"
+"lm": "Sat, 05 Dec 2026 12:14:52 GMT"
 },
 "https://rss.upi.com/news/top_news.rss": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:44:13 GMT"
+"lm": "Sat, 05 Dec 2026 12:14:53 GMT"
 },
 "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
 "etag": null,
@@ -2060,12 +2152,12 @@
 "lm": "Sat, 05 Dec 2026 03:16:17 GMT"
 },
 "https://thehill.com/news/feed/": {
-"etag": "\"d44fbc66e091d538a5a304cc7067c355\"",
-"lm": "Sat, 05 Dec 2026 02:57:44 GMT"
+"etag": "\"1f76f6ac99624f09bc84ef1665f163c0\"",
+"lm": "Sat, 05 Dec 2026 11:19:57 GMT"
 },
 "https://theintercept.com/feed/?lang=en": {
-"etag": "\"97b236a7d43f60ee9e73dea81c4f3eb9\"",
-"lm": "Fri, 04 Dec 2026 21:31:39 GMT"
+"etag": "\"7f94cdb41056f94594d9e736a2172f22\"",
+"lm": "Sat, 05 Dec 2026 09:03:05 GMT"
 },
 "https://time.com/feed/": {
 "etag": null,
@@ -2077,22 +2169,22 @@
 },
 "https://www.breitbart.com/feed/": {
 "etag": null,
-"lm": "Sat, 5 Dec 2026 03:41:19 GMT"
+"lm": "Sat, 5 Dec 2026 11:34:24 GMT"
 },
 "https://www.cbsnews.com/latest/rss/main": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:42:03 GMT"
+"lm": "Sat, 05 Dec 2026 12:11:27 GMT"
 },
 "https://www.dailysignal.com/feed/": {
-"etag": "\"c6c460c3b6e50ef6ce49b9ac519897a7\"",
-"lm": "Sat, 05 Dec 2026 02:19:00 GMT"
+"etag": "\"76eacc45b006811d15b533502a4a85d9\"",
+"lm": null
 },
 "https://www.dailywire.com/feeds/rss.xml": {
 "etag": null,
 "lm": null
 },
 "https://www.forbes.com/business/feed/": {
-"etag": "W/\"c73c-DuGZqRXr1mKVYenHcrTYh4aZSaQ\"",
+"etag": "W/\"c64d-6awmMsD/f2OyzOtG1qmnSxYqKhA\"",
 "lm": null
 },
 "https://www.huffpost.com/section/front-page/feed": {
@@ -2100,19 +2192,19 @@
 "lm": null
 },
 "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"80a0b-Lj9b92FFlW24ZO1WvU5G4XTQOdE\"",
-"lm": "Sat, 05 Dec 2026 03:43:55 GMT"
+"etag": "W/\"7cc21-aL86rPP2b5e4UVGbdV3zxyIoqO4\"",
+"lm": "Sat, 05 Dec 2026 12:13:30 GMT"
 },
 "https://www.latimes.com/world-nation/rss2.0.xml": {
 "etag": null,
 "lm": null
 },
 "https://www.motherjones.com/feed/": {
-"etag": "\"c8560700f740dff621a2e99d11d90c16\"",
-"lm": "Fri, 04 Dec 2026 23:51:17 GMT"
+"etag": "\"32b2c7c6834b4229e7fb1887ffbdb909\"",
+"lm": "Sat, 05 Dec 2026 12:00:10 GMT"
 },
 "https://www.nationalreview.com/feed/": {
-"etag": "W/\"91a74091e775971dc0a75109e88b1f10690a9348cf54719779eeb0714033e195\"",
+"etag": "W/\"86d5a9a09624632509adac8f42f015d972e2d33a5193eae5bd344dbf4dc22052\"",
 "lm": null
 },
 "https://www.newsweek.com/rss": {
@@ -2128,48 +2220,48 @@
 "lm": "Sat, 05 Dec 2026 02:41:36 GMT"
 },
 "https://www.pbs.org/newshour/feeds/rss/headlines": {
-"etag": "\"11bc7a369fd007d3e9d8169c46a898aa\"",
-"lm": "Sat, 05 Dec 2026 03:42:41 GMT"
+"etag": "\"2fe7e6ed0b92eab89158feac36718260\"",
+"lm": "Sat, 05 Dec 2026 12:09:21 GMT"
 },
 "https://www.propublica.org/feeds/propublica/main": {
-"etag": "W/\"4c8ed9e9742df9ecd01810c39fd4a15e\"",
-"lm": "Fri, 04 Dec 2026 23:26:14 GMT"
+"etag": "W/\"f87aa6d64f1537963c0a076e877e2fd4\"",
+"lm": "Sat, 05 Dec 2026 10:01:12 GMT"
 },
 "https://www.salon.com/feed/": {
 "etag": "\"620cfcfd656211cb657605948d28b065\"",
 "lm": "Thu, 03 Dec 2026 14:08:57 GMT"
 },
 "https://www.seattletimes.com/feed/": {
-"etag": "W/\"5fd776278f4bc64c23bb9b0a34df301b-gzip\"",
-"lm": "Sat, 05 Dec 2026 03:42:18 GMT"
+"etag": "W/\"b0687e83d0323206c5599dfd0001a5ea-gzip\"",
+"lm": "Sat, 05 Dec 2026 12:13:19 GMT"
 },
 "https://www.semafor.com/rss.xml": {
-"etag": "\"0dcbfe28590f4b42a66ac66184e6b1ba\"",
-"lm": "Fri, 04 Dec 2026 22:53:23 GMT"
+"etag": "\"b985caff5f9dc205b0a620eedea9f873\"",
+"lm": "Sat, 05 Dec 2026 09:01:39 GMT"
 },
 "https://www.startribune.com/rss/?sf=1&s=/": {
-"etag": "W/\"2785-hClR6O1M0qoSIEW/11QVMI0UC9k\"",
+"etag": "W/\"2432-ccLvq25EBvs4OZ8qCN4skrIJEK4\"",
 "lm": null
 },
 "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"41694-L+/efVe/g2Uf9qc8A5evcj6aznc\"",
-"lm": "Sat, 05 Dec 2026 03:42:18 GMT"
+"etag": "W/\"41f53-NkHeUAI1j+ud7KBOX/uqlGhrT+U\"",
+"lm": "Sat, 05 Dec 2026 12:13:47 GMT"
 },
 "https://www.theatlantic.com/feed/all/": {
 "etag": null,
-"lm": "Fri, 04 Dec 2026 22:47:19 GMT"
+"lm": "Sat, 05 Dec 2026 12:01:56 GMT"
 },
 "https://www.theblaze.com/feeds/feed.rss": {
-"etag": "\"10fa00b0df391390fd3fa9f45926f681\"",
-"lm": "Sat, 05 Dec 2026 00:00:00 GMT"
+"etag": "\"d1a64f4ae1f77df4039ad2d0003d51cc\"",
+"lm": "Sat, 05 Dec 2026 11:05:54 GMT"
 },
 "https://www.vox.com/rss/index.xml": {
-"etag": "\"7b0033150050e41dfc76d4e5979ffb51\"",
+"etag": "\"2aa380e2fa0bea013819f029ff7c1929\"",
 "lm": null
 },
 "https://www.washingtonexaminer.com/feed/": {
-"etag": "W/\"7acda34790d356c8f5800dbceff2ad43\"",
-"lm": "Sat, 05 Dec 2026 02:16:12 GMT"
+"etag": "W/\"b668cb9f954ac0c36c2956f201d6e19d\"",
+"lm": "Sat, 05 Dec 2026 12:00:15 GMT"
 },
 "https://www.washingtontimes.com/rss/headlines/news/": {
 "etag": "W/\"d58d2e4debf5a0c99028219f1d3c4fa8\"",
