@@ -60,6 +60,11 @@
      "date": "2026-10-27",
      "text": "The state death-penalty hearing was continued to May 4. Brown remains in federal custody for competency restoration. Prosecutors have not said whether they will seek death.",
      "url": "https://www.charlotteobserver.com/latest-news/article317797774.html"
+    },
+    {
+     "date": "2026-11-16",
+     "text": "The City of Charlotte filed a motion in Mecklenburg County Superior Court to dismiss, in whole or in part, the lawsuit Zarutska's uncle, Frank Scott Haskell, brought against the city and its transit security contractor after mediation ended in an impasse. The city cites governmental immunity and the public-duty doctrine, says Brown's intentional act was a superseding cause, and asks that any payout be held to a $1 million cap. A judge has not ruled. (Charlotte Observer; Carolina Journal; WSOC)",
+     "url": "https://www.charlotteobserver.com/news/state/north-carolina/article318117376.html"
     }
    ],
    "commentary": [
@@ -84,6 +89,11 @@
     {
      "label": "Straight Arrow News: video sparks debate on media coverage (archived; SAN shut down Nov. 2026)",
      "url": "https://web.archive.org/web/20260719211011/https://san.com/cc/video-of-a-ukrainian-refugees-charlotte-killing-sparks-debate-on-media-coverage/"
+    },
+    {
+     "label": "Carolina Journal: Charlotte seeks dismissal of Zarutska family lawsuit (Nov. 17, 2026)",
+     "url": "https://www.carolinajournal.com/charlotte-seeks-dismissal-of-zarutska-family-lawsuit/",
+     "note": "Quotes the city's motion, filed Mon., Nov. 16, 2026."
     }
    ],
    "x_post": {
@@ -678,6 +688,11 @@
     },
     {
      "date": "2026-12-05",
+     "text": "1:42 a.m. ET: the Associated Press runs its first story we found on the case (\"A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged\"), seven days after the first local coverage we found. (AP, via Google News)",
+     "url": "https://apnews.com/article/new-york-subway-attack-charges-death-f436c9c9b65d2c1e8428286f1fcf9c81"
+    },
+    {
+     "date": "2026-12-05",
      "text": "Scheduled: a community march from Cadman Plaza in Brooklyn to City Hall, 1 p.m. (Documented)",
      "url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/"
     },
@@ -903,11 +918,11 @@
      "outlet_id": "ap",
      "outlet": "Associated Press",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-05T06:42:00Z",
+     "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+     "url": "https://apnews.com/article/new-york-subway-attack-charges-death-f436c9c9b65d2c1e8428286f1fcf9c81",
+     "days_after": 7,
+     "how": "Google News site search (AP News, Sat. Dec. 5, 1:42 a.m. ET; ABC News carried the AP story at 1:55 a.m. ET)"
     },
     {
      "outlet_id": "reuters",
