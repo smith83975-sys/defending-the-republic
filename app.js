@@ -691,6 +691,7 @@ function renderAll() {
     caseHero(), caseCard2(),
     `<section class="hero" id="war-room"><div class="kicker">The Arena of Truth</div><h1>What we do here echoes in history. Stand and be counted, citizen.</h1>
       <p>We track the stated objectives of the <b>Chinese Communist Party</b> and the <b>Communist Party USA</b> in their own words. We match them every 15 minutes against what America's newsrooms publish, and measure them against the <b>U.S. Constitution</b>. Then you take your stand. <b>Strength and Honor. Truth and Liberty.</b></p>
+      <blockquote class="verse">“And ye shall know the truth, and the truth shall make you free.” <cite>— John 8:32 (KJV)</cite></blockquote>
       <div class="stats"><div class="stat"><b>${S.goals.filter(g => g.party === "CCP").length}</b><span>CCP objectives</span></div><div class="stat"><b>${S.goals.filter(g => g.party === "CPUSA").length}</b><span>CPUSA objectives</span></div>
       <div class="stat"><b>${wk("CCP")}</b><span>CCP-related headlines, 7 days</span></div><div class="stat"><b>${wk("CPUSA")}</b><span>CPUSA-related headlines, 7 days</span></div>
       <div class="stat"><b>${bo ? bo.stories.filter(s => s.n_not_found).length : 0}</b><span>Buried stories today</span></div><div class="stat"><b>${S.outlets.length}</b><span>Outlets monitored</span></div></div>
@@ -782,7 +783,7 @@ function boParts(s) {
   const nf = (s.not_found || []).filter(n => n.status === "not found"); if (!nf.length) return [];
   const names = nf.slice(0, 6).map(n => n.outlet).join(", ") + (nf.length > 6 ? ", and " + (nf.length - 6) + " more" : "");
   const u = (s.covered || []).flatMap(c => c.items || []).map(i => i.url).find(x => x && !x.includes("news.google"));
-  const out = [{ t: `Carried by ${s.n_covered} outlets (first report ${fmtET(s.first_report)}); not found in ${nf.length} of ${(s.not_found || []).length} major national feeds we checked: ${names}.`, u }];
+  const out = [{ t: `Carried by ${s.n_covered} outlets (first report ${fmtET(s.first_report)}); not found in ${nf.length} major national feeds we checked: ${names}.`, u }];
   const cs = (S.cases || []).find(c => c.blackout_id === s.id); if (cs) { const p = caseParts(cs); if (p.length) out.push({ t: p[0].t.replace(/^Local outlets/, "Local outlets") }); }
   return out;
 }
