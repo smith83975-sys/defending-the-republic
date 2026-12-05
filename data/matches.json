@@ -1,13 +1,117 @@
 {
 "meta": {
-"last_updated": "2026-12-05T01:59:59Z",
-"items": 777,
-"articles_scanned": 3977,
+"last_updated": "2026-12-05T02:16:46Z",
+"items": 786,
+"articles_scanned": 3415,
 "feeds_ok": 72,
 "feeds_failed": 1,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
+{
+"id": "1541eb2d8a4a",
+"title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
+"time": "2026-12-05T02:08:47Z",
+"summary": "President Donald Trump invoked Reagan's \"peace through strength\" doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
+"goal_ids": [
+"cpusa-military-budget"
+],
+"area_ids": [],
+"terms": [
+"defense budget"
+],
+"via": "rss"
+},
+{
+"id": "5b5df049ccf8",
+"title": "Cruz defends Huang, breaking with Senate colleagues",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+"time": "2026-12-05T02:08:29Z",
+"summary": "Texas Sen. Ted Cruz (R) defended embattled Nvidia CEO Jensen Huang after the tech mogul testified before the Senate Banking Committee this week, calling him a “brilliant guy” and a “world changing entrepreneur.” “Everyone attacking Jensen Huang were saying they were China hawks,” the Texas senator s",
+"goal_ids": [
+"ccp-chips",
+"cpusa-china-cold-war"
+],
+"area_ids": [],
+"terms": [
+"China hawks",
+"Nvidia"
+],
+"via": "rss"
+},
+{
+"id": "a3019881ee93",
+"title": "What we know about Fort Hood shooter's scheduled execution on Saturday",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://www.cbsnews.com/video/what-we-know-about-fort-hood-shooters-scheduled-execution-on-saturday/",
+"time": "2026-12-05T02:06:46Z",
+"summary": "The gunman who carried out the deadly 2009 mass shooting at Fort Hood is set to be executed by a firing squad on Saturday after the Supreme Court declined to intervene. CBS News' Jason Allen has more.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
+{
+"id": "0671e0acd5a3",
+"title": "Read Jensen Huang's full 11-hour closed-door testimony, where he said he didn't 'recall' over 130 times",
+"outlet": "Business Insider",
+"outlet_id": "bi",
+"url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12",
+"time": "2026-12-05T02:03:18Z",
+"summary": "The transcript of Jensen Huang's 11-hour hearing on Tuesday was released on Friday. Jose Luis Magana / AFP via Getty Images Jensen Huang testified for 11 hours before two House committees earlier this week. The select committee on China released the transcript of the testimony on Friday. In it, the ",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia"
+],
+"via": "rss"
+},
+{
+"id": "caf124e3d1cb",
+"title": "Appalling grievance culture driving anti-ICE activists who target hospitals in California",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/04/opinion/appalling-grievance-culture-driving-anti-ice-activists-who-target-hospitals-in-california/",
+"time": "2026-12-05T02:02:46Z",
+"summary": "On a recent Sunday at Zuckerberg San Francisco General Hospital, ICE agents did what to some was unthinkable: They drove a person already in custody to the emergency room for medical care, and stuck around to keep watch. Like clockwork, the San Francisco Rapid Response Network — an anti-ICE group — ",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
+{
+"id": "37f2b4ad6a9c",
+"title": "Nvidia Should Not Be Too Big to Fail",
+"outlet": "The Wall Street Journal",
+"outlet_id": "wsj",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4WGlYcWtHTUJYelBtRjhsWVVjZEZwNHZxUjhQNS0zQVA5eF9KaTNpU1I2eUtjaHNBcHBWVUhXYXU2TElLWWpkblotNnVsUDdxZlRXZGxJY1I5eUhVMmE5TEVkT2ZNZS1mZWVtTF96czZqdHZjejEtbGJpbFQ5UQ?oc=5",
+"time": "2026-12-05T02:00:00Z",
+"summary": "Nvidia Should Not Be Too Big to Fail WSJ",
+"goal_ids": [
+"cpusa-public-ownership"
+],
+"area_ids": [],
+"terms": [
+"too big to fail"
+],
+"via": "gnews-search"
+},
 {
 "id": "0fc4b5f30d1d",
 "title": "Woman arrested at Sea-Tac joins fight against warrantless ICE arrests",
@@ -1884,7 +1988,7 @@
 "terms": [
 "police"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "d4335c84b865",
@@ -2668,7 +2772,7 @@
 "AI",
 "hackers"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "cad07b0a8cec",
@@ -2703,6 +2807,23 @@
 "police"
 ],
 "via": "gnews-site"
+},
+{
+"id": "e661e430c32d",
+"title": "U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/",
+"time": "2026-12-04T21:29:13Z",
+"summary": "U.S. forces destroyed an Iranian Islamic Revolutionary Guard Corps (IRGC) sea drone attempting to lay mines in the Strait of Hormuz on Thursday, thwarting the second such attempt in five days as the Trump administration tightens its naval blockade and deepens Tehran’s economic isolation. The post U.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"isolation"
+],
+"via": "rss"
 },
 {
 "id": "5cad8c49d3a6",
@@ -3716,6 +3837,25 @@
 "via": "rss"
 },
 {
+"id": "560fedfa041d",
+"title": "Trump Gives John Wayne A Mountain And Forest After Airport Fight",
+"outlet": "The Daily Wire",
+"outlet_id": "dailywire",
+"url": "https://www.dailywire.com/news/trump-gives-john-wayne-a-mountain-and-forest-after-airport-fight",
+"time": "2026-12-04T20:06:37Z",
+"summary": "President Donald Trump on Friday signed an executive order renaming a Southern California national forest and directing the Interior Department to rename a mountain peak in honor of Hollywood legend John Wayne. Speaking at the Reagan National Defense Forum, Trump honored members of Wayne’s family on",
+"goal_ids": [],
+"area_ids": [
+"dm-social",
+"dm-power"
+],
+"terms": [
+"executive order",
+"family"
+],
+"via": "rss"
+},
+{
 "id": "83d9db867e8f",
 "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
 "outlet": "The Boston Globe",
@@ -3888,6 +4028,23 @@
 "Gaza"
 ],
 "via": "rss"
+},
+{
+"id": "c010836ad908",
+"title": "International force could enter Gaza in a month, Board of Peace head tells the AP",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdG0yVkFBeWc3c0FqZkQ5dW1UN1AxazZ2eUN0NjdtbEF6dHdnako4STNKdjc3Q1lDSEwwQVFGTXZnMFpoYU5ySHI1UkZlZEFmZG5KN0NZLWFSTGVaNEE3ZGhvVTNyenBaRzBJaWgtTTBCem1aZ0pUTy1rZnBuNHFxOE51YjUxMkRuSWxqZ1Vwei1LbFAzeVJ0Q252bWtCc1U2bkhJWWFtRFVVOF9xM0JLUEVreXM5ZVk4c1hoWHEtTkVrbWR5eW1CNmZQXzR5Yy1Hc1pv0gHTAUFVX3lxTFB0bTJWQUF5ZzdzQWpmRDl1bVQ3UDFrNnZ5Q3Q2N21sQXp0d2dqSjhJM0p2NzdDWUNITDBBUUZNdmcwWmhhTnJIcjVSRmVkQWZkbko3Q1ktYVJMZVo0QTdkaG9VM3J6cFpHMElpaC1NMEJ6bVpnSlRPLWtmcG40cXE4TnViNTEyRG5JbGpnVXB6LUtsUDN5UnRDbnZta0JzVTZuSElZYW1EVVU4X3EzQktQRWt5czllWThzWGhYcS1ORWttZHl5bUI2ZlBfNHljLUdzWm8?oc=5",
+"time": "2026-12-04T19:55:12Z",
+"summary": "International force could enter Gaza in a month, Board of Peace head tells the AP The Hill",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
+],
+"via": "gnews-search"
 },
 {
 "id": "97be8ee9d368",
@@ -4293,7 +4450,7 @@
 "outlet_id": "nbc",
 "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189",
 "time": "2026-12-04T19:22:03Z",
-"summary": "WASHINGTON — The Supreme Court on Friday paved the way for the military execution by firing squad of Nidal Hasan, the former Army major who committed the mass shooting at the Fort Hood base in Texas in 2009.",
+"summary": "WASHINGTON — Lawyers for Fort Hood shooter Nidal Hasan on Friday filed another attempt to delay his scheduled execution by firing squad, after the U.S.",
 "goal_ids": [],
 "area_ids": [
 "dm-power"
@@ -4942,7 +5099,7 @@
 "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXU2NUtiUko4ZGl3T3Rtc1lrWS1TRXZYclFqcm9NcHZYN3BVdFA5c0dlMGk2YmhWOG5fVGJNM19wdlZnU0c4UjlWQnl3TWQxb1RpNEdCYXJyLWJNY0V4aDN0em9Id1dSNTlEc3VkcTliWmNIT1hKS0dtM1U0Nm1sOWszXzJOYXdtUkV6b2Vwa3d6dG5LSXA4dndlSWdHN1UzWlVRYU1tbEx6b3lsUzNoeHJLNHnSAboBQVVfeXFMT2ViWkdwblN5LWlmazNlVDNYRzVSOGowYXVJdlhxUHRjeUNGTDNXSVNZQkdsbVVSMmJZVVYxemhQZVJOaGVsQlhtR2JUZ2w5Qm00Y2RRazN3QWNRVmVJTkZFSjEyQ3BpWEt6UlZuQjdYY2xUN0IxQVFXQUhkUXY5al9oZDJ0M1NzMWN6akY2WXB3LVlVUi1yTGduV1RrMWN6dDdnLTZJeF9ELU5JNzlFQi16bmxqc0hvb21R?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWJaR3BuU3ktaWZrM2VUM1hHNVI4ajBhdUl2WHFQdGN5Q0ZMM1dJU1lCR2xtVVIyYllVVjF6aFBlUk5oZWxCWG1HYlRnbDlCbTRjZFFrM3dBY1FWZUlORkVKMTJDcGlYS3pSVm5CN1hjbFQ3QjFBUVdBSGRRdjlqX2hkMnQzU3MxY3pqRjZZcHctWVVSLXJMZ25XVGsxY3p0N2ctNkl4X0QtTkk3OUVCLXpubGpzSG9vbVHSAboBQVVfeXFMT2ViWkdwblN5LWlmazNlVDNYRzVSOGowYXVJdlhxUHRjeUNGTDNXSVNZQkdsbVVSMmJZVVYxemhQZVJOaGVsQlhtR2JUZ2w5Qm00Y2RRazN3QWNRVmVJTkZFSjEyQ3BpWEt6UlZuQjdYY2xUN0IxQVFXQUhkUXY5al9oZDJ0M1NzMWN6akY2WXB3LVlVUi1yTGduV1RrMWN6dDdnLTZJeF9ELU5JNzlFQi16bmxqc0hvb21R?oc=5",
 "time": "2026-12-04T17:59:19Z",
 "summary": "Renewable energy is still growing globally, despite collapse of UN climate talks PBS",
 "goal_ids": [
@@ -5679,7 +5836,7 @@
 "terms": [
 "Havana"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "e731c192d6a4",
@@ -5745,8 +5902,8 @@
 "summary": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements Washington Times",
 "goal_ids": [],
 "area_ids": [
-"dm-religion",
-"dm-power"
+"dm-power",
+"dm-religion"
 ],
 "terms": [
 "Supreme Court",
@@ -6004,12 +6161,12 @@
 },
 {
 "id": "d32a92c9c246",
-"title": "Cuba Slams Airspace Violation After Plane Scatters Pamphlets Over Havana",
+"title": "Cuba Condemns Airspace Violation After Plane Flies Over Havana, Pamphlets Scattered",
 "outlet": "HuffPost",
 "outlet_id": "huffpost",
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOXy1EU0ExdDg2dGktY3JDV2RHWXNQa09XLXVySnhfZ2JiU3JVS2FaVmFXNXppbFJ0bzNReFRval9HQ002ZjF4LXZITEZla2RyVWJRakFJUHJyNnIxbVdyVnAwbHFZMUp6bjJSckxJZS1LR3E2Vk11MXZwRXBsaE0yS2VKeVFwdUJJM1ozeNIBkgFBVV95cUxOUDVpYUdJZm52LXVRNmtpRFpjQVhKcmhUdFQ2QVdOVHR0bkhVaGpmZi1VTXBEWERHQ3hpaU0tM0oxTnVkZ2xkaUVCMkg3Si1LWkJod1hJbVlfNU9MZnVMNGpYWVdyMlBBQUgzd0xONVBvOEpwWkZfMC14RHFtdVU4YjFvMTVzX0FrS3o3U3Z0VTJjdw?oc=5",
 "time": "2026-12-04T15:54:04Z",
-"summary": "Cuba Slams Airspace Violation After Plane Scatters Pamphlets Over Havana HuffPost",
+"summary": "Cuba Condemns Airspace Violation After Plane Flies Over Havana, Pamphlets Scattered HuffPost",
 "goal_ids": [
 "cpusa-cuba"
 ],

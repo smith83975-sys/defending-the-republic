@@ -16,11 +16,11 @@
 "lm": "Mon, 27 Jan 2025 19:24:55 GMT"
 },
 "https://feeds.bloomberg.com/markets/news.rss": {
-"etag": "W/\"40b9-/wugXlGy5l4b3qV9D2A5A00OXII\"",
+"etag": "W/\"40b9-YZzR/PmIuXQG30o7pOQiOxgA+I4\"",
 "lm": null
 },
 "https://feeds.bloomberg.com/politics/news.rss": {
-"etag": "W/\"40f9-Qyi/4vnsrXoUDohEujQuIId2L/4\"",
+"etag": "W/\"40f9-XpiX3lxyLWTuoslH/0Xx5C3nmwA\"",
 "lm": null
 },
 "https://feeds.businessinsider.com/custom/all": {
@@ -44,7 +44,7 @@
 "lm": null
 },
 "https://moxie.foxnews.com/google-publisher/latest.xml": {
-"etag": "28d664c69ae8f183bce87d48e76f9d2d",
+"etag": "7a4a6dfe43b8ae70fc473fd119b11bcb",
 "lm": null
 },
 "https://news.google.com/rss/search?q=%28%22Belt+and+Road%22+OR+%22BRI%22+OR+%22Chinese+loans%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
@@ -1048,8 +1048,8 @@
 "lm": null
 },
 "https://nypost.com/feed/": {
-"etag": "\"b543c3e44ca1a87c679da5b58dee8101\"",
-"lm": "Sat, 05 Dec 2026 01:59:55 GMT"
+"etag": "\"6fcc3b8dae4913130d4e9354478ecfd2\"",
+"lm": "Sat, 05 Dec 2026 02:16:43 GMT"
 },
 "https://reason.com/feed/": {
 "etag": "\"2ccc3b4dd2c95dd4c607b1ec2e9fb057\"",
@@ -1065,11 +1065,11 @@
 },
 "https://rss.politico.com/politics-news.xml": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 01:59:10 GMT"
+"lm": "Sat, 05 Dec 2026 02:16:11 GMT"
 },
 "https://rss.upi.com/news/top_news.rss": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 01:59:11 GMT"
+"lm": "Sat, 05 Dec 2026 02:15:33 GMT"
 },
 "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
 "etag": null,
@@ -1080,8 +1080,8 @@
 "lm": "Fri, 04 Dec 2026 23:32:08 GMT"
 },
 "https://thehill.com/news/feed/": {
-"etag": "\"3a33be34dc77f9f1f337a8962957af31\"",
-"lm": "Sat, 05 Dec 2026 01:52:41 GMT"
+"etag": "\"0f90699fce8518aa34436e3d5e41f4da\"",
+"lm": "Sat, 05 Dec 2026 02:08:34 GMT"
 },
 "https://theintercept.com/feed/?lang=en": {
 "etag": "\"97b236a7d43f60ee9e73dea81c4f3eb9\"",
@@ -1092,16 +1092,16 @@
 "lm": null
 },
 "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"bc345-y48g2qNiyhmu7VGq1fDPBDytEXQ\"",
-"lm": "Sat, 05 Dec 2026 01:59:01 GMT"
+"etag": "W/\"bcfab-LHLhgZyl6U0SJOpxR36IJc+pIwM\"",
+"lm": "Sat, 05 Dec 2026 02:12:16 GMT"
 },
 "https://www.breitbart.com/feed/": {
 "etag": null,
-"lm": "Sat, 5 Dec 2026 00:50:40 GMT"
+"lm": "Sat, 5 Dec 2026 02:11:27 GMT"
 },
 "https://www.cbsnews.com/latest/rss/main": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 01:55:54 GMT"
+"lm": "Sat, 05 Dec 2026 02:12:56 GMT"
 },
 "https://www.dailysignal.com/feed/": {
 "etag": "\"2c0dc4be3f93ca279093db7c3c3b1708\"",
@@ -1120,8 +1120,8 @@
 "lm": null
 },
 "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"987d7-G0hrkNtSb8Bmx7N9lO1T+lLCHYc\"",
-"lm": "Sat, 05 Dec 2026 01:59:30 GMT"
+"etag": "W/\"98a49-MQASnMzih1LDhJmowFYqUBz/l20\"",
+"lm": "Sat, 05 Dec 2026 02:15:04 GMT"
 },
 "https://www.latimes.com/world-nation/rss2.0.xml": {
 "etag": null,
@@ -1148,8 +1148,8 @@
 "lm": "Sat, 05 Dec 2026 01:29:47 GMT"
 },
 "https://www.pbs.org/newshour/feeds/rss/headlines": {
-"etag": "\"f9c9193f0018d6002345b289d1ee569b\"",
-"lm": "Sat, 05 Dec 2026 00:27:03 GMT"
+"etag": "\"8200d02921e083984a872c39f33e49b0\"",
+"lm": "Sat, 05 Dec 2026 02:12:21 GMT"
 },
 "https://www.propublica.org/feeds/propublica/main": {
 "etag": "W/\"4c8ed9e9742df9ecd01810c39fd4a15e\"",
@@ -1160,20 +1160,20 @@
 "lm": "Thu, 03 Dec 2026 14:08:57 GMT"
 },
 "https://www.seattletimes.com/feed/": {
-"etag": "W/\"d6171ef08c6d79c55cd47e33823d0c2f-gzip\"",
-"lm": "Sat, 05 Dec 2026 01:58:29 GMT"
+"etag": "W/\"02178bcc9a2542b8debf5a96e6e0a102-gzip\"",
+"lm": "Sat, 05 Dec 2026 02:07:23 GMT"
 },
 "https://www.semafor.com/rss.xml": {
 "etag": "\"0dcbfe28590f4b42a66ac66184e6b1ba\"",
 "lm": "Fri, 04 Dec 2026 22:53:23 GMT"
 },
 "https://www.startribune.com/rss/?sf=1&s=/": {
-"etag": "W/\"2778-h3vJ7hxwnB+zQ9XAvgJXBVtQOO0\"",
+"etag": "W/\"2778-2s/qYs1G0KbG8xtVpBtZKySPmfU\"",
 "lm": null
 },
 "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"41694-8xOIHn58m8FU6sGZpQrS3Xt8QWo\"",
-"lm": "Sat, 05 Dec 2026 01:57:26 GMT"
+"etag": "W/\"41694-CjY9z6e08oUiWGr/H2geHq/4BRk\"",
+"lm": "Sat, 05 Dec 2026 02:12:35 GMT"
 },
 "https://www.theatlantic.com/feed/all/": {
 "etag": null,
@@ -1188,8 +1188,8 @@
 "lm": null
 },
 "https://www.washingtonexaminer.com/feed/": {
-"etag": "W/\"e982494f03b65e9615d785db6213533e\"",
-"lm": "Sat, 05 Dec 2026 01:29:05 GMT"
+"etag": "W/\"7acda34790d356c8f5800dbceff2ad43\"",
+"lm": "Sat, 05 Dec 2026 02:16:12 GMT"
 },
 "https://www.washingtontimes.com/rss/headlines/news/": {
 "etag": "W/\"ddc29868057c4dc3ed93c68967c9ffd6\"",

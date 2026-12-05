@@ -44,14 +44,14 @@ async function load(first) {
   S.imgs = imgs.images || {}; S.agencies = Object.fromEntries((ag.agencies || []).map(a => [a.id, a]));
   S.feedStatus = fs; S.boIndex = bi;
   if (bi.latest) S.bo = await J0("blackout/" + bi.latest + ".json", S.bo);
-  $("#last-updated").innerHTML = `Battle reports last updated <b>${esc(fmtET(S.meta.last_updated))}</b> · ${S.matches.length.toLocaleString()} matched headlines · ${S.outlets.length} outlets re-checked every 15 minutes`;
+  $("#last-updated").innerHTML = `Arena reports last updated <b>${esc(fmtET(S.meta.last_updated))}</b> · ${S.matches.length.toLocaleString()} matched headlines · ${S.outlets.length} outlets re-checked every 15 minutes`;
   const sig = [S.meta.last_updated, S.bo?.generated, S.matches.length, S.cases.length, S.own?.last_updated, S.jfkR.length, S.boDays.length, S.boDays.map(d => d.generated).join(",")].join("|");
   if (!first && sig === S.sig) { updateClock(); return; }
   S.sig = sig;
   S.newIds = first ? new Set() : new Set(S.matches.filter(m => !prevIds.has(m.id)).map(m => m.id));
   S.newBo = first ? new Set() : new Set((S.bo?.stories || []).filter(x => !prevBo.has(x.id)).map(x => x.id));
   render(first);
-  if (S.newIds.size || S.newBo.size) { toast(`NEW: ${S.newIds.size} battle report${S.newIds.size === 1 ? "" : "s"}${S.newBo.size ? `, ${S.newBo.size} Blackout item${S.newBo.size === 1 ? "" : "s"}` : ""}`); clearTimeout(S._newT); S._newT = setTimeout(() => { S.newIds = new Set(); S.newBo = new Set(); document.querySelectorAll(".is-new").forEach(e => e.classList.remove("is-new")); document.querySelectorAll(".new-tag").forEach(e => e.remove()); }, 30000); }
+  if (S.newIds.size || S.newBo.size) { toast(`NEW: ${S.newIds.size} arena report${S.newIds.size === 1 ? "" : "s"}${S.newBo.size ? `, ${S.newBo.size} Blackout item${S.newBo.size === 1 ? "" : "s"}` : ""}`); clearTimeout(S._newT); S._newT = setTimeout(() => { S.newIds = new Set(); S.newBo = new Set(); document.querySelectorAll(".is-new").forEach(e => e.classList.remove("is-new")); document.querySelectorAll(".new-tag").forEach(e => e.remove()); }, 30000); }
 }
 
 /* ---------- actions: share, mailto, reps, records requests, donate ---------- */
@@ -64,32 +64,22 @@ function shareText(it) {
   if (it.kind === "match") {
     const g = it.goal_ids.map(id => S.goalById[id]).filter(Boolean)[0]; const a = it.area_ids.map(id => S.areaById[id]).filter(Boolean)[0];
     const rel = g ? `related to ${g.party} stated goal: ${g.title}` : a ? `related to the "${a.name}" front (Bezmenov's framework)` : "";
-    return `${it.outlet}: "${it.title}"${rel ? " — " + rel : ""}. Front Lines report (keyword-based match):`;
+    return `${it.outlet}: "${it.title}"${rel ? " — " + rel : ""}. Arena report (keyword-based match):`;
   }
   if (it.kind === "goal") return `${it.party} stated goal: "${it.title}". From the party's own published documents. Defend the Constitution:`;
   if (it.kind === "history") return `History's Warning: ${it.title} (${it.country}, ${it.years}). ${it.cost}`;
   if (it.kind === "clause") return `Defend the Constitution: ${it.name}: "${it.text.slice(0, 180)}${it.text.length > 180 ? "…" : ""}"`;
   if (it.kind === "blackout") return `What they didn't tell you: "${it.headline}". Carried by ${it.n_covered} outlets, not found in ${it.n_not_found} major national feeds we checked.`;
   if (it.kind === "record") return `Records Integrity Watch: ${it.title} (${it.jurisdiction}). Documented with sources:`;
-  if (it.kind === "case") return `${it.title}. Killed Aug 22, 2025. Most national outlets first reported it 16+ days later. See the sourced timeline:`;
+  if (it.kind === "case") { const c = it.c || S.caseById?.[(it.route || "").split("/")[1]]; return c?.share || `${it.title}. Killed Aug 22, 2025. Most national outlets first reported it 16+ days later. See the sourced timeline:`; }
   if (it.kind === "owner") return `${it.title}. Know who owns your news, with every claim sourced:`;
   if (it.kind === "data") return `${it.area} front: ${it.stat} (${it.source})`;
   return it.title || "";
 }
-function shareLinks(it, full) {
-  const url = permalink(it.route), text = shareText(it);
-  const subj = "Share the Truth: " + (it.title || it.headline || it.name || "");
-  const body = `${text}\n\n${url}${it.url && it.kind === "match" ? "\nArticle: " + it.url : ""}\n\n(Keyword-based match: related coverage, not an accusation.)`;
-  const L = [["X", `https://x.com/intent/post?text=${enc(text)}&url=${enc(url)}`], ["Facebook", `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`], ["Email", mailto("", subj, body)]];
-  if (full) L.push(["Reddit", `https://www.reddit.com/submit?url=${enc(url)}&title=${enc(text)}`], ["LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`],
-    ["Telegram", `https://t.me/share/url?url=${enc(url)}&text=${enc(text)}`], ["WhatsApp", `https://wa.me/?text=${enc(text + " " + url)}`], ["Truth Social", `https://truthsocial.com/share?text=${enc(text)}&url=${enc(url)}`]);
-  return L.map(([n, h]) => `<a class="sh" href="${esc(h)}" data-act="share" data-toast="${n === "Email" ? "Sent to your email app" : "Opening " + n + "…"}">${n}</a>`).join("")
-    + `<button class="sh" data-copy="${esc(url)}" data-act="share">Copy link</button>`
-    + (navigator.share ? `<button class="sh" data-native='${esc(JSON.stringify({ title: subj, text, url }))}' data-act="share">Share…</button>` : "");
-}
+function shareLinks(it, full) { return share1(it) + mediaBar(it); }
 function donateBtn(big) {
-  if (CFG.DONATE_URL) return `<a class="btn btn-donate ${big ? "btn-big" : ""}" href="${esc(CFG.DONATE_URL)}" data-act="donate" data-toast="Opening secure checkout…">★ Join the Fight: Donate</a>`;
-  return `<a class="btn btn-donate soon ${big ? "btn-big" : ""}" href="#enlist" title="Donation link not configured yet">★ Join the Fight: Donations opening soon</a>`;
+  if (CFG.DONATE_URL) return `<a class="btn btn-donate ${big ? "btn-big" : ""}" href="${esc(CFG.DONATE_URL)}" data-act="donate" data-toast="Opening secure checkout…">★ Stand With the Republic: Donate</a>`;
+  return `<a class="btn btn-donate soon ${big ? "btn-big" : ""}" href="#enlist" title="Donation link not configured yet">★ Stand With the Republic: Donations opening soon</a>`;
 }
 function repsTemplate(it, clauses) {
   const cl = (clauses || []).map(id => S.clauseById[id]).filter(Boolean)[0];
@@ -106,15 +96,15 @@ function srcCount(x) { const s = typeof x === "string" ? x : JSON.stringify(x ||
 function truthSeal(n) { return `<div class="truth-foot"><span class="seal" title="${SEAL_TEXT} We name institutions and cite sources. We never target people.">${FLAG_MINI}<b>${SEAL_TEXT}</b></span>${n != null ? ` <span class="seal-src">• Sources: ${n}</span>` : ""}</div>`; }
 function actBar(it, o = {}) {
   const compact = !!o.compact;
-  if (compact) return `<div class="act compact"><span class="act-lbl">ACT NOW</span>${shareLinks(it, false)}
-    ${o.rebut !== false ? `<button class="btn btn-fire" data-open="${esc(it.route)}" data-focus="return-fire">⚑ ${it.kind === "record" ? "Demand a Correction" : "Rebut the Outlet"}</button>` : ""}
-    <button class="btn btn-ghost" data-open="${esc(it.route)}">▶ Open briefing</button>${donateBtn()}</div>${truthSeal(srcCount(it))}`;
+  if (compact) return `<div class="act compact"><span class="act-lbl">TAKE YOUR STAND</span>${shareLinks(it, false)}
+    ${o.rebut !== false ? `<button class="btn btn-fire" data-open="${esc(it.route)}" data-focus="return-fire">⚑ ${it.kind === "record" ? "Demand a Correction" : "Answer the Press"}</button>` : ""}
+    <button class="btn btn-ghost" data-open="${esc(it.route)}">▶ Enter the Record</button>${donateBtn()}</div>${truthSeal(srcCount(it))}`;
   const reps = repsTemplate(it, o.clauses);
   const foia = foiaTemplate(it, o.agencyName);
-  return `<section class="act full" aria-label="Act now"><h3 class="act-h">ACT NOW: Hold Them Accountable</h3>
+  return `<section class="act full" aria-label="Act now"><h3 class="act-h">TAKE YOUR STAND: Honor the Record</h3>
     <div class="act-grid">
       <div class="act-box"><h4>1 · Share the Truth</h4><div class="sharebar">${shareLinks(it, true)}</div></div>
-      ${o.rebutHTML ? `<div class="act-box"><h4>2 · ${it.kind === "record" ? "Demand a Correction" : "Rebut the Outlet"}</h4>${o.rebutHTML}</div>` : ""}
+      ${o.rebutHTML ? `<div class="act-box"><h4>2 · ${it.kind === "record" ? "Demand a Correction" : "Answer the Press"}</h4>${o.rebutHTML}</div>` : ""}
       <div class="act-box"><h4>${o.rebutHTML ? 3 : 2} · Contact Your Representatives</h4>
         <p><a class="btn btn-navy" href="${HOUSE}" ${NEWTAB} data-act="reps">Find your House member</a> <a class="btn btn-navy" href="${SENATE}" ${NEWTAB} data-act="reps">Contact your Senators</a></p>
         <textarea class="tmpl" aria-label="Message to your representatives">${esc(reps)}</textarea><button class="btn btn-ghost" data-copy-prev data-act="reps">Copy message</button></div>
@@ -122,9 +112,9 @@ function actBar(it, o = {}) {
         <p><a class="btn btn-ghost" href="${esc(mailto(o.recordsTo || "", "Public records request: " + (it.title || it.headline || it.name || ""), foia))}" data-act="foia" data-toast="Sent to your email app">✉ Email records request${o.recordsTo ? " to " + esc(o.recordsTo) : ""}</a>
         ${o.recordsPage ? `<a class="btn btn-ghost" href="${esc(o.recordsPage)}" ${NEWTAB}>Agency records page</a>` : ""}</p>
         <textarea class="tmpl" aria-label="Records request template">${esc(foia)}</textarea><button class="btn btn-ghost" data-copy-prev data-act="foia">Copy request</button></div>
-      <div class="act-box"><h4>${o.rebutHTML ? 5 : 4} · Join the Fight</h4>${donateBtn(true)}<p class="src">Contributions are not tax-deductible. No card data touches this site.</p></div>
+      <div class="act-box"><h4>${o.rebutHTML ? 5 : 4} · Stand With the Republic</h4>${donateBtn(true)}<p class="src">Contributions are not tax-deductible. No card data touches this site.</p></div>
     </div>
-    <p class="lawful"><b>Rules of engagement:</b> a war of ideas and words. Letters, calls, shares, records requests and votes. Firm and respectful. Never harass, threaten or dox anyone.</p></section>`;
+    <p class="lawful"><b>Code of honor:</b> a contest of ideas and words. Letters, calls, shares, records requests and votes, offered with courage and respect. Never harass, threaten or dox anyone.</p></section>`;
 }
 
 /* ---------- building blocks ---------- */
@@ -208,11 +198,13 @@ function ownNote(s) {
 }
 function ownSrc(list) { return list.map(x => `<li><a href="${esc(x.url)}" ${NEWTAB}>${esc(x.title)}</a>${x.check && x.check !== "ok" ? ` <span class="src">(${x.check === "blocked-bot" ? "site blocks automated link checks; verified manually" : esc(x.check)})</span>` : ""}</li>`).join(""); }
 function caseRows(c) {
+  const th = c.late_after || 14;
+  const when = (r) => /T00:00:00/.test(r.first) || !c.times ? esc(r.first.slice(0, 10)) : esc(fmtET(r.first));
   return c.timeline.map(r => { const o = r.outlet_id ? S.ownByOutlet?.[r.outlet_id] : null; const name = r.outlet || o?.outlet || S.outletById[r.outlet_id]?.name || r.site;
-    const late = r.days_after != null && r.days_after >= 14;
+    const late = r.days_after != null && r.days_after >= th;
     return `<tr><td><b>${esc(name)}</b>${r.scope === "local" || (r.outlet && !r.outlet_id) ? ' <span class="tag">local</span>' : ""}<br>${r.outlet_id ? ownerBadge(r.outlet_id) : ""}</td>
-      <td>${r.first ? esc(r.first.slice(0, 10)) : "<i>not found</i>"}</td><td>${r.days_after != null ? `<b class="${late ? "red" : ""}">${r.days_after} days</b>` : "—"}</td>
-      <td>${r.url ? `<a href="${esc(r.url)}" ${NEWTAB}>${esc(r.title)}</a>` : `<span class="src">${esc(r.note || "")}</span>`}</td></tr>`; }).join("");
+      <td>${r.first ? when(r) : "<i>not found</i>"}</td><td>${r.days_after != null ? `<b class="${late ? "red" : ""}">${r.days_after} day${r.days_after === 1 ? "" : "s"}</b>` : "—"}</td>
+      <td>${r.url ? `<a href="${esc(r.url)}" ${NEWTAB}>${esc(r.title)}</a>${r.how && c.times ? `<br><span class="src">time: ${esc(r.how)}</span>` : ""}` : `<span class="src">${esc(r.note || "")}</span>`}</td></tr>`; }).join("");
 }
 function xEmbed(c) {
   const x = c.x_post; if (!x) return "";
@@ -232,7 +224,7 @@ function familyBlock(f) {
 }
 /* ---------- faces + contact rows (verified photos only; initials otherwise) ---------- */
 const slug = (n) => String(n).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-const initialsOf = (n) => String(n).replace(/\(.*?\)/g, "").split(/[\s,]+/).filter(w => /^[A-Za-zÀ-ÿ]/.test(w) && !/^(of|the|and|rep|sr|jr|iii|3rd|baron)\.?$/i.test(w)).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "?";
+const initialsOf = (n) => String(n).replace(/\(.*?\)/g, "").split(/[\s,]+/).filter(w => /^[A-Za-zÀ-ÿ]/.test(w) && !/^(of|the|and|rep|sr|jr|iii|3rd|baron)\.?$/i.test(w)).filter((w, i, a) => i === 0 || i === a.length - 1).map(w => w[0].toUpperCase()).join("") || "?";
 function photoOf(name) { return S.photos?.[slug(name)] || null; }
 function face(name, size = 44, cls = "") {
   const p = photoOf(name);
@@ -283,7 +275,7 @@ function scoreData() {
     (s.not_found || []).filter(n => n.status === "not found").forEach(n => get(n.outlet_id, n.outlet).skipped.push({ date: day.date, title: s.headline, route, first: s.first_report, n_cov: s.n_covered, checked: n.checked }));
     (s.covered || []).forEach(c => { if (c.outlet_id) get(c.outlet_id, c.outlet).covered++; });
   }));
-  (S.cases || []).forEach(c => (c.timeline || []).filter(r => r.scope === "national" && r.outlet_id).forEach(r => {
+  (S.cases || []).filter(c => c.score !== false).forEach(c => (c.timeline || []).filter(r => r.scope === "national" && r.outlet_id).forEach(r => {
     const o = get(r.outlet_id, r.outlet);
     if (r.first == null) o.skipped.push({ date: c.date, title: c.title, route: "case/" + c.id, case: true });
     else if ((r.days_after || 0) >= 1) o.late.push({ date: c.date, title: c.title, route: "case/" + c.id, days: r.days_after, url: r.url });
@@ -306,6 +298,7 @@ function scoreCard(o) {
   return `<article class="card score" id="score-${esc(o.id)}"><div class="score-h">${fn ? face(fn, 52) : face(o.name, 52)}<div><h3>${esc(o.name)}</h3>
       ${own ? `<p class="meta">Owner: <button class="linklike" data-open="owner/${esc(own.owner_id)}">${esc(own.owner)}</button>${own.parent && own.parent !== own.owner ? ` · Parent: ${esc(own.parent)}` : ""}${fn ? ` · Controlling figure shown: ${esc(fn)}${photoOf(fn) ? "" : " (no verified photo)"}` : ""}</p>` : ""}</div></div>
     <div class="pills"><span class="pill p-skip"><b>${o.skipped.length}</b> Did not cover</span><span class="pill p-late"><b>${o.late.length}</b> Covered late${o.late.length ? ` (avg ${lateAvg} days)` : ""}</span><span class="pill p-same"><b>${o.same.length}</b> Covered same day</span>${o.covered ? `<span class="pill p-cov"><b>${o.covered}</b> Covered (timing not measured)</span>` : ""}</div>
+    ${malfScore(o)}
     <details><summary>The record: ${o.skipped.length + o.late.length + o.same.length} stor${o.skipped.length + o.late.length + o.same.length === 1 ? "y" : "ies"} with dates and sources</summary><ul class="srec">
       ${o.skipped.map(s => row("sk", "Did not cover", s, s.case ? " · not found in the window we searched" : ` · ${s.n_cov} other outlets covered it · first report ${esc(fmtET(s.first))}`)).join("")}
       ${o.late.map(s => row("lt", `Covered ${s.days} day${s.days === 1 ? "" : "s"} later`, s, s.url ? ` · <a href="${esc(s.url)}" ${NEWTAB}>first story found</a>` : "")).join("")}
@@ -335,18 +328,22 @@ function scorecardSection() {
 const POP = {
   case(id) {
     const c = S.caseById[id]; if (!c) return { title: "Case study not found", html: "" };
-    const it = { kind: "case", title: c.title, route: "case/" + id };
-    const nat = c.timeline.filter(r => r.scope === "national" && r.days_after != null);
-    const late = nat.filter(r => r.days_after >= 14).length;
-    const skip = ownersOf(c.timeline.filter(r => r.outlet_id && (r.days_after == null || r.days_after >= 14)).map(r => r.outlet_id));
-    return { title: c.title, html: `<p class="kicker">Flagship Blackout case study · ${esc(c.date)}</p><div class="memorial pop">${portrait("Iryna Zarutska", 150)}<p class="big">${esc(c.summary)}</p></div>
-      <div class="stats"><div class="stat"><b>${late}</b><span>of ${nat.length} national outlets first found 14+ days later</span></div><div class="stat"><b>${c.timeline.filter(r => r.first == null).length}</b><span>outlets with no item found in the index</span></div></div>
-      <h3>Reported facts (cited)</h3><ul>${c.facts.map(f => `<li>${esc(f.text)} <a href="${esc(f.url)}" ${NEWTAB}>[source]</a></li>`).join("")}</ul>
+    const it = { kind: "case", title: c.title, route: "case/" + id, c };
+    const th = c.late_after || 14; const person = c.person || "Iryna Zarutska";
+    const nat = c.timeline.filter(r => r.scope === "national");
+    const late = nat.filter(r => r.first && (r.days_after || 0) >= th).length; const none = nat.filter(r => !r.first).length;
+    const skip = ownersOf(c.timeline.filter(r => r.outlet_id && (r.days_after == null || r.days_after >= th)).map(r => r.outlet_id));
+    return { title: c.title, html: `<p class="kicker">Flagship Blackout case study · ${esc(c.date)}</p><div class="memorial pop">${portrait(person, 150)}<p class="big">${esc(c.summary)}</p></div>
+      <div class="stats"><div class="stat"><b>${late}</b><span>of ${nat.length} national outlets first ran it ${th}+ days after the first report</span></div><div class="stat"><b>${none}</b><span>national outlets with no item found in the index</span></div></div>
+      ${malfFor("case", c)}
+      <h3>Reported facts (cited)</h3><ul>${c.facts.map(f => `<li>${f.label ? statusTag(f.label) + " " : ""}${esc(f.text)} ${f.url ? `<a href="${esc(f.url)}" ${NEWTAB}>[source]</a>` : ""}</li>`).join("")}</ul>
       ${xEmbed(c)}
-      <h3>Coverage timeline: first story found per outlet</h3><table class="tbl"><tr><td><b>Outlet / owner</b></td><td><b>First found</b></td><td><b>Days after</b></td><td><b>Story</b></td></tr>${caseRows(c)}</table>
+      <h3>Coverage timeline: first story found per outlet${c.times ? " (date and time, ET)" : ""}</h3><div class="tblwrap"><table class="tbl"><tr><td><b>Outlet / owner</b></td><td><b>First found</b></td><td><b>Days after</b></td><td><b>Story</b></td></tr>${caseRows(c)}</table></div>
       <p class="src">${esc(c.method)}</p>
-      ${skip.length ? `<h3>Who owns the outlets that waited 14+ days, or never appear</h3><ul class="mini">${skip.map(x => `<li><button class="linklike" data-open="owner/${esc(x.o.owner_id)}">${esc(S.own.owners[x.o.owner_id].name)}</button>${x.o.foreign ? ' <b class="red">⚑</b>' : ""}: ${x.outlets.map(esc).join(", ")}</li>`).join("")}</ul>` : ""}
-      <h3>What happened next</h3><ul class="timeline">${c.developments.map(d => `<li><span class="yr">${esc(d.date)}</span>${esc(d.text)} <a href="${esc(d.url)}" ${NEWTAB}>[source]</a></li>`).join("")}</ul>
+      ${skip.length ? `<h3>Who owns the outlets that waited ${th}+ days, or never appear</h3><ul class="mini">${skip.map(x => `<li><button class="linklike" data-open="owner/${esc(x.o.owner_id)}">${esc(S.own.owners[x.o.owner_id].name)}</button>${x.o.foreign ? ' <b class="red">⚑</b>' : ""}: ${x.outlets.map(esc).join(", ")}</li>`).join("")}</ul>` : ""}
+      <h3>${c.times ? "Dated timeline" : "What happened next"}</h3><ul class="timeline">${c.developments.map(d => `<li><span class="yr">${esc(d.date)}</span>${esc(d.text)} <a href="${esc(d.url)}" ${NEWTAB}>[source]</a></li>`).join("")}</ul>
+      ${c.contacts ? `<h3>Official contacts</h3><ul class="plist">${c.contacts.map(k => `<li class="pl"><div><b>${esc(k.org)}</b><br>${k.phone ? `☎ ${k.phone.split(" · ").map(p => { const d = (p.match(/[\d-]{10,}/) || [""])[0]; return d ? `<a href="tel:${esc(telDigits(d))}">${esc(p)}</a>` : esc(p); }).join(" · ")}<br>` : ""}${k.email ? `✉ <a href="mailto:${esc(k.email)}">${esc(k.email)}</a><br>` : ""}${k.address ? `📍 ${esc(k.address)}<br>` : ""}${k.web ? `🌐 <a href="${esc(k.web)}" ${NEWTAB}>official page</a> ` : ""}<span class="src">[<a href="${esc(k.source)}" ${NEWTAB}>source</a>]</span></div></li>`).join("")}</ul>` : ""}
+      ${c.action ? `<div class="act-box"><h4>Lawful civil action</h4><p>${esc(c.action.text)}</p><p>${c.action.links.map(l => `<a class="btn btn-navy" href="${esc(l.url)}" ${NEWTAB} data-act="reps">${esc(l.label)}</a>`).join(" ")}</p></div>` : ""}
       <h3>Media-coverage reporting and commentary</h3><ul>${c.commentary.map(x => `<li><a href="${esc(x.url)}" ${NEWTAB}>${esc(x.label)}</a>${x.note ? ` <span class="src">${esc(x.note)}</span>` : ""}</li>`).join("")}</ul>
       ${clauseBlock(c.clauses)}${actBar(it, { clauses: c.clauses })}` };
   },
@@ -355,7 +352,7 @@ const POP = {
     const w = S.own?.owners[id]; if (!w) return { title: "Owner not found", html: "" };
     const it = { kind: "owner", title: "Who owns: " + w.name, route: "owner/" + id };
     const outs = w.outlets.map(o => S.ownByOutlet[o]?.outlet || o);
-    return { title: w.name, html: `<p class="kicker">Who Owns Your News · ${esc(w.type)} · HQ ${esc(w.hq)}${w.ticker ? " · " + esc(w.ticker) : ""}</p>
+    return { title: w.name, html: `<p class="kicker">Masters of the Press · ${esc(w.type)} · HQ ${esc(w.hq)}${w.ticker ? " · " + esc(w.ticker) : ""}</p>
       ${outs.length ? `<p><b>Tracked outlets it owns (${outs.length}):</b> ${outs.map(esc).join(", ")}</p>` : `<p><b>Platform or station group</b> (not a tracked outlet, but it carries news to millions of Americans).</p>`}
       <div class="cld"><h3>Who controls it</h3><p>${esc(w.control)}</p></div>
       ${w.people.length ? `<h3>Controlling people</h3><ul class="plist">${w.people.map(p => `<li class="pl">${face(p.name, 48)}<div><b>${esc(p.name)}</b>: ${esc(p.note)}<br>${faceCredit(p.name)}</div></li>`).join("")}</ul><p class="src">Private individuals: no personal contact details are listed. Use the company channel below.</p>` : ""}
@@ -369,27 +366,27 @@ const POP = {
 
   item(id) {
     const m = S.matches.find(x => x.id === id);
-    if (!m) return { title: "Battle report not found", html: `<p class="notice">This battle report has rolled off the 14-day window, or the link is wrong.</p>` };
+    if (!m) return { title: "Arena report not found", html: `<p class="notice">This arena report has rolled off the 14-day window, or the link is wrong.</p>` };
     const it = { ...m, kind: "match", route: "item/" + m.id };
     const g0 = m.goal_ids.map(goalMap)[0], a0 = m.area_ids.map(areaMap)[0];
     const themes = [...new Set(m.goal_ids.flatMap(id => goalMap(id).themes))];
     const hids = [...new Set([...m.goal_ids.flatMap(id => goalMap(id).history), ...m.area_ids.flatMap(id => areaMap(id).history)])].slice(0, 4);
     const o = S.outletById[m.outlet_id];
-    return { title: m.title, html: `<p class="kicker">Battle Report · ${esc(m.outlet)} · ${esc(fmtET(m.time))}</p>
+    return { title: m.title, html: `<p class="kicker">Arena Report · ${esc(m.outlet)} · ${esc(fmtET(m.time))}</p>
       <p><a class="btn btn-ghost" href="${esc(m.url)}" ${NEWTAB}>Read the article at ${esc(m.outlet)} ↗</a></p>
       <div>${goalChips(m)}</div><p class="terms">Matched terms: ${esc(m.terms.join(", "))} · <i>related coverage (keyword match), not an accusation</i></p>
       ${clauseBlock(itemClauses(m))}${whereLeads(themes, hids)}
-      <h3>⚑ Return Fire: answer ${esc(m.outlet)}</h3>${actBar(it, { rebutHTML: outletRebut(o, m), clauses: itemClauses(m) })}` };
+      <h3>⚑ Answer ${esc(m.outlet)}</h3>${actBar(it, { rebutHTML: outletRebut(o, m), clauses: itemClauses(m) })}` };
   },
   goal(id) {
     const g = S.goalById[id]; if (!g) return { title: "Objective not found", html: "" };
     const gm = goalMap(id), list = S.matches.filter(m => m.goal_ids.includes(id));
     const it = { ...g, kind: "goal", route: "goal/" + g.id };
-    return { title: g.title, html: `<p class="kicker">Enemy Objective · <span class="tag party-${g.party}">${g.party}</span> <span class="tag">${esc(g.category)}</span></p>
+    return { title: g.title, html: `<p class="kicker">Stated Objective · <span class="tag party-${g.party}">${g.party}</span> <span class="tag">${esc(g.category)}</span></p>
       <p>${esc(g.description)}</p><blockquote class="quote">"${esc(g.quote)}"</blockquote>
       <p class="src">In their own words: <a href="${esc(g.citation.url)}" ${NEWTAB}>${esc(g.citation.title)}</a> (${esc(g.citation.publisher)})</p>
       ${clauseBlock(gm.clauses, 4)}${whereLeads(gm.themes, gm.history)}
-      <h3>Expose It: related coverage (${list.length})</h3><ul class="mini">${list.slice(0, 12).map(m => `<li><button class="linklike" data-open="item/${m.id}">${esc(m.title)}</button> <span class="meta">${esc(m.outlet)}, ${esc(fmtET(m.time))}</span></li>`).join("") || "<li>No matched headlines yet.</li>"}</ul>
+      <h3>Bring It to Light: related coverage (${list.length})</h3><ul class="mini">${list.slice(0, 12).map(m => `<li><button class="linklike" data-open="item/${m.id}">${esc(m.title)}</button> <span class="meta">${esc(m.outlet)}, ${esc(fmtET(m.time))}</span></li>`).join("") || "<li>No matched headlines yet.</li>"}</ul>
       ${actBar(it, { clauses: gm.clauses })}` };
   },
   history(id) {
@@ -403,9 +400,9 @@ const POP = {
       ${h.leads?.length ? `<h3>Leads on X (not proof)</h3><ul>${h.leads.map(s => `<li>[lead] <a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a> <span class="meta">A post that points to the record. It is not evidence.</span></li>`).join("")}</ul>` : ""}
       ${h.counter?.length ? `<h3>The other side / dispute</h3><ul>${h.counter.map(s => `<li><a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a></li>`).join("")}</ul>` : ""}
       ${intel ? peopleBlock(peopleIn(h.title + " " + h.summary), true) : ""}
-      ${intel ? `<p class="src">${esc(S.intel.statement)} See also <a href="#ownership">Who Owns Your News</a>.</p>` : ""}
+      ${intel ? `<p class="src">${esc(S.intel.statement)} See also <a href="#ownership">Masters of the Press</a>.</p>` : ""}
       ${clauseBlock(h.clauses, 3).replace("Constitutional Line of Defense", "The American parallel: the clause that stands in the way")}
-      ${intel ? "" : `<h3>Related Enemy Objectives</h3>`}<div>${h.goals.map(gid => S.goalById[gid]).filter(Boolean).map(g => `<button class="tag party-${g.party}" data-open="goal/${g.id}">${g.party}: ${esc(g.title)}</button>`).join("") || "<span class='meta'>None mapped.</span>"}</div>
+      ${intel ? "" : `<h3>Related Stated Objectives</h3>`}<div>${h.goals.map(gid => S.goalById[gid]).filter(Boolean).map(g => `<button class="tag party-${g.party}" data-open="goal/${g.id}">${g.party}: ${esc(g.title)}</button>`).join("") || "<span class='meta'>None mapped.</span>"}</div>
       ${actBar(it, { clauses: h.clauses })}` };
   },
   clause(id) {
@@ -418,9 +415,9 @@ const POP = {
     const it = { ...c, kind: "clause", title: c.name, route: "clause/" + c.id };
     return { title: c.name, html: `<p class="kicker">Defend the Constitution</p><blockquote class="quote">"${esc(c.text)}"</blockquote>
       <p class="src">Text: <a href="${esc(c.source_url)}" ${NEWTAB}>National Archives transcription</a> · <a href="${esc(c.also)}" ${NEWTAB}>Constitution Annotated (Congress.gov)</a></p>
-      <h3>Enemy Objectives that press on this clause (${goals.length})</h3><div>${goals.map(g => `<button class="tag party-${g.party}" data-open="goal/${g.id}">${g.party}: ${esc(g.title)}</button>`).join("")}${areas.map(a => `<a class="tag area" href="#dm-${a.id}">${esc(a.name)}</a>`).join("")}</div>
+      <h3>Stated objectives that press on this clause (${goals.length})</h3><div>${goals.map(g => `<button class="tag party-${g.party}" data-open="goal/${g.id}">${g.party}: ${esc(g.title)}</button>`).join("")}${areas.map(a => `<a class="tag area" href="#dm-${a.id}">${esc(a.name)}</a>`).join("")}</div>
       <h3>History's Warning</h3><div class="hchips">${histChips(hs.map(h => h.id))}</div>
-      <h3>Latest related battle reports</h3><ul class="mini">${stories.map(m => `<li><button class="linklike" data-open="item/${m.id}">${esc(m.title)}</button> <span class="meta">${esc(m.outlet)}</span></li>`).join("") || "<li>None yet.</li>"}</ul>
+      <h3>Latest related arena reports</h3><ul class="mini">${stories.map(m => `<li><button class="linklike" data-open="item/${m.id}">${esc(m.title)}</button> <span class="meta">${esc(m.outlet)}</span></li>`).join("") || "<li>None yet.</li>"}</ul>
       <p class="src">The mapping of goals and stories to clauses is the site's analysis.</p>${actBar(it, { clauses: [id] })}` };
   },
   blackout(arg) {
@@ -481,7 +478,7 @@ function openPop(route, push = true, replaceTop = false) {
   if (!stack.length) lastFocus = document.activeElement;
   if (replaceTop && stack.length) stack[stack.length - 1] = route; else if (push || !stack.length) stack.push(route); else stack[stack.length - 1] = route;
   $("#modal-title").textContent = title;
-  $("#modal-body").innerHTML = html + `<div class="seal-pop">${truthSeal(srcCount(html.replace(/href="https:\/\/[^"]*(intent|sharer|submit|sharing)[^"]*"/g, "")))}</div>`;
+  $("#modal-body").innerHTML = html + (html.includes('class="malf') ? "" : malfForRoute(route)) + `<div class="seal-pop">${truthSeal(srcCount(html.replace(/href="https:\/\/[^"]*(intent|sharer|submit|sharing)[^"]*"/g, "")))}</div>`;
   $("#modal-back").hidden = stack.length < 2;
   const m = $("#modal"); m.hidden = false; document.body.classList.add("modal-open");
   $(".modal-card").scrollTop = 0;
@@ -531,19 +528,19 @@ function card(m) {
     <div>${goalChips(m)}</div>
     ${cl ? `<p class="cl-mini">★ Line of Defense: <button class="linklike" data-open="clause/${cl.id}">${esc(cl.name)}</button></p>` : ""}
     <div class="terms">Matched: ${esc(m.terms.slice(0, 6).join(", "))} · <i>keyword-based related coverage</i> · <a href="${esc(m.url)}" ${NEWTAB}>Source ↗</a></div>
-    ${actBar(it, { compact: true })}</article>`;
+    ${malfFor("match", m)}${actBar(it, { compact: true })}</article>`;
 }
 function recordCard(r) {
   const it = { ...r, kind: "record", route: "record/" + r.id };
   const thumb = r.images?.length ? `<img class="thumb" src="${esc(S.imgs[r.images[0]]?.file)}" alt="Record excerpt: ${esc(r.title)}">` : r.previews?.length ? `<a class="thumb pv" href="${esc(r.previews[0].url)}" ${NEWTAB}>${esc(r.previews[0].outlet)}<br><small>View at outlet ↗</small></a>` : "";
   return `<article class="card rec">${thumb}<div><div class="meta"><b>${esc(r.jurisdiction)}</b> · ${esc(r.date)} · <span class="tag">${esc(r.classification.split("(")[0])}</span></div>
-    <h3><button class="linklike h" data-open="record/${r.id}">${esc(r.title)}</button></h3><p class="said-mini"><b>Record says:</b> ${esc(r.record_said)}</p>${actBar(it, { compact: true })}</div></article>`;
+    <h3><button class="linklike h" data-open="record/${r.id}">${esc(r.title)}</button></h3><p class="said-mini"><b>Record says:</b> ${esc(r.record_said)}</p>${malfFor("record", r)}${actBar(it, { compact: true })}</div></article>`;
 }
 function boCard(rep, s) {
   const it = { ...s, kind: "blackout", title: s.headline, route: `blackout/${rep.date}/${s.id}` };
   return `<article class="card bo ${S.newBo.has(s.id) ? "is-new" : ""}"><div class="meta">${S.newBo.has(s.id) ? '<span class="new-tag">NEW</span> ' : ""}<b>${s.n_covered} outlets covered it</b> · <b class="red">not found in ${s.n_not_found} major feeds</b> · first report ${esc(fmtET(s.first_report))}</div>
     <h3><button class="linklike h" data-open="blackout/${rep.date}/${s.id}">${esc(s.headline)}</button></h3>
-    <p class="meta">Not found in: ${s.not_found.filter(n => n.status === "not found").slice(0, 8).map(n => esc(n.outlet)).join(", ")}${s.n_not_found > 8 ? "…" : ""}</p>${(() => { const g = ownersOf(s.not_found.filter(n => n.status === "not found").map(n => n.outlet_id)); return g.length ? `<p class="meta">Owners of the outlets that skipped it: ${g.slice(0, 6).map(x => `<button class="owner-badge ${x.o.foreign ? "foreign" : ""}" data-open="owner/${esc(x.o.owner_id)}">${esc(S.own.owners[x.o.owner_id].name.split(" (")[0])} (${x.outlets.length})</button>`).join(" ")}</p>` : ""; })()}${actBar(it, { compact: true, rebut: false })}</article>`;
+    <p class="meta">Not found in: ${s.not_found.filter(n => n.status === "not found").slice(0, 8).map(n => esc(n.outlet)).join(", ")}${s.n_not_found > 8 ? "…" : ""}</p>${(() => { const g = ownersOf(s.not_found.filter(n => n.status === "not found").map(n => n.outlet_id)); return g.length ? `<p class="meta">Owners of the outlets that skipped it: ${g.slice(0, 6).map(x => `<button class="owner-badge ${x.o.foreign ? "foreign" : ""}" data-open="owner/${esc(x.o.owner_id)}">${esc(S.own.owners[x.o.owner_id].name.split(" (")[0])} (${x.outlets.length})</button>`).join(" ")}</p>` : ""; })()}${malfFor("blackout", s)}${actBar(it, { compact: true, rebut: false })}</article>`;
 }
 
 /* ---------- sections (one scrolling page) ---------- */
@@ -571,7 +568,7 @@ function filterBar() {
     <label>Date <select data-f="days">${opt(1, "Last 24 hours", F.days)}${opt(3, "Last 3 days", F.days)}${opt(7, "Last 7 days", F.days)}${opt(14, "Last 14 days", F.days)}${opt(0, "All", F.days)}</select></label>
     <label>Search <input type="search" data-f="q" value="${esc(F.q)}" placeholder="headline or outlet"></label></div>`;
 }
-function feedHTML() { const list = filtered(F); return (list.slice(0, F.limit).map(card).join("") || `<p class="empty">No matched headlines for these filters.</p>`) + (list.length > F.limit ? `<button class="btn btn-ghost more" data-more>Load more (${list.length - F.limit} more)</button>` : ""); }
+function feedHTML() { const list = filtered(F); return (list.slice(0, F.limit).map(card).join("") || `<p class="empty">The arena is quiet for these filters. No matched headlines yet.</p>`) + (list.length > F.limit ? `<button class="btn btn-ghost more" data-more>Load more (${list.length - F.limit} more)</button>` : ""); }
 const goalCount = (id, days = 7) => { const since = Date.now() - days * DAY; return S.matches.filter(m => m.goal_ids.includes(id) && new Date(m.time) >= since).length; };
 
 function missionPick() {
@@ -595,7 +592,7 @@ function renderMission() {
 const JFK_PDF = "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf";
 function jfkMission() {
   const letter = `Dear Representative / Senator,\n\nI am a constituent. On Nov. 30, 2026 the House Oversight Task Force on the Declassification of Federal Secrets published "What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176." Its Chapter 7 makes seven recommendations. I ask you to act on these four:\n\n1) Rebuke the CIA for the conduct of its personnel related to President Kennedy's assassination, including false statements about Oswald to the Warren Commission, the HSCA and the ARRB, and the destruction of assassination-related records.\n\n3) Demand the immediate and complete declassification of the twelve-volume Cram study of James Angleton's tenure as Counterintelligence Chief.\n\n5) Mandate a GAO audit of the National Archives' Custodial Tracking System for JFK records, to verify which records the ARRB ordered released remain withheld.\n\n7) Make clear that the Archivist cannot declare the JFK Records Collection complete until the deficiencies the report identifies are fixed.\n\nThe report says the evidence "does not establish that Joannides or the CIA knew in advance of a plot." I am asking for records and accountability, nothing more.\n\nReport: ${JFK_PDF}\nSummary page: ${permalink("history/jfk-latest-house-2026")}\n\nPlease tell me where you stand.\n\nRespectfully,\n[Your name]\n[Street address, City, State ZIP: congressional offices use this to confirm you are a constituent]`;
-  return `<div class="act-box jfk-mission"><div class="kicker">Today's Mission · Hold Them Accountable</div><div class="pfaces">${["Anna Paulina Luna", "James Comer", "John Ratcliffe", "Tulsi Gabbard"].map(n => `<figure class="pf">${face(n, 52)}<figcaption><b>${esc(n)}</b>${faceCredit(n)}</figcaption></figure>`).join("")}</div><h3>Ask your representatives to act on the House JFK report: recommendations 1, 3, 5 and 7</h3>
+  return `<div class="act-box jfk-mission"><div class="kicker">Today's Mission · Honor the Record</div><div class="pfaces">${["Anna Paulina Luna", "James Comer", "John Ratcliffe", "Tulsi Gabbard"].map(n => `<figure class="pf">${face(n, 52)}<figcaption><b>${esc(n)}</b>${faceCredit(n)}</figcaption></figure>`).join("")}</div><h3>Ask your representatives to act on the House JFK report: recommendations 1, 3, 5 and 7</h3>
     <p>Use only your representatives' official contact pages. Congressional offices take messages through their official web forms, so copy the letter and paste it there.</p>
     <p><a class="btn btn-red" href="${HOUSE}" ${NEWTAB} data-act="reps" data-check="reps">1 · Find your House member</a> <a class="btn btn-navy" href="${SENATE}" ${NEWTAB} data-act="reps" data-check="reps">2 · Contact your Senators</a> <a class="btn btn-ghost" href="https://oversight.house.gov/contact/" ${NEWTAB} data-act="reps">House Oversight Committee (official)</a> <a class="btn btn-ghost" href="${JFK_PDF}" ${NEWTAB}>Read Chapter 7 (PDF) ↗</a></p>
     ${["rep-luna", "rep-comer", "house-oversight", "congress-find"].map(k => contactRow(S.cc?.cards?.[k])).join("")}
@@ -620,14 +617,14 @@ function researchBlock(h) {
 function statusTag(st) { return `<span class="status s-${esc(st.toLowerCase())}">${esc(st)}</span>`; }
 function intelSection() {
   const I = S.intel; if (!I) return "";
-  const li = (e) => `<li><span class="yr">${esc(e.years)}</span>${statusTag(e.status)}${e.opinion ? ' <span class="status s-opinion">OPINION</span>' : ""} <button class="linklike" data-open="history/${esc(e.id)}"><b>${esc(e.title)}</b></button>${truthSeal(e.sources.length + (e.counter || []).length)}</li>`;
+  const li = (e) => `<li><span class="yr">${esc(e.years)}</span>${statusTag(e.status)}${e.opinion ? ' <span class="status s-opinion">OPINION</span>' : ""} <button class="linklike" data-open="history/${esc(e.id)}"><b>${esc(e.title)}</b></button>${malfFor("history", e)}${truthSeal(e.sources.length + (e.counter || []).length)}</li>`;
   const press = I.events.filter(e => e.block === "press").sort((a, b) => a.year - b.year);
   const L = I.events.find(e => e.id === I.latest);
   const jfk = I.events.filter(e => e.block === "jfk" && !e.proven && e.status !== "UNPROVEN").sort((a, b) => a.year - b.year);
   const proven = I.events.filter(e => e.proven && e.id !== I.latest);
   const unp = I.events.filter(e => e.status === "UNPROVEN" && e.block === "jfk");
   return sec("intel-press", "Intelligence & the Press", "Know the record: intelligence agencies and the American press",
-    `${esc(I.statement)} Every entry is labeled: ${Object.entries(I.legend).map(([k, v]) => `${statusTag(k)} ${esc(v)}`).join(" · ")}. Defended by the <button class="linklike" data-open="clause/am1-speech">First Amendment (freedom of the press)</button>. See also <a href="#ownership">Who Owns Your News</a>.`,
+    `${esc(I.statement)} Every entry is labeled: ${Object.entries(I.legend).map(([k, v]) => `${statusTag(k)} ${esc(v)}`).join(" · ")}. Defended by the <button class="linklike" data-open="clause/am1-speech">First Amendment (freedom of the press)</button>. See also <a href="#ownership">Masters of the Press</a>.`,
     `<h3>The record, 1950 to 1996</h3><ol class="timeline">${press.map(li).join("")}</ol>
      ${L ? `<div class="latest"><span class="latest-tag">LATEST · ${esc(L.years)}</span> ${statusTag(L.status)}<h3><button class="linklike" data-open="history/${esc(L.id)}">${esc(L.title.replace("LATEST: ", ""))}</button></h3><p>${esc(L.summary)}</p><p><button class="btn btn-red" data-open="history/${esc(L.id)}">ACT NOW: Back the report and full release →</button> <a class="btn btn-navy" href="${HOUSE}" ${NEWTAB} data-act="reps" data-check="reps">Contact your Rep</a> <a class="btn btn-navy" href="${SENATE}" ${NEWTAB} data-act="reps" data-check="reps">Contact your Senators</a></p>${truthSeal(L.sources.length)}</div>` : ""}
      <h3>The Kennedy assassination: what the investigations found</h3><ol class="timeline">${jfk.map(li).join("")}</ol>
@@ -636,17 +633,34 @@ function intelSection() {
      <h3>Not proven</h3><ol class="timeline">${unp.map(li).join("")}</ol>
      ${actBar({ kind: "history", title: I.title, country: "United States", years: "1950–2025", cost: I.proven_line, route: "" }, { compact: true, rebut: false })}`);
 }
+function caseStrip(c) {
+  const g = {}; (c.timeline || []).filter(r => r.first).forEach(r => { const k = r.days_after || 0; (g[k] ||= { loc: [], nat: [] })[r.scope === "local" ? "loc" : "nat"].push(rowName(r).replace(/ \(.*\)$/, "")); });
+  return Object.keys(g).map(Number).sort((a, b) => a - b).map(d => { const x = g[d]; const label = d === 0 ? "Same night" : `Day ${d}`; const who = [...(d === 0 ? x.loc.slice(0, 3) : []), ...x.nat].slice(0, 5).join(", "); return who ? `<li><b>${label}:</b> ${esc(who)}</li>` : ""; }).filter(Boolean).slice(0, 9).join("");
+}
 function caseHero() {
-  const c = S.cases?.[0]; if (!c) return "";
+  const c = S.cases?.find(x => x.id === "iryna-zarutska") || S.cases?.[0]; if (!c) return "";
   const nat = c.timeline.filter(r => r.scope === "national" && r.days_after != null); const late = nat.filter(r => r.days_after >= 14).length;
-  return `<section class="sec case-hero" id="flagship"><div class="kicker">Flagship case · What They Didn't Tell You</div><div class="memorial">${portrait("Iryna Zarutska", 200)}<div><h2 class="sec-h">${esc(c.title)}</h2>
-    <p class="big">Iryna Zarutska, 23, a Ukrainian refugee, was killed on Charlotte's light rail on Aug. 22, 2025. Local outlets reported it the same night. ${late} of ${nat.length} national outlets we checked first ran it 14 or more days later.</p>
-    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">See the coverage timeline →</button> <a class="btn btn-navy" href="https://x.com/intent/post?text=${enc(shareText({ kind: "case", title: c.title }))}&url=${enc(permalink("case/" + c.id))}" ${NEWTAB} data-act="share" data-check="share">Share her story on X</a> ${donateBtn()}</p></div></div></section>`;
+  const it = { kind: "case", title: c.title, route: "case/" + c.id, c };
+  return `<section class="sec case-hero flag-top" id="flagship"><div class="kicker">Flagship case · What They Didn't Tell You</div><div class="memorial">${portrait("Iryna Zarutska", 200)}<div><h2 class="sec-h">Iryna Zarutska, 23</h2>
+    <p class="big">A Ukrainian refugee who fled war, killed on Charlotte's light rail on Aug. 22, 2025. Local outlets reported it the same night. ${late} of ${nat.length} national outlets we checked first ran it 14 or more days later.</p>
+    <ol class="strip">${caseStrip(c)}</ol>
+    <p class="src">First-found dates from Google News site searches; every date is in the full case file. Nothing graphic is shown.</p>
+    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${truthSeal((c.facts || []).length)}</section>`;
+}
+function caseCard2() {
+  const c = S.cases?.find(x => x.id === "jacky-liang"); if (!c) return "";
+  const nat = c.timeline.filter(r => r.scope === "national"); const th = c.late_after || 3; const late = nat.filter(r => r.first && r.days_after >= th).length; const none = nat.filter(r => !r.first).length;
+  const it = { kind: "case", title: c.title, route: "case/" + c.id, c };
+  return `<section class="sec case-hero flag-2" id="flagship-2"><div class="kicker">Second flagship case · What They Didn't Tell You</div><div class="memorial">${portrait(c.person, 150)}<div><h2 class="sec-h">Jacky Jie Cai Liang, 42</h2>
+    <p class="big">${esc(c.hero)} Of ${nat.length} national outlets we checked, ${late} first ran it ${th}+ days after the first report and ${none} had no item found.</p>
+    <ol class="strip">${caseStrip(c)}</ol>
+    <p class="src">No family-released photo has been published for reuse, so initials are shown. The suspects are minors and are not named or pictured. Suspects' race: not reported by police, the DA or the outlets checked.</p>
+    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${truthSeal((c.facts || []).length)}</section>`;
 }
 function ownHero() {
   const O = S.own; if (!O) return ""; const st = O.stats;
   const big = st.controllers.slice(0, 3);
-  return `<section class="sec own-hero" id="own-hero"><div class="kicker">Who Owns Your News</div><h2 class="sec-h">Follow the money behind the headlines</h2>
+  return `<section class="sec own-hero" id="own-hero"><div class="kicker">Masters of the Press</div><h2 class="sec-h">Follow the money behind the headlines</h2>
     <div class="stats">
       <div class="stat"><b>${st.tv_news_networks.parents.length}</b><span>companies own all ${st.tv_news_networks.networks.length} national TV news networks we track</span></div>
       <div class="stat"><b>${st.top8_share}</b><span>of ${st.tracked_outlets} tracked outlets belong to just 8 owners</span></div>
@@ -661,7 +675,7 @@ function ownSection() {
   const O = S.own; if (!O) return "";
   const rows = O.outlets.slice().sort((a, b) => (a.controller || a.owner).localeCompare(b.controller || b.owner)).map(o => `<tr data-own="${esc((o.outlet + " " + o.parent + " " + o.owner + " " + (o.controller || "")).toLowerCase())}"><td><b>${esc(o.outlet)}</b></td><td>${esc(o.parent)}</td><td><button class="linklike" data-open="owner/${esc(o.owner_id)}">${esc(o.owner)}</button>${o.controller && o.controller !== o.owner ? `<br><span class="src">Control: ${esc(o.controller)}</span>` : ""}</td><td>${o.foreign ? '<b class="red">⚑ documented</b>' : "—"}</td></tr>`).join("");
   const plats = Object.values(O.owners).filter(w => w.platform);
-  return sec("ownership", "Who Owns Your News", "Know who owns the outlet before you trust the outlet",
+  return sec("ownership", "Masters of the Press", "Know who owns the outlet before you trust the outlet",
     `Every outlet we track, traced to its parent company and the people or funds that control it. Each claim links its source (SEC filings, FCC rulings, company releases, major-outlet reporting). ${esc(O.method)} Last rebuilt ${esc(fmtET(O.last_updated))}.`,
     `<h3>The roll-up: who really controls several outlets at once</h3><ul class="mini">${O.stats.controllers.filter(c => c.outlets.length > 1).map(c => `<li><b>${esc(c.controller)}</b>: ${c.outlets.map(o => esc(S.ownByOutlet[o].outlet)).join(", ")}</li>`).join("")}</ul>
      <h3>Platforms and station groups that carry the news</h3><div class="hchips">${plats.map(w => `<button class="hchip" data-open="owner/${esc(w.id)}"><b>${esc(w.name)}</b><span>${w.foreign.length ? "⚑ foreign stake documented" : esc(w.type)}</span></button>`).join("")}</div>
@@ -674,39 +688,39 @@ function renderAll() {
   const wk = (p) => S.matches.filter(m => new Date(m.time) >= Date.now() - 7 * DAY && m.goal_ids.some(id => S.goalById[id]?.party === p)).length;
   const D = S.demo; const bo = S.bo;
   const html = [
-    `<section class="hero" id="war-room"><div class="kicker">War Room</div><h1>The battle for America is being fought in the headlines. Stand your ground.</h1>
-      <p>We track the stated objectives of the <b>Chinese Communist Party</b> and the <b>Communist Party USA</b> in their own words. We match them every 15 minutes against what America's newsrooms publish, and measure them against the <b>U.S. Constitution</b>. Then you act.</p>
+    caseHero(), caseCard2(),
+    `<section class="hero" id="war-room"><div class="kicker">The Arena of Truth</div><h1>What we do here echoes in history. Stand and be counted, citizen.</h1>
+      <p>We track the stated objectives of the <b>Chinese Communist Party</b> and the <b>Communist Party USA</b> in their own words. We match them every 15 minutes against what America's newsrooms publish, and measure them against the <b>U.S. Constitution</b>. Then you take your stand. <b>Strength and Honor. Truth and Liberty.</b></p>
       <div class="stats"><div class="stat"><b>${S.goals.filter(g => g.party === "CCP").length}</b><span>CCP objectives</span></div><div class="stat"><b>${S.goals.filter(g => g.party === "CPUSA").length}</b><span>CPUSA objectives</span></div>
       <div class="stat"><b>${wk("CCP")}</b><span>CCP-related headlines, 7 days</span></div><div class="stat"><b>${wk("CPUSA")}</b><span>CPUSA-related headlines, 7 days</span></div>
       <div class="stat"><b>${bo ? bo.stories.filter(s => s.n_not_found).length : 0}</b><span>Buried stories today</span></div><div class="stat"><b>${S.outlets.length}</b><span>Outlets monitored</span></div></div>
-      ${liveStrip("hero")}<p><a class="btn btn-red btn-big" href="#action-center">Take Today's Actions →</a> ${donateBtn(true)}</p></section>`,
+      ${liveStrip("hero")}<p><a class="btn btn-red btn-big" href="#action-center">Take Today's Stand →</a> ${donateBtn(true)}</p></section>`,
     scorecardSection(),
-    caseHero(),
     ownHero(),
-    sec("action-center", "Action Center", "Join the Fight: today's checklist", "Five lawful actions. Tick them off as you go.", `<div class="ac"><div id="checklist" class="checklist"></div><div id="tally" class="tally"></div></div>${jfkMission()}`),
-    sec("blackout", "Blackout Report", "What They Didn't Tell You Today", bo ? `${liveStrip("bo")}Report of ${esc(bo.date)}, generated ${esc(fmtET(bo.generated))}. ${esc(bo.method)}` : "No report yet.",
+    sec("action-center", "The Citizen's Duty", "Take Your Stand: today's checklist", "Five lawful acts of citizenship. Honor each one, and tick it off.", `<div class="ac"><div id="checklist" class="checklist"></div><div id="tally" class="tally"></div></div>${jfkMission()}`),
+    sec("blackout", "The Buried Report", "What They Didn't Tell You Today", bo ? `${liveStrip("bo")}Report of ${esc(bo.date)}, generated ${esc(fmtET(bo.generated))}. ${esc(bo.method)}` : "The Buried Report is being prepared. Check back at the next 15-minute mark.",
       `${bo ? bo.stories.map(s => boCard(bo, s)).join("") : ""}<p><label>Archive: <select id="bo-archive">${(S.boIndex.dates || []).map(d => `<option ${bo && d === bo.date ? "selected" : ""}>${esc(d)}</option>`).join("")}</select></label> <span class="src">Corrections: if an outlet did cover a story, it is moved to "covered" via data/blackout_overrides.json.</span></p>`),
-    sec("front-lines", "Front Lines", "Expose It: live battle reports", `Headlines from ${S.outlets.length} US outlets matched to stated party objectives and demoralization fronts. Keyword-based related coverage, never an accusation.`, filterBar() + `<div id="feed">${feedHTML()}</div>`),
-    sec("objectives", "Enemy Objectives", "Know their goals, in their own words", "Every objective is quoted from the party's own published documents. Open one for its Constitutional Line of Defense, where it leads, and the coverage.",
+    sec("front-lines", "The Forum", "Bring It to Light: live reports from the arena", `Headlines from ${S.outlets.length} US outlets matched to stated party objectives and demoralization fronts. Keyword-based related coverage, never an accusation.`, filterBar() + `<div id="feed">${feedHTML()}</div>`),
+    sec("objectives", "Their Stated Aims", "Know their goals, in their own words", "Every objective is quoted from the party's own published documents. Open one for its Constitutional Line of Defense, where it leads, and the coverage.",
       ["CCP", "CPUSA"].map(p => `<h3>${p === "CCP" ? "Chinese Communist Party (CCP)" : "Communist Party USA (CPUSA)"}</h3><div class="grid">${S.goals.filter(g => g.party === p).map(g => `<div class="goal ${p}"><div><span class="tag party-${p}">${p}</span><span class="tag">${esc(g.category)}</span></div><h4><button class="linklike" data-open="goal/${g.id}">${esc(g.title)}</button></h4><div class="meta"><span class="count">${goalCount(g.id)}</span> headlines in 7 days · ${goalMap(g.id).clauses.length} clauses at stake</div>${truthSeal(srcCount(g))}</div>`).join("")}</div>`).join("")),
-    sec("constitution", "Constitution", "Defend the Constitution", "Our backbone. Each provision below is quoted exactly from the National Archives. Click a clause to see every objective, story and historical example mapped to it (the mapping is the site's analysis).",
+    sec("constitution", "Shield of the Republic", "Defend the Constitution", "Our backbone. Each provision below is quoted exactly from the National Archives. Click a clause to see every objective, story and historical example mapped to it (the mapping is the site's analysis).",
       `<div class="grid">${S.con.provisions.map(c => { const n = Object.values(S.con.goal_map).filter(v => v.clauses.includes(c.id)).length; return `<div class="clause"><h4><button class="linklike" data-open="clause/${c.id}">${esc(c.name)}</button></h4><p>"${esc(c.text.length > 160 ? c.text.slice(0, 160) + "…" : c.text)}"</p><p class="meta">${n} objectives mapped</p></div>`; }).join("")}</div>`),
     sec("history", "History's Warning", "Learn what happened when these goals were won", "Documented history, each example linked to reputable sources. Click any event for the full briefing.",
       `<ol class="timeline">${S.hist.events.map(h => `<li><span class="yr">${esc(h.years)}</span><button class="linklike" data-open="history/${h.id}"><b>${esc(h.title)}</b></button> <span class="meta">${esc(h.country)}</span><br><span class="src">${h.sources.map(s => `<a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label.split(":")[0])}</a>`).join(" · ")} · clauses: ${h.clauses.map(c => `<button class="linklike" data-open="clause/${c}">${esc(S.clauseById[c]?.name.split("(")[0] || c)}</button>`).join(", ")} · ${h.goals.length} related objectives</span>${truthSeal(h.sources.length)}</li>`).join("")}</ol>`),
-    sec("records", "Records Integrity Watch", "Hold Them Accountable: race misrecorded in official records", `Documented cases only (official audits, corrections, court or released records, or credible investigative reporting). ${S.rec.cases.length} verified cases plus ${S.rec.systemic.length} systemic cause. Agencies are named; individuals are not. New leads are queued for review, never auto-published.`,
+    sec("records", "Guardians of the Record", "Honor the Record: race misrecorded in official records", `Documented cases only (official audits, corrections, court or released records, or credible investigative reporting). ${S.rec.cases.length} verified cases plus ${S.rec.systemic.length} systemic cause. Agencies are named; individuals are not. New leads are queued for review, never auto-published.`,
       [...S.rec.systemic, ...S.rec.cases].map(recordCard).join("")),
     ownSection(),
     intelSection(),
-    sec("demoralization", "Demoralization Campaign", "Recognize the playbook", esc(D.framework.attribution) + " " + D.framework.sources.map(s => `<a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a>`).join(" · "),
+    sec("demoralization", "Guard the Will of the People", "Recognize the playbook", esc(D.framework.attribution) + " " + D.framework.sources.map(s => `<a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a>`).join(" · "),
       `<div class="grid">${D.framework.stages.map((s, i) => `<div class="stage"><div class="kicker" style="color:#ffb3bd">Stage ${i + 1} · ${esc(s.duration)}</div><h3>${esc(s.name)}</h3><p>${esc(s.summary)}</p><q>${esc(s.quote)}</q> <a class="src" style="color:#cfd8ea" href="${esc(s.source)}" ${NEWTAB}>[transcript]</a></div>`).join("")}</div>
       ${D.areas.map(a => `<div class="area" id="dm-${a.id}"><h3>${esc(a.name)}</h3><p><b>Bezmenov:</b> ${esc(a.bezmenov)} <span class="src">(<a href="${esc(a.bezmenov_source)}" ${NEWTAB}>source</a>)</span></p>
         ${clauseBlock(areaMap(a.id).clauses, 2)}${a.data.map((p, j) => `<div class="datapoint"><button class="linklike" data-open="data/${a.id}-${j}"><b>${esc(p.stat)}</b></button><br><span class="src">Source: <a href="${esc(p.url)}" ${NEWTAB}>${esc(p.source)}</a></span>${actBar({ kind: "data", area: a.name, stat: p.stat, source: p.source, title: p.stat, route: "data/" + a.id + "-" + j }, { compact: true, rebut: false })}</div>`).join("")}
         <p><button class="btn btn-ghost" data-area="${a.id}">See coverage on this front ↑</button></p></div>`).join("")}
       <p class="notice">The site's own analysis through Bezmenov's lens. Data are public statistics, including counter-trends. None of this claims any outlet, journalist or person is a foreign agent.</p>`),
-    sec("return-fire", "Return Fire Directory", "Rebut the outlet: know who to contact", `Official, published business contacts for ${S.outlets.length} US news outlets, each with the page where it is published. Engage forcefully and lawfully.`,
+    sec("return-fire", "Hall of Contacts", "Summon the Press: know who to contact", `Official, published business contacts for ${S.outlets.length} US news outlets, each with the page where it is published. Engage with courage, honor and the law.`,
       `<div class="filters"><label>Search outlets <input type="search" id="osearch" placeholder="e.g. Times, Fox, Tribune"></label></div><div id="olist">${outletRows("")}</div>`),
-    sec("intel", "Intel", "Check our work: methodology and sources", "", intelHTML()),
-    sec("enlist", "Enlist", "Join the Fight", "", enlistHTML()),
+    sec("intel", "Our Methods", "Check our work: methodology and sources", "", intelHTML()),
+    sec("enlist", "Take Your Stand", "Stand With the Republic", "", enlistHTML()),
   ].join("");
   $("#app").innerHTML = html; renderChecklist(); renderTally(); renderMission();
 }
@@ -735,25 +749,158 @@ function intelHTML() {
 }
 function enlistHTML() {
   const tiers = CFG.DONATE_TIERS || [10, 25, 50, 100]; const nl = CFG.NEWSLETTER_ENDPOINT;
-  return `<p><b>This is a war for America's future, and it is an information war.</b> Every day the War Room tracks the ground the CCP and CPUSA say they want to take. It measures each move against the Constitution and arms every patriot with the facts and official contacts to answer back. Your support keeps it running.</p>
+  return `<p><b>This is a war for America's future, and it is an information war.</b> Every day the Arena of Truth tracks the objectives the CCP and CPUSA say they hold. It measures each move against the Constitution and arms every patriot with the facts and official contacts to answer back. Your support keeps it running.</p>
     <div class="tiers">${tiers.map(t => `<div class="tier">$${t}</div>`).join("")}<div class="tier">Custom</div></div>
     <p>${donateBtn(true)}${CFG.PAYPAL_URL ? ` <a class="btn btn-ghost btn-big" href="${esc(CFG.PAYPAL_URL)}" data-act="donate">Donate with PayPal</a>` : ""} <span class="meta">${CFG.DONATE_URL ? "Secure hosted checkout, where you choose your amount. No card data touches this site." : "The donation link is not live yet."}</span></p>
-    <p><b>Contributions are not tax-deductible.</b></p><h3>Stay in the fight</h3>
-    ${nl ? `<form class="filters" method="POST" action="${esc(nl)}"><label>Email <input type="email" name="email" required placeholder="you@example.com"></label><button class="btn btn-red" type="submit" data-check="signup">Enlist for updates</button></form>`
+    <p><b>Contributions are not tax-deductible.</b></p><h3>Stand with us</h3>
+    ${nl ? `<form class="filters" method="POST" action="${esc(nl)}"><label>Email <input type="email" name="email" required placeholder="you@example.com"></label><button class="btn btn-red" type="submit" data-check="signup">Stand with us: get updates</button></form>`
          : `<div class="notice">Email sign-up turns on when a hosted form endpoint is set (NEWSLETTER_ENDPOINT in config.js). This site never stores emails itself.</div>`}`;
+}
+
+/* ---------- media malfeasance box + one-click share + email/post to all media (generated from the data on every render) ---------- */
+const NT = "No Targets. Just Truth.";
+const trimTo = (s, n) => { s = String(s || "").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s\S*$/, "") + "…" : s; };
+const firstSent = (s, n = 230) => trimTo(String(s || "").split(/(?<=[.!?])\s/)[0], n);
+const srcA = (u, t = "source") => u ? ` <a href="${esc(u)}" ${NEWTAB}>[${esc(t)}]</a>` : "";
+const MALF_METHOD = "Not found means absent from the outlet's RSS/top feeds and a Google News site search. Feeds miss articles, so this records a gap and says nothing about why.";
+function malfWrap(label, parts, method) {
+  const tag = label ? statusTag(label) : "";
+  if (!parts.length) return `<aside class="malf none"><h4>Media malfeasance: what the record shows ${tag}</h4><p>No coverage gap documented yet.</p></aside>`;
+  return `<aside class="malf"><h4>Media malfeasance: what the record shows ${tag}</h4><p>${parts.map(p => `${esc(p.t)}${srcA(p.u)}`).join(" ")}</p>${method ? `<p class="src">${esc(method)}</p>` : ""}</aside>`;
+}
+function caseParts(c) {
+  const rows = c.timeline || []; const nat = rows.filter(r => r.scope === "national"); const th = c.late_after || 14;
+  const late = nat.filter(r => r.first && (r.days_after || 0) >= th); const none = nat.filter(r => !r.first);
+  const loc = rows.filter(r => r.scope === "local" && r.first).sort((a, b) => a.first.localeCompare(b.first))[0];
+  const names = (a, n) => a.slice(0, n).map(r => r.days_after != null ? `${rowName(r)} day ${r.days_after}` : rowName(r)).join(", ") + (a.length > n ? "…" : "");
+  const out = [{ t: `${loc ? `Local outlets reported it first (${rowName(loc)}, ${fmtDay(loc.first)}). ` : ""}Of ${nat.length} national outlets we checked, ${late.length} first ran it ${th}+ days after that${late.length ? ` (${names(late, 5)})` : ""}, and ${none.length} had no item found${none.length ? ` (${none.slice(0, 6).map(rowName).join(", ")}${none.length > 6 ? "…" : ""})` : ""}.`, u: loc?.url }];
+  return (late.length || none.length) ? out : [];
+}
+const rowName = (r) => r.outlet || S.ownByOutlet?.[r.outlet_id]?.outlet || S.outletById?.[r.outlet_id]?.name || r.site || "";
+const fmtDay = (iso) => { try { return new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "America/New_York" }); } catch { return iso; } };
+function boParts(s) {
+  const nf = (s.not_found || []).filter(n => n.status === "not found"); if (!nf.length) return [];
+  const names = nf.slice(0, 6).map(n => n.outlet).join(", ") + (nf.length > 6 ? ", and " + (nf.length - 6) + " more" : "");
+  const u = (s.covered || []).flatMap(c => c.items || []).map(i => i.url).find(x => x && !x.includes("news.google"));
+  const out = [{ t: `Carried by ${s.n_covered} outlets (first report ${fmtET(s.first_report)}); not found in ${nf.length} of ${(s.not_found || []).length} major national feeds we checked: ${names}.`, u }];
+  const cs = (S.cases || []).find(c => c.blackout_id === s.id); if (cs) { const p = caseParts(cs); if (p.length) out.push({ t: p[0].t.replace(/^Local outlets/, "Local outlets") }); }
+  return out;
+}
+function recParts(r) {
+  if (!r.record_said) return [];
+  return [{ t: `The official record said: "${trimTo(r.record_said, 150)}". What is documented: ${firstSent(r.documented, 280)} Classification: ${String(r.classification || "").split("(")[0].trim()}.`, u: r.sources?.[0]?.url }];
+}
+function histParts(e) {
+  const u = e.primary || e.sources?.[0]?.url;
+  if (e.research && e.official && e.record) return [{ t: `At the time, the official account was: ${trimTo(e.official, 190)} The record shows: ${trimTo(e.record, 230)}`, u }];
+  if (e.track === "intel") return [{ t: `${firstSent(e.summary, 260)}${e.cost ? " " + firstSent(e.cost, 200) : ""}`, u }];
+  if ((e.themes || []).includes("press")) return [{ t: `Press or information control on the record: ${firstSent(e.summary, 260)}`, u }];
+  return [];
+}
+function malfFor(kind, o) {
+  try {
+    if (kind === "blackout") return malfWrap("REPORTED", boParts(o), MALF_METHOD);
+    if (kind === "match") {
+      const days = [S.bo, ...(S.boDays || [])].filter(Boolean); let s = null;
+      for (const d of days) { s = (d.stories || []).find(x => (x.covered || []).some(c => (c.items || []).some(i => i.url === o.url))); if (s) break; }
+      const p = s ? boParts(s) : []; return malfWrap("REPORTED", p.length ? [{ t: "This story is in the Blackout Report. " + p[0].t, u: p[0].u }].concat(p.slice(1)) : [], MALF_METHOD);
+    }
+    if (kind === "case") return malfWrap("REPORTED", caseParts(o), "First-found dates come from Google News site searches and article timestamps. " + MALF_METHOD);
+    if (kind === "record") return malfWrap("DOCUMENTED", recParts(o));
+    if (kind === "history") return malfWrap(o.status || (o.track === "intel" ? "REPORTED" : "REPORTED"), histParts(o));
+  } catch (e) { return ""; }
+  return "";
+}
+function malfScore(o) {
+  const lateAvg = o.late.length ? Math.round(o.late.reduce((a, b) => a + b.days, 0) / o.late.length) : 0; const p = [];
+  if (o.skipped.length || o.late.length) p.push({ t: `${o.name}: ${o.skipped.length} stor${o.skipped.length === 1 ? "y" : "ies"} not found in its feeds${o.late.length ? `, and ${o.late.length} first ran ${lateAvg} day${lateAvg === 1 ? "" : "s"} (average) after the first reports` : ""}. Counts come from the Blackout archive and case studies; each story is listed below with its dates.` });
+  return malfWrap("REPORTED", p, MALF_METHOD);
+}
+function malfForRoute(route) {
+  const [type, ...rest] = route.split("/"); const id = rest[rest.length - 1];
+  if (type === "item") { const m = S.matches.find(x => x.id === id); return m ? malfFor("match", m) : ""; }
+  if (type === "blackout") { const d = [S.bo, ...(S.boDays || [])].find(x => x && x.date === rest[0]); const s = d?.stories?.find(x => x.id === id); return s ? malfFor("blackout", s) : ""; }
+  if (type === "history") { const e = S.histById[id]; return e ? malfFor("history", e) : ""; }
+  if (type === "record") { const r = S.rec?.cases?.find(x => x.id === id); return r ? malfFor("record", r) : ""; }
+  if (type === "case") { const c = S.caseById[id]; return c ? malfFor("case", c) : ""; }
+  return "";
+}
+/* ----- one-click share ----- */
+function storyInfo(it) {
+  const title = it.title || it.headline || it.name || ""; let fact = "", src = it.url || "";
+  if (it.kind === "blackout") { fact = `Carried by ${it.n_covered} outlets; not found in ${it.n_not_found} major national feeds we checked (RSS/top feeds + Google News site search; feeds miss articles).`; src = (it.covered || []).flatMap(c => c.items || []).map(i => i.url).find(x => x && !x.includes("news.google")) || ""; }
+  else if (it.kind === "match") fact = `${it.outlet} headline matched on keywords (related coverage, not an accusation).`;
+  else if (it.kind === "case") { const c = it.c || S.caseById[(it.route || "").split("/")[1]]; fact = c?.hero || trimTo(c?.summary, 230); src = c?.facts?.[0]?.url || ""; }
+  else if (it.kind === "record") { fact = `The official record said: "${trimTo(it.record_said, 120)}". ${firstSent(it.documented, 200)}`; src = it.sources?.[0]?.url || ""; }
+  else if (it.kind === "history") { fact = trimTo(it.summary, 260); src = it.primary || it.sources?.[0]?.url || ""; }
+  else fact = trimTo(it.summary || it.text || it.stat || "", 220);
+  return { title, fact, src };
+}
+function xShareText(it) { const t = trimTo(shareText(it), 190); return `${t} ${NT}`; }
+function shareMenu(it) {
+  const url = permalink(it.route), text = shareText(it), xt = xShareText(it);
+  const subj = "Share the Truth: " + (it.title || it.headline || it.name || "");
+  const body = `${text}\n\n${url}\n\n${NT}`;
+  const L = [["X", `https://x.com/intent/post?text=${enc(xt)}&url=${enc(url)}`], ["Facebook", `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`],
+    ["Text message", `sms:&body=${enc(text + " " + url)}`], ["Email", mailto("", subj, body)], ["WhatsApp", `https://wa.me/?text=${enc(text + " " + url)}`], ["Reddit", `https://www.reddit.com/submit?url=${enc(url)}&title=${enc(text)}`]];
+  return L.map(([n, h]) => `<a class="sh" href="${esc(h)}" ${/^https/.test(h) ? NEWTAB : ""} data-act="share" data-toast="Opening ${n}…">${n}</a>`).join("") + `<button type="button" class="sh" data-copy="${esc(url)}" data-act="share">Copy link</button>`;
+}
+function share1(it) {
+  const url = permalink(it.route); const data = { title: (it.title || it.headline || it.name || "") + " | Defending the Republic", text: trimTo(shareText(it), 220) + " " + NT, url };
+  return `<span class="share1"><button type="button" class="btn btn-red sh1" data-share='${esc(JSON.stringify(data))}' aria-expanded="false">↗ Sound the Alarm <small>(share)</small></button><span class="sharemenu" hidden>${shareMenu(it)}</span></span>`;
+}
+/* ----- email / post to all media (nothing auto-sends; the reader reviews and sends) ----- */
+function mediaList() {
+  if (S._media && S._mediaN === S.outlets.length) return S._media;
+  const pri = { tips: 0, corrections: 1, feedback: 2 }; const em = [], hd = [], seen = new Set();
+  (S.outlets || []).forEach(o => {
+    const e = (o.emails || []).filter(x => x.role in pri && x.source_url && /^[^@\s]+@[^@\s]+\.[a-z]+$/i.test((x.value || "").trim())).sort((a, b) => pri[a.role] - pri[b.role])[0];
+    if (e && !seen.has(e.value.toLowerCase())) { seen.add(e.value.toLowerCase()); em.push({ outlet: o.name, email: e.value.trim() }); }
+    if (o.x_handle && /^[A-Za-z0-9_]{1,15}$/.test(o.x_handle)) hd.push({ outlet: o.name, h: o.x_handle });
+  });
+  S._mediaN = S.outlets.length; return (S._media = { emails: em, handles: hd });
+}
+function emailBatches(it) {
+  const { title, fact, src } = storyInfo(it); const url = permalink(it.route);
+  const subj = `Why haven't you covered: ${trimTo(title, 95)}?`;
+  const body = `Hello,\n\nI'm a reader following this story: "${trimTo(title, 140)}".\n\nWhat the record shows: ${trimTo(fact, 260)}${src ? "\nSource: " + src : ""}\nMore: ${url}\n\nCould you tell me whether you plan to cover it, or already have? If we missed your coverage, please send me the link. Thank you for your time.\n\n[Your name]`;
+  const head = `mailto:?subject=${enc(subj)}&body=${enc(body)}&bcc=`; const budget = 1800 - head.length; const addrs = mediaList().emails.map(x => x.email);
+  const batches = []; let cur = [], len = 0;
+  addrs.forEach(a => { const add = a.length + 1; if (cur.length && len + add > Math.max(budget, 200)) { batches.push(cur); cur = []; len = 0; } cur.push(a); len += add; });
+  if (cur.length) batches.push(cur);
+  return batches.map((b, i) => ({ i: i + 1, n: batches.length, count: b.length, href: head + b.join(",") }));
+}
+function xBatches(it) {
+  const { title } = storyInfo(it); const url = permalink(it.route); const head = `Why haven't you covered "${trimTo(title, 62)}"?`; const tail = ` ${NT}`;
+  const fixed = head.length + tail.length + 1 + 23 + 1; const out = []; let cur = [], len = fixed;
+  mediaList().handles.forEach(x => { const add = x.h.length + 2; if (cur.length && len + add > 280) { out.push(cur); cur = []; len = fixed; } cur.push(x.h); len += add; });
+  if (cur.length) out.push(cur);
+  return out.map((b, i) => ({ i: i + 1, n: out.length, count: b.length, href: `https://x.com/intent/post?text=${enc(head + " " + b.map(h => "@" + h).join(" ") + tail)}&url=${enc(url)}` }));
+}
+function mediaBar(it) {
+  const E = emailBatches(it), X = xBatches(it); if (!E.length && !X.length) return "";
+  const all = mediaList().emails.map(x => x.email).join(", ");
+  return `<div class="mediabar"><span class="mb-l">✉ Summon the Press <span class="src">(email all media: verified tips/corrections desks, BCC)</span></span>${E.map(b => `<a class="sh mb" href="${esc(b.href)}" data-act="rebut" data-check="correction" data-toast="Opening your mail app. Review it, then send it yourself." aria-label="Email media, batch ${b.i} of ${b.n}, ${b.count} desks">${E.length > 1 ? `Batch ${b.i}/${b.n}` : "Email all"} <small>(${b.count})</small></a>`).join("")}<button type="button" class="sh mb" data-copy="${esc(all)}" data-toast="All ${mediaList().emails.length} addresses copied" data-act="rebut">Copy all addresses</button>
+    ${X.length ? `<span class="mb-l">𝕏 Post to outlets</span>${X.map(b => `<a class="sh mb" href="${esc(b.href)}" ${NEWTAB} data-act="share" data-toast="Opening X. Review it, then post it yourself.">${X.length > 1 ? `${b.i}/${b.n}` : "Post"} <small>(${b.count})</small></a>`).join("")}` : ""}</div>`;
 }
 
 /* ---------- events ---------- */
 function toast(t) { const el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => el.hidden = true, 2200); }
 async function copy(text, msg) { try { await navigator.clipboard.writeText(text); toast(msg || "Copied"); } catch { toast("Select and copy the text manually"); } }
 document.addEventListener("click", async (e) => {
+  if (!e.target.closest(".share1")) document.querySelectorAll(".sharemenu").forEach(x => { x.hidden = true; });
   const t = e.target.closest("button,a,input[data-chk]"); if (!t) return;
   if (t.dataset.act) { tally.add(t.dataset.act); const map = { share: "share", rebut: "correction", correction: "correction", reps: "reps", donate: "donate" }; if (map[t.dataset.act]) check(map[t.dataset.act]); }
   if (t.dataset.check) check(t.dataset.check);
   if (t.dataset.toast) toast(t.dataset.toast);
   if (t.matches("[data-dismiss-shared]")) { $("#shared-bar")?.remove(); return; }
   if (t.dataset.open) { $("#shared-bar")?.remove(); e.preventDefault(); openPop(t.dataset.open, !$("#modal").hidden); if (t.dataset.focus) setTimeout(() => $("#" + t.dataset.focus)?.scrollIntoView(), 50); return; }
-  if (t.dataset.copy) { copy(t.dataset.copy, "Link copied"); return; }
+  if (t.dataset.share) {
+    const d = JSON.parse(t.dataset.share); tally.add("share"); check("share");
+    if (navigator.share) { e.preventDefault(); try { await navigator.share(d); toast("Shared"); } catch {} return; }
+    const m = t.nextElementSibling; if (m) { const open = m.hidden; document.querySelectorAll(".sharemenu").forEach(x => { x.hidden = true; }); m.hidden = !open; t.setAttribute("aria-expanded", String(open)); }
+    return; }
+  if (t.dataset.copy) { copy(t.dataset.copy, t.dataset.toast || "Link copied"); return; }
   if (t.dataset.copyText) { copy(t.dataset.copyText, "Letter copied"); return; }
   if (t.matches("[data-copy-prev]")) { copy(t.previousElementSibling.value, "Copied: paste it into your message"); return; }
   if (t.matches("[data-copy-prev2]")) { copy(t.closest("#return-fire").querySelector(".rebut-text").value, "Response copied"); return; }

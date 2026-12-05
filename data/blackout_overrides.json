@@ -5,7 +5,7 @@
   {
    "key": "liang-subway-2026-12",
    "headline": "Chinese immigrant chef Jacky Jie Cai Liang, 42, dies after Brooklyn subway beating; three minors charged",
-   "first_report": "2026-11-26T12:00:00Z",
+   "first_report": "2026-11-29T02:29:00Z",
    "summary": "Jacky Jie Cai Liang, 42, a chef riding home from work, was attacked on a D train and the Fort Hamilton Parkway station platform in Brooklyn on Nov. 25, 2026, and died Dec. 4 (per Brooklyn DA). Three minors were arrested: a 12-year-old boy (who turned 13 on Dec. 3, per the DA via ABC News), a 17-year-old boy, and a girl reported as 15 (ABC News/ABC7) or 16 (NYPD via CBS New York; NBC News). The 17-year-old was indicted for second-degree attempted murder, and the DA will seek a second-degree murder charge after the medical examiner's report.",
    "facts": [
     {
@@ -108,6 +108,24 @@
      "outlet": "Gothamist (local; not tracked)",
      "title": "3rd suspect arrested in Brooklyn subway attack as victim unlikely to survive",
      "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live"
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "title": "Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5"
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA TODAY",
+     "title": "Two youths, 12 and 17, charged in brutal NYC subway attack",
+     "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/"
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "title": "NYC man dies after subway attack, youths face murder charges",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5"
     }
    ],
    "match_all": [

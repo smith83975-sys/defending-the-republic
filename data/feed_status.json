@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T01:59:59Z",
+ "last_updated": "2026-12-05T02:16:46Z",
  "feeds": [
   {
    "outlet_id": "ap",
@@ -142,7 +142,7 @@
    "kind": "rss",
    "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -205,7 +205,7 @@
    "kind": "rss",
    "url": "https://api.axios.com/feed/",
    "status": "ok",
-   "items": 100,
+   "items": 0,
    "error": null
   },
   {
@@ -250,7 +250,7 @@
    "kind": "rss",
    "url": "https://www.vox.com/rss/index.xml",
    "status": "ok",
-   "items": 10,
+   "items": 0,
    "error": null
   },
   {
@@ -259,7 +259,7 @@
    "kind": "rss",
    "url": "https://thefederalist.com/feed/",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -286,7 +286,7 @@
    "kind": "rss",
    "url": "https://www.washingtontimes.com/rss/headlines/news/",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -331,7 +331,7 @@
    "kind": "rss",
    "url": "https://www.theatlantic.com/feed/all/",
    "status": "ok",
-   "items": 25,
+   "items": 0,
    "error": null
   },
   {
@@ -385,7 +385,7 @@
    "kind": "rss",
    "url": "https://www.semafor.com/rss.xml",
    "status": "ok",
-   "items": 230,
+   "items": 0,
    "error": null
   },
   {
@@ -394,7 +394,7 @@
    "kind": "rss",
    "url": "https://www.nationalreview.com/feed/",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -403,7 +403,7 @@
    "kind": "rss",
    "url": "https://reason.com/feed/",
    "status": "ok",
-   "items": 48,
+   "items": 0,
    "error": null
   },
   {
@@ -421,7 +421,7 @@
    "kind": "rss",
    "url": "https://www.theblaze.com/feeds/feed.rss",
    "status": "ok",
-   "items": 30,
+   "items": 0,
    "error": null
   },
   {
@@ -430,7 +430,7 @@
    "kind": "rss",
    "url": "https://www.motherjones.com/feed/",
    "status": "ok",
-   "items": 10,
+   "items": 0,
    "error": null
   },
   {
@@ -439,7 +439,7 @@
    "kind": "rss",
    "url": "https://theintercept.com/feed/?lang=en",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -448,7 +448,7 @@
    "kind": "rss",
    "url": "https://www.propublica.org/feeds/propublica/main",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -466,7 +466,7 @@
    "kind": "rss",
    "url": "https://www.salon.com/feed/",
    "status": "ok",
-   "items": 30,
+   "items": 0,
    "error": null
   },
   {
@@ -475,7 +475,7 @@
    "kind": "rss",
    "url": "https://www.oann.com/feed/",
    "status": "ok",
-   "items": 6,
+   "items": 0,
    "error": null
   },
   {
@@ -655,7 +655,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:staugustine.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 46,
+   "items": 47,
    "error": null
   }
  ]
