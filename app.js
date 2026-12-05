@@ -654,7 +654,7 @@ function caseCard2() {
   return `<section class="sec case-hero flag-2" id="flagship-2"><div class="kicker">Second flagship case · What They Didn't Tell You</div><div class="memorial">${portrait(c.person, 150)}<div><h2 class="sec-h">Jacky Jie Cai Liang, 42</h2>
     <p class="big">${esc(c.hero)} Of ${nat.length} national outlets we checked, ${late} first ran it ${th}+ days after the first report and ${none} had no item found.</p>
     <ol class="strip">${caseStrip(c)}</ol>
-    <p class="src">No family-released photo has been published for reuse, so initials are shown. The suspects are minors and are not named or pictured. Suspects' race: not reported by police, the DA or the outlets checked.</p>
+    <p class="src">Photo: family-provided, as published by ABC News (credit linked under the portrait). No hospital or attack images are used. The suspects are minors and are not named or pictured. Suspects' race: not reported by police, the DA or the outlets checked.</p>
     <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${truthSeal((c.facts || []).length)}</section>`;
 }
 function ownHero() {
