@@ -485,14 +485,29 @@ function openPop(route, push = true, replaceTop = false) {
   $("#modal-back").hidden = stack.length < 2;
   const m = $("#modal"); m.hidden = false; document.body.classList.add("modal-open");
   $(".modal-card").scrollTop = 0;
-  history.replaceState(null, "", "#/" + route);
+  $("#modal-body").insertAdjacentHTML("beforeend", `<div class="modal-foot"><button type="button" class="btn btn-ghost" data-close>Close ✕</button></div>`);
+  fixLinks($("#modal-body"));
+  if (!history.state || !history.state.pop) history.pushState({ pop: 1 }, "", "#/" + route); else history.replaceState({ pop: 1 }, "", "#/" + route);
   setTimeout(() => { const f = $("#modal-focus-target") || $(".modal-close"); f.focus(); }, 0);
 }
-function closePop() {
-  stack.length = 0; $("#modal").hidden = true; document.body.classList.remove("modal-open");
-  history.replaceState(null, "", location.pathname + location.search);
-  if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+function hideUI() {
+  stack.length = 0; const m = $("#modal"); if (m.hidden && !document.body.classList.contains("modal-open")) return;
+  m.hidden = true; document.body.classList.remove("modal-open"); document.body.style.overflow = ""; const c = $(".modal-card"); if (c) { c.style.transform = ""; c.style.transition = ""; }
+  if (lastFocus && document.contains(lastFocus)) { try { lastFocus.focus({ preventScroll: true }); } catch {} }
 }
+function closePop() {
+  if (history.state && history.state.pop) { history.back(); setTimeout(hideUI, 250); } /* popstate closes it; fallback in case it does not */
+  else { hideUI(); if (location.hash.startsWith("#/")) history.replaceState(null, "", location.pathname + location.search); }
+}
+window.addEventListener("popstate", () => { if (!(history.state && history.state.pop)) hideUI(); });
+function fixLinks(root) { (root || document).querySelectorAll('a[href^="http"]').forEach(a => { try { if (new URL(a.href).origin !== location.origin) { a.target = "_blank"; a.rel = "noopener noreferrer"; } } catch {} }); }
+/* swipe down on the mobile sheet to close */
+(function () {
+  let y0 = null, dy = 0; const card = () => $(".modal-card");
+  document.addEventListener("touchstart", (e) => { const c = card(); if (!c || $("#modal").hidden || !c.contains(e.target) || c.scrollTop > 0 || e.touches.length !== 1) { y0 = null; return; } y0 = e.touches[0].clientY; dy = 0; }, { passive: true });
+  document.addEventListener("touchmove", (e) => { if (y0 === null) return; dy = e.touches[0].clientY - y0; const c = card(); if (dy > 0) { c.style.transition = "none"; c.style.transform = `translateY(${dy}px)`; } else { c.style.transform = ""; } }, { passive: true });
+  document.addEventListener("touchend", () => { if (y0 === null) return; const c = card(); c.style.transition = "transform .2s"; if (dy > 110) closePop(); else c.style.transform = ""; y0 = null; dy = 0; }, { passive: true });
+})();
 function backPop() { stack.pop(); const r = stack.pop(); if (r) openPop(r); else closePop(); }
 document.addEventListener("keydown", (e) => {
   if ($("#modal").hidden) return;
@@ -736,7 +751,8 @@ document.addEventListener("click", async (e) => {
   if (t.dataset.act) { tally.add(t.dataset.act); const map = { share: "share", rebut: "correction", correction: "correction", reps: "reps", donate: "donate" }; if (map[t.dataset.act]) check(map[t.dataset.act]); }
   if (t.dataset.check) check(t.dataset.check);
   if (t.dataset.toast) toast(t.dataset.toast);
-  if (t.dataset.open) { e.preventDefault(); openPop(t.dataset.open, !$("#modal").hidden); if (t.dataset.focus) setTimeout(() => $("#" + t.dataset.focus)?.scrollIntoView(), 50); return; }
+  if (t.matches("[data-dismiss-shared]")) { $("#shared-bar")?.remove(); return; }
+  if (t.dataset.open) { $("#shared-bar")?.remove(); e.preventDefault(); openPop(t.dataset.open, !$("#modal").hidden); if (t.dataset.focus) setTimeout(() => $("#" + t.dataset.focus)?.scrollIntoView(), 50); return; }
   if (t.dataset.copy) { copy(t.dataset.copy, "Link copied"); return; }
   if (t.dataset.copyText) { copy(t.dataset.copyText, "Letter copied"); return; }
   if (t.matches("[data-copy-prev]")) { copy(t.previousElementSibling.value, "Copied: paste it into your message"); return; }
@@ -744,7 +760,7 @@ document.addEventListener("click", async (e) => {
   if (t.dataset.xembed) { const g = t.closest(".xgate"); g.innerHTML = `<blockquote class="twitter-tweet" data-dnt="true" data-conversation="none"><a href="${esc(t.dataset.xembed)}"></a></blockquote>`;
     if (window.twttr?.widgets) twttr.widgets.load(g); else { const sc = document.createElement("script"); sc.src = "https://platform.twitter.com/widgets.js"; sc.async = true; document.body.appendChild(sc); } return; }
   if (t.dataset.native) { try { await navigator.share(JSON.parse(t.dataset.native)); } catch {} return; }
-  if (t.matches(".modal-close")) { closePop(); return; }
+  if (t.matches(".modal-close,[data-close]")) { e.preventDefault(); closePop(); return; }
   if (t.id === "modal-back") { backPop(); return; }
   if (t.matches("[data-more]")) { F.limit += 30; $("#feed").innerHTML = feedHTML(); return; }
   if (t.dataset.outlet) { F.outlet = t.dataset.outlet; F.party = ""; F.days = 0; F.area = ""; refreshFilters(); return; }
@@ -752,7 +768,7 @@ document.addEventListener("click", async (e) => {
   if (t.dataset.chk) { check(t.dataset.chk); }
 });
 function refreshFilters() { const s = $("#front-lines"); s.querySelector(".filters").outerHTML = filterBar(); $("#feed").innerHTML = feedHTML(); s.scrollIntoView({ behavior: "smooth" }); }
-$("#modal").addEventListener("mousedown", (e) => { if (e.target.id === "modal") closePop(); });
+$("#modal").addEventListener("click", (e) => { if (e.target.id === "modal") closePop(); });
 document.addEventListener("input", (e) => {
   const f = e.target.dataset.f;
   if (f) { F[f] = f === "days" ? +e.target.value : e.target.value; F.limit = 30; F.area = ""; $("#feed").innerHTML = feedHTML(); }
@@ -763,15 +779,28 @@ document.addEventListener("input", (e) => {
 document.addEventListener("change", async (e) => {
   if (e.target.id === "bo-archive") { const r = await J0("blackout/" + e.target.value + ".json", null); if (r) { S.bo = r; renderAll(); location.hash = "#blackout"; } }
 });
-function routeHash() {
+function routeHash(first) {
   const h = location.hash;
-  if (h.startsWith("#/") && h.length > 2) { const r = h.slice(2); const [type] = r.split("/"); if (POP[type]) { openPop(r, false); return; } }
-  if (!$("#modal").hidden && !h.startsWith("#/")) closePop();
+  if (h.startsWith("#/") && h.length > 2) {
+    const r = h.slice(2); const [type] = r.split("/");
+    if (POP[type]) {
+      if (first === true) { /* never auto-open a pop-out on page load: offer it instead */
+        history.replaceState(null, "", location.pathname + location.search); sharedBar(r); return; }
+      if (!(history.state && history.state.pop)) { history.replaceState({ pop: 1 }, "", location.hash); openPop(r, false); }
+      return; }
+  }
+  if (!$("#modal").hidden && !h.startsWith("#/")) hideUI();
 }
-window.addEventListener("hashchange", routeHash);
+function sharedBar(route) {
+  if ($("#shared-bar")) $("#shared-bar").remove();
+  const d = document.createElement("div"); d.id = "shared-bar"; d.className = "shared-bar";
+  d.innerHTML = `<span>You opened a shared link.</span> <button type="button" class="btn btn-red sm" data-open="${esc(route)}">View it</button> <button type="button" class="btn btn-ghost sm" data-dismiss-shared aria-label="Dismiss">✕</button>`;
+  document.body.prepend(d);
+}
+window.addEventListener("hashchange", () => routeHash());
 function render(first) {
   const y = window.scrollY; renderAll(); mountLive();
-  if (first) routeHash(); else window.scrollTo(0, y);
+  fixLinks($("#app")); if (first) routeHash(true); else window.scrollTo(0, y);
   updateClock();
 }
 const LIVE_TITLE = "REAL-TIME MEDIA MALFEASANCE WATCH";

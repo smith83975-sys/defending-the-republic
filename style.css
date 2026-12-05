@@ -320,4 +320,40 @@ h2::after,.sec-h::after{content:"";position:absolute;left:0;bottom:0;width:72px;
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .btn:hover,.card:hover,.goal:hover{transform:none}
 }
-#modal-title{padding-right:52px}
+
+
+/* ===== pop-out fix: always-visible close, safe areas, real scroll container, no stuck overlay ===== */
+.modal{cursor:pointer;overscroll-behavior:contain;-webkit-tap-highlight-color:transparent}
+.modal[hidden]{display:none!important;pointer-events:none}
+.modal-card{cursor:auto;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;max-height:calc(100vh - 48px);max-height:calc(100dvh - 48px);padding:0 20px 20px}
+.modal-card::before{margin:0 -20px 0;position:sticky;top:0;z-index:3}
+.modal-top{position:sticky;top:8px;z-index:4;margin:0 -20px;padding:10px 12px 8px 20px;gap:10px;border-radius:0 0 14px 14px;background:#fffffff2}
+.modal-top h2{padding-right:0;min-width:0;overflow-wrap:anywhere}
+.modal-close{position:static!important;flex:none;order:3;width:48px;height:48px;min-width:48px;font-size:1.5rem;font-weight:700;line-height:48px;text-align:center;padding:0;border-radius:50%;background:var(--red);color:#fff;box-shadow:0 2px 8px #0005;cursor:pointer;touch-action:manipulation}
+.modal-close:hover{transform:none;background:#8f1a28}
+#modal-back{order:1;min-height:44px}
+.modal-foot{position:sticky;bottom:0;margin:18px -20px -20px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,#fff0,#fff 40%);text-align:center}
+.modal-foot .btn{min-height:48px;min-width:160px;font-size:1.05rem;border:2px solid var(--navy)}
+.shared-bar{position:sticky;top:0;z-index:60;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;background:var(--navy);color:#fff;padding:10px 12px calc(10px);padding-top:max(10px,env(safe-area-inset-top))}
+.shared-bar .btn{min-height:40px}
+@media (max-width:700px){
+  .modal{padding:0;align-items:flex-end}
+  .modal-card{max-width:none;width:100%;height:auto;min-height:0;margin:0;border-radius:22px 22px 0 0;
+    max-height:calc(100vh - max(48px,env(safe-area-inset-top)));max-height:calc(100dvh - max(48px,env(safe-area-inset-top)));padding-bottom:env(safe-area-inset-bottom)}
+  .modal-top{top:0;padding-left:16px}
+  .modal-top::before{content:"";position:absolute;left:50%;top:3px;width:44px;height:4px;margin-left:-22px;border-radius:4px;background:#b8c2d6}
+}
+[hidden]{display:none!important}
+@media (max-width:700px){.modal-top h2{font-size:1.1rem;line-height:1.2}.modal-close{width:46px;height:46px;min-width:46px;line-height:46px}}
+
+/* ===== header must never cover the page (it was sticky and ~870px tall on iPhone, hiding every link) ===== */
+.site-header{position:relative!important;top:auto!important}
+@media (max-width:900px){
+  .main-nav{margin:0 8px;border-radius:999px;overflow:hidden}
+  .main-nav .nav-inner{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:4px;padding:6px 10px;scrollbar-width:none}
+  .main-nav .nav-inner::-webkit-scrollbar{display:none}
+  .main-nav a{flex:none;white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;margin-left:0!important}
+  .header-inner{flex-wrap:wrap;gap:8px}
+  .site-header{border-radius:0 0 22px 22px}
+}
+section[id],.sec{scroll-margin-top:12px}
