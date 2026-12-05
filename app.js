@@ -31,6 +31,7 @@ async function load(first) {
   S.photos = (await J0("photo_credits.json", { photos: {} })).photos; S.cong = (await J0("congress.json", { members: [] })).members; S.acc = await J0("accused.json", { entries: {} }); S.cases?.forEach(c => { c._place = S.acc.entries["case:" + c.id]?.place || ""; }); S.cc = await J0("contact_cards.json", { cards: {}, people: {} });
   S.boDays = (await Promise.all((bi.dates || []).slice(-30).map(d => J0("blackout/" + d + ".json", null)))).filter(Boolean);
   const jr = await J0("jfk_research.json", null);
+  S.g63 = await J0("goals_1963.json", null);
   S.jfkMeta = jr; S.jfkR = (jr?.items || []).filter(e => e.id && e.title && e.summary && ["DOCUMENTED", "REPORTED", "UNPROVEN"].includes(e.status) && e.sources?.length)
     .map(e => ({ ...e, counter: [], clauses: [], goals: [], cost: "", note: "", country: "United States", track: "intel", block: "jfk-research", research: true }));
   S.ctl = await J0("ownership_controllers.json", { owners: {}, outlets: {}, legend: {} }); S.own = await J0("ownership.json", null); S.ownByOutlet = S.own ? Object.fromEntries(S.own.outlets.map(o => [o.outlet_id, o])) : {};
@@ -732,11 +733,43 @@ function ownSection() {
      <table class="tbl" id="own-tbl"><tr><td><b>Outlet</b></td><td><b>Parent</b></td><td><b>Owner / control</b></td><td><b>Foreign tie</b></td></tr>${rows}</table>
      ${actBar({ kind: "owner", title: "Who owns your news: ownership map of " + O.outlets.length + " US outlets", route: "" }, { compact: true, rebut: false })}`);
 }
+/* ---------- 1963 "Current Communist Goals": what came true ---------- */
+const G63_ST = { "CAME TRUE": "came-true", "PARTLY": "partly", "DID NOT": "did-not" };
+function g63Card(g) {
+  const st = G63_ST[g.status];
+  return `<article class="g63-card g63-${st}" id="g63-${g.n}"><div class="g63-top"><span class="g63-n">${g.n}</span><span class="g63-st g63-st-${st}">${esc(g.status)}</span>${statusTag(g.label)}</div>
+    <blockquote class="g63-q">${esc(g.text)}</blockquote>
+    <p class="g63-w"><b>What happened:</b> ${esc(g.what)}</p>
+    ${g.note ? `<p class="g63-note">${esc(g.note)}</p>` : ""}
+    <p class="src g63-src">${g.src.map(x => `<a href="${esc(x.url)}" ${x.url.startsWith("#") ? "" : NEWTAB}>${esc(x.t)}</a>`).join(" · ")}</p></article>`;
+}
+function goals63Section() {
+  const D = S.g63; if (!D || !D.goals?.length) return "";
+  const M = D.meta, G = D.goals, N = G.length, PREVIEW = 5;
+  const cnt = Object.fromEntries(Object.keys(G63_ST).map(k => [k, G.filter(g => g.status === k).length]));
+  const lab = Object.fromEntries(["DOCUMENTED", "REPORTED", "UNPROVEN"].map(k => [k, G.filter(g => g.label === k).length]));
+  const bar = Object.entries(G63_ST).map(([k, c]) => `<span class="g63-seg g63-st-${c}" style="flex:${cnt[k]}" title="${esc(k)}: ${cnt[k]}"></span>`).join("");
+  const chips = Object.entries(G63_ST).map(([k, c]) => `<div class="g63-chip g63-chip-${c}"><b>${cnt[k]}</b><span>${esc(k)}</span></div>`).join("");
+  const prov = M.provenance.map(p => `<li>${esc(p.t)}${p.links ? ` <span class="g63-links">${p.links.map(l => `<a href="${esc(l.url)}" ${NEWTAB}>${esc(l.t)}</a>`).join(" · ")}</span>` : ""}</li>`).join("");
+  return `<section class="sec g63" id="goals1963"><div class="kicker">The Record</div><h2 class="sec-h">${esc(M.title)}</h2>
+    <p class="intro">${esc(M.intro)}</p>
+    <ul class="g63-prov">${prov}</ul>
+    <div class="g63-sum" role="group" aria-label="Summary of ${N} goals"><div class="g63-bar">${bar}</div><div class="g63-chips">${chips}</div>
+      <p class="g63-lab">Evidence labels: ${statusTag("DOCUMENTED")} ${lab.DOCUMENTED} · ${statusTag("REPORTED")} ${lab.REPORTED} · ${statusTag("UNPROVEN")} ${lab.UNPROVEN} <span class="src">(UNPROVEN = we found no published evidence either way)</span></p></div>
+    <p class="g63-caution"><b>${esc(M.caution)}</b></p>
+    ${G.slice(0, PREVIEW).map(g63Card).join("")}
+    <details class="g63-more" id="g63more" ${S.g63open ? "open" : ""}><summary><span class="g63-open">Show all ${N} goals</span><span class="g63-close">Show fewer</span></summary>
+      ${G.slice(PREVIEW).map(g63Card).join("")}</details>
+    <p class="src g63-method">${esc(M.method)} Checked ${esc(M.checked)}.</p>
+    ${truthSeal(new Set(G.flatMap(g => g.src.map(x => x.url))).size)}</section>`;
+}
+document.addEventListener("toggle", (e) => { if (e.target.id === "g63more") S.g63open = e.target.open; }, true);
+
 function renderAll() {
   const wk = (p) => S.matches.filter(m => new Date(m.time) >= Date.now() - 7 * DAY && m.goal_ids.some(id => S.goalById[id]?.party === p)).length;
   const D = S.demo; const bo = S.bo;
   const html = [
-    caseHero(), ownFront(), caseCard2(),
+    goals63Section(), caseHero(), ownFront(), caseCard2(),
     `<section class="hero" id="war-room"><div class="kicker">The Arena of Truth</div><h1>What we do here echoes in history. Stand and be counted, citizen.</h1>
       <p>We track the stated objectives of the <b>Chinese Communist Party</b> and the <b>Communist Party USA</b> in their own words. We match them every 15 minutes against what America's newsrooms publish, and measure them against the <b>U.S. Constitution</b>. Then you take your stand. <b>Strength and Honor. Truth and Liberty.</b></p>
       <blockquote class="verse">“And ye shall know the truth, and the truth shall make you free.” <cite>— John 8:32 (KJV)</cite></blockquote>

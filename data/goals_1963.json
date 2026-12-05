@@ -1,0 +1,789 @@
+{
+ "meta": {
+  "title": "The 1963 “Current Communist Goals”: what came true",
+  "intro": "Forty-five “Current Communist Goals” were read into the Congressional Record on Jan. 10, 1963. Here is each one, word for word, with what actually happened since, and whether the outcome matches.",
+  "provenance": [
+   {
+    "t": "Read into the Congressional Record on Jan. 10, 1963 (Appendix, pp. A34–A35) by Rep. Albert S. Herlong Jr. (D-Fla.), at the request of Patricia Nordman of De Land, Fla.",
+    "links": [
+     {
+      "t": "Record, bound edition: vol. 109, part 22 (Appendix), govinfo",
+      "url": "https://www.govinfo.gov/app/details/GPO-CRECB-1963-pt22"
+     },
+     {
+      "t": "Scan of pp. A34–A35 (hosted by a House member's office)",
+      "url": "https://calvert.house.gov/sites/evo-subsites/calvert.house.gov/files/1963_Herlong_Current%20Communist%20Goals_CongRecord.pdf"
+     }
+    ]
+   },
+   {
+    "t": "The Record says Mrs. Nordman identified the list as an excerpt from The Naked Communist by W. Cleon Skousen (first published in 1958)."
+   },
+   {
+    "t": "It is a list compiled by an American author. It is not a document published by any Communist Party."
+   }
+  ],
+  "caution": "An outcome matching a goal is not proof it was caused by communists.",
+  "method": "Goal text is copied from the page scans of the Record; where web copies differ from the page, we followed the page. Status compares documented events with the goal as worded: CAME TRUE, PARTLY, or DID NOT. Labels: DOCUMENTED = official or primary source; REPORTED = credible press or scholarship; UNPROVEN = we found no published evidence either way. We say what happened and never assert anyone's intent.",
+  "checked": "2026-12-05"
+ },
+ "goals": [
+  {
+   "n": 1,
+   "text": "U.S. acceptance of coexistence as the only alternative to atomic war.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "The U.S. negotiated arms-control agreements with the Soviet Union (the Limited Test Ban Treaty in 1963, SALT I and the ABM Treaty in 1972) while keeping its own nuclear forces and a policy of deterrence. The Cold War ended when the Soviet Union dissolved in 1991.",
+   "src": [
+    {
+     "t": "State Dept. Historian: Détente and arms control, 1969-1976",
+     "url": "https://history.state.gov/milestones/1969-1976/detente"
+    },
+    {
+     "t": "State Dept. Historian: Collapse of the Soviet Union",
+     "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "U.S. willingness to capitulate in preference to engaging in atomic war.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "In the October 1962 Cuban Missile Crisis the U.S. imposed a naval quarantine and the Soviet Union withdrew its missiles from Cuba. The U.S. has not surrendered to any nuclear power, and the Soviet Union dissolved in 1991.",
+   "src": [
+    {
+     "t": "State Dept. Historian: The Cuban Missile Crisis",
+     "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+    },
+    {
+     "t": "State Dept. Historian: Collapse of the Soviet Union",
+     "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Develop the illusion that total disarmament by the United States would be a demonstration of moral strength.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The U.S. has never disarmed. Its nuclear stockpile fell about 88 percent, from a peak of 31,255 warheads in the late 1960s to 3,748 in 2023, through treaties and cuts, and it still maintains a nuclear arsenal.",
+   "src": [
+    {
+     "t": "Dept. of Energy / NNSA: The U.S. nuclear weapons stockpile",
+     "url": "https://www.energy.gov/nnsa/us-nuclear-weapons-stockpile"
+    },
+    {
+     "t": "Federation of American Scientists: U.S. warhead numbers",
+     "url": "https://fas.org/publication/united-states-discloses-nuclear-warhead-numbers-restores-nuclear-transparency/"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "text": "Permit free trade between all nations regardless of Communist affiliation and regardless of whether or not items could be used for war.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Congress granted China permanent normal trade relations in 2000 (Public Law 106-286), and trade with China and Russia grew. Export controls remain: the Commerce Department's Entity List and licensing rules restrict items that could serve military uses.",
+   "src": [
+    {
+     "t": "Congress.gov: H.R. 4444 (2000), U.S.-China Relations Act, Pub. L. 106-286",
+     "url": "https://www.congress.gov/bill/106th-congress/house-bill/4444"
+    },
+    {
+     "t": "Commerce Dept. Bureau of Industry and Security: Entity List",
+     "url": "https://www.bis.gov/entity-list"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Extension of long-term loans to Russia and Soviet satellites.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "U.S. export-credit programs did extend credit to Soviet-bloc buyers. A Congressional Research Service analyst told Congress the Commodity Credit Corporation 'played an important role' in East-West trade, and GAO reports the program guaranteed 100 percent of loan principal for the former Soviet Union. These were mostly short-term trade credits, not long-term loans as worded.",
+   "src": [
+    {
+     "t": "Joint Economic Committee: Issues in East-West Commercial Relations (1979)",
+     "url": "https://www.jec.senate.gov/reports/96th%20Congress/Issues%20in%20East-West%20Commercial%20Relations%20(927).pdf"
+    },
+    {
+     "t": "GAO-GGD-93-45: Export credit guarantee programs",
+     "url": "https://www.gao.gov/assets/ggd-93-45.pdf"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "text": "Provide American aid to all nations regardless of Communist domination.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "After 1991 the U.S. gave aid to Russia and the other former Soviet states under the FREEDOM Support Act of 1992. But the Foreign Assistance Act bars aid to communist-controlled countries unless the President makes a specific determination (22 U.S.C. 2370(f)).",
+   "src": [
+    {
+     "t": "Cornell LII: 22 U.S.C. 2370 (Foreign Assistance Act, prohibitions)",
+     "url": "https://www.law.cornell.edu/uscode/text/22/2370"
+    },
+    {
+     "t": "Congress.gov: S. 2532, FREEDOM Support Act (1992)",
+     "url": "https://www.congress.gov/bill/102nd-congress/senate-bill/2532"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "text": "Grant recognition of Red China. Admission of Red China to the U.N.",
+   "status": "CAME TRUE",
+   "label": "DOCUMENTED",
+   "what": "The U.N. General Assembly seated the People's Republic of China as China's representative on Oct. 25, 1971 (Resolution 2758), and the U.S. formally recognized the PRC on Jan. 1, 1979.",
+   "src": [
+    {
+     "t": "U.N. Digital Library: General Assembly Resolution 2758 (XXVI)",
+     "url": "https://digitallibrary.un.org/record/192054"
+    },
+    {
+     "t": "State Dept. Historian: Normalization with China, 1977-1980",
+     "url": "https://history.state.gov/milestones/1977-1980/china-policy"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Set up East and West Germany as separate states in spite of Khrushchev's promise in 1955 to settle the German question by free elections under supervision of the U.N.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "East and West Germany existed as separate states from 1949 to 1990, but they did not stay apart. Germany reunified on Oct. 3, 1990, when the East joined the Federal Republic after free elections held in East Germany.",
+   "src": [
+    {
+     "t": "State Dept. Historian: The fall of communism and the end of the Cold War",
+     "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism"
+    },
+    {
+     "t": "Bundesarchiv: March 1990, first free Volkskammer election in East Germany (German)",
+     "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/der-weg-zur-deutschen-einheit/maerz-1990/"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "text": "Prolong the conferences to ban atomic tests because the United States has agreed to suspend tests as long as negotiations are in progress.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Test-ban talks ran from 1958 until the Limited Test Ban Treaty was signed on Aug. 5, 1963, banning tests in the atmosphere, in space and underwater. A comprehensive ban (the CTBT) was signed in 1996, but the U.S. Senate rejected it in 1999.",
+   "src": [
+    {
+     "t": "State Dept. Historian: Limited Test Ban Treaty, 1963",
+     "url": "https://history.state.gov/milestones/1961-1968/limited-ban"
+    },
+    {
+     "t": "Arms Control Association: CTBT signature and ratification",
+     "url": "https://www.armscontrol.org/factsheets/ctbtsig"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Allow all Soviet satellites individual representation in the U.N.",
+   "status": "CAME TRUE",
+   "label": "DOCUMENTED",
+   "what": "The Byelorussian and Ukrainian Soviet republics were original U.N. members in 1945 with seats separate from the USSR, and Albania, Bulgaria, Hungary and Romania were admitted on Dec. 14, 1955.",
+   "src": [
+    {
+     "t": "United Nations: Growth in U.N. membership",
+     "url": "https://www.un.org/en/about-us/growth-in-un-membership"
+    },
+    {
+     "t": "U.N. Security Council Resolution 109 (1955), admissions",
+     "url": "https://digitallibrary.un.org/record/280564"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Promote the U.N. as the only hope for mankind. If its charter is rewritten, demand that it be set up as a one-world government with its own independent armed forces. (Some Communist leaders believe the world can be taken over as easily by the U.N. as by Moscow. Sometimes these two centers compete with each other as they are now doing in the Congo.)",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The U.N. Charter has been amended only to enlarge the Security Council and the Economic and Social Council and to adjust a voting rule. It has not been rewritten as a world government. The Article 43 agreements that would give the Security Council standing armed forces were never concluded.",
+   "src": [
+    {
+     "t": "United Nations: Charter amendments (Arts. 23, 27, 61, 109)",
+     "url": "https://www.un.org/en/about-us/un-charter/amendments"
+    },
+    {
+     "t": "Harvard Law School PILAC: Primer on Articles 43-47 of the U.N. Charter (2024)",
+     "url": "https://hls.harvard.edu/wp-content/uploads/2024/11/Arts-43%E2%80%9347-Primer.pdf"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "Resist any attempt to outlaw the Communist Party.",
+   "status": "CAME TRUE",
+   "label": "DOCUMENTED",
+   "what": "The Communist Party USA has never been banned. The Supreme Court limited prosecutions for membership and advocacy (Yates v. United States, 1957; Brandenburg v. Ohio, 1969), and the Party has run candidates for President, including Gus Hall in 1984.",
+   "src": [
+    {
+     "t": "Justia: Brandenburg v. Ohio, 395 U.S. 444 (1969)",
+     "url": "https://supreme.justia.com/cases/federal/us/395/444/"
+    },
+    {
+     "t": "Justia: Yates v. United States, 354 U.S. 298 (1957)",
+     "url": "https://supreme.justia.com/cases/federal/us/354/298/"
+    },
+    {
+     "t": "FEC: Federal Elections 84 (official results)",
+     "url": "https://www.fec.gov/resources/cms-content/documents/federalelections84.pdf"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "Do away with all loyalty oaths.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "The Supreme Court struck down broad state loyalty-oath requirements (Keyishian v. Board of Regents, 1967, among others). Oaths remain: federal employees and members of Congress swear to support and defend the Constitution (5 U.S.C. 3331).",
+   "src": [
+    {
+     "t": "Justia: Keyishian v. Board of Regents, 385 U.S. 589 (1967)",
+     "url": "https://supreme.justia.com/cases/federal/us/385/589/"
+    },
+    {
+     "t": "Cornell LII: 5 U.S.C. 3331, Oath of office",
+     "url": "https://www.law.cornell.edu/uscode/text/5/3331"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Continue giving Russia access to the U.S. Patent Office.",
+   "status": "CAME TRUE",
+   "label": "DOCUMENTED",
+   "what": "By statute, U.S. patents and published applications are public, so anyone in any country, including Russia, can read them, and foreign applicants can file. The exception is an application under a national-security secrecy order.",
+   "src": [
+    {
+     "t": "Cornell LII: 35 U.S.C. 122, Confidential status and publication of applications",
+     "url": "https://www.law.cornell.edu/uscode/text/35/122"
+    },
+    {
+     "t": "Cornell LII: 35 U.S.C. 181, Secrecy of certain inventions",
+     "url": "https://www.law.cornell.edu/uscode/text/35/181"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "Capture one or both of the political parties in the United States.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "We found no evidence that either major party was taken over by communists. In 1984 the Communist Party USA's presidential candidate, Gus Hall, received 36,225 votes, about 0.04 percent of the total (Federal Election Commission official results).",
+   "src": [
+    {
+     "t": "FEC: Federal Elections 84 (official results)",
+     "url": "https://www.fec.gov/resources/cms-content/documents/federalelections84.pdf"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "text": "Use technical decisions of the courts to weaken basic American institutions by claiming their activities violate civil rights.",
+   "status": "PARTLY",
+   "label": "REPORTED",
+   "what": "Courts have ruled that many government practices violated civil rights, for example Gideon v. Wainwright (1963, right to a lawyer) and Miranda v. Arizona (1966). Whether such rulings 'weakened' institutions is a matter of opinion, and we found no source showing a coordinated effort behind them.",
+   "src": [
+    {
+     "t": "Justia: Gideon v. Wainwright, 372 U.S. 335 (1963)",
+     "url": "https://supreme.justia.com/cases/federal/us/372/335/"
+    },
+    {
+     "t": "Justia: Miranda v. Arizona, 384 U.S. 436 (1966)",
+     "url": "https://supreme.justia.com/cases/federal/us/384/436/"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "text": "Get control of the schools. Use them as transmission belts for socialism and current Communist propaganda. Soften the curriculum. Get control of teachers' associations. Put the party line in textbooks.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "U.S. public schools are run by about 13,000 local districts governed by school boards under state law and state standards. We found no documented takeover of schools or textbooks by communist organizations.",
+   "src": [
+    {
+     "t": "Ballotpedia: U.S. school boards (13,194 districts, citing NCES)",
+     "url": "https://ballotpedia.org/New_Research_from_Ballotpedia_Offers_Never-Before_Available_Information_on_U.S._School_Boards"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Gain control of all student newspapers.",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "No source documents communist control of student newspapers. The Supreme Court allows school officials to edit school-sponsored student papers (Hazelwood v. Kuhlmeier, 1988).",
+   "src": [
+    {
+     "t": "Justia: Hazelwood School District v. Kuhlmeier, 484 U.S. 260 (1988)",
+     "url": "https://supreme.justia.com/cases/federal/us/484/260/"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "Use student riots to foment public protests against programs or organizations which are under Communist attack.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Large student and youth protests did occur in the 1960s and 1970s, mainly over the Vietnam War, civil rights and campus rules. The CIA's Operation CHAOS, which looked for foreign links to American protest movements, repeatedly concluded it found no significant foreign direction of them (Rockefeller Commission, 1975).",
+   "src": [
+    {
+     "t": "Rockefeller Commission report, ch. 11: Operation CHAOS",
+     "url": "https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/exhibits/intelligence/rockcomm_chap11_chaos.pdf"
+    },
+    {
+     "t": "Church Committee, Book III: CHAOS",
+     "url": "https://aarclibrary.org/publib/church/reports/book3/pdf/ChurchB3_9_CHAOS.pdf"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "Infiltrate the press. Get control of book-review assignments, editorial writing, policymaking positions.",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "No source documents communist control of book-review, editorial or policy positions at U.S. news outlets. Who owns and controls the major outlets is traceable in public filings, and this site tracks it.",
+   "src": [
+    {
+     "t": "This site: Who Owns the Media (owners, controllers, filings)",
+     "url": "#ownership"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "Gain control of key positions in radio, TV, and motion pictures.",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "The Hollywood blacklist of suspected communists began in 1947 and broke down around 1960. We found no source documenting communist control of key positions in radio, TV or film after 1963.",
+   "src": [
+    {
+     "t": "Britannica: Hollywood blacklist",
+     "url": "https://www.britannica.com/topic/Hollywood-blacklist"
+    },
+    {
+     "t": "This site: Who Owns the Media (owners, controllers, filings)",
+     "url": "#ownership"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Continue discrediting American culture by degrading all forms of artistic expression. An American Communist cell was told to “eliminate all good sculpture from parks and buildings, substitute shapeless, awkward and meaningless forms.”",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "Congress created the National Endowment for the Arts in 1965, and the federal government commissions art for its own buildings through the GSA. Sculpture remains in parks and public buildings. Whether art has been 'degraded' is a matter of taste.",
+   "src": [
+    {
+     "t": "National Endowment for the Arts: Our history",
+     "url": "https://www.arts.gov/about"
+    },
+    {
+     "t": "GSA: Art in Architecture and Fine Arts Collection",
+     "url": "https://www.gsa.gov/real-estate/fine-arts/art-in-architecture-program"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "Control art critics and directors of art museums. “Our plan is to promote ugliness, repulsive, meaningless art.”",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "We found no published evidence that anyone took control of art critics or museum directors. Most U.S. museums are independent nonprofit organizations.",
+   "src": [
+    {
+     "t": "American Alliance of Museums: Museum facts and data (most are 501(c)(3) nonprofits)",
+     "url": "https://www.aam-us.org/programs/about-museums/museum-facts-data/"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "Eliminate all laws governing obscenity by calling them “censorship” and a violation of free speech and free press.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Obscenity laws were not eliminated: federal law still bars mailing obscene material (18 U.S.C. 1461). Courts narrowed them, with Roth v. United States (1957) and Miller v. California (1973) setting the legal tests.",
+   "src": [
+    {
+     "t": "Justia: Roth v. United States, 354 U.S. 476 (1957)",
+     "url": "https://supreme.justia.com/cases/federal/us/354/476/"
+    },
+    {
+     "t": "Justia: Miller v. California, 413 U.S. 15 (1973)",
+     "url": "https://supreme.justia.com/cases/federal/us/413/15/"
+    },
+    {
+     "t": "Cornell LII: 18 U.S.C. 1461",
+     "url": "https://www.law.cornell.edu/uscode/text/18/1461"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "text": "Break down cultural standards of morality by promoting pornography and obscenity in books, magazines, motion pictures, radio, and TV.",
+   "status": "PARTLY",
+   "label": "REPORTED",
+   "what": "Sexually explicit material is widely available to adults and is legal when it is not obscene. The Supreme Court struck down the online indecency provisions of the Communications Decency Act (Reno v. ACLU, 1997), while the FCC still enforces broadcast indecency rules. Whether this changed 'standards of morality' is a matter of opinion.",
+   "src": [
+    {
+     "t": "Justia: Reno v. ACLU, 521 U.S. 844 (1997)",
+     "url": "https://supreme.justia.com/cases/federal/us/521/844/"
+    },
+    {
+     "t": "FCC: Obscene, indecent and profane broadcasts",
+     "url": "https://www.fcc.gov/consumers/guides/obscene-indecent-and-profane-broadcasts"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "text": "Present homosexuality, degeneracy and promiscuity, as “normal, natural, healthy.”",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "The Supreme Court struck down state sodomy laws (Lawrence v. Texas, 2003) and required states to license same-sex marriages (Obergefell v. Hodges, 2015). Gallup finds 64 percent of Americans call gay or lesbian relations morally acceptable in 2023, up from 40 percent in 2001.",
+   "src": [
+    {
+     "t": "Justia: Lawrence v. Texas, 539 U.S. 558 (2003)",
+     "url": "https://supreme.justia.com/cases/federal/us/539/558/"
+    },
+    {
+     "t": "Justia: Obergefell v. Hodges, 576 U.S. 644 (2015)",
+     "url": "https://supreme.justia.com/cases/federal/us/576/644/"
+    },
+    {
+     "t": "Gallup: Fewer in U.S. say same-sex relations morally acceptable (2023)",
+     "url": "https://news.gallup.com/poll/507230/fewer-say-sex-relations-morally-acceptable.aspx"
+    }
+   ],
+   "note": "This 1963 wording is quoted exactly as printed in the Record. It describes a list, not our view of any group of people."
+  },
+  {
+   "n": 27,
+   "text": "Infiltrate the churches and replace revealed religion with “social” religion. Discredit the Bible and emphasize the need for intellectual maturity which does not need a “religious crutch.”",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "No source documents a communist takeover of U.S. religious bodies. Pew's 2023-24 Religious Landscape Study finds 62 percent of U.S. adults identify as Christian, down from 78 percent in 2007.",
+   "src": [
+    {
+     "t": "Pew Research Center: 2023-24 Religious Landscape Study, religious identity",
+     "url": "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-religious-identity/"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "text": "Eliminate prayer or any phase of religious expression in the schools on the ground that it violates the principle of “separation of church and state.”",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Engel v. Vitale (1962) and Abington v. Schempp (1963) ended school-sponsored prayer and devotional Bible reading in public schools. Students' own religious expression remains protected, and in Kennedy v. Bremerton School District (2022) the Court ruled for a coach's personal prayer.",
+   "src": [
+    {
+     "t": "Justia: Engel v. Vitale, 370 U.S. 421 (1962)",
+     "url": "https://supreme.justia.com/cases/federal/us/370/421/"
+    },
+    {
+     "t": "Justia: Abington School District v. Schempp, 374 U.S. 203 (1963)",
+     "url": "https://supreme.justia.com/cases/federal/us/374/203/"
+    },
+    {
+     "t": "Justia: Kennedy v. Bremerton School District (2022)",
+     "url": "https://supreme.justia.com/cases/federal/us/597/21-418/"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "Discredit the America [sic] Constitution by calling it inadequate, old-fashioned, out of step with modern needs, a hindrance to cooperation between nations on a worldwide basis.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The Constitution remains in force. Since 1963 it has been amended four times, by the 24th through 27th Amendments, the last ratified in 1992.",
+   "src": [
+    {
+     "t": "National Archives: Amendments 11-27",
+     "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+    }
+   ],
+   "note": "The Record prints 'America Constitution'; [sic] is ours."
+  },
+  {
+   "n": 30,
+   "text": "Discredit the American Founding Fathers. Present them as selfish aristocrats who had no concern for the “common man.”",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "We found no poll or study showing Americans came to see the Founders as 'selfish aristocrats.' A June 2026 Marquette Law School national poll found six Founders rated quite positively, with Benjamin Franklin and George Washington highest.",
+   "src": [
+    {
+     "t": "Marquette Law School Poll national survey, June 2026: opinions of the founders",
+     "url": "https://law.marquette.edu/assets/community/poll/MLSPSC33/PressRelease_America250.pdf"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Belittle all forms of American culture and discourage the teaching of American history on the ground that it was only a minor part of the “big picture.” Give more emphasis to Russian history since the Communists took over.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "American history is still taught and is tested nationally. Results are weak: in 2022, 13 percent of eighth-graders reached NAEP Proficient in U.S. history and 40 percent were below Basic. That is a gap in learning, not an absence of the subject.",
+   "src": [
+    {
+     "t": "NAEP: 2022 U.S. History highlights",
+     "url": "https://www.nationsreportcard.gov/highlights/ushistory/2022/"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Support any socialist movement to give centralized control over any part of the culture—education, social agencies, welfare programs, mental health clinics, etc.",
+   "status": "PARTLY",
+   "label": "REPORTED",
+   "what": "Congress created federal programs in these fields after 1963, including community mental health centers (1963), the Elementary and Secondary Education Act (1965) and Medicaid (1965). Delivery stays largely with states, localities and private providers, and each program passed by ordinary vote of Congress.",
+   "src": [
+    {
+     "t": "Social Security Administration: Social Security Amendments of 1965 (Medicare and Medicaid)",
+     "url": "https://www.ssa.gov/history/1965amends.html"
+    },
+    {
+     "t": "Congress.gov: H.R. 2362, Elementary and Secondary Education Act of 1965",
+     "url": "https://www.congress.gov/bill/89th-congress/house-bill/2362"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Eliminate all laws or procedures which interfere with the operation of the Communist apparatus.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Some laws aimed at the Party were struck down, such as a ban on passports for Party members (Aptheker v. Secretary of State, 1964). Others remain, including the Smith Act (18 U.S.C. 2385) and the Foreign Agents Registration Act.",
+   "src": [
+    {
+     "t": "Justia: Aptheker v. Secretary of State, 378 U.S. 500 (1964)",
+     "url": "https://supreme.justia.com/cases/federal/us/378/500/"
+    },
+    {
+     "t": "Cornell LII: 18 U.S.C. 2385",
+     "url": "https://www.law.cornell.edu/uscode/text/18/2385"
+    },
+    {
+     "t": "Justice Dept.: Foreign Agents Registration Act",
+     "url": "https://www.justice.gov/nsd-fara"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Eliminate the House Committee on Un-American Activities.",
+   "status": "CAME TRUE",
+   "label": "DOCUMENTED",
+   "what": "The House renamed the committee the Committee on Internal Security in 1969 and abolished it on Jan. 14, 1975, transferring its jurisdiction and records to the Judiciary Committee (H.Res. 5, 94th Congress).",
+   "src": [
+    {
+     "t": "Congress.gov: H.Res. 5, 94th Congress (Jan. 14, 1975)",
+     "url": "https://www.congress.gov/bill/94th-congress/house-resolution/5/all-info"
+    },
+    {
+     "t": "U.S. House History: Historic committee names",
+     "url": "https://history.house.gov/Records-and-Research/FAQs/Committee-Names/"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Discredit and eventually dismantle the FBI.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The FBI was not dismantled. The Church Committee (1975-76) documented FBI abuses such as COINTELPRO and led to new oversight, and the Bureau remains the federal government's main domestic investigative agency.",
+   "src": [
+    {
+     "t": "U.S. Senate: Church Committee",
+     "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+    },
+    {
+     "t": "FBI: What we do",
+     "url": "https://www.fbi.gov/about"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "text": "Infiltrate and gain control of more unions.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The CIO expelled Communist-led unions in 1949-50, and the Taft-Hartley Act (1947) required union officers to file non-communist affidavits until Congress ended that rule in 1959. Union membership was 10 percent of U.S. workers in 2023.",
+   "src": [
+    {
+     "t": "Encyclopedia.com: CIO anticommunist drive",
+     "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cio-anticommunist-drive"
+    },
+    {
+     "t": "NLRB: 1959 Landrum-Griffin Act",
+     "url": "https://www.nlrb.gov/about-nlrb/who-we-are/our-history/1959-landrum-griffin-act"
+    },
+    {
+     "t": "Bureau of Labor Statistics: Union members, 2023",
+     "url": "https://www.bls.gov/news.release/union2.nr0.htm"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "Infiltrate and gain control of big business.",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "No source documents communist control of large U.S. companies. Foreign purchases of U.S. businesses are reviewed by the Committee on Foreign Investment in the United States (CFIUS), and this site traces ownership of the major media companies.",
+   "src": [
+    {
+     "t": "U.S. Treasury: Committee on Foreign Investment in the U.S. (CFIUS)",
+     "url": "https://www.cfius.gov/"
+    },
+    {
+     "t": "This site: Who Owns the Media (owners, controllers, filings)",
+     "url": "#ownership"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "text": "Transfer some of the powers of arrest from the police to social agencies. Treat all behavioral problems as psychiatric disorders which no one but psychiatrists can understand or treat.",
+   "status": "PARTLY",
+   "label": "REPORTED",
+   "what": "Police kept their arrest powers. Some cities now send non-police crisis teams to mental-health calls, such as Denver's STAR program, and the national 988 lifeline launched in 2022.",
+   "src": [
+    {
+     "t": "SAMHSA: 988 Suicide and Crisis Lifeline",
+     "url": "https://www.samhsa.gov/find-help/988"
+    },
+    {
+     "t": "Science Advances: Denver STAR program study (2022)",
+     "url": "https://www.science.org/doi/10.1126/sciadv.abm2106"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "Dominate the psychiatric profession and use mental health laws as a means of gaining coercive control over those who oppose Communist goals.",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "We found no evidence of a communist takeover of U.S. psychiatry or of commitment laws used against political opponents. The Supreme Court held that a state cannot confine a person who is not dangerous and can live safely in freedom (O'Connor v. Donaldson, 1975).",
+   "src": [
+    {
+     "t": "Justia: O'Connor v. Donaldson, 422 U.S. 563 (1975)",
+     "url": "https://supreme.justia.com/cases/federal/us/422/563/"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "text": "Discredit the family as an institution. Encourage promiscuity and easy divorce.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "California adopted the first no-fault divorce law in 1969, and New York became the last state to allow it in 2010, so divorce is now easy to obtain in every state. Whether this 'discredited the family' is a matter of opinion.",
+   "src": [
+    {
+     "t": "New York Times: Paterson signs no-fault divorce bill (2010)",
+     "url": "https://www.nytimes.com/2010/08/16/nyregion/16divorce.html"
+    },
+    {
+     "t": "CNN: A history of no-fault divorce in the U.S. (2023)",
+     "url": "https://www.cnn.com/2023/11/27/us/no-fault-divorce-explained-history-wellness-cec"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "Emphasize the need to raise children away from the negative influence of parents. Attribute prejudices, mental blocks and retarding of children to suppressive influence of parents.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The Supreme Court holds that parents have a fundamental right to direct their children's upbringing (Wisconsin v. Yoder, 1972; Troxel v. Granville, 2000).",
+   "src": [
+    {
+     "t": "Justia: Wisconsin v. Yoder, 406 U.S. 205 (1972)",
+     "url": "https://supreme.justia.com/cases/federal/us/406/205/"
+    },
+    {
+     "t": "Justia: Troxel v. Granville, 530 U.S. 57 (2000)",
+     "url": "https://supreme.justia.com/cases/federal/us/530/57/"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "text": "Create the impression that violence and insurrection are legitimate aspects of the American tradition; that students and special-interest groups should rise up and use united force to solve economic, political or social problems.",
+   "status": "DID NOT",
+   "label": "UNPROVEN",
+   "what": "We found no source showing mainstream adoption of this idea. The Supreme Court protects advocacy but not incitement to imminent lawless action (Brandenburg v. Ohio, 1969), and political violence such as the Weather Underground's 1970s bombings was treated as crime by the FBI.",
+   "src": [
+    {
+     "t": "Justia: Brandenburg v. Ohio, 395 U.S. 444 (1969)",
+     "url": "https://supreme.justia.com/cases/federal/us/395/444/"
+    },
+    {
+     "t": "FBI: Weather Underground bombings",
+     "url": "https://www.fbi.gov/history/famous-cases/weather-underground-bombings"
+    }
+   ],
+   "note": "The Record prints 'united force' without quotation marks; some web copies add them."
+  },
+  {
+   "n": 43,
+   "text": "Overthrow all colonial governments before native populations are ready for self-government.",
+   "status": "PARTLY",
+   "label": "DOCUMENTED",
+   "what": "Since 1945, more than 80 former colonies have gained independence, and the U.N.'s 1960 Declaration on decolonization (Resolution 1514) said inadequate preparation should never delay independence. Seventeen territories remain on the U.N. list.",
+   "src": [
+    {
+     "t": "United Nations: The U.N. and decolonization",
+     "url": "https://www.un.org/dppa/decolonization/en/about"
+    },
+    {
+     "t": "UN News: 17 territories remain (Feb. 2026)",
+     "url": "https://news.un.org/en/story/2026/02/1166971"
+    },
+    {
+     "t": "U.N. General Assembly Resolution 1514 (XV), 1960",
+     "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/declaration-granting-independence-colonial-countries-and-peoples"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Internationalize the Panama Canal.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The Torrijos-Carter treaties (1977) transferred the canal to Panama on Dec. 31, 1999, and a separate neutrality treaty keeps it open to ships of all nations. Control passed to Panama, not to an international body.",
+   "src": [
+    {
+     "t": "State Dept. Historian: Panama Canal treaties, 1977-1980",
+     "url": "https://history.state.gov/milestones/1977-1980/panama-canal"
+    },
+    {
+     "t": "State Dept.: Background on Panama Canal transfer (1999)",
+     "url": "https://1997-2001.state.gov/regions/wha/panama/991207_fs_pancanal.html"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "Repeal the Connally reservation so the United States cannot prevent the World Court from seizing jurisdiction over nations and individuals alike.",
+   "status": "DID NOT",
+   "label": "DOCUMENTED",
+   "what": "The Connally reservation was not repealed. After the World Court took jurisdiction in Nicaragua v. United States, the U.S. instead ended its entire acceptance of the Court's compulsory jurisdiction in 1985, effective 1986.",
+   "src": [
+    {
+     "t": "Congressional Research Service: The United States and the 'World Court'",
+     "url": "https://www.congress.gov/crs-product/LSB10206"
+    },
+    {
+     "t": "Sec. of State Shultz letter terminating the declaration (Oct. 7, 1985)",
+     "url": "https://iilj.org/wp-content/uploads/2016/08/Nicaragua-v.-USA-Statement-by-the-US-Department-of-State-Jan.-18-1985.pdf"
+    }
+   ],
+   "note": "This follows the Record's text; some web copies add a sentence ('over domestic problems. Give the World Court jurisdiction...') that does not appear on the Record page."
+  }
+ ]
+}
