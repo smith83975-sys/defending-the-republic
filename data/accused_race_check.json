@@ -1,0 +1,236 @@
+{
+ "method": "Fetched each listed article and searched its text for a race or ethnicity word in a sentence that also names the accused or uses a suspect word. 'omits' means that no such sentence was found in the page text we could fetch (not that the outlet intended anything). 'unchecked' means the page could not be fetched automatically.",
+ "cases": {
+  "case:iryna-zarutska": {
+   "checked": "2026-12-04",
+   "results": [
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/charlotte-stabbing-ukrainian-refugee-iryna-zarutska-cc9ec826660468830b3f18a71e1a9aaf",
+     "date": "2025-09-09",
+     "result": "unchecked",
+     "note": "page could not be fetched automatically"
+    },
+    {
+     "outlet": "Associated Press",
+     "url": "https://apnews.com/article/charlotte-train-stabbing-ukrainian-refugee-trump-314769f2c3f13dd7032b9c2b3ecb4b16",
+     "date": "2025-09-10",
+     "result": "unchecked",
+     "note": "page could not be fetched automatically"
+    },
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2025/09/08/us/iryna-zarutska-murder-ukraine-refugee",
+     "date": "2025-09-08",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2025/09/09/us/charlotte-train-stabbing-ukrainian-victim",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2025/09/10/us/woman-stabbed-on-train-north-carolina-gop-leaders",
+     "date": "2025-09-10",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/US/ukrainian-woman-stabbed-death-train-attack/story?id=125360100",
+     "date": "2025-09-08",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/US/charlotte-light-rail-stabbing-trump-demands-death-penalty/story?id=125436079",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/US/mother-sister-charlotte-stabbing-suspect-describe-history-mental/story?id=125451590",
+     "date": "2025-09-10",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/23-year-old-ukrainian-refugee-killed-north-carolina-transit-system-rcna229817",
+     "date": "2025-09-08",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/news/us-news/suspect-fatal-north-carolina-train-stabbing-ukrainian-refugee-charged-rcna230171",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukrainian-refugee-iryna-zarutska-stabbing-charlotte-nc-light-rail/",
+     "date": "2025-09-08",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/iryna-zarutska-decarlos-brown-jr-north-carolina-federal-charges/",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2025/09/10/trump-charlotte-stabbing-politics/",
+     "date": "2025-09-10",
+     "result": "unchecked",
+     "note": "page could not be fetched automatically"
+    },
+    {
+     "outlet": "USA Today",
+     "url": "https://www.usatoday.com/story/news/nation/2025/09/10/decarlos-brown-criminal-history/86065854007/",
+     "date": "2025-09-10",
+     "manual_result": "omits",
+     "manual_note": "article text read by hand on 2026-12-04; it gives age and record but no race",
+     "result": "omits",
+     "note": "article text read by hand on 2026-12-04; it gives age and record but no race"
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/us/chilling-video-shows-moments-before-ukrainian-refugee-stabbed-death-charlotte-light-rail",
+     "date": "2025-09-08",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/us/kash-patel-fbi-hit-train-stabbing-suspect-federal-charge-commuters-on-camera-attack",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/legal/government/north-carolina-man-faces-federal-charge-fatal-stabbing-ukrainian-refugee-2025-09-09/",
+     "date": "2025-09-09",
+     "result": "unchecked",
+     "note": "page could not be fetched automatically"
+    },
+    {
+     "outlet": "Newsweek",
+     "url": "https://www.newsweek.com/media-race-charlotte-stabbing-iryna-zarutska-decarlos-brown-2126498",
+     "date": "2025-09-08",
+     "result": "states",
+     "quote": "Surveillance footage released after delay by the Charlotte Area Transit System (CATS) shows Zarutska boarding the train after her shift at a pizzeria and taking a seat in front of a man later identified as 34-year-old Decarlos Brown, who is Black.",
+     "term": "Black"
+    },
+    {
+     "outlet": "Newsweek",
+     "url": "https://www.newsweek.com/decarlos-brown-jr-criminal-record-what-we-know-about-suspect-charlotte-stabbing-2126423",
+     "date": "2025-09-08",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "WRAL",
+     "url": "https://www.wral.com/archive/22151576/",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "U.S. Department of Justice",
+     "url": "https://www.justice.gov/opa/pr/justice-department-charges-light-rail-attacker-federal-crime",
+     "date": "2025-09-09",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    }
+   ]
+  },
+  "case:jacky-liang": {
+   "checked": "2026-12-04",
+   "results": [
+    {
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+     "date": "2026-12-04",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested",
+     "date": "2026-12-01",
+     "result": "states",
+     "quote": "Two suspects, aged 12 and 17, have been arrested on attempted murder and assault charges, and police are seeking at least one other person \u2014 a Black female pictured with orange hair.",
+     "term": "Black"
+    },
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma",
+     "date": "2026-12-02",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "NBC New York",
+     "url": "https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/",
+     "date": "2026-12-01",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "Daily Mail",
+     "url": "https://www.dailymail.com/news/article-16339137/Orange-haired-woman-sought-cops-nyc-subway-questioning-beating-death-chef.html",
+     "date": "2026-12-02",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "FOX 5 New York",
+     "url": "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult",
+     "date": "2026-12-04",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "Brooklyn District Attorney",
+     "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+     "date": "2026-12-04",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "Rothman Report",
+     "url": "https://therothmanreport.com/courts/brooklyn-chef-d-train-beating-12-year-old-charged/",
+     "date": "2026-12-01",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "ABC7 New York",
+     "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+     "date": "2026-12-04",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    },
+    {
+     "outlet": "New York Post",
+     "url": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
+     "date": "2026-11-28",
+     "result": "omits",
+     "note": "no sentence pairing a race/ethnicity word with the accused found in the fetched text"
+    }
+   ]
+  }
+ }
+}

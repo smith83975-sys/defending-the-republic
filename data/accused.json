@@ -1,0 +1,1302 @@
+{
+ "disclaimer": "Charges are allegations until proven in court.",
+ "method": "Every field cites its source. Race and ethnicity appear only when a credible source or official record states it. Minors are never named or pictured. 'Race omitted by' lists outlets whose checked articles did not state race that another credible source or an official record did; it makes no claim about why.",
+ "entries": {
+  "case:iryna-zarutska": {
+   "kind": "persons",
+   "place": "Charlotte, N.C.",
+   "note": "Charges are allegations until proven in court.",
+   "mail_line": "Decarlos Brown Jr., 36, is accused (charged with murder in state court and a federal mass-transportation death offense); found not competent to stand trial for now. Charges are allegations until proven in court.",
+   "persons": [
+    {
+     "ref": "Defendant",
+     "adult": true,
+     "name": {
+      "v": "Decarlos Dejuan Brown Jr.",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf",
+       "https://www.justice.gov/opa/pr/justice-department-charges-light-rail-attacker-federal-crime"
+      ]
+     },
+     "age": {
+      "v": "36 (34 at the time of the attack; date of birth on the arrest affidavit: 10/01/1990)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf",
+       "https://www.charlotteobserver.com/latest-news/article317797774.html"
+      ]
+     },
+     "sex": {
+      "v": "Male",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf"
+      ]
+     },
+     "race": {
+      "v": "African American (arrest affidavit, race field); a 911 caller described a 'black male'; Newsweek: 'who is Black'",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf",
+       "https://www.newsweek.com/media-race-charlotte-stabbing-iryna-zarutska-decarlos-brown-2126498"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "North Carolina: first-degree murder (CMPD sought 'Murder'; CNN reports first-degree murder)",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf",
+        "https://www.cnn.com/2025/09/10/us/woman-stabbed-on-train-north-carolina-gop-leaders"
+       ]
+      },
+      {
+       "v": "Federal: committing an act causing death on a mass transportation system, 18 U.S.C. § 1992 (maximum life or death)",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.justice.gov/opa/pr/justice-department-charges-light-rail-attacker-federal-crime"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Charlotte-Mecklenburg Police Department (arrest on the platform, Aug. 22, 2025); federal charge filed by the U.S. Attorney's Office, W.D.N.C., with the FBI",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf",
+       "https://www.justice.gov/opa/pr/justice-department-charges-light-rail-attacker-federal-crime"
+      ]
+     },
+     "status": {
+      "v": "Jun. 9, 2026: a federal judge found him not competent 'at this time' and committed him for up to four months of treatment (AP, CNN). Oct. 27, 2026: state hearing continued to May 4; state hospital officials found him incapable to proceed in both cases; prosecutors have not said whether they will seek death (Charlotte Observer, Spectrum News).",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://apnews.com/article/charlotte-stabbing-ukrainian-refugee-iryna-zarutska-competency-2cf7df3eac305ea2264766b695e7a55a",
+       "https://www.cnn.com/2026/06/09/us/decarlos-brown-jr-charlotte-train-stabbing",
+       "https://www.charlotteobserver.com/latest-news/article317797774.html",
+       "https://spectrumlocalnews.com/nc/charlotte/news/2026/10/27/alleged-zarutska-killer-incapable-to-proceed-in-trial--state-rules"
+      ]
+     },
+     "booking_photo": {
+      "url": "https://www.usatoday.com/story/news/nation/2025/09/10/decarlos-brown-criminal-history/86065854007/",
+      "by": "Mecklenburg County Sheriff's Office (as credited by USA TODAY); linked, not copied here"
+     }
+    }
+   ],
+   "checked": "2026-12-04",
+   "race_omitted": {
+    "stated_by": [
+     {
+      "outlet": "Newsweek",
+      "url": "https://www.newsweek.com/media-race-charlotte-stabbing-iryna-zarutska-decarlos-brown-2126498",
+      "date": "2025-09-08",
+      "quote": "Surveillance footage released after delay by the Charlotte Area Transit System (CATS) shows Zarutska boarding the train after her shift at a pizzeria and taking a seat in front of a man later identified as 34-year-old Decarlos Brown, who is Black."
+     }
+    ],
+    "omitted_by": [
+     {
+      "outlet": "CNN",
+      "articles": [
+       {
+        "url": "https://www.cnn.com/2025/09/08/us/iryna-zarutska-murder-ukraine-refugee",
+        "date": "2025-09-08"
+       },
+       {
+        "url": "https://www.cnn.com/2025/09/09/us/charlotte-train-stabbing-ukrainian-victim",
+        "date": "2025-09-09"
+       },
+       {
+        "url": "https://www.cnn.com/2025/09/10/us/woman-stabbed-on-train-north-carolina-gop-leaders",
+        "date": "2025-09-10"
+       }
+      ]
+     },
+     {
+      "outlet": "ABC News",
+      "articles": [
+       {
+        "url": "https://abcnews.com/US/ukrainian-woman-stabbed-death-train-attack/story?id=125360100",
+        "date": "2025-09-08"
+       },
+       {
+        "url": "https://abcnews.com/US/charlotte-light-rail-stabbing-trump-demands-death-penalty/story?id=125436079",
+        "date": "2025-09-09"
+       },
+       {
+        "url": "https://abcnews.com/US/mother-sister-charlotte-stabbing-suspect-describe-history-mental/story?id=125451590",
+        "date": "2025-09-10"
+       }
+      ]
+     },
+     {
+      "outlet": "NBC News",
+      "articles": [
+       {
+        "url": "https://www.nbcnews.com/news/us-news/23-year-old-ukrainian-refugee-killed-north-carolina-transit-system-rcna229817",
+        "date": "2025-09-08"
+       },
+       {
+        "url": "https://www.nbcnews.com/news/us-news/suspect-fatal-north-carolina-train-stabbing-ukrainian-refugee-charged-rcna230171",
+        "date": "2025-09-09"
+       }
+      ]
+     },
+     {
+      "outlet": "CBS News",
+      "articles": [
+       {
+        "url": "https://www.cbsnews.com/news/ukrainian-refugee-iryna-zarutska-stabbing-charlotte-nc-light-rail/",
+        "date": "2025-09-08"
+       },
+       {
+        "url": "https://www.cbsnews.com/news/iryna-zarutska-decarlos-brown-jr-north-carolina-federal-charges/",
+        "date": "2025-09-09"
+       }
+      ]
+     },
+     {
+      "outlet": "USA Today",
+      "articles": [
+       {
+        "url": "https://www.usatoday.com/story/news/nation/2025/09/10/decarlos-brown-criminal-history/86065854007/",
+        "date": "2025-09-10"
+       }
+      ]
+     },
+     {
+      "outlet": "Fox News",
+      "articles": [
+       {
+        "url": "https://www.foxnews.com/us/chilling-video-shows-moments-before-ukrainian-refugee-stabbed-death-charlotte-light-rail",
+        "date": "2025-09-08"
+       },
+       {
+        "url": "https://www.foxnews.com/us/kash-patel-fbi-hit-train-stabbing-suspect-federal-charge-commuters-on-camera-attack",
+        "date": "2025-09-09"
+       }
+      ]
+     },
+     {
+      "outlet": "WRAL",
+      "articles": [
+       {
+        "url": "https://www.wral.com/archive/22151576/",
+        "date": "2025-09-09"
+       }
+      ]
+     }
+    ],
+    "unchecked": [
+     "Associated Press",
+     "Reuters",
+     "The Washington Post"
+    ],
+    "official_silent": [
+     "U.S. Department of Justice"
+    ],
+    "checked": "2026-12-04"
+   }
+  },
+  "case:jacky-liang": {
+   "kind": "persons",
+   "place": "Brooklyn, N.Y.",
+   "note": "Charges are allegations until proven in court.",
+   "mail_line": "Three minors (ages 12, 15 and 17) were arrested and charged with attempted murder; the 17-year-old was indicted on second-degree attempted murder and prosecutors say they will seek a murder count. Charges are allegations until proven in court.",
+   "persons": [
+    {
+     "ref": "Accused minor 1 (the 17-year-old)",
+     "adult": false,
+     "name": null,
+     "age": {
+      "v": "17",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+      ]
+     },
+     "sex": {
+      "v": "Male",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "race": null,
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Attempted murder and three counts of assault at arrest; Dec. 4, 2026: indicted on second-degree attempted murder; the DA will return to the grand jury for second-degree murder after the medical examiner's report",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "NYPD (arrest Dec. 1, 2026); Brooklyn DA's Office prosecuting",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+      ]
+     },
+     "status": {
+      "v": "Indicted Dec. 4; the DA told WABC he intends to try him as an adult. Next court date Dec. 14, 2026, Brooklyn Supreme Court, part YP1.",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     }
+    },
+    {
+     "ref": "Accused minor 2 (the 12-year-old, who turned 13 on Dec. 3)",
+     "adult": false,
+     "name": null,
+     "age": {
+      "v": "12 at the time of the attack; turned 13 on Dec. 3, 2026",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult"
+      ]
+     },
+     "sex": {
+      "v": "Male",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "race": null,
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Attempted murder and three counts of assault",
+       "label": "REPORTED",
+       "src": [
+        "https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/",
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "NYPD (arrest Nov. 27, 2026)",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "status": {
+      "v": "Arraigned in Brooklyn Family Court; entered a general denial (the juvenile equivalent of not guilty). Under age 13 at the time, he cannot be tried as an adult, per the family's attorney.",
+      "label": "REPORTED",
+      "src": [
+       "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult"
+      ]
+     }
+    },
+    {
+     "ref": "Accused minor 3 (the girl, 15)",
+     "adult": false,
+     "name": null,
+     "age": {
+      "v": "15 (she first told police she was 16)",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "sex": {
+      "v": "Female",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "race": {
+      "v": "'a Black female pictured with orange hair' (Fox News, Dec. 1, describing the female police were then seeking; Fox reported on Dec. 2 that she was the third juvenile arrested). The NYPD and the DA have not stated race in the sources we read. Single outlet.",
+      "label": "REPORTED",
+      "src": [
+       "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested",
+       "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Attempted murder, gang assault and assault (Fox News: a 16-year-old girl surrendered Dec. 2); ABC: charged with attempted murder",
+       "label": "REPORTED",
+       "src": [
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma",
+        "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "NYPD (surrendered at Transit District 34, Coney Island, Dec. 2, 2026)",
+      "label": "REPORTED",
+      "src": [
+       "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+      ]
+     },
+     "status": {
+      "v": "Charged; case status beyond the arrest not reported in the sources we read.",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04",
+   "race_omitted": {
+    "stated_by": [
+     {
+      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested",
+      "date": "2026-12-01",
+      "quote": "Two suspects, aged 12 and 17, have been arrested on attempted murder and assault charges, and police are seeking at least one other person — a Black female pictured with orange hair."
+     }
+    ],
+    "omitted_by": [
+     {
+      "outlet": "ABC News",
+      "articles": [
+       {
+        "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+        "date": "2026-12-04"
+       }
+      ]
+     },
+     {
+      "outlet": "NBC New York",
+      "articles": [
+       {
+        "url": "https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/",
+        "date": "2026-12-01"
+       }
+      ]
+     },
+     {
+      "outlet": "Daily Mail",
+      "articles": [
+       {
+        "url": "https://www.dailymail.com/news/article-16339137/Orange-haired-woman-sought-cops-nyc-subway-questioning-beating-death-chef.html",
+        "date": "2026-12-02"
+       }
+      ]
+     },
+     {
+      "outlet": "FOX 5 New York",
+      "articles": [
+       {
+        "url": "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult",
+        "date": "2026-12-04"
+       }
+      ]
+     },
+     {
+      "outlet": "Rothman Report",
+      "articles": [
+       {
+        "url": "https://therothmanreport.com/courts/brooklyn-chef-d-train-beating-12-year-old-charged/",
+        "date": "2026-12-01"
+       }
+      ]
+     },
+     {
+      "outlet": "ABC7 New York",
+      "articles": [
+       {
+        "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "date": "2026-12-04"
+       }
+      ]
+     },
+     {
+      "outlet": "New York Post",
+      "articles": [
+       {
+        "url": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
+        "date": "2026-11-28"
+       }
+      ]
+     }
+    ],
+    "unchecked": [],
+    "official_silent": [
+     "Brooklyn District Attorney"
+    ],
+    "checked": "2026-12-04"
+   }
+  },
+  "blackout:0e45f62ee9": {
+   "kind": "persons",
+   "place": "Fort Hood, Texas",
+   "note": "Convicted at a 2013 court-martial; execution set for Dec. 5, 2026.",
+   "mail_line": "Nidal Hasan, convicted at a 2013 court-martial of the 2009 Fort Hood shooting, has an execution scheduled for Dec. 5, 2026.",
+   "persons": [
+    {
+     "ref": "Defendant (convicted)",
+     "adult": true,
+     "name": {
+      "v": "Nidal Malik Hasan",
+      "label": "REPORTED",
+      "src": [
+       "https://www.investing.com/news/politics-news/explainerwhat-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us-5067789"
+      ]
+     },
+     "age": {
+      "v": "56",
+      "label": "REPORTED",
+      "src": [
+       "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/"
+      ]
+     },
+     "sex": null,
+     "race": null,
+     "nationality": {
+      "v": "Born in the U.S. to Palestinian parents (Reuters)",
+      "label": "REPORTED",
+      "src": [
+       "https://www.investing.com/news/politics-news/explainerwhat-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us-5067789"
+      ]
+     },
+     "charges": [
+      {
+       "v": "Tried and convicted at a 2013 military court; killed 13 people and wounded 32 in 2009",
+       "label": "REPORTED",
+       "src": [
+        "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "U.S. Army (court-martial); Bell County Sheriff's Department photo credited by ABC",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+      ]
+     },
+     "status": {
+      "v": "Sentenced to death in 2013. Dec. 4, 2026: the Supreme Court declined to halt the execution, set by firing squad for Dec. 5 at Fort Hood (ABC News, Reuters).",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "blackout:50ab571510": {
+   "kind": "persons",
+   "place": "Fort Hood, Texas",
+   "note": "Convicted at a 2013 court-martial; execution set for Dec. 5, 2026.",
+   "mail_line": "Nidal Hasan, convicted at a 2013 court-martial of the 2009 Fort Hood shooting, has an execution scheduled for Dec. 5, 2026.",
+   "persons": [
+    {
+     "ref": "Defendant (convicted)",
+     "adult": true,
+     "name": {
+      "v": "Nidal Malik Hasan",
+      "label": "REPORTED",
+      "src": [
+       "https://www.investing.com/news/politics-news/explainerwhat-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us-5067789"
+      ]
+     },
+     "age": {
+      "v": "56",
+      "label": "REPORTED",
+      "src": [
+       "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/"
+      ]
+     },
+     "sex": null,
+     "race": null,
+     "nationality": {
+      "v": "Born in the U.S. to Palestinian parents (Reuters)",
+      "label": "REPORTED",
+      "src": [
+       "https://www.investing.com/news/politics-news/explainerwhat-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us-5067789"
+      ]
+     },
+     "charges": [
+      {
+       "v": "Tried and convicted at a 2013 military court; killed 13 people and wounded 32 in 2009",
+       "label": "REPORTED",
+       "src": [
+        "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "U.S. Army (court-martial); Bell County Sheriff's Department photo credited by ABC",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+      ]
+     },
+     "status": {
+      "v": "Sentenced to death in 2013. Dec. 4, 2026: the Supreme Court declined to halt the execution, set by firing squad for Dec. 5 at Fort Hood (ABC News, Reuters).",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "blackout:652e23c9a1": {
+   "kind": "persons",
+   "place": "Greenbelt, Md.",
+   "note": "Convicted by guilty plea; sentenced Dec. 4, 2026.",
+   "mail_line": "John Bolton pleaded guilty in June to one count of illegally retaining national defense information and was sentenced to six months in prison on Dec. 4, 2026.",
+   "persons": [
+    {
+     "ref": "Defendant (convicted)",
+     "adult": true,
+     "name": {
+      "v": "John Bolton",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": null,
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Indicted in 2025 on eight counts of transmission and ten counts of retention of national defense information; pleaded guilty in June 2026 to one count of illegally retaining national defense information",
+       "label": "REPORTED",
+       "src": [
+        "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "U.S. Department of Justice (prosecution); U.S. District Judge Theodore Chuang",
+      "label": "REPORTED",
+      "src": [
+       "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+      ]
+     },
+     "status": {
+      "v": "Sentenced Dec. 4, 2026 to six months in prison (Axios, citing AP and CBS News).",
+      "label": "REPORTED",
+      "src": [
+       "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "blackout:48cc7939dd": {
+   "kind": "none",
+   "note": "This story concerns congressional testimony. No criminal charge against any person is reported in the sources we checked (CNBC, Reuters).",
+   "mail_line": "No criminal charge against anyone is reported in the sources checked.",
+   "persons": [],
+   "checked": "2026-12-04"
+  },
+  "blackout:liang-subway-2026-12": {
+   "kind": "persons",
+   "place": "Brooklyn, N.Y.",
+   "note": "Charges are allegations until proven in court.",
+   "mail_line": "Three minors (ages 12, 15 and 17) were arrested and charged with attempted murder; the 17-year-old was indicted on second-degree attempted murder and prosecutors say they will seek a murder count. Charges are allegations until proven in court.",
+   "persons": [
+    {
+     "ref": "Accused minor 1 (the 17-year-old)",
+     "adult": false,
+     "name": null,
+     "age": {
+      "v": "17",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+      ]
+     },
+     "sex": {
+      "v": "Male",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "race": null,
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Attempted murder and three counts of assault at arrest; Dec. 4, 2026: indicted on second-degree attempted murder; the DA will return to the grand jury for second-degree murder after the medical examiner's report",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "NYPD (arrest Dec. 1, 2026); Brooklyn DA's Office prosecuting",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+      ]
+     },
+     "status": {
+      "v": "Indicted Dec. 4; the DA told WABC he intends to try him as an adult. Next court date Dec. 14, 2026, Brooklyn Supreme Court, part YP1.",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     }
+    },
+    {
+     "ref": "Accused minor 2 (the 12-year-old, who turned 13 on Dec. 3)",
+     "adult": false,
+     "name": null,
+     "age": {
+      "v": "12 at the time of the attack; turned 13 on Dec. 3, 2026",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+       "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult"
+      ]
+     },
+     "sex": {
+      "v": "Male",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "race": null,
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Attempted murder and three counts of assault",
+       "label": "REPORTED",
+       "src": [
+        "https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/",
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "NYPD (arrest Nov. 27, 2026)",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "status": {
+      "v": "Arraigned in Brooklyn Family Court; entered a general denial (the juvenile equivalent of not guilty). Under age 13 at the time, he cannot be tried as an adult, per the family's attorney.",
+      "label": "REPORTED",
+      "src": [
+       "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult"
+      ]
+     }
+    },
+    {
+     "ref": "Accused minor 3 (the girl, 15)",
+     "adult": false,
+     "name": null,
+     "age": {
+      "v": "15 (she first told police she was 16)",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "sex": {
+      "v": "Female",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     },
+     "race": {
+      "v": "'a Black female pictured with orange hair' (Fox News, Dec. 1, describing the female police were then seeking; Fox reported on Dec. 2 that she was the third juvenile arrested). The NYPD and the DA have not stated race in the sources we read. Single outlet.",
+      "label": "REPORTED",
+      "src": [
+       "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested",
+       "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "Attempted murder, gang assault and assault (Fox News: a 16-year-old girl surrendered Dec. 2); ABC: charged with attempted murder",
+       "label": "REPORTED",
+       "src": [
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma",
+        "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "NYPD (surrendered at Transit District 34, Coney Island, Dec. 2, 2026)",
+      "label": "REPORTED",
+      "src": [
+       "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+      ]
+     },
+     "status": {
+      "v": "Charged; case status beyond the arrest not reported in the sources we read.",
+      "label": "REPORTED",
+      "src": [
+       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04",
+   "race_omitted": {
+    "stated_by": [
+     {
+      "outlet": "Fox News",
+      "url": "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested",
+      "date": "2026-12-01",
+      "quote": "Two suspects, aged 12 and 17, have been arrested on attempted murder and assault charges, and police are seeking at least one other person — a Black female pictured with orange hair."
+     }
+    ],
+    "omitted_by": [
+     {
+      "outlet": "ABC News",
+      "articles": [
+       {
+        "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+        "date": "2026-12-04"
+       }
+      ]
+     },
+     {
+      "outlet": "NBC New York",
+      "articles": [
+       {
+        "url": "https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/",
+        "date": "2026-12-01"
+       }
+      ]
+     },
+     {
+      "outlet": "Daily Mail",
+      "articles": [
+       {
+        "url": "https://www.dailymail.com/news/article-16339137/Orange-haired-woman-sought-cops-nyc-subway-questioning-beating-death-chef.html",
+        "date": "2026-12-02"
+       }
+      ]
+     },
+     {
+      "outlet": "FOX 5 New York",
+      "articles": [
+       {
+        "url": "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult",
+        "date": "2026-12-04"
+       }
+      ]
+     },
+     {
+      "outlet": "Rothman Report",
+      "articles": [
+       {
+        "url": "https://therothmanreport.com/courts/brooklyn-chef-d-train-beating-12-year-old-charged/",
+        "date": "2026-12-01"
+       }
+      ]
+     },
+     {
+      "outlet": "ABC7 New York",
+      "articles": [
+       {
+        "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "date": "2026-12-04"
+       }
+      ]
+     },
+     {
+      "outlet": "New York Post",
+      "articles": [
+       {
+        "url": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
+        "date": "2026-11-28"
+       }
+      ]
+     }
+    ],
+    "unchecked": [],
+    "official_silent": [
+     "Brooklyn District Attorney"
+    ],
+    "checked": "2026-12-04"
+   }
+  },
+  "blackout:992488a598": {
+   "kind": "none",
+   "note": "No criminal accusation in this story.",
+   "mail_line": "",
+   "persons": [],
+   "checked": "2026-12-04"
+  },
+  "blackout:e31c5f8878": {
+   "kind": "none",
+   "note": "No criminal accusation in this story.",
+   "mail_line": "",
+   "persons": [],
+   "checked": "2026-12-04"
+  },
+  "record:tx-dps-2015": {
+   "kind": "agency",
+   "place": "Texas (statewide)",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. ",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Texas Department of Public Safety; Texas Attorney General",
+     "adult": null,
+     "name": {
+      "v": "Texas Department of Public Safety; Texas Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/",
+       "https://www.kxan.com/news/dps-troopers-getting-race-right-after-kxan-investigation/",
+       "https://www.ire.org/2016/04/11/finding-errors-in-texas-data/"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race: White, for large numbers of minority drivers, mostly Hispanic",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/",
+       "https://www.kxan.com/news/dps-troopers-getting-race-right-after-kxan-investigation/",
+       "https://www.ire.org/2016/04/11/finding-errors-in-texas-data/"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/",
+        "https://www.kxan.com/news/dps-troopers-getting-race-right-after-kxan-investigation/",
+        "https://www.ire.org/2016/04/11/finding-errors-in-texas-data/"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Texas Department of Public Safety; Texas Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/",
+       "https://www.kxan.com/news/dps-troopers-getting-race-right-after-kxan-investigation/",
+       "https://www.ire.org/2016/04/11/finding-errors-in-texas-data/"
+      ]
+     },
+     "status": {
+      "v": "clerical/practice error (documented); agency acknowledged and changed training",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/texas-troopers-ticketing-hispanic-drivers-as-white/",
+       "https://www.kxan.com/news/dps-troopers-getting-race-right-after-kxan-investigation/",
+       "https://www.ire.org/2016/04/11/finding-errors-in-texas-data/"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:austin-pd-2015": {
+   "kind": "agency",
+   "place": "Austin, Texas",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. ",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Austin Police Department; Texas Attorney General",
+     "adult": null,
+     "name": {
+      "v": "Austin Police Department; Texas Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race: White, for verified Hispanic, Black and Asian drivers",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Austin Police Department; Texas Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/"
+      ]
+     },
+     "status": {
+      "v": "documented misrecording; cause under audit (training, data input, or individual conduct, per the chief)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.kxan.com/investigations/kxan-investigation-prompts-audit-of-apd-citations-race-data/"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:saugus-ma-2023": {
+   "kind": "agency",
+   "place": "Saugus, Massachusetts (and 56 other Massachusetts communities)",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. ",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Saugus Police Department; Massachusetts Attorney General",
+     "adult": null,
+     "name": {
+      "v": "Saugus Police Department; Massachusetts Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race: White, for most men with Hispanic surnames",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Saugus Police Department; Massachusetts Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/"
+      ]
+     },
+     "status": {
+      "v": "documented misrecording (investigative data analysis + court records)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.usatoday.com/story/graphics/2023/11/16/investigation-how-saugus-police-department-misidentified-hispanic-drivers/71407337007/"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:jefferson-parish-2021": {
+   "kind": "agency",
+   "place": "Jefferson Parish, Louisiana",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. Individual allegation noted: ProPublica/WWNO report that JPSO's own policy prohibits 'the deliberate recording of any misleading information' about race, and that this policy 'does not appear to be enforced'. That is the outlets' finding, not an official one.",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Louisiana State Police; Jefferson Parish Sheriff's Office; Louisiana Attorney General",
+     "adult": null,
+     "name": {
+      "v": "Louisiana State Police; Jefferson Parish Sheriff's Office; Louisiana Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.wwno.org/2021-11-22/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.legis.la.gov/legis/Law.aspx?d=88363"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race: White (no Hispanic), including for a Spanish-speaking Nicaraguan driver",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.wwno.org/2021-11-22/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.legis.la.gov/legis/Law.aspx?d=88363"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+        "https://www.wwno.org/2021-11-22/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+        "https://www.legis.la.gov/legis/Law.aspx?d=88363"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Louisiana State Police; Jefferson Parish Sheriff's Office; Louisiana Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.wwno.org/2021-11-22/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.legis.la.gov/legis/Law.aspx?d=88363"
+      ]
+     },
+     "status": {
+      "v": "policy / category definition (NCIC race codes; state reporting exemption)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.propublica.org/article/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.wwno.org/2021-11-22/if-everybodys-white-there-cant-be-any-racial-bias-the-disappearance-of-hispanic-drivers-from-traffic-records",
+       "https://www.legis.la.gov/legis/Law.aspx?d=88363"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:kenner-westwego-gretna-2025": {
+   "kind": "agency",
+   "place": "Jefferson Parish, Louisiana",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. ",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Kenner Police Department; Westwego Police Department; Gretna Police Department",
+     "adult": null,
+     "name": {
+      "v": "Kenner Police Department; Westwego Police Department; Gretna Police Department",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race: White or Black only; no ethnicity field on the Louisiana Uniform Traffic Ticket",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Kenner Police Department; Westwego Police Department; Gretna Police Department",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/"
+      ]
+     },
+     "status": {
+      "v": "policy / category definition (form design)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.fox8live.com/2025/02/14/racial-profiling-or-data-flaw-louisiana-law-leaves-officers-guessing-race/"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:pasco-2019": {
+   "kind": "agency",
+   "place": "Pasco County, Florida",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. ",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Pasco Sheriff's Office; Florida Attorney General",
+     "adult": null,
+     "name": {
+      "v": "Pasco Sheriff's Office; Florida Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race: White",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Pasco Sheriff's Office; Florida Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/"
+      ]
+     },
+     "status": {
+      "v": "policy / category definition (system lacks Hispanic option) + agency-acknowledged error",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://www.tmz.com/2019/10/02/stacey-dash-domestic-arrest-police-report-white/"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:lasd-2022": {
+   "kind": "agency",
+   "place": "Los Angeles County, California",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. ",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: Los Angeles County Sheriff's Department; California Attorney General",
+     "adult": null,
+     "name": {
+      "v": "Los Angeles County Sheriff's Department; California Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Stop data reported to the state (SACR system): 33,531 fewer stops of Hispanic people than the department's own dispatch (CAD) records",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "Los Angeles County Sheriff's Department; California Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf"
+      ]
+     },
+     "status": {
+      "v": "data-system underreporting (official audit finding)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/ee467145-85c7-450c-a739-93e1f1d79f78/The%20Sheriff%E2%80%99s%20Department%E2%80%99s%20Underreporting%20of%20Civilian%20Stop%20Data%20to%20the%20California%20Attorney%20General.pdf"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  },
+  "record:sfpd-2023": {
+   "kind": "agency",
+   "place": "San Francisco, California",
+   "note": "This is a records-integrity case, not a criminal case. No individual is accused of a crime in these sources. Individual allegation noted: Per The San Francisco Standard, an SFPD internal investigation found the officer 'repeatedly misreported' race and he is 'accused of altering race data'. The officer is not named here because no official finding has been published.",
+   "mail_line": "This case concerns how official records recorded race; no criminal charge or accused person is involved.",
+   "persons": [
+    {
+     "ref": "Agency whose records are at issue: San Francisco Police Department; California Attorney General",
+     "adult": null,
+     "name": {
+      "v": "San Francisco Police Department; California Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/"
+      ]
+     },
+     "age": null,
+     "sex": null,
+     "race": {
+      "v": "Not applicable: the record in question is the agency's race field. Record said: Race of people stopped, repeatedly misreported (department investigation finding)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/"
+      ]
+     },
+     "nationality": null,
+     "charges": [
+      {
+       "v": "None: not a criminal case",
+       "label": "DOCUMENTED",
+       "src": [
+        "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/"
+       ]
+      }
+     ],
+     "agency": {
+      "v": "San Francisco Police Department; California Attorney General",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/"
+      ]
+     },
+     "status": {
+      "v": "alleged deliberate practice (one officer)",
+      "label": "DOCUMENTED",
+      "src": [
+       "https://sfstandard.com/2023/09/13/san-francisco-police-officer-misrepresented-race-bias-investigation/"
+      ]
+     }
+    }
+   ],
+   "checked": "2026-12-04"
+  }
+ }
+}

@@ -28,7 +28,7 @@ async function load(first) {
     J0("feed_status.json", { feeds: [] }), J0("blackout/index.json", { dates: [] })]);
   S.cases = (await J0("case_studies.json", { cases: [] })).cases; S.caseById = Object.fromEntries(S.cases.map(c => [c.id, c]));
   S.intel = await J0("intel_press.json", null); if (S.intel) S.intel.events.forEach(e => { S.histById[e.id] = e; });
-  S.photos = (await J0("photo_credits.json", { photos: {} })).photos; S.cong = (await J0("congress.json", { members: [] })).members; S.cc = await J0("contact_cards.json", { cards: {}, people: {} });
+  S.photos = (await J0("photo_credits.json", { photos: {} })).photos; S.cong = (await J0("congress.json", { members: [] })).members; S.acc = await J0("accused.json", { entries: {} }); S.cases?.forEach(c => { c._place = S.acc.entries["case:" + c.id]?.place || ""; }); S.cc = await J0("contact_cards.json", { cards: {}, people: {} });
   S.boDays = (await Promise.all((bi.dates || []).slice(-30).map(d => J0("blackout/" + d + ".json", null)))).filter(Boolean);
   const jr = await J0("jfk_research.json", null);
   S.jfkMeta = jr; S.jfkR = (jr?.items || []).filter(e => e.id && e.title && e.summary && ["DOCUMENTED", "REPORTED", "UNPROVEN"].includes(e.status) && e.sources?.length)
@@ -326,6 +326,7 @@ function scorecardSection() {
   const tot = list.reduce((a, o) => ({ s: a.s + o.skipped.length, l: a.l + o.late.length }), { s: 0, l: 0 });
   return `<section class="sec on-notice" id="on-notice"><div class="kicker">Public record · updates with every check</div><h2 class="sec-h">ON NOTICE: Media Coverage Scorecard</h2>
     ${liveStrip("score")}
+    ${["iryna-zarutska", "jacky-liang"].map(id => S.caseById[id]).filter(Boolean).map(c => `<div class="on-notice-mail"><b>${esc(c.title)}</b>${mediaBar({ kind: "case", title: c.title, route: "case/" + c.id, c })}</div>`).join("")}
     <p class="intro big">Facts only. For each outlet: stories we could not find ("Did not cover"), stories it ran after others ("Covered 17 days later"), and stories it ran the same day, each with a date and a source. Ranked by documented skipped and late stories: <b>${tot.s}</b> skipped and <b>${tot.l}</b> late across <b>${list.length}</b> outlets so far. This describes coverage. It never claims intent. Every outlet has an official way to answer, and every card has a polite "Ask them why" message.</p>
     <div class="score-grid">${shown.map(scoreCard).join("")}</div>
     ${rest.length ? `<details class="more-score"><summary>Show ${rest.length} more outlets</summary><div class="score-grid">${rest.map(scoreCard).join("")}</div></details>` : ""}
@@ -351,7 +352,7 @@ const POP = {
       ${c.contacts ? `<h3>Official contacts: email and phone</h3>${c.contacts.map(k => cbox({ title: k.org, emails: k.emails, phones: k.phones, formUrl: k.form_only ? k.web : null, links: !k.form_only && k.web ? [{ label: "official page", url: k.web }] : [] })).join("")}` : ""}
       ${c.action ? `<div class="act-box"><h4>Lawful civil action</h4><p>${esc(c.action.text)}</p><p>${c.action.links.map(l => `<a class="btn btn-navy" href="${esc(l.url)}" ${NEWTAB} data-act="reps">${esc(l.label)}</a>`).join(" ")}</p></div>` : ""}
       <h3>Media-coverage reporting and commentary</h3><ul>${c.commentary.map(x => `<li><a href="${esc(x.url)}" ${NEWTAB}>${esc(x.label)}</a>${x.note ? ` <span class="src">${esc(x.note)}</span>` : ""}</li>`).join("")}</ul>
-      ${clauseBlock(c.clauses)}${actBar(it, { clauses: c.clauses })}` };
+      ${accusedPanel('case:' + c.id, true)}${clauseBlock(c.clauses)}${actBar(it, { clauses: c.clauses })}` };
   },
 
   owner(id) {
@@ -445,7 +446,7 @@ const POP = {
       <h3>Who we did not find it in (${s.n_not_found})</h3>${nf ? `<table class="tbl">${nf}</table>` : "<p>Every major outlet we check carried it.</p>"}
       ${det ? `<h3>Details check</h3><ul>${det}</ul>` : ""}${ownNote(s)}
       ${s.related.length ? `<h3>Related objectives and fronts</h3><div>${s.related.map(r => S.goalById[r] ? `<button class="tag party-${S.goalById[r].party}" data-open="goal/${r}">${esc(S.goalById[r].title)}</button>` : S.areaById[r] ? `<a class="tag area" href="#dm-${r}">${esc(S.areaById[r].name)}</a>` : "").join("")}</div>` : ""}
-      ${clauseBlock(s.clauses)}<p class="notice">${esc(rep.method)}</p>${actBar(it, { clauses: s.clauses })}` };
+      ${accusedPanel("blackout:" + s.id, true)}${clauseBlock(s.clauses)}<p class="notice">${esc(rep.method)}</p>${actBar(it, { clauses: s.clauses })}` };
   },
   record(id) {
     const r = S.recById[id]; if (!r) return { title: "Case not found", html: "" };
@@ -465,7 +466,7 @@ const POP = {
       ${r.allegation ? `<p class="notice"><b>Allegation (attributed):</b> ${esc(r.allegation)}</p>` : ""}
       <h3>Sources (verified)</h3><ul>${r.sources.map(s => `<li><a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a> <span class="src">${esc(s.verified)}</span></li>`).join("")}</ul>
       <p class="src">Agencies are named, never individual clerks or officers unless named in an official finding. Race is stated only as reported by the cited sources.</p>
-      ${actBar(it, { rebutHTML: demand, clauses: ["am14", "am5-due"], agencyName: name, recordsTo: recTo?.value, recordsPage: recPage?.url })}` };
+      ${accusedPanel("record:" + r.id, true)}${actBar(it, { rebutHTML: demand, clauses: ["am14", "am5-due"], agencyName: name, recordsTo: recTo?.value, recordsPage: recPage?.url })}` };
   },
   data(arg) {
     const [aid, j] = [arg.replace(/-\d+$/, ""), +arg.split("-").pop()];
@@ -651,7 +652,7 @@ function caseHero() {
     <p class="big">A Ukrainian refugee who fled war, killed on Charlotte's light rail on Aug. 22, 2025. Local outlets reported it the same night. ${late} of ${nat.length} national outlets we checked first ran it 14 or more days later.</p>
     <ol class="strip">${caseStrip(c)}</ol>
     <p class="src">First-found dates from Google News site searches; every date is in the full case file. Nothing graphic is shown.</p>
-    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${truthSeal((c.facts || []).length)}</section>`;
+    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
 }
 function caseCard2() {
   const c = S.cases?.find(x => x.id === "jacky-liang"); if (!c) return "";
@@ -661,7 +662,7 @@ function caseCard2() {
     <p class="big">${esc(c.hero)} Of ${nat.length} national outlets we checked, ${late} first ran it ${th}+ days after the first report and ${none} had no item found.</p>
     <ol class="strip">${caseStrip(c)}</ol>
     <p class="src">Photo: family-provided, as published by ABC News (credit linked under the portrait). No hospital or attack images are used. The suspects are minors and are not named or pictured. Suspects' race: not reported by police, the DA or the outlets checked.</p>
-    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${truthSeal((c.facts || []).length)}</section>`;
+    <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
 }
 function ownHero() {
   const O = S.own; if (!O) return ""; const st = O.stats;
@@ -873,15 +874,38 @@ function mediaList() {
   });
   S._mediaN = S.outlets.length; return (S._media = { emails: em, handles: hd });
 }
+const GMAIL = "https://mail.google.com/mail/?view=cm&fs=1&to=";
+function accKey(it) {
+  if (it.kind === "case") return "case:" + (it.c?.id || (it.route || "").split("/")[1]);
+  if (it.kind === "blackout") return "blackout:" + it.id; if (it.kind === "record") return "record:" + it.id; return "";
+}
+function srcList(it) {
+  const all = []; const add = (x) => { if (x && /^https?:/.test(x) && !/news\.google/.test(x) && !all.includes(x)) all.push(x); };
+  if (it.kind === "case") { const c = it.c || S.caseById[(it.route || "").split("/")[1]]; (c?.facts || []).forEach(f => add(f.url)); (c?.developments || []).forEach(f => add(f.url)); }
+  else if (it.kind === "blackout") { (it.facts || []).forEach(f => add(f.url || f.source)); (it.covered || []).forEach(c => (c.items || []).forEach(i => add(i.url))); }
+  else if (it.kind === "record") (it.sources || []).forEach(x => add(x.url));
+  else { add(it.url); (it.sources || []).forEach(x => add(x.url || x)); }
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u; } };
+  const out = []; all.forEach(u => { if (out.length < 3 && !out.some(o => host(o) === host(u))) out.push(u); }); all.forEach(u => { if (out.length < 3 && !out.includes(u)) out.push(u); });
+  return out;
+}
+function mailParts(it) {
+  const { title } = storyInfo(it); const url = permalink(it.route); const a = S.acc?.entries?.[accKey(it)];
+  const c = it.kind === "case" ? (it.c || S.caseById[(it.route || "").split("/")[1]]) : null;
+  const date = it.kind === "blackout" ? (it.first_report || "").slice(0, 10) : (c?.date || it.date || ""); const place = a?.place || c?._place || it.jurisdiction || "";
+  const subj = `Coverage request: ${trimTo(title, 90)}`;
+  const mk = (n) => `Hello,\n\nI'm a reader writing about: "${trimTo(title, 120)}"\n${date ? "Date: " + date + "\n" : ""}${place ? "Place: " + place + "\n" : ""}${a?.mail_line ? "Accused: " + trimTo(a.mail_line, 300) + "\n" : ""}\nSources:\n${srcList(it).slice(0, n).map(x => "- " + x).join("\n")}\n\nFull record: ${url}\n\nCould you tell me whether you are covering this story, or send me the link if you already have? Thank you for your time.\n\n[Your name]`;
+  let body = mk(3), n = 3; while (n > 1 && enc(body).length > 1050) { n--; body = mk(n); }
+  return { subj, body };
+}
 function emailBatches(it) {
-  const { title, fact, src } = storyInfo(it); const url = permalink(it.route);
-  const subj = `Why haven't you covered: ${trimTo(title, 95)}?`;
-  const body = `Hello,\n\nI'm a reader following this story: "${trimTo(title, 140)}".\n\nWhat the record shows: ${trimTo(fact, 260)}${src ? "\nSource: " + src : ""}\nMore: ${url}\n\nCould you tell me whether you plan to cover it, or already have? If we missed your coverage, please send me the link. Thank you for your time.\n\n[Your name]`;
-  const head = `mailto:?subject=${enc(subj)}&body=${enc(body)}&bcc=`; const budget = 1800 - head.length; const addrs = mediaList().emails.map(x => x.email);
+  const { subj, body } = mailParts(it);
+  const head = `mailto:?subject=${enc(subj)}&body=${enc(body)}&bcc=`; const ghead = `${GMAIL}&su=${enc(subj)}&body=${enc(body)}&bcc=`;
+  const budget = Math.max(1800 - head.length, 240); const addrs = mediaList().emails.map(x => x.email);
   const batches = []; let cur = [], len = 0;
-  addrs.forEach(a => { const add = a.length + 1; if (cur.length && len + add > Math.max(budget, 200)) { batches.push(cur); cur = []; len = 0; } cur.push(a); len += add; });
+  addrs.forEach(a => { const add = enc(a).length + 3; if (cur.length && len + add > budget) { batches.push(cur); cur = []; len = 0; } cur.push(a); len += add; });
   if (cur.length) batches.push(cur);
-  return batches.map((b, i) => ({ i: i + 1, n: batches.length, count: b.length, href: head + b.join(",") }));
+  return batches.map((b, i) => ({ i: i + 1, n: batches.length, count: b.length, addrs: b, href: head + b.map(enc).join(","), gmail: ghead + b.map(enc).join(",") }));
 }
 function xBatches(it) {
   const { title } = storyInfo(it); const url = permalink(it.route); const head = `Why haven't you covered "${trimTo(title, 62)}"?`; const tail = ` ${NT}`;
@@ -892,11 +916,36 @@ function xBatches(it) {
 }
 function mediaBar(it) {
   const E = emailBatches(it), X = xBatches(it); if (!E.length && !X.length) return "";
-  const all = mediaList().emails.map(x => x.email).join(", ");
-  return `<div class="mediabar"><span class="mb-l">✉ Summon the Press <span class="src">(email all media: verified tips/corrections desks, BCC)</span></span>${E.map(b => `<a class="sh mb" href="${esc(b.href)}" data-act="rebut" data-check="correction" data-toast="Opening your mail app. Review it, then send it yourself." aria-label="Email media, batch ${b.i} of ${b.n}, ${b.count} desks">${E.length > 1 ? `Batch ${b.i}/${b.n}` : "Email all"} <small>(${b.count})</small></a>`).join("")}<button type="button" class="sh mb" data-copy="${esc(all)}" data-toast="All ${mediaList().emails.length} addresses copied" data-act="rebut">Copy all addresses</button>
-    ${X.length ? `<span class="mb-l">𝕏 Post to outlets</span>${X.map(b => `<a class="sh mb" href="${esc(b.href)}" ${NEWTAB} data-act="share" data-toast="Opening X. Review it, then post it yourself.">${X.length > 1 ? `${b.i}/${b.n}` : "Post"} <small>(${b.count})</small></a>`).join("")}` : ""}</div>`;
+  const k = accKey(it); const lbl = (b) => E.length > 1 ? (b.i === 1 ? `Email all media (1 of ${b.n})` : `Email more outlets (${b.i} of ${b.n})`) : "Email all media";
+  return `<div class="mediabar"><span class="mb-l">✉ One-tap press email <span class="src">(To is empty; every verified newsroom address is in BCC; you send it from your own mail app)</span></span>${E.map(b => `<span class="mb-g"><a class="sh mb mb-main" href="${esc(b.href)}" data-act="rebut" data-check="correction" data-toast="Opening your mail app. Review it, then send it yourself." aria-label="${esc(lbl(b))}, ${b.count} newsroom addresses in BCC">${lbl(b)} <small>(${b.count})</small></a><a class="sh mb" href="${esc(b.gmail)}" ${NEWTAB} data-act="rebut" aria-label="Open in Gmail on the web, batch ${b.i} of ${b.n}">Gmail${E.length > 1 ? " " + b.i : ""}</a><button type="button" class="sh mb" data-copy="${esc(b.addrs.join(", "))}" data-toast="${b.count} addresses copied" data-act="rebut">Copy emails${E.length > 1 ? " " + b.i : ""}</button></span>`).join("")}${E.length > 1 ? `<button type="button" class="sh mb" data-copy="${esc(mediaList().emails.map(x => x.email).join(", "))}" data-toast="All ${mediaList().emails.length} addresses copied" data-act="rebut">Copy all emails (${mediaList().emails.length})</button>` : ""}
+    ${X.length ? `<span class="mb-l">𝕏 Post to outlets</span>${X.map(b => `<a class="sh mb" href="${esc(b.href)}" ${NEWTAB} data-act="share" data-toast="Opening X. Review it, then post it yourself.">${X.length > 1 ? `${b.i}/${b.n}` : "Post"} <small>(${b.count})</small></a>`).join("")}` : ""}</div>${k ? accusedMini(k) : ""}`;
 }
-
+function fld(f) { if (!f || !f.v) return `<span class="na">Not reported</span>`; return `${esc(f.v)} <span class="lbl l-${esc(f.label)}">${esc(f.label)}</span> ${(f.src || []).slice(0, 3).map((u, i) => `<a href="${esc(u)}" ${NEWTAB} aria-label="Source ${i + 1}">[${i + 1}]</a>`).join(" ")}`; }
+function accusedMini(k) { return ""; }
+function accusedPanel(key, open) {
+  let a = S.acc?.entries?.[key];
+  if (!a && key.startsWith("blackout:")) a = { kind: "pending", note: "Accused details for this story have not been researched yet; the daily check adds them. If the story involves a crime, treat anything not listed as Not reported. Charges are allegations until proven in court.", persons: [], checked: "pending" };
+  if (!a) return "";
+  const row = (l, v) => `<dt>${l}</dt><dd>${v}</dd>`;
+  const P = (a.persons || []).map(p => {
+    const minor = p.adult === false;
+    const bp = p.booking_photo ? `Released by ${esc(p.booking_photo.by)}: <a href="${esc(p.booking_photo.url)}" ${NEWTAB}>see it at the source</a>` : `<span class="na">None released in the sources we read</span>`;
+    return `<div class="acc-p"><h4>${esc(p.ref)}${minor ? ' <span class="tag">minor: not named or pictured</span>' : ""}</h4><dl class="kv acc-kv">
+      ${row("Name", minor ? '<span class="na">Withheld: minor</span>' : fld(p.name))}${row("Age", fld(p.age))}${row("Sex", fld(p.sex))}${row("Race / ethnicity", fld(p.race))}${row("Nationality", fld(p.nationality))}
+      ${row(a.kind === "agency" ? "Charges" : "Charged with", (p.charges || []).length ? (p.charges || []).map(c => `<div>${fld(c)}</div>`).join("") : '<span class="na">Not reported</span>')}
+      ${row("Arresting / prosecuting agency", fld(p.agency))}${row("Status", fld(p.status))}${a.kind === "persons" || a.kind === "pending" ? row("Booking photo", minor ? '<span class="na">Not shown: minor</span>' : bp) : ""}</dl></div>`;
+  }).join("");
+  const ro = a.race_omitted; let rline = "";
+  if (ro && (ro.omitted_by?.length || ro.stated_by?.length)) {
+    const st = (ro.stated_by || []).map(x => `<a href="${esc(x.url)}" ${NEWTAB}>${esc(x.outlet)}</a>`).join(", ");
+    const om = (ro.omitted_by || []).map(x => `<a href="${esc(x.articles[0].url)}" ${NEWTAB}>${esc(x.outlet)}</a>`).join(", ");
+    rline = `<div class="acc-ro"><b>Race omitted by:</b> ${om || "none found"}.<br><span class="src">Race was stated by: ${st || "no outlet checked"}${ro.official_silent?.length ? "; official statements checked that do not state it: " + ro.official_silent.map(esc).join(", ") : ""}. Outlets could not be fetched for this check: ${ro.unchecked?.length ? ro.unchecked.map(esc).join(", ") : "none"}. Method: we fetched the articles linked per outlet and searched their text for a race or ethnicity word describing the accused. “Omitted” means we found none in the articles we checked, dated ${esc(ro.checked)}. It claims nothing about why. Click an outlet name to read the article we checked.</span></div>`;
+  }
+  return `<section class="accused" id="acc-${esc(key.replace(/[^a-z0-9]/gi, "-"))}"><details${open ? " open" : ""}><summary><b>Accused</b> <span class="src">who the sources say did it · every field cited and labeled</span></summary>
+    <p class="notice">${a.kind === "persons" || a.kind === "pending" ? "Accused or charged persons are presumed innocent until convicted. Charges are allegations until proven in court." : esc(a.note || "")}</p>
+    ${a.kind === "none" ? `<p>${esc(a.note)}</p>` : P}${a.kind === "persons" || a.kind === "pending" ? (a.kind === "pending" ? `<p class="src">${esc(a.note)}</p>` : "") : ""}${rline}
+    <p class="src">Rules: names only for adults; minors are never named or pictured, even where a source printed a name; race or ethnicity only when a credible source or official record states it (never inferred from a photo or a name); a booking photo only when police or prosecutors released it. Checked ${esc(a.checked)}.</p></details></section>`;
+}
 /* ---------- events ---------- */
 function toast(t) { const el = $("#toast"); el.textContent = t; el.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => el.hidden = true, 2200); }
 async function copy(text, msg) { try { await navigator.clipboard.writeText(text); toast(msg || "Copied"); } catch { toast("Select and copy the text manually"); } }
@@ -998,4 +1047,5 @@ setInterval(() => {
   if ($("#modal").hidden) load(false).catch(() => {});
   else J0("matches.json", null).then(m => { if (m?.meta) { S.meta = m.meta; updateClock(); } });
 }, CFG.REFRESH_MS || 60000);
+window.__PT = { S, accKey, emailBatches, mailParts, mediaList, accusedPanel }; /* read-only test hook */
 })();

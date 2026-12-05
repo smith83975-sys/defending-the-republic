@@ -41,3 +41,6 @@ json.dump(dict(note="Official published agency contact points only, scraped from
 # re-apply hand-verified contacts after any regeneration
 import subprocess as _sp, sys as _sys, os as _os
 _sp.run([_sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "apply_verified_contacts.py")], check=False)
+# daily: refresh the Accused panels (new Blackout stories get an auto entry; hand-checked entries win)
+for _s in ("build_accused.py",):
+    _sp.run([_sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), _s)], check=False)
