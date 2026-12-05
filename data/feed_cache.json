@@ -16,11 +16,11 @@
 "lm": "Mon, 27 Jan 2025 19:24:55 GMT"
 },
 "https://feeds.bloomberg.com/markets/news.rss": {
-"etag": "W/\"400d-CXmkOb6KpC15mzSwk6o+Oz6bcL8\"",
+"etag": "W/\"400d-ZgGbOia12zEZhEzVou0of7o9smE\"",
 "lm": null
 },
 "https://feeds.bloomberg.com/politics/news.rss": {
-"etag": "W/\"3fb5-20vaWXeckUScKPy6uHV9X6QX/1M\"",
+"etag": "W/\"3fb5-LbunW++Lbhl0Xbsc8baF5+wPAlQ\"",
 "lm": null
 },
 "https://feeds.businessinsider.com/custom/all": {
@@ -44,7 +44,7 @@
 "lm": null
 },
 "https://moxie.foxnews.com/google-publisher/latest.xml": {
-"etag": "136429195a93d7bf90c7d362c2791c83",
+"etag": "1786a10b6d299f9f8662ebb37dc1d4f2",
 "lm": null
 },
 "https://news.google.com/rss/search?q=%22Hispanic+drivers%22+%22as+white%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
@@ -339,6 +339,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -399,6 +403,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -439,6 +447,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aapnews.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aapnews.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -476,6 +488,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Aaxios.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -532,6 +548,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abloomberg.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -656,6 +676,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abusinessinsider.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -811,6 +835,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Adailycaller.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -864,6 +892,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Adailywire.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -931,6 +963,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Afoxnews.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -992,6 +1028,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Ahuffpost.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1060,6 +1100,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Alatimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1195,6 +1239,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anbcnews.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsmax.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1240,6 +1288,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anewsmax.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1295,6 +1347,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsweek.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1332,6 +1388,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anpr.org+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1403,6 +1463,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anypost.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anypost.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1471,6 +1535,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anytimes.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anytimes.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1512,6 +1580,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apbs.org+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1591,6 +1663,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Apolitico.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Apolitico.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1632,6 +1708,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Areuters.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Areuters.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1692,6 +1772,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Atheepochtimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1839,6 +1923,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Atime.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Atime.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1896,6 +1984,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Ausatoday.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1963,6 +2055,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -2008,6 +2104,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonpost.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -2064,6 +2164,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtontimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -2128,6 +2232,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awsj.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+officer+antonio+ice+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -2244,12 +2352,12 @@
 "lm": null
 },
 "https://nypost.com/feed/": {
-"etag": "\"164ba74000a0a172508b6394635e712c\"",
-"lm": "Sat, 05 Dec 2026 12:13:26 GMT"
+"etag": "\"658c0f62a573fc59399f5ab651595543\"",
+"lm": "Sat, 05 Dec 2026 12:41:20 GMT"
 },
 "https://reason.com/feed/": {
-"etag": "\"33f94442468cc3fcc6db6f28281c7a82\"",
-"lm": "Sat, 05 Dec 2026 12:00:49 GMT"
+"etag": "\"83aef27505c44e0df751fdd728677869\"",
+"lm": "Sat, 05 Dec 2026 12:30:37 GMT"
 },
 "https://rss.csmonitor.com/feeds/usa": {
 "etag": null,
@@ -2261,11 +2369,11 @@
 },
 "https://rss.politico.com/politics-news.xml": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 12:14:52 GMT"
+"lm": "Sat, 05 Dec 2026 12:45:54 GMT"
 },
 "https://rss.upi.com/news/top_news.rss": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 12:14:53 GMT"
+"lm": "Sat, 05 Dec 2026 12:45:56 GMT"
 },
 "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
 "etag": null,
@@ -2276,8 +2384,8 @@
 "lm": "Sat, 05 Dec 2026 03:16:17 GMT"
 },
 "https://thehill.com/news/feed/": {
-"etag": "\"1f76f6ac99624f09bc84ef1665f163c0\"",
-"lm": "Sat, 05 Dec 2026 11:19:57 GMT"
+"etag": "\"1c079c765510a57e1b49cdb09b8b877e\"",
+"lm": "Sat, 05 Dec 2026 12:07:49 GMT"
 },
 "https://theintercept.com/feed/?lang=en": {
 "etag": "\"7f94cdb41056f94594d9e736a2172f22\"",
@@ -2288,8 +2396,8 @@
 "lm": null
 },
 "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"be967-FSbU+wx8ut1SJUIQoNCzGTgLC00\"",
-"lm": "Sat, 05 Dec 2026 03:40:22 GMT"
+"etag": "W/\"bc370-Rimuh6W7hPoR+IX2ti41m3WPkQw\"",
+"lm": "Sat, 05 Dec 2026 12:40:38 GMT"
 },
 "https://www.breitbart.com/feed/": {
 "etag": null,
@@ -2297,10 +2405,10 @@
 },
 "https://www.cbsnews.com/latest/rss/main": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 12:11:27 GMT"
+"lm": "Sat, 05 Dec 2026 12:42:47 GMT"
 },
 "https://www.dailysignal.com/feed/": {
-"etag": "\"76eacc45b006811d15b533502a4a85d9\"",
+"etag": "\"bff1afb5a5e6d4175d0f4bbabe9aeadc\"",
 "lm": null
 },
 "https://www.dailywire.com/feeds/rss.xml": {
@@ -2316,16 +2424,16 @@
 "lm": null
 },
 "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"7cc21-aL86rPP2b5e4UVGbdV3zxyIoqO4\"",
-"lm": "Sat, 05 Dec 2026 12:13:30 GMT"
+"etag": "W/\"7cddb-BS+nHzKRzkTq34wg6oB0E+l90EM\"",
+"lm": "Sat, 05 Dec 2026 12:44:06 GMT"
 },
 "https://www.latimes.com/world-nation/rss2.0.xml": {
 "etag": null,
 "lm": null
 },
 "https://www.motherjones.com/feed/": {
-"etag": "\"32b2c7c6834b4229e7fb1887ffbdb909\"",
-"lm": "Sat, 05 Dec 2026 12:00:10 GMT"
+"etag": "\"5b40638626e6fec4c40b04c05b8e2751\"",
+"lm": "Sat, 05 Dec 2026 12:30:10 GMT"
 },
 "https://www.nationalreview.com/feed/": {
 "etag": "W/\"86d5a9a09624632509adac8f42f015d972e2d33a5193eae5bd344dbf4dc22052\"",
@@ -2344,8 +2452,8 @@
 "lm": "Sat, 05 Dec 2026 02:41:36 GMT"
 },
 "https://www.pbs.org/newshour/feeds/rss/headlines": {
-"etag": "\"2fe7e6ed0b92eab89158feac36718260\"",
-"lm": "Sat, 05 Dec 2026 12:09:21 GMT"
+"etag": "\"5f6f9c4e51815dc91733c1539e449624\"",
+"lm": "Sat, 05 Dec 2026 12:44:28 GMT"
 },
 "https://www.propublica.org/feeds/propublica/main": {
 "etag": "W/\"f87aa6d64f1537963c0a076e877e2fd4\"",
@@ -2356,20 +2464,20 @@
 "lm": "Thu, 03 Dec 2026 14:08:57 GMT"
 },
 "https://www.seattletimes.com/feed/": {
-"etag": "W/\"b0687e83d0323206c5599dfd0001a5ea-gzip\"",
-"lm": "Sat, 05 Dec 2026 12:13:19 GMT"
+"etag": "W/\"e35998658e0b4b0fcf43adf94e39d97d-gzip\"",
+"lm": "Sat, 05 Dec 2026 12:39:12 GMT"
 },
 "https://www.semafor.com/rss.xml": {
 "etag": "\"b985caff5f9dc205b0a620eedea9f873\"",
 "lm": "Sat, 05 Dec 2026 09:01:39 GMT"
 },
 "https://www.startribune.com/rss/?sf=1&s=/": {
-"etag": "W/\"2432-ccLvq25EBvs4OZ8qCN4skrIJEK4\"",
+"etag": "W/\"2e8c-+wDLv6mXwCi7HuOxGHiKrDuYbIw\"",
 "lm": null
 },
 "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"41f53-NkHeUAI1j+ud7KBOX/uqlGhrT+U\"",
-"lm": "Sat, 05 Dec 2026 12:13:47 GMT"
+"etag": "W/\"41f53-1r69N32iBYF2X/uZ9vafBY8Fork\"",
+"lm": "Sat, 05 Dec 2026 12:43:15 GMT"
 },
 "https://www.theatlantic.com/feed/all/": {
 "etag": null,
@@ -2380,7 +2488,7 @@
 "lm": "Sat, 05 Dec 2026 11:05:54 GMT"
 },
 "https://www.vox.com/rss/index.xml": {
-"etag": "\"2aa380e2fa0bea013819f029ff7c1929\"",
+"etag": "\"5b40638626e6fec4c40b04c05b8e2751\"",
 "lm": null
 },
 "https://www.washingtonexaminer.com/feed/": {

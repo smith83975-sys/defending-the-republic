@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T12:21:47Z",
+ "generated": "2026-12-05T12:47:36Z",
  "title": "What They Didn't Tell You Today",
  "method": "Stories carried by 3+ tracked outlets (or 2+ including a wire service) are checked against the major national outlets' RSS/top feeds and a targeted Google News site search. 'Not found' means it was not found in what we checked in the window shown. RSS feeds do not capture every article an outlet publishes, so absence is a data point, not proof, and never a claim about intent. Corrections: data/blackout_overrides.json.",
  "stories": [
@@ -567,125 +567,547 @@
      "outlet_id": "reuters",
      "outlet": "Reuters",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "msnow",
      "outlet": "MS NOW (formerly MSNBC)",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "npr",
      "outlet": "NPR",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "politico",
      "outlet": "Politico",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "thehill",
      "outlet": "The Hill",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "bloomberg",
      "outlet": "Bloomberg",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "examiner",
      "outlet": "Washington Examiner",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "epoch",
      "outlet": "The Epoch Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "4 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "4 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "huffpost",
      "outlet": "HuffPost",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7); 2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     }
    ],
    "buried": true,
    "n_covered": 21,
    "n_not_found": 17
+  },
+  {
+   "id": "689fd826c2",
+   "headline": "ICE officer shoots and badly injures man in San Antonio, police say",
+   "first_report": "2026-12-04T21:49:08Z",
+   "signature": [
+    "officer",
+    "antonio",
+    "ice"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "cpusa-immigrants",
+    "dm-law"
+   ],
+   "clauses": [
+    "am14",
+    "art4-s4",
+    "am15",
+    "am1-assembly",
+    "am10"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "San Antonio ICE shooting: Man in critical condition after being shot by ICE officer during pursuit, police say - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTlFeFNhSk5ZcHNnU3hrbmpSaV9NTDVoYU81RjYzaExEZzN5VEFJZUt5QThsNHdSSFNoRGRHYWZfVU1zMG1zMkZxX2FNUEdxeHc5QjNUOHVITVB3c0w2dlJTeU96clBJbW1URlR2azlnaTB5c0trOVc3VnhHbTdsb0FPeEM1WDZ3QU45dG5hLWtnNDBvX3BXY1dkd9IBoAFBVV95cUxPYmNZN2xwS0Vmdk5MVDFPRm1DeUF2ZE15emJpTERJTTJ5cTJnT0V5MUJuSzl4Rk1ROWRWYk9fd0xqc0VoeGRlb3o2TE15R1ZrNDQ3alpvM1JVUFVfejY4NHlyQXNPZ19WRDdiUmExSEVQRHdXZG5rcFpuWHRWUml1WXRlTXR3czRGbll2cGNKa2pZSS14UWNUWDVSVEVpRUFr?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Man shot by ICE in San Antonio rushed to hospital: Police - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9neVZDazNGOG5FaHh1ZFJMczUweTlEanc1c0M3T0QwSVk3RzNUUlJiNDRoX2hYYUVpRlYxd1laV3BFTkpuVF9kOTFyOEg?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "ICE officer shoots a man near a San Antonio strip mall",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "ICE officer shoots man near a San Antonio strip mall",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFFTM3NqQS1YSHBHNTR2Yldpc09mMnhxSWlDOG9uSUQ2T1lzY1VoR1FFVDBIZXNRNkJUTmlHMWZBUGw1ZWxlSVpwUEFxUlJmSWtuMVpoeVFBMW1ndmxZVlV3N3FzZVN5X2NQcDF2SWd1QnIwZ1ZGWUd4OUFvWE13M182RkUycXlweUp6UXF0MjlucU9YU0dNc1VtbzVXQXBfWFppTDFDbENuT052UlVj?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "items": [
+      {
+       "title": "Police: Man shot, injured by ICE in San Antonio",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSm5VUWluQ0diOW40UkZ0MFBMR0h5Rm9WUWdJVS1MS3BPSEpJeDdWRzBLVnJtZmZZcW5CNHRBVy1BZ1JIME5mZVN0NXJFX0tublJDYkhVeTlPN05JVFk5ZVJ2RnBxYlVqZ2VzQ3BaNFRiRC1IcjhHUVlobVpSR0NnVUdjZ3J0NVJpN2dOMnJQLWJKYnNL?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "ICE Officer Shoots Illegal Alien After Foot Pursuit Alleged Assault in San Antonio",
+       "url": "https://www.breitbart.com/border/2026/12/04/ice-officer-shoots-illegal-alien-after-foot-pursuit-alleged-assault-in-san-antonio/",
+       "via": "rss",
+       "time": "2026-12-05T02:25:08Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Man in surgery after being shot by ICE agent in San Antonio",
+       "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+       "via": "rss",
+       "time": "2026-12-04T23:41:06Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "ICE officer shoots man at San Antonio shopping center, police say",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSlhMQ2otblExZlVvcGRoS3RuUDdlOUEtUWd1SF83RmNaT1Rkckl4dHRNTkRtanJOZS1vTE9JSXJoU0tmNjhLcmgwWWlJQjRkMGZnbzFQbEt3TTdPNUJyRjI1UFpqN2N1bDJhR3pubzZsQQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T22:06:03Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "chicagotribune",
+     "outlet": "Chicago Tribune",
+     "items": [
+      {
+       "title": "ICE officer shoots and badly injures man in San Antonio, police say",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vV3hwc1Z1RGtPVGtER0NRSGFVNGJHbDAyREQ5ZFlOLUFvUHdteXlUUXdEWDRKSmhJTUQxal9rZ1NvTlc1S01UZWRHNTl3ZDhLRU11V0NDdlR5azR1elBaV2xaeXVLNGpUNnNFU080c2tUVGJITmc?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T00:06:06Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "Four officers injured in Texas shooting in suburbs north of Houston",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQnNDSWNtekZCZUo4TGJmVzVoS3VyT2xhRzgtOVZxTDd2VTNCOVoxSWpydUh0TGZ3TVhaMWtkcmpkUDhjZHNWLWRvZFhFVjNEZ1FzSHplVUd0QUF4enA4eEZGVVp1S3lEODN1YkZ4UHpfenR3alplQlN5QUVPR051cEs4RFJhdEpheGdYWUdR0gGTAUFVX3lxTFBzbTAwMFU1ZFk4Tkl2Ul85V2ppUVFuc2M3TkZfUmsySjEtc3JvQ0FWQmxPbFF4bERTeHozQmhzdTNFNC1PT1R0VVh0eDh1T0M4YU9LcHliT1pHNTV6UlVtdUlxNkZnSzl4bktlUm5hMHpiUFRES0FoVFpGa3V1NHpSaXhTT2JUWE5IYWRwdkd3WkVUYw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "ICE-involved shooting in San Antonio sparks separate federal, local investigations",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBobWNRcGJiemNSRGMyWVkxcDg0TWNlTk9QUDMweUFQNl9tUDNMLVNBaVdPTDI0a09abldtVEZUWXlBSDU5RE82amlqWVlaaDhxaU1kU19n?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "items": [
+      {
+       "title": "ICE Officer Shoots Man Near A San Antonio Strip Mall",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlNQenBYMk9tSmc5WlVrN3RRaVRzVk1zMDdWd0xqQTlVX1ZpVjRkcmZDWmhfQ0NmeXg1TUt2XzVjOGJsaXFZQVgwa1F4d3lDMHlXY1JoaHpBbkRiLXZ5TnJvcHRWbHhfVWhTTjFmV2x2SVFfcXp4Um1URzFMMHRnNUhsVVJwOGhvSUHSAY8BQVVfeXFMTlUzZVN3bGp5anVjQlNhbG1lUHhWUTFacHBvZVQyT0tsS2RqdmN0U2k4ZnloYnVjcmRCMS11eXVqU0dETjdGRDV6cTdYdlR6QktNUUhrWkYtWWFFS3J4azFzZDI3Qk0zZmtrREJKdVIxb3F6TC00X3Rjd2pkRzFkS0lDUkFvUFVlb1EzTFNzbUU?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "ICE officer shoots man near a San Antonio strip mall",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2ZDaFNfVVlMQmotWktaVGRYS3p5Ym94MHEzdGIyWUk2RDQtU2lUR196NEV0THoxdXpxRlR1RXFONmpPc1dYLWdsenZ6b05nTk9tREhuclJwUUhVUDdkSUdDTEMydUlSNl9jOURrdkV4QXlUSnZUa21xelVvZ0tNNFFxLWEzd2Q3clByT1JDRWxld0ktZ1hLaVhKeXhTZ3BOc3hCMXV2MA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "items": [
+      {
+       "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFVDMktaejhEM1dvT011V21VZWlabzBGTUk4SzQ2a1VCckFZMlFsckg0X2tRdG9xODlsX3d0aXRiZ2pMcU5oZlJWempTOUhnVWR3cWotWXRNNHNyTkdJWGs2cnZydXg3OEF5QkNZSFFHYUgzX0UzbHRDOTZUSFc3YWJmc2lWQngzYkxDc3VEZnJwUWc0dDdIOE9yVzdWWE5PV3JtMlRrNTk?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T22:33:47Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "ICE officer shoots man near a San Antonio strip mall after traffic stop",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmpQRlBkR2VtOVRXNFh4a2d5MkhTNEktaWRlMjBrb04xVXNLT3VxQUk3XzE5RmJ2cDgzVlBkblZCOWtoRHN4MW5JRnp0NkdaeE1TektOWUh4QzFHU1N2elFtc2hwT3prTVd2WVkxenl0bU5zbkRLbHhtbFVxbUs4b196Q2F2d1M1R3k1bldRcmVIaXZWX2hSeDV3bWQtR1VYanVVWWlyT1RIdw?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "ICE officer shoots man in San Antonio after traffic stop",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEh6X2NlMDktSlFfcFBKQ0lPSlVEQ0Q0VFczNEpuRXZOQzVRb3JMQV9wTXFjdjlKeURLTk9kSnpoTS1UTkdna0tlS1RDUXZSZENTQ09zaDRvSTNaRGF3QTBoZF8zRTh1Q1RDUHBnWWh5QlFneUs3T3JjX1A3Z0hzUDZrQ0RzQVNQMXQza1VUOFZSZVZ5d0hkb3FzZkJnNVVz?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Police: ICE Officer Shoots Man at San Antonio Strip Mall",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHFzOGtYWVhqMzZIZW9yVXBmUVA3Q0YzVjQ4MEJRNERqakZfVVdzUURwTFFsNmlNV1JpN19OOWhBUFdwOTBMSjBRR0ZpSllBdTUyeE9xNU5nUnlSNllFWXFqX2JQUjdyMktPbGJFVmotTWFoN1NESktaU1R5aHZab0pxdHk2aDMy?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "ICE Sent Body-Camera Memo After San Antonio Shooting",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRkgyTS13X3piU3RFU2FYQjh6OWlTUXAwdXlaQ2pySDVEMzVhUDhPa1h4V19fVUQ0alFIcXlHMTB3b0tEOWhUQ1RMRXZ2NkxjblJPYmFPWmc2ZE5pS3JjeF9mZGg4TTFSa0xIZ3BWN3hJTUQ1bXZBQktSN1NPSURid0pBTVliSTY2STlCSlZ1OHJOZDJGOS1LdDhwX1M1THY5ZUQ4?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "items": [
+      {
+       "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObExCSUVDZms1bDhGLUhVelFCUndIQVljbnFqa2ZNOW91ODVWbGxUTGpjSWpvenNpOTcyNGU0b0QyVHgxcHlUNXdJRWQtMkZFRDBwNzVqWENvQVlxZlNwdVB4Qk9ialpXYncwX1o2MVlGbVhtNzFFMFpNak9EQXMxbnFWeURIV0pMaGY3Y2dYY0VCMXhhY1FhdzA3cFlGanB5TF9qdjltWWJYNld5S25VV2hFMVF4LUNMUUJMVy1LcFMtUVE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sfchronicle",
+     "outlet": "San Francisco Chronicle",
+     "items": [
+      {
+       "title": "ICE officer shoots and badly injures man in San Antonio, police say",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzRTbmotaGQyeUZ1Z2laellGb3hQTUVIQ0RMbllEMXdLU2V6ZnhVcWNnNy1Xcl9yYzEyZjhOckU5QVBzeDFodkpmek1uRUxfTDFQQ1F6LUNBcmZlbkZsS1U5RHl2U1RhZU02LXE3SGswcTRQd3pzbTFkbEJBUkVJMHJfYTN3ZmFRajlCejFlNlkzQQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T00:09:59Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "ICE-involved shooting reported in San Antonio",
+       "url": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/",
+       "via": "rss",
+       "time": "2026-12-04T22:35:53Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jOU1qdHhjVjQ5TzNCVGtvbHlUZEIxNTJzSGZ3QjBfTWpLQnQ1U2JqZ3hMRXBJeVBCSXJUNHo0bmo4MG5UQlhRV2dCNXM2Ym9OX2hfYnlUTC1LZHRrTzh5ZktHVTdtUnIxMGU3elJCQ3FrRE95VFE?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "inquirer",
+     "outlet": "The Philadelphia Inquirer",
+     "items": [
+      {
+       "title": "ICE officer shoots and badly injures man in San Antonio, police say",
+       "url": "https://www.inquirer.com/wires/ap/ice-officer-shoots-badly-injures-man-san-antonio-police-say-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T00:06:03Z"
+      },
+      {
+       "title": "ICE officer shoots man near a San Antonio strip mall",
+       "url": "https://www.inquirer.com/wires/ap/ice-officer-shoots-injures-man-san-antonio-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T01:03:46Z"
+      },
+      {
+       "title": "ICE officer shoots man near a San Antonio strip mall",
+       "url": "https://www.inquirer.com/wires/ap/ice-officer-shoots-man-near-san-antonio-strip-mall-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T06:03:51Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sdut",
+     "outlet": "The San Diego Union-Tribune",
+     "items": [
+      {
+       "title": "ICE officer shoots and badly injures man in San Antonio, police say",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByaXEtU040V0pET1R4dENuVzU0U1dteGFKdWlNYTM1VTktcVp2RWRCVExXWWp3cjh5Z3RDZmRpdlg3cnlHZE91MDlKYmxMRnlpVFhidFNhbXV0ZzRzVFRkYW8tSV9aYlhJRFdGVXhfTGhfRXE2a0hhaTNqRzhmUQ?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-04T23:58:45Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "seattletimes",
+     "outlet": "The Seattle Times",
+     "items": [
+      {
+       "title": "ICE officer shoots and badly injures man in San Antonio, police say",
+       "url": "https://www.seattletimes.com/nation-world/nation/san-antonio-police-say-preliminary-information-indicates-ice-officer-shot-someone/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+       "via": "rss",
+       "time": "2026-12-04T21:49:08Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Man in critical condition after shooting by ICE officer in San Antonio",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSktTWWJkbnBqLTlUc0lYUXBuWXVHS2FCdEc3ajFWUFBDNTd5V0NfdzNkMGxDVGRkM21xclh0bkVJcEpMRnNhc0xfeEZXb0tDbHQ5RWxYbmo0N3lBeGxCUmZ6alZCMVZOOHZNdkJWT0lUYUphUUlmNFVJajBSQXd6YTh2MkpEcVI5WldJRlJWbndmS1RMNnQ0QXBnUHVMOUdQUkxqVGhrbEZCQm1nUjdoZ3N1XzZYMDVzUW5N?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "San Antonio police say an ICE officer shot someone Friday",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWhMeDEwb0JDcmNWQzJXeGpqRUNnUnl3SjV0azZKYTZvVUp5UUhSSktRUjM1RHdzcFRtQkxFWjEyamx2WWxYNFBHRGdFbHljZk5mNnZmYlJxTHQ4bENIX3VrZDBHeFhlb2FEcXh1LTRtY19mLVRWLU1SdnNFX1pHUmlZXzVIVTlFdHBZVGRRTWdGV01FQVF5MXJTWGpMZDNzakJVZGl3?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "ICE Shooting San Antonio",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWFUdDdmZ0RPT3FvcENnX2ZPazRIN0xYUkNobEhVaDJpYUFrMGliNVlSMWFXMGZQVGN0MEw5NVVuUUpudDk3T2d4RlZFQ0pZY2RfbzUxNTlVbVFKbWZ1NTRJVjNIRXFncGVvbzhLd1BPYmp2M2MtYWc4eElPcVFHczdjNjBWU25BS3dGamNzRQ?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "4 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 6 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "3 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 4 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 21:49 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Citizenship path; noncitizen local voting' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.7)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 23,
+   "n_not_found": 13
   },
   {
    "id": "0e45f62ee9",
@@ -694,7 +1116,7 @@
    "signature": [
     "execution",
     "nidal",
-    "fort"
+    "hood"
    ],
    "summary": "",
    "facts": [],
@@ -743,13 +1165,13 @@
      "outlet": "Bloomberg",
      "items": [
       {
-       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
+       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
+       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -759,13 +1181,13 @@
      "outlet": "Breitbart News",
      "items": [
       {
-       "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWN0RkhMZzgxVWdXMm9nVlNKSEZVUHhmZGxQb0ZKMHdtVmo4QldlNUdMUE5HLWhYWi0wOGNjbHAwUElnM1VpRlB1Z3BydEptYTJWZ2tEWmJkM0RvWkhGdXN1a3I4TXo0REFwd2dMMUlBZTF3bjk0WHFpdU9ZWnZRVkhSdG43el9TN3VweHA0MVFPZzVEeUJKUjZabmRjbEFLNjFOOEl6S0tSQmg0NkVJeXNkLVpmbWhGX2Nrbmk2dw?oc=5",
+       "title": "Nidal Hasan’s Firing Squad Execution Scheduled for Saturday",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3Y1UGYxZHl2Tk9JdVBaRUdEZWRpaV9OYm5rcG1UempTN0FLM2o4OXZabEF2Rk00UTNLSVYyNW5pOVZkZ2RNMlZMcmp2Q1BXNHdjY01sbk9tX2REeG9RTkJPM1hNckhXMHB4YWFOSldHTnRHZXZfXzhwTHJDeGZKZ2hMcHFtS29BdUF6MjMtN0d5TXRwd2wtSDdtZ1J5RUxVWHY4?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Nidal Hasan’s Firing Squad Execution Scheduled for Saturday",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3Y1UGYxZHl2Tk9JdVBaRUdEZWRpaV9OYm5rcG1UempTN0FLM2o4OXZabEF2Rk00UTNLSVYyNW5pOVZkZ2RNMlZMcmp2Q1BXNHdjY01sbk9tX2REeG9RTkJPM1hNckhXMHB4YWFOSldHTnRHZXZfXzhwTHJDeGZKZ2hMcHFtS29BdUF6MjMtN0d5TXRwd2wtSDdtZ1J5RUxVWHY4?oc=5",
+       "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWN0RkhMZzgxVWdXMm9nVlNKSEZVUHhmZGxQb0ZKMHdtVmo4QldlNUdMUE5HLWhYWi0wOGNjbHAwUElnM1VpRlB1Z3BydEptYTJWZ2tEWmJkM0RvWkhGdXN1a3I4TXo0REFwd2dMMUlBZTF3bjk0WHFpdU9ZWnZRVkhSdG43el9TN3VweHA0MVFPZzVEeUJKUjZabmRjbEFLNjFOOEl6S0tSQmg0NkVJeXNkLVpmbWhGX2Nrbmk2dw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -884,8 +1306,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "As Fort Hood shooter faces execution, Pentagon keeps key details under wraps",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0xOSE4tYkxnc09pcDM0emJ1UW43TWxDckxscExyemY3WC1Wa3pyeUNZNXRRdlRHRngzazJ1R0JBSGhxbk9oR3JVbk5SckV1OV9pd0cwbUFRWVg0RUgzdklTZ2VCYW1CX2NNVlNWWU5ESTF3NkEyWWhuNWtNY0laRld4YmZKdGktREwzV1RiejVtdl9kazFvSURiYmZpTW4zMlF3QkYwcVlDejRWQnZodjZiUzBMdVRsS3ZPUVFVUTZuQUthS0dB?oc=5",
+       "title": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1114,8 +1536,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court declines to halt Fort Hood shooter’s execution by firing squad",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQXRxeDRZYktUSi05cmkxYkU3V1NaRUlBR014S1lSa1h6UDVpbUFja2tVcmQzMXM3bEQyQWdqRUc3bUYzUm1XcDVHSTA2T0VPelR5dFE1M21UZHozU2JmTzFpQ3hOWndFaGMzUGUwWmktaXVGTlJvelhicGVrSUxPV29keTRZWVU2azQ1QnNZY3lHcWNzYWdjS1oyWG13MmJqZU5zSGJUYU5ndFdVbXhDdnhWOERyTHQtUEpKejRqRExnUQ?oc=5",
+       "title": "Fort Hood shooter asks Supreme Court to halt execution, set for Saturday",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUlKb2dsakNyaUY3Q0p1VXRIUEIyOEx3Q2NjWDVJaEtqRFBlY2FuZW9uNVRTNmI4UXU4SGVjWURnNHhwYUU4R19UdUlBVms0eG1PVUdLZ0J1dVJNWFZWcW0yY2FyakxKOS1hRG96TzRwTnhINDFvTVBnclBFSXd2OWxtLVFURDh4N080b0l5WGNqdWN0cjFwdW9QT1NqQkxNUTBRaE52WHB2ZnN1eGJkZ1VERDMycjNlRE9Rd0t3?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1130,8 +1552,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Nidal Hasan’s execution delay indicts military justice",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSm80bUJlLXVzeVRVMjREV3BqNzIyZDFNX0ZQZ2Q0QWxhQzJQZTNvOUtZdG9rWUwwTmtaclduR0liNVJSZ0U5VXlrTk9kb255dWJjRE9NdjZwdE84VVNPMzJTZVRoYzZ0cXJmZXpkUWNPUUk3V0xTSk80QzNjMmRLZFRsS2otU3hqU1dJeFFKTnFJNkZGejhQYnpaTnFGRzZkWlhUWg?oc=5",
+       "title": "Army says it will execute Nidal Hasan on Saturday for Fort Hood massacre",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc2VoR2h6STBiaGdLcjd6SGRGTk9CRjdYSURpSnJiX2F1enJtMHE5d3pyVThBaXVfOHdRS3JBdzhNaThULXo5bVBqVnREYnJqYXZnc2RGV2xUa05OVktYNHE0SWtGQk9qWnFKazFFdkpwRTVoWmxsS0UxbF9TNGJXbk5nZFZ0b3ZLNE9JaU9rS1BOQlc1dFJyd0FSc1ZDRmk1bWJPQnVlTTBBZWsyd3VELUNNVQ?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1174,36 +1596,36 @@
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:21 UTC",
-     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:47 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:21 UTC",
-     "pattern": "5 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:47 UTC",
+     "pattern": "5 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     }
    ],
    "buried": true,
@@ -1280,8 +1702,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlZmaVRCTUpoYVRPd1RGeHJkZFRCSjZoR1JRWmo0Q2dsQlNjMlBQUUE3WkJWYUswcVZvVHA4cjJ4N1lJWWNxSEFMblRJVUZfUlVLSDVEQU9ZekJ6Z1pZam8zcDJFQnZpNUJndTI3Sjk5ZWI3Q1N6MllrYnpNaHlnaVB6WTZlSUU3ZXFfUUlaVXpobnpveWI3aXB1Mm00ZHU5N0d2N0xDV0lYa1JpQU5tdTlNMWU?oc=5",
+       "title": "Nvidia CEO Says Alice Huang Affair Lasted to About Early ’26",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkkxUjV0VWVMOXVveEtYVnpNRlhEV0Nlby10TV9KRkR4ZElyWTNPODNHLXM4VzBqcTRnVWRLeHZJcU9TYTVUVmpqblk4bVVwZW5wR19taF9nNVhacWQ2eU1jTjR2RkZKdW5Nc1FUQmpQVm5IVGpZSlFrMWN0ZUlYZ3JFelphVTVEcmZ6bGpHSHZkaXYxdHpNcnc5NHRWMmkzY0RmNFpGMWxPZ0dOeUM1QUlCOTZxdw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1328,8 +1750,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Jensen Huang said he wasn't sure if he still has security clearance, but it ended when he resigned from Nvidia",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQU94UUJFM09SVlp0NjNZdVllYXh5cVhQcVlSX3lqX3B5bjBxdktEdjdhSzRkWVpDQjdQZWFfVWV0eGs0T1lVOEZ2M0FHWnV6eXNvdENaRm0xZlpWNGEyUnJuQVR2NWJ5VWFtTjBZbjR3cUgyY3JKT3FFOGo1ckJoeGZ3aERva1U?oc=5",
+       "title": "Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZDhsb1hlNlozRURNbzhYVnFfUGtlNVlzczR6MjRJb2RCajduRG5FRkpkN3pDbjZFWDJUbXliUlIybVRXelM4dmJ2TkRWbUhYSTlSRGtIOXZ3UmNKa0dJcmtRUF8yQ0dFZWxiNzBUeGNvY3Z1c1pTTldTV2puUXlJYy00dE9xSm8?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1529,6 +1951,12 @@
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "items": [
+      {
+       "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWPSAaIBQVVfeXFMTWpfd05tYU8yX0ZrX0VVVUl5TGV5V05kc0o0ZHRFejVxNGlsNjQ2bUVsZFNpc3lxS0FHVUx3dGM0YmxKVnBFYkZhZXpCTDNXNmkxdWJtREgzOXZZcXd2Z2NFUk1rUlpHMXdBVHFPdjJvUENUOFJhSm5xc0xRRHQ0V1NxVElkVGxxOG9sdXJGYTUzWkctSElHeXBabnF4Yi0yTFNn?oc=5",
+       "via": "gnews-search",
+       "time": "2026-12-03T23:28:51Z"
+      },
       {
        "title": "Fact-checking Jensen Huang's Senate testimony against his past comments",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDBvNUhwT2JKT3RuR0hwQV9BblhvMmdOellkTHZzU2syd0dPTWsybHY0U2ZrNThrWTJuX3VhOFVUZUhtX0Flb05xVGdWUUNpRU1KNjNadGZ6Nm51WkhCa3VKV2I0TFJ5N3NsSkkzQXR0Rm5VOEVVR1ZGcVNYTVNfNTJHbktaRWxmSS1GLWFTcURXLXFZV0NaY2hIUGF6NGgxYjRveFpEanoyaENk0gGyAUFVX3lxTE5Mb0RDTTU5TmpTUmNnY3ZHUEluVFc0WHJ4MlJWU3F2b3FlZ0tET01HYld5QjZuWkxYZXdfLTFwREFZVWxFbjBUZzJNU1hUbFhKZFRsb25sMmlnSHBsbVZBeC13a2NJZTZnSDEwU3hvVW5RX01sdmhEcnAzV0ZrZ3d2bERWUzhOMHNhZl9RVUdTSFAxUGNjM3FwSGhLWFl3Wml0OEgzT0gtWVBZOWt0amltS3c?oc=5",
@@ -2145,50 +2573,50 @@
      "outlet_id": "fox",
      "outlet": "Fox News",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "newsweek",
      "outlet": "Newsweek",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:21 UTC",
-     "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.2)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 12:47 UTC",
+     "pattern": "2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.3)"
     }
    ],
    "buried": true,
@@ -2200,8 +2628,8 @@
    "headline": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
    "first_report": "2026-12-03T06:39:00Z",
    "signature": [
-    "fort",
     "hood",
+    "fort",
     "execution"
    ],
    "summary": "",
@@ -2227,7 +2655,7 @@
       },
       {
        "title": "Attorneys for Fort Hood shooter Nidal Hasan file habeas petition after Supreme Court declines to halt execution - ABC News",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZOdmNST25laEZnVVlURDc4bVBmNXVOZ3IwRG9RLXFjN1prRjF5TDhNUjQyUmt0dkFwNFdZZXpsR2VwZ3o3anhqalJ0WFJwTVBMcmd0OG5tdTJJZDBjT0pJOUhEb0pqZ1JYeUM4am1USl81Q1ZxSHlXQ2xOQ0RrUFgtQTMxNmZYTTZCZm9CLU11Uzl4?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZOdmNST25laEZnVVlURDc4bVBmNXVOZ3IwRG9RLXFjN1prRjF5TDhNUjQyUmt0dkFwNFdZZXpsR2VwZ3o3anhqalJ0WFJwTVBMcmd0OG5tdTJJZDBjT0pJOUhEb0pqZ1JYeUM4am1USl81Q1ZxSHlXQ2xOQ0RrUFgtQTMxNmZYTTZCZm9CLU11Uzl40gGaAUFVX3lxTE8wYllyUl9zQW9vZEJEUEdId29lYmN1WGZvb1dWNHVxWUdELUZuVU1xYjc1ZzhOWUpUY3BfX0VNcjZCaE1kaTZJUTI1NzNkVUVJRGlHM0tVbmhrZmw0dXhRbGE1Z1JzVG80ZjE4VVd1SnNvVFJQOVJXeGFtYW5tRTZkUDVSNVR2Y2tOSmNIZmlyVXlLVUZnSjdrUnc?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2305,13 +2733,13 @@
      "outlet": "CNN",
      "items": [
       {
-       "title": "Fort Hood shooter Nidal Hasan’s execution set for Saturday after last-ditch legal plea is denied",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ19kNnY5MFVwRWtsc0drN0FCY1dYc01veEc2ZVFMOHczNWRUZGhBazZvRTVSZk9kempZYzBtM0I1VFVLcVVaZFRUWnozTTB4a2s1MnhOTWpRY3VQTmhJU3g5VjNYd01ONzctZHRBdXdZOTMtMXZSYTJwVkcxVnhkZF9QbFN3RVE?oc=5",
+       "title": "Supreme Court and lower court decline to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court and lower court decline to pause firing squad execution of Fort Hood shooter Nidal Hasan",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+       "title": "‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsU0pZRi0ya3N2WmZjenMxN2N3M2xSTm8yVHhQVGVIZmhkUU5LR2RjeDhvZjRzWXNSalJEdzBoNnhYT1pmLXRmUmlOWDRnT2w5d3NOcFhLampXUnlnQnF6V0RabDY2LVZYMV9aSk1BUkk0MTU3ak9wRHZpOXA?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2321,13 +2749,13 @@
      "outlet": "Fox News",
      "items": [
       {
-       "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQtcWozbFpJTEV1aGo4alZiVTdpcnZpY2RmM3lkZEVVb2xZY3Y0Y0pSQlRDUWY0am1QZTNIWWdWYkw0QTMyXzNtRVlzb1BHeXBQc0NCXzZMY2NNOGphMHBFX25rdElmTnpub05kb0h3SFBaVVlBb2swMXVEeXlqbUdNUTJVbllWSnFiclg2c0VJRVRYZ09VdnpxSzJid2ZTbXNKcERKUnZuVi0xMHJFS010bTI3bEtweGdRNThCQlBjZWtt0gHKAUFVX3lxTE9EdkVxd2t3Qy1UM0NkbzQzSnFnYm1KcThNeWFRZTY4X2RFM0x5UFh1QjZnVFNoZFRlbmcwNmRLMUw4Um1ja0Fwbk1NTGJYTXhDYjA5UW92MnpxZWpuMTVhU0xlREkyU0VoT0RFRm1DNV9IOEZsX0d4Tm9ZNk5EeFZCOVNxRHlKSWt3dXMxcDJOa1hLa3hPNXROZjI1a0Fkb0dtQThsRUxzOHFfN0lEYUc1WEU0NFgzVl9ldWFhVHF3RDRCVkVlSEE0Y2c?oc=5",
+       "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUtmMHR3cDlSV2daVWtGQnpMb20zWllOYjNtVnBJdEhaWExMNzYwb21ESW5vOFBJeDlqSzhnanZhVnptcF9tU3ItQTlWSWxTUkMtMGtUS05QQTNSQ3Y2TnZibldadHN5LVhyZkdUUWJmRTNSYXdwNl8wVjJvTzVscm83QVI2UXBBWEFMV181bGlKS0N2emJradIBngFBVV95cUxQMTRMaTBtOUhqZjdmZ1RkRkZqVVVqTGF2S1JyWEI1RzM5bFRhUThJYzIxYlVzbXJnUWk0cFFlYmd2SEV4UWs5UmVLem1iQWlFMG1qUzBCUUVqVUxZeVBzajZwLWx4c19JSDFjVjlkbWQ1aE5uLWRUQU9DQ0hqa2xHV1dqd2d4bzlDR2hVWS1rclAtX2V6d2tBUmxwclp4dw?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUtmMHR3cDlSV2daVWtGQnpMb20zWllOYjNtVnBJdEhaWExMNzYwb21ESW5vOFBJeDlqSzhnanZhVnptcF9tU3ItQTlWSWxTUkMtMGtUS05QQTNSQ3Y2TnZibldadHN5LVhyZkdUUWJmRTNSYXdwNl8wVjJvTzVscm83QVI2UXBBWEFMV181bGlKS0N2emJradIBngFBVV95cUxQMTRMaTBtOUhqZjdmZ1RkRkZqVVVqTGF2S1JyWEI1RzM5bFRhUThJYzIxYlVzbXJnUWk0cFFlYmd2SEV4UWs5UmVLem1iQWlFMG1qUzBCUUVqVUxZeVBzajZwLWx4c19JSDFjVjlkbWQ1aE5uLWRUQU9DQ0hqa2xHV1dqd2d4bzlDR2hVWS1rclAtX2V6d2tBUmxwclp4dw?oc=5",
+       "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQtcWozbFpJTEV1aGo4alZiVTdpcnZpY2RmM3lkZEVVb2xZY3Y0Y0pSQlRDUWY0am1QZTNIWWdWYkw0QTMyXzNtRVlzb1BHeXBQc0NCXzZMY2NNOGphMHBFX25rdElmTnpub05kb0h3SFBaVVlBb2swMXVEeXlqbUdNUTJVbllWSnFiclg2c0VJRVRYZ09VdnpxSzJid2ZTbXNKcERKUnZuVi0xMHJFS010bTI3bEtweGdRNThCQlBjZWtt0gHKAUFVX3lxTE9EdkVxd2t3Qy1UM0NkbzQzSnFnYm1KcThNeWFRZTY4X2RFM0x5UFh1QjZnVFNoZFRlbmcwNmRLMUw4Um1ja0Fwbk1NTGJYTXhDYjA5UW92MnpxZWpuMTVhU0xlREkyU0VoT0RFRm1DNV9IOEZsX0d4Tm9ZNk5EeFZCOVNxRHlKSWt3dXMxcDJOa1hLa3hPNXROZjI1a0Fkb0dtQThsRUxzOHFfN0lEYUc1WEU0NFgzVl9ldWFhVHF3RDRCVkVlSEE0Y2c?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2414,11 +2842,6 @@
       {
        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZyM3NnNFVRdUgyUVNTOEhSQVBMODhWOWVxWUYwWFg3dURkTXJKbG1jOVQxdVdDWGRQLWtGZmpEeTF1XzhOb01fMHptWmVMWC1pT1R2MWtuZ25iOXEtVm5aeUdSX3paUmk3QU93MkpvY2E5VmIyT3VOSjh2RTJtck1LMjRUYWN0a1pR?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Execution of Fort Hood shooter set to take place Saturday, authorities say",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdzVhU2xEdm11M2M2WXhmbkRya25tVkJucllJQlVoMWd3dXJmWlFhcFZkVXU1V1c2TmJZMlBsX0VrN2x3dEdmemxrRmRsVVg1VERSTmVNTzhEdjJJSzV2eHdTQnBFRS1iZWMtbnlER0xQdFRVX2J2ZUtVeW9JcnU0V2RoNkxGaVJPWWpYekFlZkRqbGFpUGpMYnNCZFdQQ2twNGlQcjJrQXEyMDZLdnpuSS1lcFhYdEFXUmc?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2721,29 +3144,29 @@
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:21 UTC",
-     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:47 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 12:47 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.9)"
     }
    ],
    "buried": true,
@@ -3176,8 +3599,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Video: The Key Moment of Jensen Huang’s Hearing",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmYxeV9OT2NldDBfdGI4bGJpUll6dWx1TGFUUDVGb0x0UVJGblV5V1B5ZDQ0aW4wQ3pfQk5ySnFGLXZ6OHJhc04zcUgxUlVHd2NiU2JHYi1qQzdHLVl2S3VrVk5fUW1PSDZlQWR4UWRCTWFDTXBGVHdpOUxwQjhtWW5BWTEzdG9jRDFSOHBlN3FWZDQ5WmRsQTJFQ0lkODdkNkxKRQ?oc=5",
+       "title": "Opinion | Did Jensen Huang Help Washington Find Its Backbone?",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUlLRVBTbmlEcHVPMk9GOUp0R0VWdEp5QzJ0YTZTX2dYTDZkMkRqT0JHS0lIWTFkVW9kajhYSUprb0w5NnZoSi1PZTRKWUlyc1RieUF3cVdlUVR4TXlhSEs4Y1E5NHNTeGFTUzBnTzdKY29DcGJzVmFDRXVqWGxDbG9B?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -3236,8 +3659,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "‘Cleanup crew or cover-up crew:’ Sen. Scott warns Huang to tell truth about Nvidia chip sales",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjFLcWNjbUlfaklWSUJYZXlaOGdYdnk5bDF1OEVNWXN4bE1neGNKUUZCSjhoSUotTlNKbGp5QUJHa1Z4TlZMNE9wTUlFTGhyajZwT3pXUjY4Q3QwcXZZVHJ3LUhUMmkyYjdtWVVmVFFnVU5pTmVpY0NkeDhtQTNiSjZCemRhSUkzekhaVmE1OUpEUjNzbDhoZkprS3dRN0s1QWdOQW0waWZKSjhiRXI4S09GWGh6QQ?oc=5",
+       "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGItdWlJY1kxbEh3RWFLVFg2RnI1UFU2OU5ERk93UF9PaXZfWGRQVUR1ODBBZ3RPVHh3bGl1Tnh0NTBGZmZxUlNHZjc5YkVTN2dNSDJJTlhhY01rcnYtRXVIUTNGQ1lxNHhhQWtEQlNwb210RDZuZXVyMndZdWFZd2huR2wxSi1CVUg2dUo4U003WEx1RTZKQl8zZFAyR2dUMm5hcDV6UDhlRWl2RDhJUXhwaWhiUQ?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -3275,471 +3698,6 @@
    "buried": false,
    "n_covered": 34,
    "n_not_found": 0
-  },
-  {
-   "id": "652e23c9a1",
-   "headline": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
-   "first_report": "2026-12-04T12:55:08Z",
-   "signature": [
-    "months",
-    "bolton",
-    "former"
-   ],
-   "summary": "",
-   "facts": [],
-   "details": [],
-   "related": [
-    "dm-power"
-   ],
-   "clauses": [
-    "art4-s4",
-    "art1-s1",
-    "am10"
-   ],
-   "covered": [
-    {
-     "outlet_id": "abc",
-     "outlet": "ABC News",
-     "items": [
-      {
-       "title": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry' - ABC News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjZPQzMtU29pWEszZjl3QnptUHJLZXBiLW9SWEVYYk1xTkVJSFduUjUweEtoUFB5NXJXeDF5TFZTUkkzQl9ucm5QRmdERGRTRWNhU05OWWV0ZWxVNEVJQlh0M1psdERuSXBaLTVObVFMNHhNdnpIUm4xbUQ5VUdzV3hVdUxKTkZPVU56NmNtaWNjMV9wNjE4TGNEODlySl81SnNCd3Bob9IBrAFBVV95cUxQdWNKOVhaNlVXcktaUjVmSU5fMnozeWMtQUNMbGhSVzZVeko1SmFfSm5teTJKanp0ZlZWU3JxdHRnSlFydFQ4cjktN1RUM0VneklQZHZ0MDN5YWpjZklkY1ZManNxUUFhTlBNUmV2cUxPNjdBRVM5ckw4Y1Y1NDhKRHpaeFliLTdESEl3c18tZ1Eya1NmM25CUVl0WXdZb2Q4TkswS3ZQN2ZTNmRx?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Former Trump adviser John Bolton sentenced to 6 months - ABC News",
-       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55SWt2ZHFCZEItakNsUWs2c2RDei03V1JwTkc5TFNqZThILVhnWVY3SWJlSlVRVTRjUWlmTzFLNFdVY05jSVJYaUJYLWo?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "ap",
-     "outlet": "Associated Press",
-     "items": [
-      {
-       "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "axios",
-     "outlet": "Axios",
-     "items": [
-      {
-       "title": "Trump critic John Bolton gets six months behind bars",
-       "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
-       "via": "rss",
-       "time": "2026-12-04T18:59:21Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "bloomberg",
-     "outlet": "Bloomberg",
-     "items": [
-      {
-       "title": "Bolton Gets Six Months for Mishandling Classified Material",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-04/john-bolton-gets-six-months-for-mishandling-classified-material",
-       "via": "rss",
-       "time": "2026-12-04T18:31:41Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "breitbart",
-     "outlet": "Breitbart News",
-     "items": [
-      {
-       "title": "John Bolton Sentenced to 6 Months in Prison",
-       "url": "https://www.breitbart.com/politics/2026/12/04/john-bolton-sentenced-6-months-prison/",
-       "via": "rss",
-       "time": "2026-12-04T21:45:32Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "cbs",
-     "outlet": "CBS News",
-     "items": [
-      {
-       "title": "Bolton sentenced to 6 months in prison and supervised release",
-       "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
-       "via": "rss",
-       "time": "2026-12-04T19:22:00Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "cnbc",
-     "outlet": "CNBC",
-     "items": [
-      {
-       "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-       "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-       "via": "rss",
-       "time": "2026-12-04T20:44:17Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "cnn",
-     "outlet": "CNN",
-     "items": [
-      {
-       "title": "John Bolton, former Trump national security adviser, sentenced to six months in prison",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YMUt6ZFhMS1FHN2V6b2lmYTdxSlplalhwSTBudTJGR3lSVXhORUY5TnBHaDBNYk1nRENEdkczaTJyd3lGOWRSd0EtVVNxX2pfem5TcUNMa2RjMmlMRWd6V3RfYjNaamwzbFdmRzkycw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "fox",
-     "outlet": "Fox News",
-     "items": [
-      {
-       "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGlrRmNxNTNUTkdYWTh0ZkVJSUJhNktJcHNXTWVXel9aMDBSaUxEWi12VDJDQm5PZms4cGlBMnZtU2E5enYwRGV3djVtRjNRNVFZT1NCTlRIUmo1UVFjSlpZcnRnMTQ5S0c1MlpMTXdCRURKUDcwWGxEc1RKRTdtVWxmaDVjOVZGTkpQRHd1bVFhMkY5ampSWTBFZFZjSkJO0gGmAUFVX3lxTE45UzR6RzMzVlFsTGhfRWlDR3dXNmdRcUZhVGpTRzZ1bEhJSjdRZDZ5cXRYWE90a0hJT1lvTjc1NVlvWGFIWnczblp0ZFNrQmNQZG5mTXB3MnpMckFKV01Sa0ZmeXZJY1pYZDdsSW5RVHphVHRKeGw3SkV1ajBHcFJKTjNvZGhDeW1sSjFSZE9aOWhJYlJzLWZrUjJRaWUzRHgzbTVIM2c?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "John Bolton sentenced to six months in prison for Espionage Act violation",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeTcxeWJnTEtHTDg4RlNFMXkxdlNIZkJpeENrUHNaaGQtc0JtTUpXWlNibmRRUmV6RjlEUDItTG1MR0NCeUJ3aVhkekg0ZXBDc0xUNS1B?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "huffpost",
-     "outlet": "HuffPost",
-     "items": [
-      {
-       "title": "Ex-Trump National Security Adviser Bolton Gets 6 Months In Prison For Mishandling Classified Info",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkl4UzlsNGpTVEtKZUxoWnM2bFJfTXRhaWI2b2dXeTFKZElKZXFWblV6eHVNMXd0WThNYUpuZ1dMcXFVRnhJN2NNRnJpT3BSTlBXUXZUMnhLMW9mS2g5MjRhd09SWXhHa1dZZUwxUXA5cUIxM0oydzVyaEl6cnVVYUFpNjBfb3UtLWJJV29rX1JmSVA0N3J3a04zclVKZjcwTEw2WnJxYUNnclA2LWE5dG13UUlsSEFEekNIbjgyUDNmNHJNeW11aHZnakJoeWxaWTdoSTkwZFczZ0NxSzZKdjNvUDZzZmZ4LVFJ0gHwAUFVX3lxTFBhd1lHS2szOEN5R2dYT3ZONV91WUJ3TkIxOGlkUlZEN3BjTzNfMS11cHhTay1OOGVLdWxEbEgtX085TkNRWEpmZXJiNFdNYVMyQ2ZkMlZjYm9HbVhKbXdYSVpsREEzZEptTk1CRU1wZU5aRDNnOHRpamRPYlFkQlI3eXVaYU5kclJxUk5DN1RuWVVkNFF1R1BIS3Q1bTVBM1c3M05sVzloWHA3TUFsOGxKOWREQy1yNDVkeVFkMEVTTGY1ejB0UTFZV2pva3hscWV0RWpOWUVYbmZ0NFRRRkNzbDZETk9IQVVvbzI4UWZGUw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "latimes",
-     "outlet": "Los Angeles Times",
-     "items": [
-      {
-       "title": "Ex-Trump national security advisor Bolton gets 6 months in prison for mishandling classified info",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ1RFQzYxelNtUHhHU0x1MGp1S25xNHBVVVlnZUhtRkNFQW5fOEJna1ktaXNab3pkbFB6ZUx5WGRmQ0lyVW5Yd1VMZzRpMzJsSTVKQ0I2VDlvOGFXeDZ1OEYyV2NyY3k3cUM0LThnOVpCQktmSWhVTTRHd1ctMXFSS3NBSmVXS3gybTZmY2FhMmZCQTQ4ZlVTTS1sZnRMRnVLMFZ2SFpGbFBMamdsaFJyWnZOdVFaMlYtYlpMcEQ4YmhDNjRuMlNOQzJYUXIwN3BVeXdXbkxiVHhRQ29RSnF1TDNUdVhnZw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "msnow",
-     "outlet": "MS NOW (formerly MSNBC)",
-     "items": [
-      {
-       "title": "John Bolton sentenced to 6 months in prison in classified documents case",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbDdyMl9XYUdEelRDMVBEelJPN21la0JrNEtOUjhQM2VfWUJjQW9FbmJfV1ZmRElyUFp0LW42Wm9ueEdkbWhwSVBYZmIwbjBfSGJ6WGxjUUJIVDJSUXZkUjlMd3hYcXpwZms3d01Md29xb1NnbjBPMGdEUnBtckw1YnNLM1gySmpEeU94eDBKd0UwOEZkQXBxS2pEZWNsdVE?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Former Trump NSA sentenced to 6 months in prison",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHdINFVwLW1Eb19KdlhjVTBtTzIxbE1sM01GOElyb1dSQ1FuNm10RjFWMThCWnB1Sk5kZWlMdllpMVprbmx1VVRpYXlVaFl2dUs1MFBvRmpSemJabVlzaEJCblVEREtNTDd0WHhRSV9PNVRuM1FXS0FUZC1BbV9ydnV4Mm53LWxzTTU5VU5QcFJ1bUQya1kyUmhSUnZtejNY?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "motherjones",
-     "outlet": "Mother Jones",
-     "items": [
-      {
-       "title": "John Bolton Sentenced to Six Months in Prison",
-       "url": "https://www.motherjones.com/politics/2026/12/john-bolton-prison-court-book-classified-information-leak/",
-       "via": "rss",
-       "time": "2026-12-04T19:59:18Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "nbc",
-     "outlet": "NBC News",
-     "items": [
-      {
-       "title": "Former national security adviser John Bolton sentenced to six months in prison",
-       "url": "https://www.nbcnews.com/now/video/former-national-security-adviser-john-bolton-sentenced-to-six-months-in-prison-274674245540",
-       "via": "rss",
-       "time": "2026-12-04T19:26:33Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "npr",
-     "outlet": "NPR",
-     "items": [
-      {
-       "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-       "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-       "via": "rss",
-       "time": "2026-12-04T19:33:51Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "nypost",
-     "outlet": "New York Post",
-     "items": [
-      {
-       "title": "John Bolton sentenced to six months in prison in classified documents case",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hCVF8yOXRIOWRRYXlCaWx2a0JGdDJMMUtsTTRtTVNKZ0RnRkNJa3BITTZSYXhSMjJXOC1nS2dZS1JyaDgxbWtTa1Ryb3NjT280YXllTTBYZDJoQzhRRGlvMmY1d1pQcXZheTZGZ0E3MENVWDE1RnM2OEtzTkF5Zk8zVG5QU2dMRVY5UU1nNkJJTTVrR3BWMXVJOHZFeUJkaVBtVUxXZ2FBREpXYmF3UDlhTQ?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Read John Bolton’s full statement before being sentenced to 6 months in prison",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBPN3hodzBIS1otZWJKRVI2MjItaDhqc1VCdHo3OVVkZ1R2WW5BajhORV9uTExLVFJXWTFyMm16MUptSG43eFU4Wm1aa3JqdG50YS1JVThVUHEtNEF1d0FMb3cwZVo1NzFGNFJiWHRsLTI4U1BqWVJLQWtnY1lZUW1OVlRJd0RYcUhGbGZndm5oWkFVaUJZUGszWnN1REtBREd0cTh2bktudk5vSzQ0dUxCM0tXZw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "newsmax",
-     "outlet": "Newsmax",
-     "items": [
-      {
-       "title": "John Bolton Gets 6 Months in Prison for Mishandling Classified Info",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNqVjFna2w4dFJINFlyektlNU5wX0RoUlBxYWNIQ0xMa0ZpdUdRSnNfRWVNVFdEeW5mTEpJbEtUV20zcGxBN0pGcTdPZkV1V01WajNOWThuUjJ5NGJpbUFtMDE1ZWgwRkR2cHNKTk8tZ2VsN2RJREFzS0RMbFBXZzhFQ1JsaHE1TFJsc3BzNDJtRVk2?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "newsweek",
-     "outlet": "Newsweek",
-     "items": [
-      {
-       "title": "John Bolton Sentenced To Six Months In Prison In Classified Material Case",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbV9FT3p5bXdwbGQxak1VRmVTVi12OUFvcERtTTBxMDVta2UtNlVOVXl0aE9DZGtUbHFIeGF3em9TbXFpRU1uSFpaU0lpVUhIN1JKbUhkMlVmSTljd0c5ejFWMnExN0pGaVFHd1BMR1NzRTE5U2lTRkZkSGVadkZtMDhudHF1Wmx1T2xGQ2xBZXZsNlg4REhvU2VodURnZUdHbXlNaHJSMU0?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "oan",
-     "outlet": "One America News",
-     "items": [
-      {
-       "title": "John Bolton sentenced to 6 months in prison, fined $2.25M in classified docs case",
-       "url": "https://www.oann.com/newsroom/john-bolton-sentenced-to-6-months-in-prison-fined-2-25m-in-classified-docs-case/",
-       "via": "rss",
-       "time": "2026-12-04T19:18:35Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "pbs",
-     "outlet": "PBS NewsHour",
-     "items": [
-      {
-       "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
-       "url": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
-       "via": "rss",
-       "time": "2026-12-04T23:50:29Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "politico",
-     "outlet": "Politico",
-     "items": [
-      {
-       "title": "John Bolton gets 6 months in prison for classified information breaches",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1V3THFKMTEzc1J6cENxZm5VSzlkX2QyZ1pRRHFTeElxZkhKb1hlaWlNQ0ktRzlDT2lRRFMtQU1hREVFSHNrQ0FaUGUxMWhPX2t4SjVzb1EzQXFPdEFwYm14Wk9UVWZtcDhnQTg1MTRFb2dMQWlqVVpZUVJBbHZoQUpxVTlWbnhXS09DMA?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "reuters",
-     "outlet": "Reuters",
-     "items": [
-      {
-       "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "John Bolton leaves court after being sentenced to six months in prison",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44UHBld2ZFQXhmT2Jrel9ORVdxLTRXSkRLWUU4a0poc2dRZm5jVl9SNXQ1cHBUNzFDYVZRaDhHVW11NUNPd2tmaGZuekVfOEVJOW5pM2tDQ2VENVZKaW9Ec3pHakduTTQ?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "dailycaller",
-     "outlet": "The Daily Caller",
-     "items": [
-      {
-       "title": "John Bolton Sentenced To 6 Months In Prison",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3ZndUI3N1lwSVpmaUhRb0JDZ1hqTG9OcnB5Q2c2RmdCMktJOER0X29JWkxrUm5QakczRDJGUk1oeDRkcGItYzdxTTBQdGVVQ25JZzJDc1NscTIxT2hmNDQzc09DWEhWeEdlYUlQMXJnQUlmWHZabEtYM21NSl9waA?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "dailywire",
-     "outlet": "The Daily Wire",
-     "items": [
-      {
-       "title": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
-       "url": "https://www.dailywire.com/news/former-trump-national-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
-       "via": "rss",
-       "time": "2026-12-04T12:55:08Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "epoch",
-     "outlet": "The Epoch Times",
-     "items": [
-      {
-       "title": "John Bolton Sentenced to 6 Months in Prison for Retaining Classified Information",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVNXaGlzZVljamdyMVV0RUFqU09xemVrOF9aVGEtNDJMVjJ5U0tfeFZ1SDJsNXFTYTJTTXR5aWpzbnYwa1Q1YjRKOE8yRGt2RFlrR1BNN0RXNEN6T2FXalZVWk5xMTZrWmJwSlZkaVdvQXhnUWVUbWYwVjlJNjRXcDVOMzlYRWJTSXkxcV9hNmk2YnpPd25FRy1hUTZBRXZUMDhPcHdiel91XzlPTktQd2NhV0NwNWxuMWoySmNR?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "federalist",
-     "outlet": "The Federalist",
-     "items": [
-      {
-       "title": "John Bolton Hit With 6-Month Prison Sentence For Mishandling Classified Info",
-       "url": "https://thefederalist.com/2026/12/04/john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info/?utm_source=rss&utm_medium=rss&utm_campaign=john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info",
-       "via": "rss",
-       "time": "2026-12-04T20:54:58Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "thehill",
-     "outlet": "The Hill",
-     "items": [
-      {
-       "title": "John Bolton sentenced to 6 months in prison in classified documents case",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHhaOE5zYnhoMjU3UXo2RzRYWF92NDhiNi1HbHRJTFVjVGhXTXkyOW9KOFloZVpOXzlqVTNCNjllUWlxQzdyeUl4OVdDeVFXa3laX1Q1OV82S0NlaUhIRDNXX0lMZlp5emtOUElHTExlLXQ5WC0zZ0E4VlZnOWdxZ3FvWGhXMnJtVHhFQjRDN1VtSDEzaHUzM1J4bVF3SW1OeFFJedIBqgFBVV95cUxQSHdmX2RKX1ZUeFI2eEUxVF9MSngwWF94Q3Q4bzV3RmE2U24yazBDZGwwUnI2RUhoNkVyRDhjWUxZblowX2FyYkdURXlXMXliUVp0ZXFlVk9neWtfR1dfekJBel9FNXMzc3ZYZTF2cVBhR1RQWk14cGRlRU16OWlKam1VOGxReVFJZm5ZTmtyOGpoWUJZLVVBNUhLSUIxUXJLMnl4cTkxbDJBZw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "nyt",
-     "outlet": "The New York Times",
-     "items": [
-      {
-       "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNXFBdUYzRXBnZ2VKOHJvSFcxdlBDN1FVWFFDX2c2M3lyRkNIV1dwNmNvblQ3Xy1NXzFpOEJmNFdEODA5bHdNRmVMeVVXQmJrczdSaldHLW52QzV6U3VrbHptd1E1N09JVlpBMjJ0ZDF2Sy1TVy0zZDZBVnBiNnY3b08yUXVPTkNKUzNmNTMzNEpwdw?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Video: Trump’s Former National Security Adviser Sentenced to 6 Months in Prison",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1RXOHFvTEJaV1RTY1BZb0x2RFVpRHFjWGZkTUE2cmFZcVpnTDVQRnRLQmYxMmhCeERER0ZRWWU3RkNWUnkwSEd3SGNCMmhBdEJNS3RteTQtZ3BCVUl1cVBLNXg4cGN5YjVNTVFqQkhpWTV2YmRpa2ozTkpBSTVoWFhxUTZYcnBSNDhTcklVb1Z6RVE?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "wsj",
-     "outlet": "The Wall Street Journal",
-     "items": [
-      {
-       "title": "Bolton Sentenced to Six Months in Prison for Mishandling Classified Information",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVdHQVZFNzVMLWhORFMxRFM1MHlLaEpkbmZ0Q0JkMTRaMi0yUXZSN0k4ZTJpdTVQZUtpWUU0SlRUMzFuUVNheDhhakk3dldFbGp2UGlTVnlaaEctMEFBTlZKUDF6NmdScVdxNmFwYVhSVHhmNEhrSHdIbUZ4cXUtVFp0RVVmd1JaRTUwMjgzV2llVjVCZkRTcEk2QWRjWnRIdUxtYVpRZUVLMlA3VmJuc1p1UEU2RWM?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "wapo",
-     "outlet": "The Washington Post",
-     "items": [
-      {
-       "title": "Former Trump adviser John Bolton sentenced to six months in prison",
-       "url": "https://www.washingtonpost.com/national-security/2026/12/04/former-trump-adviser-john-bolton-sentenced-six-months-prison/",
-       "via": "rss",
-       "time": "2026-12-04T19:07:20Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "washtimes",
-     "outlet": "The Washington Times",
-     "items": [
-      {
-       "title": "Former National Security Adviser John Bolton gets prison time for mishandling classified info",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb1M0TWMxcC1YQTB0OGdsV05IcElWUk9qN1NzRzZOSmQ5QUFTelAxcXNXdmZZWm05YVpBR0pEZ2tkNVBlUENyLURoSjFJdDVOZFY3dDdfVloxbTFHSFA0ZmExVjB6Y2htTkZVdWNmTHBfRzZCcmVkTjRQdWEyQXdWbWJMLVlTTmFORGkxa0xLQnRoRGpNWjNtZDNFbWZjUTZab3REeWdrUnVZYXdmeDlJ?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "upi",
-     "outlet": "UPI",
-     "items": [
-      {
-       "title": "John Bolton gets 6 months in prison in classified information case",
-       "url": "https://www.upi.com/Top_News/US/2026/12/04/john-bolton-sentenced-classified-documents/7051796402347/",
-       "via": "rss",
-       "time": "2026-12-04T19:10:12Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "usatoday",
-     "outlet": "USA Today",
-     "items": [
-      {
-       "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbnlKQ1BUcWVGalBQRGUyZURjcVdyV1hQQmhHOEtVaHVYYVAwSGR2alZteTZUdHVRcDZXbjlLeC1wdnJfdWlxamdQRHNteWFYNDNDdkkwRmVLUzhVSVpHNTBtZTd2V09HMzdEYnNWVW9iaVM3Nl9xdWVUd3M4eUo5VFlCdmszcU5XRkpySlRDUkFRT0FzX3h3R2haLVRFdGxpN0pFNXZLVFdKQ3VmT3g1b2FaQ1gtdFVrWjJEX1J0dXFqUHNUNDVHVTdqS3NVTVFYLWdNNzN3R1hBOHktTnFZYWJB?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Breaking down why John Bolton was sentenced to six months in prison",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3I5T291VE81QmlsWEFnQlRycEJCVkI4UDJydndMSXhFZmI1RHRaTEN3U0U4S1RpVUxXZkNlNnI0NTZTWmRrREhhblJMSkhRdHJYQ1U0ekVsZDRiMll3WldzUk9qNkRYMFpraU9NMGhhblpDWFlHV2t3VWpWaFhlWDNSTkdkNVVHeFN0bm5rRll0OHNXQk04ME4zWTlOUlBEVmN1R3RfV0pXZ21YX3VDc2JuZ0YtVUUwaGI1ZkpmWjN0bmJ2eFk4dHdweGZ5aDd5Q2RqcVR0QjZ5OGtTWkI1MzN3?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "examiner",
-     "outlet": "Washington Examiner",
-     "items": [
-      {
-       "title": "John Bolton sentenced to six months in prison in classified information case",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDk2dXRpT2dCbTZRRFFUUnoxaHd0RnQxT1NMTjh5eWstRk9rQmhwQ3M0bzFtbThuaGQ3R21ITE40VlZla0tIanBkcExTaGFBVGlHeXctX3RfQVhoamc5LTJCb05ia0RjM1lLV3EtdlVNY1RCQ0NycGd2TmV4TUM0OHU5Mkh3akZ2YXBOX2NmMHdUYW03dnJ5NHpQSDFCR3RTV0Q0S3B0TGU3Z2VRQjdORGxtd2ROUkhwRWRQX29pSnJBUQ?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    }
-   ],
-   "not_found": [
-    {
-     "outlet_id": "time",
-     "outlet": "TIME",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
-    },
-    {
-     "outlet_id": "bi",
-     "outlet": "Business Insider",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 12:21 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.8)"
-    }
-   ],
-   "buried": true,
-   "n_covered": 34,
-   "n_not_found": 2
   }
  ]
 }

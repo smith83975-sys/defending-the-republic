@@ -1,13 +1,81 @@
 {
 "meta": {
-"last_updated": "2026-12-05T12:15:00Z",
-"items": 893,
-"articles_scanned": 3684,
-"feeds_ok": 69,
-"feeds_failed": 4,
+"last_updated": "2026-12-05T12:46:00Z",
+"items": 907,
+"articles_scanned": 3448,
+"feeds_ok": 71,
+"feeds_failed": 2,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
+{
+"id": "f4bb80260b6e",
+"title": "WAI WAH CHIN: A slain Chinese chef's life should matter, even in Mamdani's NYC",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://www.foxnews.com/opinion/wai-wah-chin-slain-chinese-chefs-life-should-matter-even-mamdanis-nyc",
+"time": "2026-12-05T12:36:26Z",
+"summary": "New York City chef Jie Cai Liang died after a subway attack by minors, including an alleged 12-year-old stomp, igniting juvenile crime debate.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"crime"
+],
+"via": "rss"
+},
+{
+"id": "d7b302827bae",
+"title": "I'm a professional Christmas decorator. Here are 5 mistakes I see people make when decorating their homes.",
+"outlet": "Business Insider",
+"outlet_id": "bi",
+"url": "https://www.businessinsider.com/christmas-decorating-mistakes-professional-decorator-2026-12",
+"time": "2026-12-05T12:35:01Z",
+"summary": "Megan Clauson shares mistakes people do when decorating for the holidays. Courtesy of Megan Clauson My family's business has decorated homes for Christmas for more than 40 years. I often see people make mistakes with cluttered displays and mismatched decorations. I recommend five simple fixes that c",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "rss"
+},
+{
+"id": "c57b827fa5db",
+"title": "Wealth, inequality and murder: How a socialite’s brutal killing gripped Hong Kong",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUgtMTlMdDdXU3FCTW1CS0lfX0pCcWRoOFhwTGVLR1RHaERUWDM2Qko3R0hLNXhMUXVQWFpiaEJuRE5RZE5aVXRvSDgyTXNfeVlfVHFnTENRRTVnemVSLWpfLTFKRzNuYlpxQ2l1U2hMY2NJR0ZBeEhZUlVoa2M2SmhYSFVvU1l4M2xNNzdEbHVTTFU5SndCYXNJYmttcnZRT0NyZnRXU3FOcm5hemhkZzB4ZEg?oc=5",
+"time": "2026-12-05T12:30:00Z",
+"summary": "Wealth, inequality and murder: How a socialite’s brutal killing gripped Hong Kong NBC News",
+"goal_ids": [
+"ccp-hong-kong"
+],
+"area_ids": [],
+"terms": [
+"Hong Kong"
+],
+"via": "gnews-search"
+},
+{
+"id": "0955a5b2ca29",
+"title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+"outlet": "The Boston Globe",
+"outlet_id": "bostonglobe",
+"url": "https://www.bostonglobe.com/2026/12/05/world/leaders-at-doha-forum-voice-frustration-us-iran-war-gaza-strikes/",
+"time": "2026-12-05T12:03:07Z",
+"summary": "The leader spoke at the Doha Forum, an annual international conference in the oil-rich Gulf nation that has played a key role in mediating regional conflicts.",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
+],
+"via": "rss"
+},
 {
 "id": "9e5b0d25d09f",
 "title": "Police attend Manchester United training ground protest hours before Coventry game",
@@ -123,8 +191,8 @@
 "time": "2026-12-05T12:00:00Z",
 "summary": "Trump’s China trade war: Why tariffs really won’t bring back American manufacturing Vox",
 "goal_ids": [
-"ccp-mic2025",
-"ccp-anti-hegemony"
+"ccp-anti-hegemony",
+"ccp-mic2025"
 ],
 "area_ids": [],
 "terms": [
@@ -133,6 +201,23 @@
 "trade war"
 ],
 "via": "gnews-search"
+},
+{
+"id": "d8abc36c1a0b",
+"title": "This log hunting shack with 30 acres is a throwback to simpler times",
+"outlet": "Minnesota Star Tribune",
+"outlet_id": "startribune",
+"url": "https://www.startribune.com/northern-minnesota-cabin-30-acres-for-sale-off-grid/601928209",
+"time": "2026-12-05T12:00:00Z",
+"summary": "This northern Minnesota cabin, in the same family for more than a century, is priced much less than many cabin properties at $122,600, but there’s a reason.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "rss"
 },
 {
 "id": "a5ccaa113fab",
@@ -207,6 +292,23 @@
 "Nvidia",
 "chips",
 "spy"
+],
+"via": "rss"
+},
+{
+"id": "e38d1c6f6fc7",
+"title": "‘I didn’t know what was going to happen to me’: ICE detains 17-year-old girl amid enforcement push",
+"outlet": "The Boston Globe",
+"outlet_id": "bostonglobe",
+"url": "https://www.bostonglobe.com/2026/12/05/metro/ice-arrest-teenager-falmouth/",
+"time": "2026-12-05T11:00:09Z",
+"summary": "Federal officials are going to greater lengths to swiftly deport and detain anyone they can, including children.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
 ],
 "via": "rss"
 },
@@ -370,9 +472,9 @@
 "title": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys",
 "outlet": "Tampa Bay Times",
 "outlet_id": "tbtimes",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdmMxMVhBcnFTbktpaWFHTWZUVEF0cWRjUzNWS3lUSDkxcE5oX0hNWDZmdVFHQ1BjSFU0TVBpN0xXVU5Pc3FUVUFKdnpoS2JwckJnVVQtaERTS1VPdTEtTGFZT3l1Qi1jZ1lJbVJZOFFfVXBudnZDRFJSVndFUUpra1ZVRW9jMzRadVNOd2xLMk1FNTh0M2Z2dzg4MGVQTUt6MzFj?oc=5",
+"url": "https://www.tampabay.com/news/florida/2026/12/05/cuba-flyover-leaflet-drop-edwin-mylrea-florida-keys/",
 "time": "2026-12-05T11:00:00Z",
-"summary": "Canadian pilot and his dog fly over Havana dropping leaflets, land in Florida Keys Tampa Bay Times",
+"summary": "",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -380,7 +482,7 @@
 "terms": [
 "Havana"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "1866b93c1dc1",
@@ -396,6 +498,23 @@
 "area_ids": [],
 "terms": [
 "Social Security"
+],
+"via": "gnews-search"
+},
+{
+"id": "279e8d9ed1e7",
+"title": "Nvidia’s Business Model Mirrors Chinese State Capitalism",
+"outlet": "National Review",
+"outlet_id": "nationalreview",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3JKd1lTYVpZSXFXNlJxU2RiZEVRVVRKNUdjcWVVdDl3MVNrS28zTndPTDBPOHppUjNuY3BOaEJ5X216QXJOUGtMYlZJalB5NGhjRk1CYnFfNW5mYjg1cUh5b1Z2Zmc2Y0RNUGIzRUgzbG5fRGlEaE40T2RyQlEyNG9ldG1zLWFzQlNlcHhB?oc=5",
+"time": "2026-12-05T11:00:00Z",
+"summary": "Nvidia’s Business Model Mirrors Chinese State Capitalism National Review",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia"
 ],
 "via": "gnews-search"
 },
@@ -442,8 +561,8 @@
 "time": "2026-12-05T10:42:41Z",
 "summary": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review Bloomberg",
 "goal_ids": [
-"ccp-taiwan",
-"ccp-chips"
+"ccp-chips",
+"ccp-taiwan"
 ],
 "area_ids": [],
 "terms": [
@@ -486,6 +605,23 @@
 "Supreme Court"
 ],
 "via": "rss"
+},
+{
+"id": "d965c36af4df",
+"title": "Prayer group or synagogue? A battle over a shul hits the Supreme Court",
+"outlet": "USA Today",
+"outlet_id": "usatoday",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlRITUY1cUxpNGMwNkwxTHVFWVhKUXRXNUZwbGhWTHVMNGwwYU14aUlDbUR6S2lvTzJHTE5kODl3clotRVkyUnhMeHdWckQ0bVdOVWIxc2lSdGdLWTFZYkNiNl9BdHcyMlVCOXVhdktsbDJXXzFwRVgzX3U1N1VqT1VJdk5NWXVoMkpSTnZTN2NfNk1CTXcxeUFMY0F3cjZ1cW9tcjU1a0ZFRE9heXFtem8wLXExOHpHdEtENC1FeVBqQ01wcXRv?oc=5",
+"time": "2026-12-05T10:01:00Z",
+"summary": "Prayer group or synagogue? A battle over a shul hits the Supreme Court USA Today",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "gnews-search"
 },
 {
 "id": "304a5f6a9c6b",
@@ -659,6 +795,23 @@
 "via": "gnews-search"
 },
 {
+"id": "c1f63e9decd2",
+"title": "Sympathy and indignation in China after Huang’s grilling in Congress",
+"outlet": "The Boston Globe",
+"outlet_id": "bostonglobe",
+"url": "https://www.bostonglobe.com/2026/12/05/world/china-huangs-grilling-congress-sympathy/",
+"time": "2026-12-05T06:09:18Z",
+"summary": "A collage of photos of Huang’s facial expressions during the hearing became a popular meme on Weibo, another Chinese social media platform.",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"social media"
+],
+"via": "rss"
+},
+{
 "id": "a7d0e1b7db45",
 "title": "Asking Eric: Grandchildren want to invite grandmother’s abusive ex-husband to family event",
 "outlet": "Chicago Tribune",
@@ -749,9 +902,9 @@
 "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
 "outlet": "The New York Times",
 "outlet_id": "nyt",
-"url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjdRNHh1bVY1QjFJcWZjZVlGWi1fVVpreVp2MGphZ2JxMy1GeUthcmNkZWVxalNIRUdjQUcxSHNraXZ1SzFobTk3ZG02N243ZDZ6d0M3dnRvcnNoMW5Mc2JaLVpXWW11Njd4dFJrQXg3WTR5ZHRISG9vZVB0ajNpWGRXT1pUQnRNajc5ZnhpRQ?oc=5",
 "time": "2026-12-05T05:01:08Z",
-"summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+"summary": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous The New York Times",
 "goal_ids": [
 "cpusa-china-cold-war"
 ],
@@ -759,7 +912,7 @@
 "terms": [
 "U.S.-China"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "b0f6845d208b",
@@ -777,6 +930,25 @@
 "U.S.-China"
 ],
 "via": "gnews-search"
+},
+{
+"id": "5e1536bdf568",
+"title": "Shacoby Kenny’s death has been ruled a homicide. So who killed him?",
+"outlet": "The Boston Globe",
+"outlet_id": "bostonglobe",
+"url": "https://www.bostonglobe.com/2026/12/05/metro/kenny-homicide-house-correction-investigation/",
+"time": "2026-12-05T05:01:01Z",
+"summary": "Shacoby Kenny’s death in the South Bay House of Correction has been officially ruled a homicide, but the odd thing about that is that no one seems to have killed him.",
+"goal_ids": [],
+"area_ids": [
+"dm-law",
+"dm-media"
+],
+"terms": [
+"correction",
+"homicide"
+],
+"via": "rss"
 },
 {
 "id": "2f8706798807",
@@ -2169,6 +2341,26 @@
 "Nvidia"
 ],
 "via": "rss"
+},
+{
+"id": "40d40acbe15f",
+"title": "ICE officer shoots and badly injures man in San Antonio, police say",
+"outlet": "Chicago Tribune",
+"outlet_id": "chicagotribune",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vV3hwc1Z1RGtPVGtER0NRSGFVNGJHbDAyREQ5ZFlOLUFvUHdteXlUUXdEWDRKSmhJTUQxal9rZ1NvTlc1S01UZWRHNTl3ZDhLRU11V0NDdlR5azR1elBaV2xaeXVLNGpUNnNFU080c2tUVGJITmc?oc=5",
+"time": "2026-12-05T00:06:06Z",
+"summary": "ICE officer shoots and badly injures man in San Antonio, police say Chicago Tribune",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"ICE",
+"police"
+],
+"via": "gnews-site"
 },
 {
 "id": "41c25e7deb7b",
@@ -3907,7 +4099,7 @@
 "terms": [
 "filibuster"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "83c680c1ab25",
@@ -4961,6 +5153,26 @@
 "Supreme Court"
 ],
 "via": "rss"
+},
+{
+"id": "fe938c67185e",
+"title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
+"outlet": "Vox",
+"outlet_id": "vox",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
+"time": "2026-12-04T20:32:45Z",
+"summary": "Anthropic wants to teach Claude morality. Religious scholars have doubts. Vox",
+"goal_ids": [],
+"area_ids": [
+"dm-religion",
+"dm-social"
+],
+"terms": [
+"family",
+"religion",
+"religious"
+],
+"via": "gnews-search"
 },
 {
 "id": "aa68b495886c",
@@ -6039,7 +6251,7 @@
 "terms": [
 "religious"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "ddb40d1f98e9",
@@ -6114,9 +6326,9 @@
 "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHFhMkVjUms1bXRUdWpmMzd6OFkyM215NkxSTFZxaWFUaktxTEp3UVpKQklNNjFRUTFLMFhVa0RYZ3VwbGlrakNzV0FLX1dNT3VJejBURGd3TzhoVVlGbkpDcjlKdXZhaGdzak5XVGtTaS1GYmd2TDlHU2JzLUxmRGZhY1NjczhBcUdjaVJvdzloZHFVLVhfSl83MU4wN1pCOXVhajYzakJ5cXFXbm9pTm1Vd0Q0ck1TTUgwT192eFlqNWZqNFHSAcsBQVVfeXFMTXdPTzV0YTExc1l2TXBEakdqeWVYNVFibTFzQjRRR3ZWd2lDdHJvR2o5SUhsR2VoZDk0VktlQklDNjRnQUpYN21ZOGEzMTByaDZTaExUOFZGNDBieFEwaTVhUjZXY2NjMFl2RXoyU1VKNG9OcHJLS1cyU1pUcUtxbmNvX251amRzNWtnWTJXY3lSeFdPTjBhUnNOYjBncG5TWHFVSl9uRlAtMDNsSVMzOW5UdmZudVppQnFNNGFVSXhCV3BUaGYzZEstejQ?oc=5",
 "time": "2026-12-04T18:52:56Z",
-"summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+"summary": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements PBS",
 "goal_ids": [],
 "area_ids": [
 "dm-power",
@@ -6126,7 +6338,7 @@
 "Supreme Court",
 "religious"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "e6d8abf167e5",
@@ -6579,7 +6791,7 @@
 "outlet_id": "bloomberg",
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlAzTEMzZEhkV0xFRHAxOFQ4VlZWT0tYaTEzX1E5dVIzR0l2ZXRVYjIyX0hoWU8xMHM2QUdiclhQR0I5X0Qzcm5aQzR4TDlPSzRnbEQ2VmVMaGlDT1ZHLS1qU0lkRTQzZDVaMzZ6a2M0aGVBbVhCQ2RZODZlbEhkeG1fQzVueEUtd2pyUHJYU1Z2LS1YdWxlRnlpY0xrcUIxNFBHLUE2aExSRjc0dExNQ2NR?oc=5",
 "time": "2026-12-04T17:57:39Z",
-"summary": "Pentagon to Allow Chinese Critical Minerals Despite Trump Ban Bloomberg.com",
+"summary": "Pentagon to Allow Chinese Critical Minerals Despite Trump Ban Bloomberg",
 "goal_ids": [
 "ccp-mic-components"
 ],
@@ -6887,7 +7099,7 @@
 "terms": [
 "NATO"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "d1f156e12cb8",
@@ -7313,7 +7525,7 @@
 "terms": [
 "Havana"
 ],
-"via": "gnews-site"
+"via": "gnews-search"
 },
 {
 "id": "e731c192d6a4",
@@ -9965,6 +10177,24 @@
 "area_ids": [],
 "terms": [
 "AI"
+],
+"via": "gnews-search"
+},
+{
+"id": "4eb8b2ac173f",
+"title": "Nvidia CEO Jensen Huang Acknowledges Company’s Chips Were Smuggled into China",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnh0eHBjTFhma0wzdmFVdmR2TUNLWVRrX2d5TnNyUmdxS2VHY21xazlYcDE0OHhudnNQVXFwNjBxWEJhb3BBb1dta2FnY05obVg0czdRZnRlSzIwU3lBUHl2VEQ2bFBXdUFzMXZONjZyMVRiUmlKV1JyZmRwOE9yckJvZkQ4SklCY3ltMjNScWE4c19idVItZG50czVHaU5TcWZuVHY5RDVsSnQyLVBiQkh5d2xtMVVW?oc=5",
+"time": "2026-12-04T01:41:58Z",
+"summary": "Nvidia CEO Jensen Huang Acknowledges Company’s Chips Were Smuggled into China Breitbart",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chips"
 ],
 "via": "gnews-search"
 },
@@ -13009,6 +13239,25 @@
 "area_ids": [],
 "terms": [
 "Electoral College"
+],
+"via": "gnews-search"
+},
+{
+"id": "e2aebb7c83cf",
+"title": "Nvidia CEO Jensen Huang to testify in public hearing over his relationship with alleged Chinese spy",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaVNPNGExbUc0dVpLRWEzR0NZUjBld21wOFdwaFlwM21rT0M2NTlCQmdWZE0zZzI0Z0I4UDNleVp3UUJKNjFLNmgzYVJ3UFZ3THhGZ2JPSTFqbWVOc3ZDV3RsVnpiUG1XdF92b0t5NWZ5dFktYngzWkMwNko3OXQxbmZBUGt3S21RZm1oVFZsZzRLamllSnMzWVpNOEd1XzI2VnJSRWNVNlZfbEhXVC1RWWZjQVRQOS13TzZCU2RzdlhXbHZobWl4T3RvdkQtNEpKRlE?oc=5",
+"time": "2026-12-03T13:02:00Z",
+"summary": "Nvidia CEO Jensen Huang to testify in public hearing over his relationship with alleged Chinese spy CBS News",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"spy"
 ],
 "via": "gnews-search"
 },
