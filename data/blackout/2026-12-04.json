@@ -1,13 +1,13 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-05T02:02:01Z",
+ "generated": "2026-12-05T02:18:23Z",
  "title": "What They Didn't Tell You Today",
  "method": "Stories carried by 3+ tracked outlets (or 2+ including a wire service) are checked against the major national outlets' RSS/top feeds and a targeted Google News site search. 'Not found' means it was not found in what we checked in the window shown. RSS feeds do not capture every article an outlet publishes, so absence is a data point, not proof, and never a claim about intent. Corrections: data/blackout_overrides.json.",
  "stories": [
   {
    "id": "liang-subway-2026-12",
    "headline": "Chinese immigrant chef Jacky Jie Cai Liang, 42, dies after Brooklyn subway beating; three minors charged",
-   "first_report": "2026-11-26T12:00:00Z",
+   "first_report": "2026-11-29T02:29:00Z",
    "signature": [
     "subway",
     "chef",
@@ -107,6 +107,21 @@
        "status": "omitted"
       },
       {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "USA TODAY",
+       "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/",
+       "status": "unknown (page not readable)"
+      },
+      {
+       "outlet": "The Washington Times",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
        "outlet": "Fox News",
        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjdwUWRDNms1VVM2RXJ5eEpwdkZiMEhpT3Q5dWtvNHIzTlA5UG1Lc1Z5NTZSLVlKYzVqZVZYaHRPLWlvelpiMGpqZDJza2RKV21rRDdsUEFabXhWRnNvcmh5S1lmcEtydmVrdE9EWGpiZXdvZ3JweHRwR2UwSjk5NThkNl9IdF9lVnowTVg4SWRvNk5TQkZ1eVdoajdHaUVVbk5CYldDRExDc1hoaTZUd2M0MDAtMlVlZzBn0gHAAUFVX3lxTE81cjJ5Z1E2cnRHN3BJSFZFdjVVX1VWdk1sSGkzaEZZNl9vTGhUNWlLdzBSa2NoQTdZeWdmdHktYjhaWjhkaW1zY094YmNXamhKaURxWEJSMWI1S3M1U3dTX3cxb3huNndxcWxZeDIxYU1IZ3h2N05ia3NUb19WVi1xTnBTRklvM0xCUjFRNk5oWkFMUnJxRGJvYk84clRDNjVmREZFMTR0Y2FTMlJaa2xuU0g3VzByRUZHSU1PdTRsSg?oc=5",
        "status": "unknown (Google News link)"
@@ -177,6 +192,21 @@
        "outlet": "Gothamist (local; not tracked)",
        "url": "https://gothamist.com/news/teen-arraigned-for-brooklyn-subway-attack-as-documents-reveal-victim-unlikely-to-live",
        "status": "omitted"
+      },
+      {
+       "outlet": "The New York Times",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5",
+       "status": "unknown (Google News link)"
+      },
+      {
+       "outlet": "USA TODAY",
+       "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/",
+       "status": "unknown (page not readable)"
+      },
+      {
+       "outlet": "The Washington Times",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5",
+       "status": "unknown (Google News link)"
       },
       {
        "outlet": "Fox News",
@@ -382,6 +412,45 @@
        "outlet": "The Guardian (US edition; not a tracked US outlet)"
       }
      ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "tracked": true,
+     "items": [
+      {
+       "title": "Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDk3Rk81ODFLdUY4VTBPTDNkRV9pZkxqVjE4cnRwOFZpeXBIdHROLXpRU2NhNDVNTTdadHJKdUJhaExHVFdwV3dNVXBQZXZUZlV3dEpJOFlKVzhBUG95SzR4MWtSZm1XWTBfd0tLdzZ5dmNSdG9HTVBjVHhpbTB1VGZkUGZWdw?oc=5",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "The New York Times"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "tracked": true,
+     "items": [
+      {
+       "title": "NYC man dies after subway attack, youths face murder charges",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVJMSE5UdnNHMzlnMXlXSWhlMEk4NXZqX2hOTkxfVldPTnFULUJsRjlKckd3Q1NOLXVGSjFkaHFyS0RaQmkyRmZvMllMVXdRZXEwdW90QS13RTMyaDBzWmlfS3Nlc3Fpa0ZNbTkySTJpUG9fVGo4Nmg0MmdGYWtkb3pfNThBemk3eHc0Y21PLUg1bUx5dXhjbmI4NkJCRm4yQUxtRUZiVGJMQkdYNk9IRHh3Q0h3cGNk?oc=5",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "The Washington Times"
+      }
+     ]
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA TODAY",
+     "tracked": true,
+     "items": [
+      {
+       "title": "Two youths, 12 and 17, charged in brutal NYC subway attack",
+       "url": "https://www.usatoday.com/story/news/crime/2026/12/02/youths-charged-in-nyc-subway-beating/93057853007/",
+       "via": "editor-confirmed (URL verified)",
+       "outlet": "USA TODAY"
+      }
+     ]
     }
    ],
    "not_found": [
@@ -389,160 +458,139 @@
      "outlet_id": "ap",
      "outlet": "Associated Press",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "reuters",
      "outlet": "Reuters",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "msnow",
      "outlet": "MS NOW (formerly MSNBC)",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "npr",
      "outlet": "NPR",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    },
-    {
-     "outlet_id": "nyt",
-     "outlet": "The New York Times",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
-     "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wapo",
      "outlet": "The Washington Post",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    },
-    {
-     "outlet_id": "usatoday",
-     "outlet": "USA Today",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "politico",
      "outlet": "Politico",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "thehill",
      "outlet": "The Hill",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bloomberg",
      "outlet": "Bloomberg",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    },
-    {
-     "outlet_id": "washtimes",
-     "outlet": "The Washington Times",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
-     "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "examiner",
      "outlet": "Washington Examiner",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "epoch",
      "outlet": "The Epoch Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "huffpost",
      "outlet": "HuffPost",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 26 12:00 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.4); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     }
    ],
    "buried": true,
-   "n_covered": 13,
-   "n_not_found": 22
+   "n_covered": 16,
+   "n_not_found": 19
   },
   {
    "id": "0e45f62ee9",
@@ -720,13 +768,13 @@
      "outlet": "MS NOW (formerly MSNBC)",
      "items": [
       {
-       "title": "U.S. appeals court clears way for execution of Fort Hood shooter Nidal Hasan",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXJFVnZxbmdTZGVqREE1dGlEZ2JUa3VNREd3N2JFZFMtQ3VhZF9pNzZMZEtVYUE5OHVUTFZqZzhXLWhpTEhaNkpvZF83ckRaNEdMZThWZER5UXBKRkJ2VVQwT2EwRVlCTExnQ2JyMlV1eE4zc2Fua3p4SGkxM1Y3N1FoWF9WWDIyVWZwWjRBS1Rrdw?oc=5",
+       "title": "Supreme Court allows Fort Hood shooter’s execution to proceed",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLUxOeEpGcUowcnZjYTNUSnRWa2RzeUIyYm5XVzhtQ1RYZFpuSjF1ZGUyaTVHbFJWSHVSbnY2czVfbUwtZVI2dnhuSzg5WGlPQ2ZZX3ZyU19jeXlMNGVfcWVwWmRfTkVfdVctOW9WdmJ0amVycWctR2E3SW1QQ2Fqa3hlOU9EQmdwVUJXeGxMaDNBTGFkYTI4bDJoRkFFQmExVF9ERXJ4NW1VSEsyMmpRY2lnOA?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood gunman files emergency appeal ahead of scheduled execution",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWl1aUlJbkNyWTJNZlUyYnNycXBheXUwX1lhWU1NdEZPLVhVM1lnUVNnU2xYSk1GQkFGNDBheTNQbFBnR2RrLUhJWmp4ejFiVGplRTVVdnN4UXV3eWdBUHdxWWE4dGlqcEJBUGVMNGZubFF5Ync5R3hmUnNWU3hQaFlHc2VId1VxRTdyT1RSUFdUSlpOUllOWU9WMzlYQkdjWWxGMEZ3?oc=5",
+       "title": "U.S. appeals court clears way for execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXJFVnZxbmdTZGVqREE1dGlEZ2JUa3VNREd3N2JFZFMtQ3VhZF9pNzZMZEtVYUE5OHVUTFZqZzhXLWhpTEhaNkpvZF83ckRaNEdMZThWZER5UXBKRkJ2VVQwT2EwRVlCTExnQ2JyMlV1eE4zc2Fua3p4SGkxM1Y3N1FoWF9WWDIyVWZwWjRBS1Rrdw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -741,8 +789,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "As Fort Hood shooter faces execution, Pentagon keeps key details under wraps",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0xOSE4tYkxnc09pcDM0emJ1UW43TWxDckxscExyemY3WC1Wa3pyeUNZNXRRdlRHRngzazJ1R0JBSGhxbk9oR3JVbk5SckV1OV9pd0cwbUFRWVg0RUgzdklTZ2VCYW1CX2NNVlNWWU5ESTF3NkEyWWhuNWtNY0laRld4YmZKdGktREwzV1RiejVtdl9kazFvSURiYmZpTW4zMlF3QkYwcVlDejRWQnZodjZiUzBMdVRsS3ZPUVFVUTZuQUthS0dB?oc=5",
+       "title": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1031,35 +1079,35 @@
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:18 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:02 UTC",
-     "pattern": "4 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:18 UTC",
+     "pattern": "5 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     }
    ],
@@ -1148,13 +1196,13 @@
      "outlet": "Breitbart News",
      "items": [
       {
-       "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXk0c2tvQmVMYlpXN0VMZmlDaFNYdnFnRi1adENzY2VqU2tBc3M4bkZPOEhOZi1hT2FUVmNUTExIcDFiNWM3ejg3UEwybXkzWVhOZXBNanhQMzFjVjlBbVlkQVExd2oyU0lhYm1qSEVQTzRiaDd0RlFrSDNkb1hxTU5rRkhEX3VhVl93UHprN2o2eHpKMnR3Ug?oc=5",
+       "title": "Tim Scott: Don't Think Jensen Huang 'Has Been Forthcoming With All of the Facts', Need to Hear from NVIDIA Lawyer",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObV8ybEptQWFvNXBNVG9oaEZuaUpkU3M5LXd3MW9UUkZ1alBvUFNsaWlPQ0NhZmhnZjVTNkVaNnpWeE1yLUJmVTY1clNLb3FoWldMVG1pc0VaZjhSR0JkUHVtZjVNQWlOUkVPRjBZXzdvcEdJZ0N2WnNXaVlfcEJGQzdnSGRkWENWQUc3REN0dFB2Z3NPRXdPTnRjNUY5ZVc4elJfVDdKRnZjVGx0dmtTdlN5a1dJX1hSY2NBOFpDQ2Rsa0tYcTh3TmliUVp6Z2w4YklGU1N6aFQ3TXdkZ0RQci16Um4xSWs?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Nvidia CEO Jensen Huang Acknowledges Company’s Chips Were Smuggled into China",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnh0eHBjTFhma0wzdmFVdmR2TUNLWVRrX2d5TnNyUmdxS2VHY21xazlYcDE0OHhudnNQVXFwNjBxWEJhb3BBb1dta2FnY05obVg0czdRZnRlSzIwU3lBUHl2VEQ2bFBXdUFzMXZONjZyMVRiUmlKV1JyZmRwOE9yckJvZkQ4SklCY3ltMjNScWE4c19idVItZG50czVHaU5TcWZuVHY5RDVsSnQyLVBiQkh5d2xtMVVW?oc=5",
+       "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXk0c2tvQmVMYlpXN0VMZmlDaFNYdnFnRi1adENzY2VqU2tBc3M4bkZPOEhOZi1hT2FUVmNUTExIcDFiNWM3ejg3UEwybXkzWVhOZXBNanhQMzFjVjlBbVlkQVExd2oyU0lhYm1qSEVQTzRiaDd0RlFrSDNkb1hxTU5rRkhEX3VhVl93UHprN2o2eHpKMnR3Ug?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1317,13 +1365,13 @@
      "outlet": "New York Post",
      "items": [
       {
-       "title": "Trump claims he heard ‘nothing criminal’ in Jensen Huang’s testimony, urges letting Nvidia CEO ‘get back to work’",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjI2MXJ5N2VhMUFSNDVENHpuZlJDLTJvXzI5cVhPWUdxTW1obkh6am83QVlJS0IwcXFrQjNsaGV5TkxnbjZXMjVFZFAtNXU4eHV0M0JQaExrWGo3NWdhVm1oNm9BY1p4X2F4V0Z1dzlMcG5yZDFmeklfZGtSdk00bkxDckxGWXdrY3ZLdzFscG00U3F2eno4dTVnSU5ORTQyTlZyY2NUQkxYZ1EydzFOTE12d3NZc0wyZGpEdDJ6TVRtTG1tcHVOVk1fT0U3QklMcHN5dzUyaFU0bXFsTlBlbUJUT1NYNm8?oc=5",
+       "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVhVbmtSbWI3Z3l4RGl6ajNhY3hON01JWU03LVR0LWx1bzVEeDJvYnJXRVR2UUJtXzhKNkVjNk92emlNblFRakw3VjRDclRKbGJuWEZzeFVoSkNzSVAtTU82Y0ltbE5VcUFmTjgzaVVmZzJUREE2U0RwSUNMcW5kalJ6S0lGV2JPZ2NUTDg2aWl1a05VNmNtZUVxeEM4emdqaFpEVjd0TnI0bGJUM3NrSnVmdW5wZWpR?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVhVbmtSbWI3Z3l4RGl6ajNhY3hON01JWU03LVR0LWx1bzVEeDJvYnJXRVR2UUJtXzhKNkVjNk92emlNblFRakw3VjRDclRKbGJuWEZzeFVoSkNzSVAtTU82Y0ltbE5VcUFmTjgzaVVmZzJUREE2U0RwSUNMcW5kalJ6S0lGV2JPZ2NUTDg2aWl1a05VNmNtZUVxeEM4emdqaFpEVjd0TnI0bGJUM3NrSnVmdW5wZWpR?oc=5",
+       "title": "Trump claims he heard ‘nothing criminal’ in Jensen Huang’s testimony, urges letting Nvidia CEO ‘get back to work’",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjI2MXJ5N2VhMUFSNDVENHpuZlJDLTJvXzI5cVhPWUdxTW1obkh6am83QVlJS0IwcXFrQjNsaGV5TkxnbjZXMjVFZFAtNXU4eHV0M0JQaExrWGo3NWdhVm1oNm9BY1p4X2F4V0Z1dzlMcG5yZDFmeklfZGtSdk00bkxDckxGWXdrY3ZLdzFscG00U3F2eno4dTVnSU5ORTQyTlZyY2NUQkxYZ1EydzFOTE12d3NZc0wyZGpEdDJ6TVRtTG1tcHVOVk1fT0U3QklMcHN5dzUyaFU0bXFsTlBlbUJUT1NYNm8?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1333,13 +1381,13 @@
      "outlet": "Newsmax",
      "items": [
       {
-       "title": "Report: Nvidia CEO Held US Nuclear Security Clearance",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTZGUTJ2NnRfS1dYc3RjZnZZTDVnTkNxTkFlcGZJV0ItTG1SNFg2SVEwcUpJLXVFUGNfLWdIUVBhR01Mcnh4MWtZdUxOWVF0WkdrOWU4dnVwTFgwUlptVXdSNGVmZnVXa2tkRzgyeXFhdjlTd0I5Vmc3QS1tUURydXdnSFNaRVZNWDd2VVdCV3FZbkhkQnVlV0drZGtyai1QOUFCVg?oc=5",
+       "title": "Gordon Chang to Newsmax: Trump Admin Should Investigate Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXFBbjM2ME45WXFLWXJVSVRxWHFDWTNqT0sycEVCY3pZMWhWZ1VmazlDNVFBR3BpUjVmT3NqT1o5T09tMkl4d1VKZWhScVN1X005Y0d2ZjhZYzA0bkN1WGVLMVctc3dyNTIwWWVfcWdVLTFWcXY5alFNYWVmS3NDanM3UGg5YjBQb05XSnhod2FoTjRx?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Gordon Chang to Newsmax: Trump Admin Should Investigate Nvidia CEO",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXFBbjM2ME45WXFLWXJVSVRxWHFDWTNqT0sycEVCY3pZMWhWZ1VmazlDNVFBR3BpUjVmT3NqT1o5T09tMkl4d1VKZWhScVN1X005Y0d2ZjhZYzA0bkN1WGVLMVctc3dyNTIwWWVfcWdVLTFWcXY5alFNYWVmS3NDanM3UGg5YjBQb05XSnhod2FoTjRx?oc=5",
+       "title": "Report: Nvidia CEO Held US Nuclear Security Clearance",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTZGUTJ2NnRfS1dYc3RjZnZZTDVnTkNxTkFlcGZJV0ItTG1SNFg2SVEwcUpJLXVFUGNfLWdIUVBhR01Mcnh4MWtZdUxOWVF0WkdrOWU4dnVwTFgwUlptVXdSNGVmZnVXa2tkRzgyeXFhdjlTd0I5Vmc3QS1tUURydXdnSFNaRVZNWDd2VVdCV3FZbkhkQnVlV0drZGtyai1QOUFCVg?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1565,8 +1613,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGItdWlJY1kxbEh3RWFLVFg2RnI1UFU2OU5ERk93UF9PaXZfWGRQVUR1ODBBZ3RPVHh3bGl1Tnh0NTBGZmZxUlNHZjc5YkVTN2dNSDJJTlhhY01rcnYtRXVIUTNGQ1lxNHhhQWtEQlNwb210RDZuZXVyMndZdWFZd2huR2wxSi1CVUg2dUo4U003WEx1RTZKQl8zZFAyR2dUMm5hcDV6UDhlRWl2RDhJUXhwaWhiUQ?oc=5",
+       "title": "Nvidia CEO Jensen Huang led push to sell advanced AI chips to China",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3d6NTNSZ2JFMDlsOTFsOWtjYWFxWVR3UjVndWJrRmZuc1BjX3FRdUt3SlgxZEp3N3dtMU5wUDJSX0lKdkRHaU55WHlGbE1XX2pnUTB4Z21XMUUxTEZrNkhjM3g1R09yZGZRVy1HdzFYeGEyMEJJVk83bmY0MWxEal9KWFlkZGl1YW9kMHl6OVowSGRBTk5VemhQNV9WTGduakE3SlFvX3NUWVRQcWxv?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1942,56 +1990,56 @@
      "outlet_id": "fox",
      "outlet": "Fox News",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "newsweek",
      "outlet": "Newsweek",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
-     "pattern": "3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
+     "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 02:18 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     }
    ],
@@ -2005,8 +2053,8 @@
    "first_report": "2026-12-03T06:39:00Z",
    "signature": [
     "supreme",
-    "court",
-    "fort"
+    "fort",
+    "hood"
    ],
    "summary": "",
    "facts": [],
@@ -2030,8 +2078,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court's conservative majority appears likely to strike bans on AR-15 assault-style guns - ABC News",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdndTWmVOUHlpOVdrY3NFMnlrNjhSazM0NmRRMEM5dGpIQkJ5TmZXdW1peXktZlkyS05CcUhLYXBLb2pmeHdjU29Ja1NibFNGUXpIZGRvT3lUQnp4ZFlWZkg1TXN2cVZJRnpRVnV1d1ZjV0VGZU9KcFFZejVIa29uWExqSWxyMmRuVUtEcVVHYmVwSnMtenVzMjZvZ9IBoAFBVV95cUxPZVJsbkxYeXpJYlk3VmQ3a0tQZ0xyZW8wbjRDcTJBUlNleVlKdVVvVDlBMlkxT2t1T3ZUZ1BCQTk1eFVLS1ZKM1hUR0pqRTZGQUhJNy1Sd1FPZHJ2WFZpSk5wVWR3MnJyWFZ2dEV5VnkzWmYtYWVwWFhwaThyRTNrdkptdk9YN0tQaU9nRjUyS1RJS2dRMVRqVDZpSHJycXN2?oc=5",
+       "title": "Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1RnlaX0NZc0ZrMDFBREVFUUhQYUg1bGtsRGtWTE9vY2hUS0Ntczl0czN4MjlQaUg4bk41d1VkSzRxTTJLbF9FZ3FlcGU?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2055,28 +2103,17 @@
      ]
     },
     {
-     "outlet_id": "axios",
-     "outlet": "Axios",
-     "items": [
-      {
-       "title": "Supreme Court clears way for first U.S. military execution in 65 years",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
      "outlet_id": "bloomberg",
      "outlet": "Bloomberg",
      "items": [
       {
-       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
+       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
+       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2091,8 +2128,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court faces Second Amendment cases over AR-15 ban",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUs5ZXMzd3lVZ1dkcy1ESG53V2pCLTh2c240aXFFSVA1RXh3cjM0cXdheFNHUVJoQ19xbVdENElBUFhKLU14end3Qzc4NW8wLW9DWEhTaWVDZ1kxRGJINGtkV3I1bTBDUFR1ZGU5OW92X1RwYndDREQxWmxxanA5aUJNTnZRbGpLT2pTNFFaYndaTmc?oc=5",
+       "title": "The Army's plans for Fort Hood shooter Nidal Hasan's firing squad execution remain shrouded",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0pkS0VkR285aTRQUDNoMnE0ZEk5Q1hTQnQ0VWZmS0dad1hNNWRtcFlqVGM5d1BVRG8td2E3WXROejA5T2k5OVlUN0hTVUIwRTA1YURST3k1bGM0aDVUczhaaVB0b0V0QU1pcHRmQmlxN1JNbU9BLVpzZTRib0VNalBqTjdGS2tjbFdPUUp5bTdoWmVJWEVvRzAzeTRLVFFxbnF6b1c2VHk0R2lLZUs1UkVMSFBGVDVwMnllWC1n?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2106,6 +2143,12 @@
        "url": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
        "via": "rss",
        "time": "2026-12-04T20:41:00Z"
+      },
+      {
+       "title": "What we know about Fort Hood shooter's scheduled execution on Saturday",
+       "url": "https://www.cbsnews.com/video/what-we-know-about-fort-hood-shooters-scheduled-execution-on-saturday/",
+       "via": "rss",
+       "time": "2026-12-05T02:06:46Z"
       }
      ]
     },
@@ -2114,13 +2157,13 @@
      "outlet": "CNN",
      "items": [
       {
-       "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+       "title": "Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUN6QzAzcWhSQldYM2VkbF9lcFFPZkFtVzdWdTVoeGhiUUVSdUhLR0ZsVTkxUXkwX1JUXzJHNUlyc01HbTJ3cW1CUU9KSFpqdVVVNE5IcVd5OFB5TW5LcE5vd3p4TnFYZVdjbDVsbHJad0JIblVZMTZEUTNETU1GMFJVZ2RILWVTSXZ4NkZ2M1ZZUDFwWkl3QQ?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUN6QzAzcWhSQldYM2VkbF9lcFFPZkFtVzdWdTVoeGhiUUVSdUhLR0ZsVTkxUXkwX1JUXzJHNUlyc01HbTJ3cW1CUU9KSFpqdVVVNE5IcVd5OFB5TW5LcE5vd3p4TnFYZVdjbDVsbHJad0JIblVZMTZEUTNETU1GMFJVZ2RILWVTSXZ4NkZ2M1ZZUDFwWkl3QQ?oc=5",
+       "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2130,13 +2173,13 @@
      "outlet": "Fox News",
      "items": [
       {
-       "title": "Supreme Court denies Nidal Hasan's bid to stay execution",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWmFrQkpkZ21oNGllUE1qZjg1dWpiY2xVR1BDMzQ5alRWUFo5US1zYk1ycElFZjlGbkhEYTcxRlZoTFVkYmZNS25qQU9rMW15dzd5NVFBUEUxRzVLTmtqdnN1aDkzX0RSc1Q2cjZ3eXRQQlI0RGpQUnc4ZFpJZ1FTeGNRQ2NoQQ?oc=5",
+       "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQtcWozbFpJTEV1aGo4alZiVTdpcnZpY2RmM3lkZEVVb2xZY3Y0Y0pSQlRDUWY0am1QZTNIWWdWYkw0QTMyXzNtRVlzb1BHeXBQc0NCXzZMY2NNOGphMHBFX25rdElmTnpub05kb0h3SFBaVVlBb2swMXVEeXlqbUdNUTJVbllWSnFiclg2c0VJRVRYZ09VdnpxSzJid2ZTbXNKcERKUnZuVi0xMHJFS010bTI3bEtweGdRNThCQlBjZWtt0gHKAUFVX3lxTE9EdkVxd2t3Qy1UM0NkbzQzSnFnYm1KcThNeWFRZTY4X2RFM0x5UFh1QjZnVFNoZFRlbmcwNmRLMUw4Um1ja0Fwbk1NTGJYTXhDYjA5UW92MnpxZWpuMTVhU0xlREkyU0VoT0RFRm1DNV9IOEZsX0d4Tm9ZNk5EeFZCOVNxRHlKSWt3dXMxcDJOa1hLa3hPNXROZjI1a0Fkb0dtQThsRUxzOHFfN0lEYUc1WEU0NFgzVl9ldWFhVHF3RDRCVkVlSEE0Y2c?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQtcWozbFpJTEV1aGo4alZiVTdpcnZpY2RmM3lkZEVVb2xZY3Y0Y0pSQlRDUWY0am1QZTNIWWdWYkw0QTMyXzNtRVlzb1BHeXBQc0NCXzZMY2NNOGphMHBFX25rdElmTnpub05kb0h3SFBaVVlBb2swMXVEeXlqbUdNUTJVbllWSnFiclg2c0VJRVRYZ09VdnpxSzJid2ZTbXNKcERKUnZuVi0xMHJFS010bTI3bEtweGdRNThCQlBjZWtt0gHKAUFVX3lxTE9EdkVxd2t3Qy1UM0NkbzQzSnFnYm1KcThNeWFRZTY4X2RFM0x5UFh1QjZnVFNoZFRlbmcwNmRLMUw4Um1ja0Fwbk1NTGJYTXhDYjA5UW92MnpxZWpuMTVhU0xlREkyU0VoT0RFRm1DNV9IOEZsX0d4Tm9ZNk5EeFZCOVNxRHlKSWt3dXMxcDJOa1hLa3hPNXROZjI1a0Fkb0dtQThsRUxzOHFfN0lEYUc1WEU0NFgzVl9ldWFhVHF3RDRCVkVlSEE0Y2c?oc=5",
+       "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUtmMHR3cDlSV2daVWtGQnpMb20zWllOYjNtVnBJdEhaWExMNzYwb21ESW5vOFBJeDlqSzhnanZhVnptcF9tU3ItQTlWSWxTUkMtMGtUS05QQTNSQ3Y2TnZibldadHN5LVhyZkdUUWJmRTNSYXdwNl8wVjJvTzVscm83QVI2UXBBWEFMV181bGlKS0N2emJradIBngFBVV95cUxQMTRMaTBtOUhqZjdmZ1RkRkZqVVVqTGF2S1JyWEI1RzM5bFRhUThJYzIxYlVzbXJnUWk0cFFlYmd2SEV4UWs5UmVLem1iQWlFMG1qUzBCUUVqVUxZeVBzajZwLWx4c19JSDFjVjlkbWQ1aE5uLWRUQU9DQ0hqa2xHV1dqd2d4bzlDR2hVWS1rclAtX2V6d2tBUmxwclp4dw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2146,13 +2189,13 @@
      "outlet": "HuffPost",
      "items": [
       {
-       "title": "Supreme Court Conservatives Skeptical Of Bans On Assault Rifles",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmYzQm9WWWhiMmxuaEdJdDFKQTVtQWtEZFBLSUVHck9GcWRELXRFVlVfUW5zRy1VWWw0OWJQUUZnYkFBYTFfOXI3XzVad1RfT09UeDdyblRmV0R5akVQX25vNGRzMWZZZG1qWDZHT2t5NmlKWHpkaFQ1QUUzaGZRdGlpSXl2Y1dfdEFmNDB3TGJGcVktZ2NmY1h4aUlKb3NCeUtsU2psdWdORHNHWFR5X3BuV3hlOUtfaGdiMTNqR0V1bFnSAcMBQVVfeXFMUG5mM0JvVlloYjJsbmhHSXQxSkE1bUFrRGRQS0lFR3JPRnFkRC10RVZVX1Fuc0ctVVlsNDliUFFGZ2JBQWExXzlyN181WndUX09PVHg3cm5UZldEeWpFUF9ubzRkczFmWWRtalg2R09reTZpSlh6ZGhUNUFFM2hmUXRpaUl5dmNXX3RBZjQwd0xiRnFZLWdjZmNYeGlJSm9zQnlLbFNqbHVnTkRzR1hUeV9wbld4ZTlLX2hnYjEzakdFdWxZ?oc=5",
+       "title": "Fort Hood Shooter Asks SCOTUS To Delay His Execution That Army Says Will Happen Saturday",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnVZbWNEMXhvdF9JZW1Ecy1admF6WkxQZWE1cmM3OHdlY3R1UHJrc2g5SjBIQ25BRE5xdTF5UjJpTjU2UWFmWXI0NWNKNUYzTHMzT3BkVUZuMUd6WnJTQzlheXFVMkZkRmtVV05zbzBaMWRYd1JENnRSUWU5U3ktU0ZHSUNWTHdKeGJ4ZEJBamJ0Q2J5YnNiS1R3a21TMWdRd0poa3VRaVdhaXZWZDhmdUE0TdIBuAFBVV95cUxNR3J0OG5XMS1KbVJzUjFLTFVIYWtsTE1GMUx0dTlRV3B3d0s5LVZhYlB2RGVxUzFvZzRicTlhdHgxUDdaMjhveW1EZGNPcDk1MEpMY2dCZ1pteXJkSnYzQWlCVmdGeFdEQzBvTFM2RGY5V0RCbm9rZmNLTFpORkhob3lGUmwxMDItdVhGX1JaSWpYRjNXVW9QUHRvX1R4clFwTUlCbVBsSk1uQzRfa3Y4dy1jYWZZNEMw?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood Gunman’s Execution By Firing Squad Can Proceed, U.S. Appeals Court Rules",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR3J0OG5XMS1KbVJzUjFLTFVIYWtsTE1GMUx0dTlRV3B3d0s5LVZhYlB2RGVxUzFvZzRicTlhdHgxUDdaMjhveW1EZGNPcDk1MEpMY2dCZ1pteXJkSnYzQWlCVmdGeFdEQzBvTFM2RGY5V0RCbm9rZmNLTFpORkhob3lGUmwxMDItdVhGX1JaSWpYRjNXVW9QUHRvX1R4clFwTUlCbVBsSk1uQzRfa3Y4dy1jYWZZNEMw0gG4AUFVX3lxTE1HcnQ4blcxLUptUnNSMUtMVUhha2xMTUYxTHR1OVFXcHd3SzktVmFiUHZEZXFTMW9nNGJxOWF0eDFQN1oyOG95bURkY09wOTUwSkxjZ0JnWm15cmRKdjNBaUJWZ0Z4V0RDMG9MUzZEZjlXREJub2tmY0tMWk5GSGhveUZSbDEwMi11WEZfUlpJalhGM1dVb1BQdG9fVHhyUXBNSUJtUGxKTW5DNF9rdjh3LWNhZlk0QzA?oc=5",
+       "title": "Fort Hood Shooter Nidal Hasan Makes Last-Ditch Legal Attempt To Block Saturday Execution",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS19jbHpKY0J5ZnVRVXZHcFBGSTB4RE1aMnRqeF9aQUQybm9oWmx0MXNBNC1kOVl3MW45dWw5Smp2ZnZmbEZQcm5uNkwzU29feVEzazdpOXlQcV9lU2o1blBKR2hkTGxrRFhYODNNRmtTaWVqWTRwTmlWdzhscFdkZXFDU3FmUTVtOW1BcVR0WdIBlAFBVV95cUxOc3Fpd0I2aGxQYkVWcGgyYk9NZGZVVHdiWG45eExOMGRfRV9uM0tiUF9hZ21lV1hnZ2VqcXM4LVZSQmRkSko3ZlpGUDdyNUZXUHFMZTVjMDlCU29GbF9wTzRkSnNQakQ1bzlqa01BMnViNUM5MG13bzFORWJ6TGM4U0tlSlFnVDFhY3ZyckVWOEJMUDRR?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2162,13 +2205,8 @@
      "outlet": "Los Angeles Times",
      "items": [
       {
-       "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeF92aWp6LVd4NFBXMlBhUXFQdWZFMHRpYlNzU2Z1NXYxbnkwRUxVajJ0Uk1ma1d6bEVST3hxWEhaUVRzWXVLdzFrLURnWUFmRjFXWVR1UHZfS3Q2ejViTXdMX2phUTk4UXhQV21rU1dlZEJucjJkcVBmZW1IZGN4MTg3VVJnUk9mR0J1MkItLVR3YUNwVHpCVURoYVBJaG90dlVwSnFFemxybzJHUmUxRTF4N25aTW1xQ0pLUWpDRG1jNFA4SzkydnVPU2U0bmFfLTFWa0VlRm1nSlNvRUN0V3B3?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Newsom nominates Darrell Steinberg to California Supreme Court",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUl1dnVtRWh5blJBbXVXMDVFN3Q0SkQ5ZUVlYjViQ2dKb3V0eW5MZWlvMVEyZm1rSzMwQVRWQ0ZWVTJBd1ptYVVRanJGS2ljeEhKSXNCWjl3WWQzaUJBb0F0U0ZqOFB2Wk1MUnJEckNVSGhaUi1RWnljd2M3N1pfa29xbTdHajRFV19GaGtyaVpKVkRfSUlKT3hNMUpOOGQybkpXVEoweUhhY2x1dkY3RzA3b2c?oc=5",
+       "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQl81bW9IdDhrRWpPTENGLW5ZLTdGdk5wMW1ocVAwVGhwLVJjZEVmczN6LV94SGNrcVF1N0xZZTJxOFgzWFl2Z2JUN2lFWWNISm5Gb29pWHhCaGc1ZmtsdG9TdS1PbG96UmIwdnV2dFdqTWc0b3BldFJJcGtSSU9kMDhPZU94aVhxQkF2RzdaOGMzT2d3MGpJbjJZclFMN1UwRElOOG5GTlhwYnRnTTJHR3BCMGtZQWpybWF1LTBmeDROY3NrVEVJMFZ3a1U1TWRLYlVpS2EzdXdlWWQ2UkFuNFd5dw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2223,6 +2261,11 @@
        "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZyM3NnNFVRdUgyUVNTOEhSQVBMODhWOWVxWUYwWFg3dURkTXJKbG1jOVQxdVdDWGRQLWtGZmpEeTF1XzhOb01fMHptWmVMWC1pT1R2MWtuZ25iOXEtVm5aeUdSX3paUmk3QU93MkpvY2E5VmIyT3VOSjh2RTJtck1LMjRUYWN0a1pR?oc=5",
        "via": "gnews-site-check"
+      },
+      {
+       "title": "Execution of Fort Hood shooter set to take place Saturday, authorities say",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdzVhU2xEdm11M2M2WXhmbkRya25tVkJucllJQlVoMWd3dXJmWlFhcFZkVXU1V1c2TmJZMlBsX0VrN2x3dEdmemxrRmRsVVg1VERSTmVNTzhEdjJJSzV2eHdTQnBFRS1iZWMtbnlER0xQdFRVX2J2ZUtVeW9JcnU0V2RoNkxGaVJPWWpYekFlZkRqbGFpUGpMYnNCZFdQQ2twNGlQcjJrQXEyMDZLdnpuSS1lcFhYdEFXUmc?oc=5",
+       "via": "gnews-site-check"
       }
      ]
     },
@@ -2231,13 +2274,13 @@
      "outlet": "New York Post",
      "items": [
       {
-       "title": "Fort Hood terrorist Nidal Hasan’s execution set for Saturday as Supreme Court weighs emergency appeal",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGhOeWpwcElPT09WLUREb2FjZ3V5M0VRX2NoVksydy1veXVOdmZBVWpnbk51VnRmU2tXT3pHYm9FMzRtVk9Ibk4xUlRsWVJ0V3EzSV9PSmM1YXBkTHVKeEx6OHd2MXFpQkZEb19VWkFXNmtqOGM4aXlJbUVuaF9FZmx2NDlQdERacTBDeU0xcjE2dzRDS0ZQTk5Jd2pzQXlzQUV0RGtQQldpTjBpMFdjOFduVXZUWnZsY2ZDUnNvMk1xSTBIZDMxcVZKc1lUc0l3WjBiUndB?oc=5",
+       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGNvYTg4M1hJR09BbFpqOFpjc0lnVDhib2VYZEZnTWJBbnU4bmhPaG8yWnExWmV5T1VPLTkzTU53MmZIUmE5T0l1M2lYSl9nQ1pIaTZKc0c0QXBIZ0hnVVJmN213Wi1VM2xYVVhfU0hYUldTeGIyem5qSmJVNkEyXzJtVnU2MXZlenVhMndKazR4a3lvS3M5RVJPQUgwTzBoZ0s2azRMSGhmMnJ6ZlRLZFhJTHU2ZFBuaFBtQlY0NFdLdldEcXlWWm8yZU5XZWM?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGNvYTg4M1hJR09BbFpqOFpjc0lnVDhib2VYZEZnTWJBbnU4bmhPaG8yWnExWmV5T1VPLTkzTU53MmZIUmE5T0l1M2lYSl9nQ1pIaTZKc0c0QXBIZ0hnVVJmN213Wi1VM2xYVVhfU0hYUldTeGIyem5qSmJVNkEyXzJtVnU2MXZlenVhMndKazR4a3lvS3M5RVJPQUgwTzBoZ0s2azRMSGhmMnJ6ZlRLZFhJTHU2ZFBuaFBtQlY0NFdLdldEcXlWWm8yZU5XZWM?oc=5",
+       "title": "Fort Hood terrorist Nidal Hasan’s execution set for Saturday as Supreme Court weighs emergency appeal",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGhOeWpwcElPT09WLUREb2FjZ3V5M0VRX2NoVksydy1veXVOdmZBVWpnbk51VnRmU2tXT3pHYm9FMzRtVk9Ibk4xUlRsWVJ0V3EzSV9PSmM1YXBkTHVKeEx6OHd2MXFpQkZEb19VWkFXNmtqOGM4aXlJbUVuaF9FZmx2NDlQdERacTBDeU0xcjE2dzRDS0ZQTk5Jd2pzQXlzQUV0RGtQQldpTjBpMFdjOFduVXZUWnZsY2ZDUnNvMk1xSTBIZDMxcVZKc1lUc0l3WjBiUndB?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2259,13 +2302,13 @@
      "outlet": "Newsweek",
      "items": [
       {
-       "title": "Supreme Court’s Execution History Looms Over Fort Hood Shooter",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGprbUhzdDJXa2pNZG5nMzRQdXozT3lobTNVS1R0b2czcGlVX3MtZF9FZVM4bm5taUdIN3diWVA5OFVQS3M5dGVKR1UxNmZGS2FLa2NwVVdxTkRtbUxFaW1sa2d4RHdqLXZLdG9OUG9LM0Utanhma1ZiWUFGa1NmTm53UVZnWWdBRURpRU56dVFlYkE1X05Lc2Q0bw?oc=5",
+       "title": "Supreme Court Clears Way for Execution of Fort Hood Shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTdzZDlCalk1cG5IT0JtZ3F1NDBYZFN4a2J2ajNZbGpLb0JPeU9JX3lfUXl5ODhTYXJpeTNzekc2MjV2UmN6SlNGVTRXTUZMR0VXS3ZEdVVHUzl3YVU2NEFKUzdXSHFXdDhFelctSk9DUVVGN1Fpd3N0YUJjZlVNNmpxdmpoOWV0VFB0MlFfODhQNnNObjRQV2JMX1laaS1JVXpmMw?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court Clears Way for Execution of Fort Hood Shooter Nidal Hasan",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTdzZDlCalk1cG5IT0JtZ3F1NDBYZFN4a2J2ajNZbGpLb0JPeU9JX3lfUXl5ODhTYXJpeTNzekc2MjV2UmN6SlNGVTRXTUZMR0VXS3ZEdVVHUzl3YVU2NEFKUzdXSHFXdDhFelctSk9DUVVGN1Fpd3N0YUJjZlVNNmpxdmpoOWV0VFB0MlFfODhQNnNObjRQV2JMX1laaS1JVXpmMw?oc=5",
+       "title": "Supreme Court’s Execution History Looms Over Fort Hood Shooter",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGprbUhzdDJXa2pNZG5nMzRQdXozT3lobTNVS1R0b2czcGlVX3MtZF9FZVM4bm5taUdIN3diWVA5OFVQS3M5dGVKR1UxNmZGS2FLa2NwVVdxTkRtbUxFaW1sa2d4RHdqLXZLdG9OUG9LM0Utanhma1ZiWUFGa1NmTm53UVZnWWdBRURpRU56dVFlYkE1X05Lc2Q0bw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2331,8 +2374,8 @@
      "outlet": "The Daily Wire",
      "items": [
       {
-       "title": "Before Banning America’s Favorite Rifle, Supreme Court Justices Should Learn How It Works",
-       "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPRFhJbEk5TmN0YVJUN0MwdEI0SUVSOWFRMnJfWmtJRnQ3bWMxaFc4MnJjbTRQeEJkSXZGak51cjNOb200OXgtSzFCNW81NjNvX3BUaWt0anM4VDhnVmE3cjNWTm00Wmt6aHpqVTZUc0lHb3dVeGxoV2RyWXprTmZnRWZBTU9FNWZoalZaVi00UWd5aF9aQzcwdVF1NXBKTDA0MHJ0YVhMNGVQQmdPZncyNEdTWEtIZ1YxMkNyLWZKYjBBQkZrZk92Mzk4M01hWjVvdDlBVTBFLWVObU1uMG9feEdtcDJMcjY0R2ozOWhhZ2tfMzJNUDhVbkJucTIwNlYzbWJZbGRTUEZ1WHdDc3dlSGUtVVotd3Zqa2tUYTZoUnZsWHJtR1ZHME1IMVA3T2lyVzNyTXlySUlBY2oxOVc5UFRiSUttOFNpTmUzMVdPWGdPNG1TOW5saElsa0VTVk9QUmZjelJoSFVtM3BkZTRXV2lXdzhqTUxBbndseVN4bEl0MmJVWVN1VWdEUDNLZHdBODRkT2VGM0xnMW96RWFTMGlfQQ?oc=5",
+       "title": "SCOTUS Rules On Last-Minute Bid To Spare Fort Hood Terrorist From Firing Squad",
+       "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxOVi1FdF9GWWNpa3FSdENkdlFtMjl3bWtTNDdQcmlGS0tOMWt3OVJoX2NvZHBMLXNlT0RoVU42TjgweTlnM2ZzYUpHaXkwRjdSampZNUhtM19CQUpFLVdFVTRhTjYtUDJIVU9idERRa19xemVaNXQxSWZ5dFNmWEF1am9yYkRxODgycXhZUHB3NmFTUi01bzBkeDVSTzNCUEtqcExyUU1ndWdXVXlOZkw4LUtTd2d5YjFWbUYyWWthUUJocUxlRG9oNGljWHVLZHJqSW5RSm92LU9DNWg5OEEwejRLdXNNWUQ2cEJydTFpV0txUUdFUmltYUdiRURCUWRDUGZXRU5SQUhmSE9hRWNDaWhETU5YRTVyS2RDZ1VfaXJLYkVsVllhMV9waEVwbVZGWVpESkRXemZJeDM5eFB5MkZEWUJpT1VDc2YyVFpfWTM2OHZkNHlTUl96ZnVPWU96Q2gteE56WXl6VmV4NFRMYlpmelBCTlc4b1h0Qk50WjliSnpXODEzdHBSV1pUY2F4NlRyM01TZHR2Q0NLb3k2M3Vaa1owYkhxMXphdTJwZkdEb3cwS01JWDkzODJrU1kyNzZQSU5KdWZKb3pm?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2347,8 +2390,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Judge Barrett Explains Why She Accepted the Supreme Court Nomination",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzNfd0JLNUdtbjh3ajlBMXZyeTlLVHZ6MUFyVkcxUnlVcnZ5dnUxN3MyX01RRDVoNGNvZnpFTk12SXpXeGVrTGNBZHhfUHRYdjQ0YlFBQmFmR2hSb1lMMTQwNFZoVVNjNmVCNHZLVFZ4V3M1ajh1ZmMxZ2RrNmgxUFhndkxYQ0hPdF92a2JhSjhUTnhVTjFjYlo3NzE3NnUzNktpVVZZMm12NWs?oc=5",
+       "title": "Fort Hood Shooter Asks Supreme Court to Halt Execution After Appeals Court Allows It to Proceed",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTN0Z1BkUlBWY0RBNm5YUXpudXA2M051eFhUTmotcU5jVlIza1VZX2Y3bFBVcFZRQ0gtS09xa18wNXpxUURKRTR1QmJmZkxYNkJKb1luU1djMGhsRmhGaFJqOS15V2Ewa3plVjJDZnVOaDZmUW5QZ1NHRzJ0VG56SnhpVWpoUERRN0Q4aFM4NTNzS1oxOWs0dlE4U1N0YXB0LTlCQlgwcUwtX3hBeHlpN19EaW5XYkE?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2419,8 +2462,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Mass Shootings Hang Over Supreme Court Case About Right to Own AR-15s",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbF9sd0QtUENjb0o5YjNhWU5QS3AycVl2bkpTOXdTS29vUThpc3VJVE12OVZKOUhMTzZxSGRpOTRoZlJjM0dYWEVIRE9vQ0FvZk13c2hFUENaaWQ2RkZxVnJTRVpTSnJaZnljMlhvMXVURVBOMmVCNVJiRmZ0VWE2dWZpRk1OM21hNXktSWlLejFNalV6eFRjamd4Ri01eVctZXdDSHhmMm1BNXIyMy1n?oc=5",
+       "title": "Supreme Court Lets Execution of Fort Hood Shooter Proceed",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN2h6bWVxb3ZIZGNXazBPejdFN3pLRXpFWFR5VW5EandSYnFmVHdMX2VyX1dCWXlVRDF6cXFxd0U4UUtWbkJZblVxWHFuTVVfZTZndy1ibm9qZDFVLXh3cWxtdXNjS2drblVGZTJVbmU0X0lEb0NtZWZZNHhtSXVLV0tmVWRiMjdnRzRRUWlvUzgyY1JFb1hBd1FCcXc?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2490,13 +2533,13 @@
      "outlet": "Washington Examiner",
      "items": [
       {
-       "title": "Sotomayor pushes misleading gun facts during Supreme Court ‘assault weapons’ hearing",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMF9faVJyTmhDY1dhcHV2ZHJDU0RkSXR3NXgxWWVnWnM1RmRGYnB0VUlqWmFPdzNkODEtM3JDeUJLdTdGbEk2dmZaSzJZQ3J5VERPanp1VkhSTlI1a1AtNUtOODBzM1VRMTVMdFdzV3JkS3Q3ZlFoNEhlX3pkb0l1bU9LT21BR2ktcXlJZE1mT3llOUt5cVNIQ3hpTmFwOXdCVEhqYXZYeHhObUE3NmRfYk1ncjF5RVB0MlF4aWl1Y1doaGd4c1d2QWFwczZCa3dtUTBmQm9FYjdPZU05N1E?oc=5",
+       "title": "Fort Hood shooter appeals pending execution to Supreme Court",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmNkOFU2WDFuT3djcjJDcmNQWlNsNTVDNEhLMmR4am1nOUZ1aTllWGlJRDVJd3pVMkRIUWVNbzg3ckVQbXRIYnhYYUFYMXlBeEx4dThMU2hnaEVNY0czVnlGU0FqN256MElZVV85WmdQQmN4S0F5eThidEJiVFpYdHh4aldKYXRVQW9DLUFQNkdtNHAwLTRhN1RTM25SWkRQRlhYZ29ObXF4THMtN0R3UDBuYUFZRngxbzdmRkpWcU5MZmVINFAzUFFHbw?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court denies Hasan request, clears way for execution",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2xyLUNFUlNlcnp6NTg2bl9BOTBiZ0VNOXQ3dkV0NE92NmgzUENmcWhWMzljVnVtcGFOSFA4ZGlfZUk5a2tVSkNJcjAtc0xBLV9VcHQ5a01HMlZKa0o4akMwOVhqNG45S1BnYmZDZS1SanNVYzhOUHR5Uk5DNTZFcGRKcWI0Tl9tb05aSll1dmpGc1BBSEp4ek1uNHU2em45MnFvbjAxWDVCblg4OVNPTXg3dlNUdw?oc=5",
+       "title": "Byron York blasts judge’s ‘incomprehensible’ delay of Fort Hood shooter’s execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVVpYXNsX0ZSMHViaGRXS3VvOWNrYzVfMFhfbzNDRXh3SXVWQUp5ZWxlZm9mMWJyMGQ5U0M2Yk9sRW9KVnlDYU9zYnJ5TEhmSW9LNVJRV3ZqZ2VZajA4aDJBZU9ZZ0gyaXNaNjh3YU84cjlhdFlMcFVGRnNtOEZmWnY0a3pPVlJCMGl2eXR2dDNhTG5hSnhSTzdLN3A4c19tTVlMazV2alJtUHkxMW5SUHo1c0E?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2504,39 +2547,46 @@
    ],
    "not_found": [
     {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:18 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
+    },
+    {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     }
    ],
    "buried": true,
-   "n_covered": 33,
-   "n_not_found": 3
+   "n_covered": 32,
+   "n_not_found": 4
   },
   {
    "id": "652e23c9a1",
    "headline": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
    "first_report": "2026-12-04T12:55:08Z",
    "signature": [
+    "bolton",
     "former",
-    "months",
-    "bolton"
+    "months"
    ],
    "summary": "",
    "facts": [],
@@ -2974,14 +3024,14 @@
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 02:02 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 02:18 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.6)"
     }
    ],
@@ -3039,8 +3089,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5",
+       "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -3262,13 +3312,13 @@
      "outlet": "Newsmax",
      "items": [
       {
-       "title": "Nvidia Board Faces Subpoena Push After Huang Hearing",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0V6SU1OUnJVdUMwNmNKQUYtOGZyaVFNUFlLZFhVdGlVYmR5NF9zVTRORXV2aHNpZmJ5allKTlRCa2MxNEFiLUpTVm9MNTluUzllUmxXaUhYLTBYNnpuTjhySGJ3cWduNi01WDR0LTdUc0lZN3E4ajlJTkxNMG85VzFXbXhkQjE5ckFJVWtmOXFCeXhfUUJUWDZBVTBxMlBEbEE?oc=5",
+       "title": "Jensen Huang Acknowledges Chip Smuggling in Public Testimony",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUjBsdllEMlUwemJnRnpOTzBlWTVsVTMxUE9ZbWVmZ2RENklKbm83YUZDeWc4bjBBbTdDbFVSZHEwVF9LZFdkZy1qNHJXN29nQVlPWHdCM18tb3J2Xy0zaFJsS3JmcnR6Uk9VMWUzbWRBeDE1X3dkMjg1R19FUkVmaFJYWjg?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Jensen Huang Acknowledges Chip Smuggling in Public Testimony",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUjBsdllEMlUwemJnRnpOTzBlWTVsVTMxUE9ZbWVmZ2RENklKbm83YUZDeWc4bjBBbTdDbFVSZHEwVF9LZFdkZy1qNHJXN29nQVlPWHdCM18tb3J2Xy0zaFJsS3JmcnR6Uk9VMWUzbWRBeDE1X3dkMjg1R19FUkVmaFJYWjg?oc=5",
+       "title": "Nvidia CEO Huang Faces Wider Probe, as Livid Lawmakers Demand Answers",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDBlazBYRFRyNGl1RkpHM2l0RG8yQnphdVZNQjBVbzYzYkhoaHYzdnhXeVF2eS02Z3BjRXdlakRWamtLRlZYVE01TVJGZ3RsRjNtNGhHVWlNOWowWllSSU1qUHJLTUFaMHRfbzR3QW9tb1paLTBxNnFUWXRDZ2dwUjJUNmtpWWt3WXN5bTRyNVdPNU9zeGdqSERxMGJoakVj?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -3306,13 +3356,13 @@
      "outlet": "Politico",
      "items": [
       {
-       "title": "Jensen Huang expected to testify for third time on Capitol Hill",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGhfbEtNSFNxWW5MQUdmczZHTVg1NUYtaFZ3cHJfbk13RG1GTFVkeHUyS3AwNlJBV1Rac3JtMk05aVJNQXZtNjZWdzZMUkNQWF9hcFBTZVYxNDNkdHQ1Ymc4Y0RzeUR6NXI5YnF2Tl9teVdqWE8tTjdwRmgySVNzWnB3NVFpLVdLcFAyejFvX2NWZw?oc=5",
+       "title": "Jensen Huang says Rubio never discussed Alice Huang",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVhWUnFtVWRSa1V1OGg0SWNHOXBBalJYN2Y4RGRGLXM2UEdhd05sYXFRU2J6ODBfRmxrcTBCVEl5WHFlM1hLNTloWjUzNHhaWGc0TmFMR01lVzNRZjJ5WExNdlU2V01ja2hLSkllN0I3T2w5eFJOSTlKb2ZxR3F3OWFSbWlvM2ZRNXU4c1RVek81N0hkZFlB?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Jensen Huang says Rubio never discussed Alice Huang",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVhWUnFtVWRSa1V1OGg0SWNHOXBBalJYN2Y4RGRGLXM2UEdhd05sYXFRU2J6ODBfRmxrcTBCVEl5WHFlM1hLNTloWjUzNHhaWGc0TmFMR01lVzNRZjJ5WExNdlU2V01ja2hLSkllN0I3T2w5eFJOSTlKb2ZxR3F3OWFSbWlvM2ZRNXU4c1RVek81N0hkZFlB?oc=5",
+       "title": "Jensen Huang expected to testify for third time on Capitol Hill",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGhfbEtNSFNxWW5MQUdmczZHTVg1NUYtaFZ3cHJfbk13RG1GTFVkeHUyS3AwNlJBV1Rac3JtMk05aVJNQXZtNjZWdzZMUkNQWF9hcFBTZVYxNDNkdHQ1Ymc4Y0RzeUR6NXI5YnF2Tl9teVdqWE8tTjdwRmgySVNzWnB3NVFpLVdLcFAyejFvX2NWZw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -3384,7 +3434,7 @@
       },
       {
        "title": "Jensen Huang Claims Feds Never Warned Him His Lover Was Suspected Chinese Spy",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNazQ1UGxyVVRQamkzNmt1RVFiQWp2dlVDdWNsUDhoR1RJWDlCU0FzdnJMV1h3LVZjekhkMFBvaHNfblRtdWZWYWp5bmU4N20wNmVfMUtZZTNIanhMSzVES05fXy16bGtnZnVLdEVUeFNQU3k3ODVXdGs2YTFPd0JuTHBYVzR1M0paZEVoTw?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM09BOFVSeUwtb3FDS3luOWdxVmpLYzMtYl8tUWJCNDNOOFNEOWI3bmY4T29hZWVaV2pWZ2I3cmZwcmRtWnA3ckJPVTZxdlo4cUFCSFBQaDhJVk0ySFZQYlY5Z3ZBelEwZDMwSm1TSE1kYlJLQy1haEhKMS1XMXBieG5CN1B3b3R4SE1F?oc=5",
        "via": "gnews-site-check"
       }
      ]
