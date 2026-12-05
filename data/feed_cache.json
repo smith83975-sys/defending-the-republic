@@ -47,6 +47,38 @@
 "etag": "136429195a93d7bf90c7d362c2791c83",
 "lm": null
 },
+"https://news.google.com/rss/search?q=%22Hispanic+drivers%22+%22as+white%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22booking%22+race+error+police+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22listed+as+white%22+police+report+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22misidentified+as+white%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22race+data%22+police+audit+inaccurate+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22race+listed+incorrectly%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22recorded+as+white%22+police+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%22wrong+race%22+mugshot+sheriff+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=%28%22Belt+and+Road%22+OR+%22BRI%22+OR+%22Chinese+loans%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -279,6 +311,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -332,6 +368,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -415,6 +455,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aaxios.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aaxios.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -467,6 +511,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Abloomberg.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -516,6 +564,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abreitbart.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -576,6 +628,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Abusinessinsider.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -663,6 +719,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Acnn.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Acnn.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -716,6 +776,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Adailycaller.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -779,6 +843,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Adailywire.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Adailywire.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -832,6 +900,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Afoxnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -899,6 +971,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ahuffpost.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -960,6 +1036,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Alatimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1187,6 +1267,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsweek.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1228,6 +1312,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anpr.org+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1284,6 +1372,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anypost.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1347,6 +1439,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anytimes.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anytimes.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1396,6 +1492,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apbs.org+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1456,6 +1556,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Apolitico.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1559,6 +1663,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Atheepochtimes.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1627,6 +1735,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Athehill.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Athehill.com+hood+fort+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1692,6 +1804,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Atime.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1812,6 +1928,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1976,6 +2096,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awsj.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+fort+hood+execution+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },

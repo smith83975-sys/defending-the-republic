@@ -44,6 +44,27 @@
    "found": "2026-12-04T00:00:00Z",
    "status": "needs_review",
    "note": "Site blocks automated reads; verify the ACLU/LatinoJustice report text."
+  },
+  {
+   "id": "f90f55c67f8a",
+   "query": "\"listed as white\" police report",
+   "title": "Man arrested for murdering his elderly mother in Pleasant Hill to allegedly inherit property - Contra Costa Herald",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUlyX1ktSG4ta0hlMnkwdDB3XzY3WFh0UHJnSkIyZUttN1llMlMtMmhOb0hRYUo4UVRDLWRkd3FBSVUyLXI4bFBHMFpudzdEYjBYUTNMZ3BTR2t4OVdVU2lrNjR2b0RvXzlrMFBfUFhQLUhreU1GZ0k3c19Sem9hYlhTVV83RWk3SUJpVG15NHUyWGxIMEVaS0hxWkpkREN6dTh3ckRjb0RYU09haFZSaXdIbmF3RlB1c2Z4Q1F3Y0w?oc=5",
+   "source": "Contra Costa Herald",
+   "published": "2026-11-28T17:00:24Z",
+   "found": "2026-12-05T12:33:34Z",
+   "status": "needs_review"
+  },
+  {
+   "id": "fc0daa46cb55",
+   "query": "\"listed as white\" police report",
+   "title": "In a generation, French family rose from enslavement to Chicago stalwarts - Forest Park Review",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaEJDbjhjTnNObEZoRTZuQ3BiR0tOY3BlYmZlaXRMR0FJNHFtZUR1YzV5RW9TdFN5TmV4UVEzZ2JpRkJOeUZOc2lRTXY4Mm4xWFB1WEpkaG9nUzA4SHZuMkdPOTJsWGtUT3JpUHpuaEQwUnk2OWxic3VpaTR6MnJmcS1NMEpFeFB6aDFOai01Y0FSNHdSZDZWbDVmQU1PSEJjQTN5NkpSemZFZnI4eDBubnlKdVNBOE9H?oc=5",
+   "source": "Forest Park Review",
+   "published": "2026-12-01T19:04:26Z",
+   "found": "2026-12-05T12:33:34Z",
+   "status": "needs_review"
   }
- ]
+ ],
+ "last_run": "2026-12-05T12:33:34Z"
 }

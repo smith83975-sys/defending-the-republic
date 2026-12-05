@@ -357,7 +357,7 @@
      }
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "race_omitted": {
     "stated_by": [
      {
@@ -496,7 +496,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "blackout:50ab571510": {
    "kind": "persons",
@@ -555,7 +555,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "blackout:652e23c9a1": {
    "kind": "persons",
@@ -602,14 +602,14 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "blackout:48cc7939dd": {
    "kind": "none",
    "note": "This story concerns congressional testimony. No criminal charge against any person is reported in the sources we checked (CNBC, Reuters).",
    "mail_line": "No criminal charge against anyone is reported in the sources checked.",
    "persons": [],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "blackout:liang-subway-2026-12": {
    "kind": "persons",
@@ -764,7 +764,7 @@
      }
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "race_omitted": {
     "stated_by": [
      {
@@ -846,13 +846,6 @@
     "checked": "2026-12-04"
    }
   },
-  "blackout:0b899306f0": {
-   "kind": "none",
-   "note": "No criminal accusation in this story.",
-   "mail_line": "",
-   "persons": [],
-   "checked": "2026-12-04"
-  },
   "blackout:992488a598": {
    "kind": "none",
    "note": "No criminal accusation in this story.",
@@ -866,6 +859,20 @@
    "mail_line": "",
    "persons": [],
    "checked": "2026-12-04"
+  },
+  "blackout:0b899306f0": {
+   "kind": "none",
+   "note": "No criminal accusation in this story.",
+   "mail_line": "",
+   "persons": [],
+   "checked": "2026-12-04"
+  },
+  "blackout:d86384626e": {
+   "kind": "none",
+   "note": "No criminal accusation in this story.",
+   "mail_line": "",
+   "persons": [],
+   "checked": "2026-12-05"
   },
   "record:tx-dps-2015": {
    "kind": "agency",
@@ -928,7 +935,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:austin-pd-2015": {
    "kind": "agency",
@@ -981,7 +988,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:saugus-ma-2023": {
    "kind": "agency",
@@ -1034,7 +1041,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:jefferson-parish-2021": {
    "kind": "agency",
@@ -1097,7 +1104,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:kenner-westwego-gretna-2025": {
    "kind": "agency",
@@ -1150,7 +1157,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:pasco-2019": {
    "kind": "agency",
@@ -1203,7 +1210,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:lasd-2022": {
    "kind": "agency",
@@ -1256,7 +1263,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   "record:sfpd-2023": {
    "kind": "agency",
@@ -1309,7 +1316,7 @@
      }
     }
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   }
  }
 }

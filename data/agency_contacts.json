@@ -1,6 +1,6 @@
 {
  "note": "Official published agency contact points only, scraped from each agency's own website. Every value lists its source_url and the date checked. No personal or home information.",
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "agencies": [
   {
    "id": "tx-dps",
@@ -32,27 +32,27 @@
     {
      "role": "homepage",
      "url": "https://www.dps.texas.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "internal_affairs",
      "url": "https://www.dps.texas.gov/section/office-inspector-general",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://twitter.com/TxDPS",
      "source_url": "https://www.dps.texas.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/TxDPS",
      "source_url": "https://www.dps.texas.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.dps.texas.gov/section/media-and-communications",
@@ -95,27 +95,27 @@
     {
      "role": "homepage",
      "url": "https://www.austintexas.gov/police",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "oversight",
      "url": "https://www.austintexas.gov/police-oversight",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://www.facebook.com/austintexasgov",
      "source_url": "https://www.austintexas.gov/police",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://x.com/austintexasgov",
      "source_url": "https://www.austintexas.gov/police",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.austintexas.gov/department/police/media-relations",
@@ -157,11 +157,11 @@
     {
      "role": "records",
      "url": "https://www.saugus-ma.gov/184/Town-Clerk",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.saugus-ma.gov/police-department",
@@ -203,7 +203,7 @@
    ],
    "pages": [],
    "social": [],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.jpso.com/",
@@ -255,42 +255,42 @@
     {
      "role": "homepage",
      "url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "pio",
      "url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "records",
      "url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "contact_form",
      "url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
-     "value": "https://www.facebook.com/LouisianaStatePolice",
+     "value": "http://www.facebook.com/LouisianaStatePolice",
      "source_url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
-     "value": "https://www.twitter.com/LAStatePolice",
+     "value": "http://www.twitter.com/LAStatePolice",
      "source_url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/LouisianaStatePolice",
      "source_url": "https://lsp.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": []
   },
   {
@@ -323,22 +323,22 @@
     {
      "role": "homepage",
      "url": "https://pascosheriff.com/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://www.facebook.com/pascosheriff",
      "source_url": "https://pascosheriff.com/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://twitter.com/PascoSheriff",
      "source_url": "https://pascosheriff.com/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.pascosheriff.com/about-us/media-relations/",
@@ -381,57 +381,57 @@
     {
      "role": "homepage",
      "url": "https://lasd.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "oversight",
      "url": "https://oig.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "oversight",
      "url": "https://coc.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "elected",
      "url": "https://bos.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://twitter.com/LASDHQ",
      "source_url": "https://lasd.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/LosAngelesCountySheriffsDepartment",
      "source_url": "https://lasd.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://twitter.com/LACountyCOC",
      "source_url": "https://coc.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/LACountyCOC",
      "source_url": "https://coc.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/LACountyBOS",
      "source_url": "https://bos.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://twitter.com/lacountybos",
      "source_url": "https://bos.lacounty.gov/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://lasd.org/information-bureau/",
@@ -475,57 +475,57 @@
     {
      "role": "homepage",
      "url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "records",
      "url": "https://www.sanfranciscopolice.org/get-service/public-records-request-incident-related-documentationbwc",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "oversight",
      "url": "https://www.sf.gov/departments--department-police-accountability",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "oversight",
      "url": "https://www.sf.gov/departments--police-commission",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "elected",
      "url": "https://www.sf.gov/departments--board-supervisors",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://www.facebook.com/SFPD",
      "source_url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://x.com/SFPD",
      "source_url": "https://www.sanfranciscopolice.org/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/SF",
      "source_url": "https://www.sf.gov/departments--department-police-accountability",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://x.com/sfgov",
      "source_url": "https://www.sf.gov/departments--department-police-accountability",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://twitter.com/SFPDCommission",
      "source_url": "https://www.sf.gov/departments--police-commission",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.sanfranciscopolice.org/news/media-relations",
@@ -558,22 +558,22 @@
     {
      "role": "contact_form",
      "url": "https://www.fbi.gov/contact-us",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://www.facebook.com/FBI",
      "source_url": "https://www.fbi.gov/contact-us",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://x.com/FBI",
      "source_url": "https://www.fbi.gov/contact-us",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/ucr",
@@ -628,22 +628,22 @@
     {
      "role": "state_ag",
      "url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://twitter.com/TXAG",
      "source_url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://www.facebook.com/TexasAttorneyGeneral",
      "source_url": "https://www.texasattorneygeneral.gov/contact-us",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": []
   },
   {
@@ -674,7 +674,7 @@
    ],
    "pages": [],
    "social": [],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.mass.gov/orgs/office-of-the-attorney-general",
@@ -719,22 +719,22 @@
     {
      "role": "state_ag",
      "url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
-     "value": "https://twitter.com/AGLizMurrill",
+     "value": "http://twitter.com/AGLizMurrill",
      "source_url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
-     "value": "https://www.facebook.com/AGLizMurrill",
+     "value": "http://www.facebook.com/AGLizMurrill",
      "source_url": "https://www.ag.state.la.us/Contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": []
   },
   {
@@ -759,7 +759,7 @@
    ],
    "pages": [],
    "social": [],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": [
     {
      "url": "https://www.myfloridalegal.com/contact",
@@ -792,32 +792,32 @@
     {
      "role": "state_ag",
      "url": "https://oag.ca.gov/contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "role": "oversight",
      "url": "https://oag.ca.gov/ab953",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
    "social": [
     {
      "value": "https://www.facebook.com/AGRobBonta",
      "source_url": "https://oag.ca.gov/contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://twitter.com/AGRobBonta",
      "source_url": "https://oag.ca.gov/contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     },
     {
      "value": "https://x.com/AGRobBonta",
      "source_url": "https://oag.ca.gov/contact",
-     "checked": "2026-12-04"
+     "checked": "2026-12-05"
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "failed": []
   },
   {
