@@ -6,7 +6,7 @@
    "kind": "persons",
    "place": "Charlotte, N.C.",
    "note": "Charges are allegations until proven in court.",
-   "mail_line": "Decarlos Brown Jr., 36, is charged with murder (state) and a federal mass-transportation death offense; found not competent for now. Charges are allegations until proven in court.",
+   "mail_line": "Decarlos Dejuan Brown Jr., 36, is charged with first-degree murder (state) and a federal mass-transportation death offense; found not competent for now. Charges are allegations until proven in court.",
    "persons": [
     {
      "ref": "Defendant",
@@ -45,18 +45,20 @@
      "nationality": null,
      "charges": [
       {
-       "v": "North Carolina: first-degree murder (CMPD sought 'Murder'; CNN reports first-degree murder)",
+       "v": "North Carolina: first-degree murder (Mecklenburg County Superior Court, file 25CR 394562-590)",
        "label": "DOCUMENTED",
        "src": [
-        "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf",
-        "https://www.cnn.com/2025/09/10/us/woman-stabbed-on-train-north-carolina-gop-leaders"
+        "https://www.charlottenc.gov/cmpd/News-Information/Newsroom/Homicide-Investigation-in-the-Central-Division-08.22.25",
+        "https://www.carolinajournal.com/wp-content/uploads/2026/01/decarlos-59-1-011426.pdf",
+        "https://www.courthousenews.com/wp-content/uploads/2025/09/brown-jr-state-charges-affidavit.pdf"
        ]
       },
       {
-       "v": "Federal: committing an act causing death on a mass transportation system, 18 U.S.C. § 1992 (maximum life or death)",
+       "v": "Federal: committing an act of violence causing death on a railroad carrier and mass transportation system, 18 U.S.C. § 1992 (maximum, if convicted, of life in prison or death)",
        "label": "DOCUMENTED",
        "src": [
-        "https://www.justice.gov/opa/pr/justice-department-charges-light-rail-attacker-federal-crime"
+        "https://www.justice.gov/opa/pr/justice-department-charges-light-rail-attacker-federal-crime",
+        "https://www.justice.gov/usao-wdnc/pr/us-attorneys-office-highlights-federal-prosecutions-during-lapse-appropriations"
        ]
       }
      ],
@@ -69,7 +71,7 @@
       ]
      },
      "status": {
-      "v": "Jun. 9, 2026: a federal judge found him not competent 'at this time' and committed him for up to four months of treatment (AP, CNN). Oct. 27, 2026: state hearing continued to May 4; state hospital officials found him incapable to proceed in both cases; prosecutors have not said whether they will seek death (Charlotte Observer, Spectrum News).",
+      "v": "Not convicted. June 9, 2026: a federal judge found him not competent 'at this time' and committed him for up to four months of treatment (AP, CNN). Oct. 27, 2026: the state death-penalty hearing was continued to May 4, 2027; state hospital officials found him incapable to proceed in both cases; he remains in federal custody. Prosecutors have not said whether they will seek the death penalty (Charlotte Observer, Spectrum News).",
       "label": "DOCUMENTED",
       "src": [
        "https://apnews.com/article/charlotte-stabbing-ukrainian-refugee-iryna-zarutska-competency-2cf7df3eac305ea2264766b695e7a55a",
@@ -79,12 +81,16 @@
       ]
      },
      "booking_photo": {
-      "url": "https://www.usatoday.com/story/news/nation/2025/09/10/decarlos-brown-criminal-history/86065854007/",
-      "by": "Mecklenburg County Sheriff's Office (as credited by USA TODAY); linked, not copied here"
+      "file": "img/faces/decarlos-dejuan-brown-jr.jpg",
+      "url": "https://apnews.com/article/north-carolina-stabbing-train-suspect-court-7c81e04d0d250fe0698ddfb4f9fa03c7",
+      "by": "Mecklenburg County Sheriff's Office",
+      "credit_line": "Booking photo: Mecklenburg County Sheriff's Office",
+      "alt": "Booking photo of Decarlos Dejuan Brown Jr., released by the Mecklenburg County Sheriff's Office",
+      "released": "2025-09-09"
      }
     }
    ],
-   "checked": "2026-12-04",
+   "checked": "2026-12-05",
    "race_omitted": {
     "stated_by": [
      {

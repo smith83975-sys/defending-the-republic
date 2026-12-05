@@ -5,7 +5,7 @@ Daily-sweep data format (what a new case needs so it gets this panel AND the one
   the record bullets come from case facts / story facts, the coverage gaps from timeline / not_found / race_omitted, so new entries need no extra work.
   entries["<key>"] = { kind: "persons" | "none" | "pending" | "agency", note, mail_line, place, persons:[Person], race_omitted:{...}, checked }
   key = "case:<id>" | "blackout:<story id>" | "record:<id>"
-  Person = { ref, adult: true|false, name|age|sex|race|nationality|status|agency: Field, charges:[Field], booking_photo: null|{url,by} }
+  Person = { ref, adult: true|false, name|age|sex|race|nationality|status|agency: Field, charges:[Field], booking_photo: null|{url,by,file,credit_line,alt} }
   Field  = { v, label: "DOCUMENTED"|"REPORTED"|"UNPROVEN", src:[url,...] }   (a missing field renders as 'Not reported')
 Rules: minors are never named or pictured; race only when a credible source or official record states it (quote shown); never inferred.
 Blackout stories with no manual entry get an automatic one: crime-like -> 'pending' with candidates extracted verbatim from direct article URLs, otherwise 'none'."""
@@ -24,6 +24,10 @@ Z_AP = "https://apnews.com/article/charlotte-stabbing-ukrainian-refugee-iryna-za
 Z_CNN = "https://www.cnn.com/2026/06/09/us/decarlos-brown-jr-charlotte-train-stabbing"
 Z_SP = "https://spectrumlocalnews.com/nc/charlotte/news/2026/10/27/alleged-zarutska-killer-incapable-to-proceed-in-trial--state-rules"
 Z_CNN2 = "https://www.cnn.com/2025/09/10/us/woman-stabbed-on-train-north-carolina-gop-leaders"
+Z_CMPD = "https://www.charlottenc.gov/cmpd/News-Information/Newsroom/Homicide-Investigation-in-the-Central-Division-08.22.25"
+Z_DA = "https://www.carolinajournal.com/wp-content/uploads/2026/01/decarlos-59-1-011426.pdf"
+Z_USAO = "https://www.justice.gov/usao-wdnc/pr/us-attorneys-office-highlights-federal-prosecutions-during-lapse-appropriations"
+Z_APPHOTO = "https://apnews.com/article/north-carolina-stabbing-train-suspect-court-7c81e04d0d250fe0698ddfb4f9fa03c7"
 L_DA = "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
 L_ABC = "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
 L_FOX1 = "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested"
@@ -34,18 +38,18 @@ NR = None  # 'Not reported'
 
 MANUAL = {
  "case:iryna-zarutska": dict(kind="persons", place="Charlotte, N.C.", note=DISC,
-   mail_line="Decarlos Brown Jr., 36, is charged with murder (state) and a federal mass-transportation death offense; found not competent for now. Charges are allegations until proven in court.",
+   mail_line="Decarlos Dejuan Brown Jr., 36, is charged with first-degree murder (state) and a federal mass-transportation death offense; found not competent for now. Charges are allegations until proven in court.",
    persons=[dict(ref="Defendant", adult=True,
      name=F("Decarlos Dejuan Brown Jr.", "DOCUMENTED", Z_AFF, Z_DOJ),
      age=F("36 (34 at the time of the attack; date of birth on the arrest affidavit: 10/01/1990)", "DOCUMENTED", Z_AFF, Z_OBS),
      sex=F("Male", "DOCUMENTED", Z_AFF),
      race=F("African American (arrest affidavit, race field); a 911 caller described a 'black male'; Newsweek: 'who is Black'", "DOCUMENTED", Z_AFF, Z_NW),
      nationality=NR,
-     charges=[F("North Carolina: first-degree murder (CMPD sought 'Murder'; CNN reports first-degree murder)", "DOCUMENTED", Z_AFF, Z_CNN2),
-              F("Federal: committing an act causing death on a mass transportation system, 18 U.S.C. § 1992 (maximum life or death)", "DOCUMENTED", Z_DOJ)],
+     charges=[F("North Carolina: first-degree murder (Mecklenburg County Superior Court, file 25CR 394562-590)", "DOCUMENTED", Z_CMPD, Z_DA, Z_AFF),
+              F("Federal: committing an act of violence causing death on a railroad carrier and mass transportation system, 18 U.S.C. § 1992 (maximum, if convicted, of life in prison or death)", "DOCUMENTED", Z_DOJ, Z_USAO)],
      agency=F("Charlotte-Mecklenburg Police Department (arrest on the platform, Aug. 22, 2025); federal charge filed by the U.S. Attorney's Office, W.D.N.C., with the FBI", "DOCUMENTED", Z_AFF, Z_DOJ),
-     status=F("Jun. 9, 2026: a federal judge found him not competent 'at this time' and committed him for up to four months of treatment (AP, CNN). Oct. 27, 2026: state hearing continued to May 4; state hospital officials found him incapable to proceed in both cases; prosecutors have not said whether they will seek death (Charlotte Observer, Spectrum News).", "DOCUMENTED", Z_AP, Z_CNN, Z_OBS, Z_SP),
-     booking_photo=dict(url="https://www.usatoday.com/story/news/nation/2025/09/10/decarlos-brown-criminal-history/86065854007/", by="Mecklenburg County Sheriff's Office (as credited by USA TODAY); linked, not copied here"))]),
+     status=F("Not convicted. June 9, 2026: a federal judge found him not competent 'at this time' and committed him for up to four months of treatment (AP, CNN). Oct. 27, 2026: the state death-penalty hearing was continued to May 4, 2027; state hospital officials found him incapable to proceed in both cases; he remains in federal custody. Prosecutors have not said whether they will seek the death penalty (Charlotte Observer, Spectrum News).", "DOCUMENTED", Z_AP, Z_CNN, Z_OBS, Z_SP),
+     booking_photo=dict(file="img/faces/decarlos-dejuan-brown-jr.jpg", url=Z_APPHOTO, by="Mecklenburg County Sheriff's Office", credit_line="Booking photo: Mecklenburg County Sheriff's Office", alt="Booking photo of Decarlos Dejuan Brown Jr., released by the Mecklenburg County Sheriff's Office", released="2025-09-09"))]),
  "case:jacky-liang": dict(kind="persons", place="Brooklyn, N.Y.", note=DISC,
    mail_line="Three minors (ages 12, 15 and 17) were arrested; the 17-year-old was indicted for second-degree attempted murder. Charges are allegations until proven in court.",
    persons=[
