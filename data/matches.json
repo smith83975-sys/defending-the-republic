@@ -1,8 +1,8 @@
 {
 "meta": {
-"last_updated": "2026-12-05T03:00:00Z",
-"items": 801,
-"articles_scanned": 3427,
+"last_updated": "2026-12-05T03:15:00Z",
+"items": 804,
+"articles_scanned": 3392,
 "feeds_ok": 72,
 "feeds_failed": 1,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
@@ -73,6 +73,23 @@
 ],
 "terms": [
 "family"
+],
+"via": "rss"
+},
+{
+"id": "b2d07d4fc9d8",
+"title": "ICE Officer Shoots Illegal Alien After Foot Pursuit Alleged Assault in San Antonio",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://www.breitbart.com/border/2026/12/04/ice-officer-shoots-illegal-alien-after-foot-pursuit-alleged-assault-in-san-antonio/",
+"time": "2026-12-05T02:25:08Z",
+"summary": "United States Immigration and Customs Enforcement (ICE) officer shot a man after an attempted traffic stop Friday afternoon near a shopping complex located on the city’s North Side. According to authorities, the unidentified man remains hospitalized. The post ICE Officer Shoots Illegal Alien After F",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
 ],
 "via": "rss"
 },
@@ -444,6 +461,24 @@
 "via": "rss"
 },
 {
+"id": "0c6b5d320ba3",
+"title": "Chinese National Completes Self-Deportation After Encountering ICE Officer Who Arrested Him",
+"outlet": "The Epoch Times",
+"outlet_id": "epoch",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDhuMmYzamx6aHplb0NydzZZWmdERGt5VFF2RWpXUFdCaHFLYndVdnZrajZ5bDYtLUtib1VyUERLTFd2S0ZCM0N6NzJQOXdLX29BelZyZE9vUFdWcGtvSEJiSVhMU05kb3VUUkVaUWlnNFV3OEdVQ213R0tGMkF1Snk2NnhNbElxajFjUWktMDdRWTcwZmIzVm9DaEVCNHVWMG4zU29adVBBNXpfX1FTVENMODdCNUxMWHRxUkdlajFYVDI5RlE?oc=5",
+"time": "2026-12-05T01:24:36Z",
+"summary": "Chinese National Completes Self-Deportation After Encountering ICE Officer Who Arrested Him The Epoch Times",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE",
+"deportation"
+],
+"via": "gnews-site"
+},
+{
 "id": "605aae229f4c",
 "title": "Skeletal remains linked to 1990 California murder suspect who was on ‘America’s Most Wanted’",
 "outlet": "NBC News",
@@ -722,7 +757,7 @@
 },
 {
 "id": "9bf70e30ffa2",
-"title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+"title": "ICE agent shoots a man in San Antonio, the police say",
 "outlet": "The Seattle Times",
 "outlet_id": "seattletimes",
 "url": "https://www.seattletimes.com/nation-world/ice-agent-shoots-a-man-in-san-antonio-the-police-say/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
@@ -1356,9 +1391,9 @@
 "title": "Gaza's suffering deepens as heavy rains flood tent camps",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW9tRG9SS0tLWGdfMFhKMzJmVEJBajZfTHJZUDZoMHZSUlExeklHRURyaVJ6eUJQSXlUOUhaQjg2dEc5a0ZGR29POXhYTFozMk1YZ3FEcno4bHV5NDlPQVNaOVRyOXVEZVhXbW8wbFVpbW4xZmZIbmFBVFBUYzI2eEZvcHhlRmM5VEN6OEV6dVMybG8?oc=5",
 "time": "2026-12-04T23:40:55Z",
-"summary": "Punishing rains are flooding Gaza as conditions in the destroyed strip remain atrocious. More than three years into the war, and one year after a U.S.-brokered ceasefire which Israel routinely violates, hundreds of thousands of Palestinians have been suffering in the waterlogged cold since the first",
+"summary": "Gaza's suffering deepens as heavy rains flood tent camps PBS",
 "goal_ids": [
 "cpusa-gaza"
 ],
@@ -1366,7 +1401,7 @@
 "terms": [
 "Gaza"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "5f0ebc6ac4cc",
@@ -5783,7 +5818,7 @@
 "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjhWY0JkdU1DUUp4d3NGTDE4VHFJYWhsQXgyLW1CdHhxMkJfN1E2UDA4OUVSYjJqbEhlMGhzUEhTVS10Ml9xRTRsakdPckFnbTRrUW9QOU1FSTkxX1RJbUdGbDZob19HSElrMGMtbE5tZDFzbHdfNDc4X2ZmV3dYa1UwTTE?oc=5",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFME83c3lsa2xwbDFqaVJWV2xlX0xqWTdBNjFSRmw2XzI3aklSazhaRENnTmtmcERZbnBBQmUwNXJUNWpsc2xKdDA2VnFqY0FWLUM2NjhQYmxkTldZQUs1bmZ5N04xeEJBdnJ2aHcwbEpSMGFpeHFQd1N2YmRicW8?oc=5",
 "time": "2026-12-04T17:12:18Z",
 "summary": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana CNN",
 "goal_ids": [
@@ -6097,7 +6132,7 @@
 "terms": [
 "Havana"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "e731c192d6a4",
@@ -12065,6 +12100,26 @@
 "community"
 ],
 "via": "gnews-site"
+},
+{
+"id": "bf5a2b88e03f",
+"title": "Nvidia faces new congressional push to curb China's access to AI chips",
+"outlet": "Reuters",
+"outlet_id": "reuters",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWRpb0tnOTktd0RYZWM1ekluaERCeFdOUl9CRTh0STFGaFAtT2lIZ05BSVRMbVRaNklrNHRGSmpSYm1sT1RmTzl5dTNMMnVaalRCUUt5cE83MERycGY2YWY5aTY3bnFYNkZqcy0xdm95eEtONVZxQWNZTERabktZdkVKMHNqY0dNQXNRS0YwY2t2bVJmaVN1SWRYWmV6OURTb2NjLVJPVWNERWRTNV9zS3R6cw?oc=5",
+"time": "2026-12-03T08:00:00Z",
+"summary": "Nvidia faces new congressional push to curb China's access to AI chips Reuters",
+"goal_ids": [
+"ccp-chips",
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI",
+"Nvidia",
+"chips"
+],
+"via": "gnews-search"
 },
 {
 "id": "76c04215d2a7",

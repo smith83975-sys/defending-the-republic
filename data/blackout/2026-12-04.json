@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-05T03:01:40Z",
+ "generated": "2026-12-05T03:16:43Z",
  "title": "What They Didn't Tell You Today",
  "method": "Stories carried by 3+ tracked outlets (or 2+ including a wire service) are checked against the major national outlets' RSS/top feeds and a targeted Google News site search. 'Not found' means it was not found in what we checked in the window shown. RSS feeds do not capture every article an outlet publishes, so absence is a data point, not proof, and never a claim about intent. Corrections: data/blackout_overrides.json.",
  "stories": [
@@ -46,6 +46,11 @@
      "label": "Victim was a Chinese immigrant (per NYPD via CBS New York; ABC News)",
      "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
      "by_outlet": [
+      {
+       "outlet": "UPI",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+       "status": "unknown (page not readable)"
+      },
       {
        "outlet": "Breitbart News",
        "url": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
@@ -133,6 +138,11 @@
      "label": "Family says the attackers reacted to Liang not speaking English (per CBS New York, NBC)",
      "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
      "by_outlet": [
+      {
+       "outlet": "UPI",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+       "status": "unknown (page not readable)"
+      },
       {
        "outlet": "Breitbart News",
        "url": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
@@ -440,6 +450,18 @@
      ]
     },
     {
+     "outlet_id": "upi",
+     "outlet": "UPI",
+     "items": [
+      {
+       "title": "Brooklyn chef dies following brutal subway assault; 3 minors arrested",
+       "url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+       "via": "rss",
+       "time": "2026-12-05T03:11:40Z"
+      }
+     ]
+    },
+    {
      "outlet_id": "usatoday",
      "outlet": "USA TODAY",
      "tracked": true,
@@ -458,555 +480,139 @@
      "outlet_id": "ap",
      "outlet": "Associated Press",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "reuters",
      "outlet": "Reuters",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "msnow",
      "outlet": "MS NOW (formerly MSNBC)",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    },
-    {
-     "outlet_id": "npr",
-     "outlet": "NPR",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wapo",
      "outlet": "The Washington Post",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "politico",
      "outlet": "Politico",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "thehill",
      "outlet": "The Hill",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bloomberg",
      "outlet": "Bloomberg",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "examiner",
      "outlet": "Washington Examiner",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "epoch",
      "outlet": "The Epoch Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "huffpost",
      "outlet": "HuffPost",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    }
-   ],
-   "buried": true,
-   "n_covered": 16,
-   "n_not_found": 19
-  },
-  {
-   "id": "0b899306f0",
-   "headline": "Trump administration strikes back at California county trying to erase John Wayne",
-   "first_report": "2026-12-04T19:45:00Z",
-   "signature": [
-    "california",
-    "trump",
-    "wayne"
-   ],
-   "summary": "",
-   "facts": [],
-   "details": [],
-   "related": [
-    "dm-power"
-   ],
-   "clauses": [
-    "art4-s4",
-    "art1-s1",
-    "am10"
-   ],
-   "covered": [
-    {
-     "outlet_id": "abc",
-     "outlet": "ABC News",
-     "items": [
-      {
-       "title": "Trump renames California national forest after John Wayne days after airport removal - ABC News",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnAtZVBsbXhfa0xEeUhyWGdQdnZYN2UyU3EwYzhGWWRleXRyemdfYnczMmN1TFRTay1RR2p3Vm1zYklqdXFiejhkMjJwOFg5NXJDcHBrbmI0ZXdWS1lkdW4zT29JMXI3U0xHZ2w3cjVXS2g5aGlOSkxvZmE1aHF1NmJqOENxcWJSMHJoMkdicVA4Vzd3QTdhR3hRTWhwbHhpM1HSAacBQVVfeXFMTk9yQjhZb2pxWnVQWV9acWdrcHhkNFU2Z1RFNWRQdHhadlpfdmU1MzlxQVRDeXVWV2QyQlNOZ3FfOC05TGtia2phRllvQkNjb0ZMR0I2VWJ4Z1JsWHdxd3MzU0o4MXVqWGJHT0VBMFFCOU14UkluenZ0RzBpd2xLUUE2ajhaOWJ3amJJbmpfcGhuVHIweEhzMkpBdjJwOXdlbGNxeGtqelU?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Southern California man dies after being beaten outside his Trump-themed home - ABC News",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPem9rS0NEOXhTWEJmWkVqYjUxaThxckR3eWcybG15eWpHQWNFcVByeGdZTUJxZ1JvVHc4TWVRZWZuSjgwYmxPeUZjTFl3NWF4cVliaXk2VjdBcWNaN1JldTNob05xYnAwaXdNMVplaERkZTQ0a1d3azFEMDVvZDFZejc0akUwbC1tZGJnUVRsZUxwaHpQTjlzdURTQ2LSAaIBQVVfeXFMTk9qeVQzYUwtZGRyaE0zNlJqQmxVcmxXa0F3YjQzN0pPVFdDQ280V1ppTVZOc0ZwcnhYVVg1LWFtWVN0UGJkdGJfRzU2Yy1UQmZXcFJXNjhFZ1ZwN2owUTZzb0txcHFxeGJFVHlZZ1RKeE4yN3RJN0c3LUh0T2MxdHBMYk5MbFRHQnVodUlxOE9Pa1pjQWZDX0ZqbWt4SWVXaE93?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "ap",
-     "outlet": "Associated Press",
-     "items": [
-      {
-       "title": "President Trump renames California national forest after John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5",
-       "via": "gnews-site",
-       "time": "2026-12-05T01:21:00Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "bloomberg",
-     "outlet": "Bloomberg",
-     "items": [
-      {
-       "title": "Trump Renames Forest, Mountain for John Wayne After Airport Snub",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHdMMzMtYkRORndadkVIZHNaRmk4aU1ndEJBaEF5LUtkcmRXR2VkSkRXMEgwSjV4aUFfR2xQZlNNZml2UVVjS0Utd2lxOGxONVVKelZzQ1BEY2p5R3BIdUI1RU4xcW9aMl9teXlPUS1wVjlTU1NoSDFqQ2FQdkpsZ3c1c2owNFlHWTlIY1o1Z0FBcXNvMTJUMUJFTzVuSmRIdmxWaXpPOG9QSkR0Z0Fvcm01Y3U?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "breitbart",
-     "outlet": "Breitbart News",
-     "items": [
-      {
-       "title": "Ron Perlman Bashes California County Board Renaming John Wayne Airport: 'Grow a F**king Pair'",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVFUT2p3aDVlUWNmaGpNV3NqeGxaOTk2MVFsZ0NpUHBLdkhRQnhnc1d0Si1NVmRyaVdXNURaVVYxRWFIUkJlOE1DZnBpMXZQU3lzejd6SVNaQ0pUR19neVBOc0xCYlB0LXhxeHJ4V2EzNS1iX1FTMlk5TFhSd29mZFNRZVdXaHZQM0xWLUN2QUMxbGpsTXFTY1JEZWtYdUZWRFRVTEZsbWo1N1F3VTROcEVfaTBRM28?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "cbs",
-     "outlet": "CBS News",
-     "items": [
-      {
-       "title": "Trump renames Southern California forest, mountain after John Wayne",
-       "url": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
-       "via": "rss",
-       "time": "2026-12-05T01:53:00Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "cnn",
-     "outlet": "CNN",
-     "items": [
-      {
-       "title": "President Trump renames California national forest after John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRHBrWW56LUFERW9aci1oVUxUTllLZGZjc2RSSk1WdmJIdWZ0VlRScXpGbXVoM2Q2eDRjVFJrbmY1ODlTX3FBTG1fQm1hMElBVmpPUjBvTlRWY2VSeE1Ya0VYUE5kRzctR0IycDBUWWxvR0lrT0xn?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "fox",
-     "outlet": "Fox News",
-     "items": [
-      {
-       "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
-       "url": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
-       "via": "rss",
-       "time": "2026-12-05T01:24:23Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "houstonchronicle",
-     "outlet": "Houston Chronicle",
-     "items": [
-      {
-       "title": "President Trump renames California national forest after John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUxOZjhzdkpLZE44RWdkMVIzbjhkOWtHaE5xdUZJa1FDejFTbDdqbDZpSVZXRFUzcHVUY0FXck5hOXkyM2hzUDNrTXBTQ2ctTWdTRFZ0TTl2ZWJqWHdOUUdMT3hvUFdkQnNRaVM2TXpUcElvak11UXAyR3FQQ2pYLVpiME8yVVlHNDZHdlNOTnN0bFgtSjRhcDRzcXo2RDJDalJz?oc=5",
-       "via": "gnews-site",
-       "time": "2026-12-05T02:09:50Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "latimes",
-     "outlet": "Los Angeles Times",
-     "items": [
-      {
-       "title": "Trump calls John Wayne Airport name change ‘terrible’ and hints at funding threat",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMDNxcEJPTnpqU2dGa1pGRzFzRXZYSnBMSFhveDlpVnNNNW5vYXRiaElXYXBaVmtoRFd2RjdGakFXLWE5UzFGaktOdUI1WE13UGhDcHlrMWxEREdlaDY0QlpiSFdRbFRpVVBKRWx3Z2FQb09PNXotaHVrb2ZRd0s1R00ta1BFZHVfOXRGRDFqcnlJODZRbzQ5REJKTWpTd09UUXY2X2M2SUlGeWxuZmk4SnJUcGRUeU4tR0x2TlEzMDRJZGs?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "nbc",
-     "outlet": "NBC News",
-     "items": [
-      {
-       "title": "Trump rejects lawmakers' decision to rename California's John Wayne airport",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXhuNmE3amozckF3Z3hSVHpzeUNQUXdmdUZMamVwM3lwSlRRMHhQTUo4cUFMRlNra0FldTFCUmJ4VXdBZ01VZUFUYXpfVldTRnFRWVVCSUc3dEhTMHlJTFFLWVc2eU5xdVlBMl9PV0k1NGpFa25BLXNaczA1eDcxMUlkdDFOZzhLV2t2Mkl2NE1la2VvUWRET1JiWnR0djZ2Z3dVUFgwZXg3V1FlbGpVNDZOQ1ZIajFI?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Trump signs executive order renaming national forest and mountain peak after John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNDhNQm9pdnozZ2k0NWZjdVkxWEExN2pEQXRZS202TlBnSGZtZjdPX0pzMlNSdGEtUk9ic2tXMjJ1dHlKcWlKMzBlMXdpdDBXLVJEVFJ0QXR4ZWNneXVfaElWZHF5TGFhaTg0X041eFpVYi0xSUNBYlljU21jSlF0WTZINWc5LVZyckhGMXdCVHlUTE5Tdnl0V2lkZTYyNm4zUExiUXFmbUo3cGZRejgta1pObHJCeTQ0RlYtN2dQUDdlam1tYXpnRHd3?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "nypost",
-     "outlet": "New York Post",
-     "items": [
-      {
-       "title": "Trump to rename California national forest, mountain after John Wayne",
-       "url": "https://nypost.com/2026/12/04/us-news/trump-plans-to-rename-san-bernardino-forest-for-john-wayne/",
-       "via": "rss",
-       "time": "2026-12-04T23:49:54Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "newsmax",
-     "outlet": "Newsmax",
-     "items": [
-      {
-       "title": "Trump Plans to Name Calif. Forest, Peak for John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEgtNDZHeVlJdTNOejdNbGk5QVNhcnhDalUxbDJpSExQQi1rd3NZMXF6MXplVWZaUHByanlLZFQ1WE5SWXJneVgyQjc3TW9GU3JxZU11cEhLQVNqbjBBd1dmVklfcnp2b1dnMldVbFQ3NkRiMHdDM2pkVFZyMklLZmI0V2huaEFtN0I4QkZyaF9SdGZXaWVpTzlTazEtZDBZTDYwUg?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "newsweek",
-     "outlet": "Newsweek",
-     "items": [
-      {
-       "title": "John Wayne’s Son Thanks Trump Admin for Honoring His Father’s Legacy",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXJId2tMbEtYcE5SdC03M0p0cWY5SFNWcDc0ZkJseTlNckRnSDEwb3FVWXcxOWR1b0g3WkNHUndzRThZbE1NTEJKYW4xeGpvb2xpa0tiZjVnMGF1b2tSWE5sTlpUSTRjemRCbTA5UDNoYUVGejQ1TVIyMGhSOG9uTnRwbHdmU0JtSTQ2NVZfankwaGk3OVFlejZZaVZMWHUzVXc?oc=5",
-       "via": "gnews-site-check"
-      },
-      {
-       "title": "Trump Calls Stripping John Wayne’s Name From Airport a ‘Terrible Decision’",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYklPb0hnVTFPUjRJOTdkREZoSHlNaEVZUDZfZF80R19LTHFTVjNpZU1kYUR2c1FOWnhNcTY4TzYyZHowdnJORWJQaUJKRnVXLTR1SHNoa1V6TG55MmRhZGFFekpXcmJraDgxQ3Q3NlZOendqZ1BkZ2xWdVc4SUlaeGZzLWRlUVhQS1R3U1Frb3VLUEVzcjlYVFJJOEVoWkNoeGU0U1dB?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "politico",
-     "outlet": "Politico",
-     "items": [
-      {
-       "title": "Trump to rename national forest in California for John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRW9COHlDaVJfMHo4WWNua25xNy1od1RBN0EwZ19Ba3RsdjV2VllzY013Z2gxR01nSjNBbTVDZFp4aC1NdEI5S0tvd3ZqY3RNRzZjNDNTQzd1SFQ0MkhJRDJINFRqM2ltTjA5Y1FNYk1iZmY1R2ItM0FLWFFGaEhoOGl4NjBiVkhSaVNOaFloRlE5XzV3TGhweVRudUtERG1NTEF6Z3BOZ3FRUDE2cjFv?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "reuters",
-     "outlet": "Reuters",
-     "items": [
-      {
-       "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5",
-       "via": "gnews-site",
-       "time": "2026-12-05T01:26:33Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "sfchronicle",
-     "outlet": "San Francisco Chronicle",
-     "items": [
-      {
-       "title": "Trump renames California national forest for John Wayne after airport fight",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanRBT3lRdHB3bFNIbUFQakR4aXZpUlFLRzVmckZoaFNReDBZRjRHMU5RWUh3OHVaMllNS05pb2JNZEpjSTk2S0w1UlhueFlKbGpEYURFNVlSbmo4MXh0cHRKTjFPSGJGYkZlM1VQRTlLcVlQaVg0akpudWxLLXFPWHFHNzlCblZzX2dv?oc=5",
-       "via": "gnews-site",
-       "time": "2026-12-05T02:02:38Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "dailywire",
-     "outlet": "The Daily Wire",
-     "items": [
-      {
-       "title": "Trump Gives John Wayne A Mountain And Forest After Airport Fight",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORGJ2b0Z6MnRvWGFFcXpJWFN2akI5Q2VJLUgzOVJHN08xVWhKSHNsSFVVZWdKdzdwYkd6THR4a1BxQkJUdWtJbWxKQ1lfLUprd1IwNHRSeWxXYkNiZ0c3a3JHc2FvS2VFLWhRMms3aFFtejcteHVnY0hNdE4wR3poWnR2b1VlaG91WTFVaWt4anJpT0pRYWhiQVYxOA?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "epoch",
-     "outlet": "The Epoch Times",
-     "items": [
-      {
-       "title": "FAA to Use John Wayne Airport’s Name on Aviation Charts After California County’s Name Change Vote",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcFNRR1ZNbmRUV05mOHdUTFhnNnRCNHFkN200U2JDc1k4aExsbS1Jcy1MR3d3YzdSdUhXa1ktMUNwUDAtRS1VY3A0T0RBQnIwcmp0ekRuV3NLOVdIU0VWZlppR1lmaDY4a2oxclM5UE9BOFpIYVNINXpTc2FBTmtVUUM5STZiSTVyVkdyM1pSZ0hReURmalR4Nk1wc2dtUVZiRTFMYzlNWUFKSWZNRzczOExaZ2FQQzNEUkdobFVYN3J6NzR6aVl6cnlJSjJmV3l5a3Bz?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "thehill",
-     "outlet": "The Hill",
-     "items": [
-      {
-       "title": "Trump renames California forest, peak for John Wayne",
-       "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
-       "via": "rss",
-       "time": "2026-12-05T01:42:31Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "nyt",
-     "outlet": "The New York Times",
-     "items": [
-      {
-       "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x1Q0hTdEVFUFZocmw5Rk5VeG5ldGdMd0pDMDh5a2RvSmdEcEx1c0hZX05pOWlhMDJFd0I1dldBeG5OY2pSa1FDMHlULVFFNTRieVhSYXk5dGFSNWFCWnNzZ21LX3Z5aGpQR0VDdkx2TEtEVXhtWVh3eUUwY2RqMGVvVks1ZVVqUmI5MURDd0JfbjFLN3c?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "inquirer",
-     "outlet": "The Philadelphia Inquirer",
-     "items": [
-      {
-       "title": "Trump renames California national forest after John Wayne days after airport removal",
-       "url": "https://www.inquirer.com/wires/ap/president-trump-renames-california-national-forest-after-john-wayne-20261204.html",
-       "via": "rss",
-       "time": "2026-12-05T01:46:30Z"
-      },
-      {
-       "title": "Trump renames California national forest after John Wayne days after airport removal",
-       "url": "https://www.inquirer.com/wires/ap/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal-20261204.html",
-       "via": "rss",
-       "time": "2026-12-05T02:41:51Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "seattletimes",
-     "outlet": "The Seattle Times",
-     "items": [
-      {
-       "title": "Trump renames California national forest after John Wayne days after airport removal",
-       "url": "https://www.seattletimes.com/nation-world/nation/president-trump-renames-california-national-forest-after-john-wayne/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
-       "via": "rss",
-       "time": "2026-12-05T01:20:04Z"
-      }
-     ]
-    },
-    {
-     "outlet_id": "wsj",
-     "outlet": "The Wall Street Journal",
-     "items": [
-      {
-       "title": "Trump Renames California Forest After John Wayne",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVW5CQnpQYmNOdkg1cXkyV2dmSTMwaUxUNnE3bGx5eWUwOFlPY2hXTmF2VUJNWnJlMHlQUXhqOEJEcmVTbDZsYjIxQ0RlX3hlT050dFphOEpmLVBlemthR0x0emJlSnR2NUtRZ2hZMzNXN0RibHFGWi04WVBUa0lmdWRxVkNET1YxZ2R4YWV3?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "wapo",
-     "outlet": "The Washington Post",
-     "items": [
-      {
-       "title": "Trump renames California national forest after John Wayne days after airport removal",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlpmS2V6MkRxOW1RN1pEYnU2b3U5aUxUSy1qREowYjMybWhTVUlyNFp3XzdZbmpuMjg4UnBmOUdJWDhVclg4Nl9QTlZHMmJVbDhvVHJtZUFYMEFMaWVxTU1WNEdrSGdaQnoxZmlHcXJOWUlCMlh5N0ltY2RuM2w5aS1WUkFJeWdrNHd4Q0pTSVlBNF9sUFpDclMtWDl1RVQtcG9WeGJnLWtrMnBqMmdqSmF1ME5TWU5sR2NoSFRUMlJINzlNUVd3ZUxLRkV2WmlMVWgzeXZlZVpOZw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "washtimes",
-     "outlet": "The Washington Times",
-     "items": [
-      {
-       "title": "FAA won’t recognize removal of John Wayne’s name from airport in California",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTFqYkhMTnBtamJNNUlSV3hvTm91SllqenVlT05ZN2s5ZFJGTENVUEdrSGVjUnJnRWstLVJlbDJLNVpsbVEwcnBrTjdrYzhCSUNoMTlhTFUtdWNXTktsVXBOQlVXUmd2UjVSeUtqbkFzLVdqel9YQkljOUpUQjFHeXRpZ2hxVVBWbHhIdmlCdDYzb1BkVVN1SVZqbEVCQmVHUkZwd0lvZmJidG1tZW9CZw?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
-     "outlet_id": "blaze",
-     "outlet": "TheBlaze",
-     "items": [
-      {
-       "title": "Trump administration strikes back at California county trying to erase John Wayne",
-       "url": "https://www.theblaze.com/news/john-wayne-trump-federal-removal",
-       "via": "rss",
-       "time": "2026-12-04T19:45:00Z"
-      }
-     ]
-    }
-   ],
-   "not_found": [
-    {
-     "outlet_id": "msnow",
-     "outlet": "MS NOW (formerly MSNBC)",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "npr",
      "outlet": "NPR",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "pbs",
-     "outlet": "PBS NewsHour",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "4 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "usatoday",
-     "outlet": "USA Today",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "axios",
-     "outlet": "Axios",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "examiner",
-     "outlet": "Washington Examiner",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "1 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "dailycaller",
-     "outlet": "The Daily Caller",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "huffpost",
-     "outlet": "HuffPost",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "time",
-     "outlet": "TIME",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
-    },
-    {
-     "outlet_id": "bi",
-     "outlet": "Business Insider",
-     "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:01 UTC",
-     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+     "status": "check failed: HTTPError",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     }
    ],
    "buried": true,
-   "n_covered": 26,
-   "n_not_found": 10
+   "n_covered": 17,
+   "n_not_found": 18
   },
   {
    "id": "0e45f62ee9",
@@ -1015,7 +621,7 @@
    "signature": [
     "execution",
     "nidal",
-    "hood"
+    "fort"
    ],
    "summary": "",
    "facts": [],
@@ -1064,13 +670,13 @@
      "outlet": "Bloomberg",
      "items": [
       {
-       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
+       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
+       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1141,8 +747,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUtmMHR3cDlSV2daVWtGQnpMb20zWllOYjNtVnBJdEhaWExMNzYwb21ESW5vOFBJeDlqSzhnanZhVnptcF9tU3ItQTlWSWxTUkMtMGtUS05QQTNSQ3Y2TnZibldadHN5LVhyZkdUUWJmRTNSYXdwNl8wVjJvTzVscm83QVI2UXBBWEFMV181bGlKS0N2emJradIBngFBVV95cUxQMTRMaTBtOUhqZjdmZ1RkRkZqVVVqTGF2S1JyWEI1RzM5bFRhUThJYzIxYlVzbXJnUWk0cFFlYmd2SEV4UWs5UmVLem1iQWlFMG1qUzBCUUVqVUxZeVBzajZwLWx4c19JSDFjVjlkbWQ1aE5uLWRUQU9DQ0hqa2xHV1dqd2d4bzlDR2hVWS1rclAtX2V6d2tBUmxwclp4dw?oc=5",
+       "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQtcWozbFpJTEV1aGo4alZiVTdpcnZpY2RmM3lkZEVVb2xZY3Y0Y0pSQlRDUWY0am1QZTNIWWdWYkw0QTMyXzNtRVlzb1BHeXBQc0NCXzZMY2NNOGphMHBFX25rdElmTnpub05kb0h3SFBaVVlBb2swMXVEeXlqbUdNUTJVbllWSnFiclg2c0VJRVRYZ09VdnpxSzJid2ZTbXNKcERKUnZuVi0xMHJFS010bTI3bEtweGdRNThCQlBjZWtt0gHKAUFVX3lxTE9EdkVxd2t3Qy1UM0NkbzQzSnFnYm1KcThNeWFRZTY4X2RFM0x5UFh1QjZnVFNoZFRlbmcwNmRLMUw4Um1ja0Fwbk1NTGJYTXhDYjA5UW92MnpxZWpuMTVhU0xlREkyU0VoT0RFRm1DNV9IOEZsX0d4Tm9ZNk5EeFZCOVNxRHlKSWt3dXMxcDJOa1hLa3hPNXROZjI1a0Fkb0dtQThsRUxzOHFfN0lEYUc1WEU0NFgzVl9ldWFhVHF3RDRCVkVlSEE0Y2c?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1200,8 +806,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood gunman appeals to Supreme Court to delay his Saturday execution",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5",
+       "title": "As Fort Hood shooter faces execution, Pentagon keeps key details under wraps",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0xOSE4tYkxnc09pcDM0emJ1UW43TWxDckxscExyemY3WC1Wa3pyeUNZNXRRdlRHRngzazJ1R0JBSGhxbk9oR3JVbk5SckV1OV9pd0cwbUFRWVg0RUgzdklTZ2VCYW1CX2NNVlNWWU5ESTF3NkEyWWhuNWtNY0laRld4YmZKdGktREwzV1RiejVtdl9kazFvSURiYmZpTW4zMlF3QkYwcVlDejRWQnZodjZiUzBMdVRsS3ZPUVFVUTZuQUthS0dB?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1490,35 +1096,35 @@
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
      "pattern": "5 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],
@@ -1639,7 +1245,7 @@
      "outlet": "CBS News",
      "items": [
       {
-       "title": "House lawmakers release Jensen Huang transcript from interview with Nvidia CEO",
+       "title": "Highlights from Nvidia CEO Jensen Huang's 12-hour interview with House lawmakers",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNnhsTVg4c2FORzd1VEVia0VjbUstdHZfZnJOUTdCS21zWjNOYjBFbDNOeEQ2dzN6cVRHQmtubzBYSHZxaTNua3N4NkZUMmRaQ3JoZlJzeTFGUkI4U2hvZEFqMXMzWG4zeVAwcnV3?oc=5",
        "via": "gnews-site-check"
       },
@@ -1781,13 +1387,13 @@
      "outlet": "New York Post",
      "items": [
       {
-       "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVhVbmtSbWI3Z3l4RGl6ajNhY3hON01JWU03LVR0LWx1bzVEeDJvYnJXRVR2UUJtXzhKNkVjNk92emlNblFRakw3VjRDclRKbGJuWEZzeFVoSkNzSVAtTU82Y0ltbE5VcUFmTjgzaVVmZzJUREE2U0RwSUNMcW5kalJ6S0lGV2JPZ2NUTDg2aWl1a05VNmNtZUVxeEM4emdqaFpEVjd0TnI0bGJUM3NrSnVmdW5wZWpR?oc=5",
+       "title": "Trump claims he heard ‘nothing criminal’ in Jensen Huang’s testimony, urges letting Nvidia CEO ‘get back to work’",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjI2MXJ5N2VhMUFSNDVENHpuZlJDLTJvXzI5cVhPWUdxTW1obkh6am83QVlJS0IwcXFrQjNsaGV5TkxnbjZXMjVFZFAtNXU4eHV0M0JQaExrWGo3NWdhVm1oNm9BY1p4X2F4V0Z1dzlMcG5yZDFmeklfZGtSdk00bkxDckxGWXdrY3ZLdzFscG00U3F2eno4dTVnSU5ORTQyTlZyY2NUQkxYZ1EydzFOTE12d3NZc0wyZGpEdDJ6TVRtTG1tcHVOVk1fT0U3QklMcHN5dzUyaFU0bXFsTlBlbUJUT1NYNm8?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Trump claims he heard ‘nothing criminal’ in Jensen Huang’s testimony, urges letting Nvidia CEO ‘get back to work’",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWjI2MXJ5N2VhMUFSNDVENHpuZlJDLTJvXzI5cVhPWUdxTW1obkh6am83QVlJS0IwcXFrQjNsaGV5TkxnbjZXMjVFZFAtNXU4eHV0M0JQaExrWGo3NWdhVm1oNm9BY1p4X2F4V0Z1dzlMcG5yZDFmeklfZGtSdk00bkxDckxGWXdrY3ZLdzFscG00U3F2eno4dTVnSU5ORTQyTlZyY2NUQkxYZ1EydzFOTE12d3NZc0wyZGpEdDJ6TVRtTG1tcHVOVk1fT0U3QklMcHN5dzUyaFU0bXFsTlBlbUJUT1NYNm8?oc=5",
+       "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVhVbmtSbWI3Z3l4RGl6ajNhY3hON01JWU03LVR0LWx1bzVEeDJvYnJXRVR2UUJtXzhKNkVjNk92emlNblFRakw3VjRDclRKbGJuWEZzeFVoSkNzSVAtTU82Y0ltbE5VcUFmTjgzaVVmZzJUREE2U0RwSUNMcW5kalJ6S0lGV2JPZ2NUTDg2aWl1a05VNmNtZUVxeEM4emdqaFpEVjd0TnI0bGJUM3NrSnVmdW5wZWpR?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1802,8 +1408,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Sen. Warren to Start Process of Referring Nvidia CEO to DOJ",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82RmR3NHZKMXY3OUJrTzNGeVhWT2xQalFJVS1Fc2F5UWpxS1RvdUh2My1XcmFKenFNNmtxUkYtTDlBZ0NjQVRTVFo4OUQtX3lxeXl3MEc3bUhQdEZEcV9ydllCVlY1dW5FUko4LXZfN1FjcTRQWmRhQw?oc=5",
+       "title": "Report: Nvidia CEO Held US Nuclear Security Clearance",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTZGUTJ2NnRfS1dYc3RjZnZZTDVnTkNxTkFlcGZJV0ItTG1SNFg2SVEwcUpJLXVFUGNfLWdIUVBhR01Mcnh4MWtZdUxOWVF0WkdrOWU4dnVwTFgwUlptVXdSNGVmZnVXa2tkRzgyeXFhdjlTd0I5Vmc3QS1tUURydXdnSFNaRVZNWDd2VVdCV3FZbkhkQnVlV0drZGtyai1QOUFCVg?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -1911,7 +1517,7 @@
      "items": [
       {
        "title": "Something Went Huang: Nvidia CEO Says He Believes Smugglers Imported Chips Into China",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0lpWFcwdC1PdWtpZm1OUUtXU3pSaXdkOHIzQnpNUzJQdEF6WEtRRTBiQzhpaENvR0gzZ1RNWVo4czdMWEszUHl4WVlMaUw4SENvcHp6NkVsNnlmZlNnczJRRXhveFZhSVBxdGM3YjNhbEJBcTVmcENKUEdqV19pX3BzaUNCNEkzTW9hUWlYVlg3VTAxWFhZZDg5NF9qeEFicjczTlpYVF85dXlyM0ZFQ2w4OEEtVGJDcV8yNno5cUpKeU40LXc?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeW5zYlZRY045MmRXYlhrcEFHQmNOUWRWSzBpX3FLcDJxVkZyX2kxMHpFbzZvWmN1WWxXUTBLbVV0NDdQbURXTTd1a0t0YWU3ZnJ2NEhqZEVtZWdOemswN1hXcVE5YW9YV1RPZVoxQl9HVEVER1gwUmVGckZfUGRCUkE0LWFkOGNjTUllMjNSS2QxOXBfM0RzaVNpRVd6Vjh0RkNCX1ZWN0xzMnFzcHpocmdvcE85bW5EY0VOZDRtLW9JSEF2Sjl3?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2081,6 +1687,423 @@
    "n_not_found": 0
   },
   {
+   "id": "0b899306f0",
+   "headline": "Trump administration strikes back at California county trying to erase John Wayne",
+   "first_report": "2026-12-04T19:45:00Z",
+   "signature": [
+    "california",
+    "trump",
+    "wayne"
+   ],
+   "summary": "",
+   "facts": [],
+   "details": [],
+   "related": [
+    "dm-power"
+   ],
+   "clauses": [
+    "art4-s4",
+    "art1-s1",
+    "am10"
+   ],
+   "covered": [
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "items": [
+      {
+       "title": "Trump renames California national forest after John Wayne days after airport removal - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnAtZVBsbXhfa0xEeUhyWGdQdnZYN2UyU3EwYzhGWWRleXRyemdfYnczMmN1TFRTay1RR2p3Vm1zYklqdXFiejhkMjJwOFg5NXJDcHBrbmI0ZXdWS1lkdW4zT29JMXI3U0xHZ2w3cjVXS2g5aGlOSkxvZmE1aHF1NmJqOENxcWJSMHJoMkdicVA4Vzd3QTdhR3hRTWhwbHhpM1HSAacBQVVfeXFMTk9yQjhZb2pxWnVQWV9acWdrcHhkNFU2Z1RFNWRQdHhadlpfdmU1MzlxQVRDeXVWV2QyQlNOZ3FfOC05TGtia2phRllvQkNjb0ZMR0I2VWJ4Z1JsWHdxd3MzU0o4MXVqWGJHT0VBMFFCOU14UkluenZ0RzBpd2xLUUE2ajhaOWJ3amJJbmpfcGhuVHIweEhzMkpBdjJwOXdlbGNxeGtqelU?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Southern California man dies after being beaten outside his Trump-themed home - ABC News",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPem9rS0NEOXhTWEJmWkVqYjUxaThxckR3eWcybG15eWpHQWNFcVByeGdZTUJxZ1JvVHc4TWVRZWZuSjgwYmxPeUZjTFl3NWF4cVliaXk2VjdBcWNaN1JldTNob05xYnAwaXdNMVplaERkZTQ0a1d3azFEMDVvZDFZejc0akUwbC1tZGJnUVRsZUxwaHpQTjlzdURTQ2LSAaIBQVVfeXFMTk9qeVQzYUwtZGRyaE0zNlJqQmxVcmxXa0F3YjQzN0pPVFdDQ280V1ppTVZOc0ZwcnhYVVg1LWFtWVN0UGJkdGJfRzU2Yy1UQmZXcFJXNjhFZ1ZwN2owUTZzb0txcHFxeGJFVHlZZ1RKeE4yN3RJN0c3LUh0T2MxdHBMYk5MbFRHQnVodUlxOE9Pa1pjQWZDX0ZqbWt4SWVXaE93?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "items": [
+      {
+       "title": "President Trump renames California national forest after John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T01:21:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "items": [
+      {
+       "title": "Trump Renames Forest, Mountain for John Wayne After Airport Snub",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHdMMzMtYkRORndadkVIZHNaRmk4aU1ndEJBaEF5LUtkcmRXR2VkSkRXMEgwSjV4aUFfR2xQZlNNZml2UVVjS0Utd2lxOGxONVVKelZzQ1BEY2p5R3BIdUI1RU4xcW9aMl9teXlPUS1wVjlTU1NoSDFqQ2FQdkpsZ3c1c2owNFlHWTlIY1o1Z0FBcXNvMTJUMUJFTzVuSmRIdmxWaXpPOG9QSkR0Z0Fvcm01Y3U?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "items": [
+      {
+       "title": "Ron Perlman Bashes California County Board Renaming John Wayne Airport: 'Grow a F**king Pair'",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVFUT2p3aDVlUWNmaGpNV3NqeGxaOTk2MVFsZ0NpUHBLdkhRQnhnc1d0Si1NVmRyaVdXNURaVVYxRWFIUkJlOE1DZnBpMXZQU3lzejd6SVNaQ0pUR19neVBOc0xCYlB0LXhxeHJ4V2EzNS1iX1FTMlk5TFhSd29mZFNRZVdXaHZQM0xWLUN2QUMxbGpsTXFTY1JEZWtYdUZWRFRVTEZsbWo1N1F3VTROcEVfaTBRM28?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "items": [
+      {
+       "title": "Trump renames Southern California forest, mountain after John Wayne",
+       "url": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
+       "via": "rss",
+       "time": "2026-12-05T01:53:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "items": [
+      {
+       "title": "President Trump renames California national forest after John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRHBrWW56LUFERW9aci1oVUxUTllLZGZjc2RSSk1WdmJIdWZ0VlRScXpGbXVoM2Q2eDRjVFJrbmY1ODlTX3FBTG1fQm1hMElBVmpPUjBvTlRWY2VSeE1Ya0VYUE5kRzctR0IycDBUWWxvR0lrT0xn?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T02:06:00Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "items": [
+      {
+       "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
+       "url": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
+       "via": "rss",
+       "time": "2026-12-05T01:24:23Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "houstonchronicle",
+     "outlet": "Houston Chronicle",
+     "items": [
+      {
+       "title": "President Trump renames California national forest after John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUxOZjhzdkpLZE44RWdkMVIzbjhkOWtHaE5xdUZJa1FDejFTbDdqbDZpSVZXRFUzcHVUY0FXck5hOXkyM2hzUDNrTXBTQ2ctTWdTRFZ0TTl2ZWJqWHdOUUdMT3hvUFdkQnNRaVM2TXpUcElvak11UXAyR3FQQ2pYLVpiME8yVVlHNDZHdlNOTnN0bFgtSjRhcDRzcXo2RDJDalJz?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T02:09:50Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "items": [
+      {
+       "title": "Trump calls John Wayne Airport name change ‘terrible’ and hints at funding threat",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMDNxcEJPTnpqU2dGa1pGRzFzRXZYSnBMSFhveDlpVnNNNW5vYXRiaElXYXBaVmtoRFd2RjdGakFXLWE5UzFGaktOdUI1WE13UGhDcHlrMWxEREdlaDY0QlpiSFdRbFRpVVBKRWx3Z2FQb09PNXotaHVrb2ZRd0s1R00ta1BFZHVfOXRGRDFqcnlJODZRbzQ5REJKTWpTd09UUXY2X2M2SUlGeWxuZmk4SnJUcGRUeU4tR0x2TlEzMDRJZGs?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "items": [
+      {
+       "title": "Trump rejects lawmakers' decision to rename California's John Wayne airport",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXhuNmE3amozckF3Z3hSVHpzeUNQUXdmdUZMamVwM3lwSlRRMHhQTUo4cUFMRlNra0FldTFCUmJ4VXdBZ01VZUFUYXpfVldTRnFRWVVCSUc3dEhTMHlJTFFLWVc2eU5xdVlBMl9PV0k1NGpFa25BLXNaczA1eDcxMUlkdDFOZzhLV2t2Mkl2NE1la2VvUWRET1JiWnR0djZ2Z3dVUFgwZXg3V1FlbGpVNDZOQ1ZIajFI?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Trump signs executive order renaming national forest and mountain peak after John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNDhNQm9pdnozZ2k0NWZjdVkxWEExN2pEQXRZS202TlBnSGZtZjdPX0pzMlNSdGEtUk9ic2tXMjJ1dHlKcWlKMzBlMXdpdDBXLVJEVFJ0QXR4ZWNneXVfaElWZHF5TGFhaTg0X041eFpVYi0xSUNBYlljU21jSlF0WTZINWc5LVZyckhGMXdCVHlUTE5Tdnl0V2lkZTYyNm4zUExiUXFmbUo3cGZRejgta1pObHJCeTQ0RlYtN2dQUDdlam1tYXpnRHd3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Trump to rename California national forest, mountain after John Wayne",
+       "url": "https://nypost.com/2026/12/04/us-news/trump-plans-to-rename-san-bernardino-forest-for-john-wayne/",
+       "via": "rss",
+       "time": "2026-12-04T23:49:54Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "items": [
+      {
+       "title": "Trump Plans to Name Calif. Forest, Peak for John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEgtNDZHeVlJdTNOejdNbGk5QVNhcnhDalUxbDJpSExQQi1rd3NZMXF6MXplVWZaUHByanlLZFQ1WE5SWXJneVgyQjc3TW9GU3JxZU11cEhLQVNqbjBBd1dmVklfcnp2b1dnMldVbFQ3NkRiMHdDM2pkVFZyMklLZmI0V2huaEFtN0I4QkZyaF9SdGZXaWVpTzlTazEtZDBZTDYwUg?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "items": [
+      {
+       "title": "John Wayne’s Son Thanks Trump Admin for Honoring His Father’s Legacy",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXJId2tMbEtYcE5SdC03M0p0cWY5SFNWcDc0ZkJseTlNckRnSDEwb3FVWXcxOWR1b0g3WkNHUndzRThZbE1NTEJKYW4xeGpvb2xpa0tiZjVnMGF1b2tSWE5sTlpUSTRjemRCbTA5UDNoYUVGejQ1TVIyMGhSOG9uTnRwbHdmU0JtSTQ2NVZfankwaGk3OVFlejZZaVZMWHUzVXc?oc=5",
+       "via": "gnews-site-check"
+      },
+      {
+       "title": "Trump Calls Stripping John Wayne’s Name From Airport a ‘Terrible Decision’",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYklPb0hnVTFPUjRJOTdkREZoSHlNaEVZUDZfZF80R19LTHFTVjNpZU1kYUR2c1FOWnhNcTY4TzYyZHowdnJORWJQaUJKRnVXLTR1SHNoa1V6TG55MmRhZGFFekpXcmJraDgxQ3Q3NlZOendqZ1BkZ2xWdVc4SUlaeGZzLWRlUVhQS1R3U1Frb3VLUEVzcjlYVFJJOEVoWkNoeGU0U1dB?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "items": [
+      {
+       "title": "Trump to rename national forest in California for John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRW9COHlDaVJfMHo4WWNua25xNy1od1RBN0EwZ19Ba3RsdjV2VllzY013Z2gxR01nSjNBbTVDZFp4aC1NdEI5S0tvd3ZqY3RNRzZjNDNTQzd1SFQ0MkhJRDJINFRqM2ltTjA5Y1FNYk1iZmY1R2ItM0FLWFFGaEhoOGl4NjBiVkhSaVNOaFloRlE5XzV3TGhweVRudUtERG1NTEF6Z3BOZ3FRUDE2cjFv?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "items": [
+      {
+       "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T01:26:33Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "sfchronicle",
+     "outlet": "San Francisco Chronicle",
+     "items": [
+      {
+       "title": "Trump renames California national forest for John Wayne after airport fight",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanRBT3lRdHB3bFNIbUFQakR4aXZpUlFLRzVmckZoaFNReDBZRjRHMU5RWUh3OHVaMllNS05pb2JNZEpjSTk2S0w1UlhueFlKbGpEYURFNVlSbmo4MXh0cHRKTjFPSGJGYkZlM1VQRTlLcVlQaVg0akpudWxLLXFPWHFHNzlCblZzX2dv?oc=5",
+       "via": "gnews-site",
+       "time": "2026-12-05T02:02:38Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "items": [
+      {
+       "title": "Trump Gives John Wayne A Mountain And Forest After Airport Fight",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORGJ2b0Z6MnRvWGFFcXpJWFN2akI5Q2VJLUgzOVJHN08xVWhKSHNsSFVVZWdKdzdwYkd6THR4a1BxQkJUdWtJbWxKQ1lfLUprd1IwNHRSeWxXYkNiZ0c3a3JHc2FvS2VFLWhRMms3aFFtejcteHVnY0hNdE4wR3poWnR2b1VlaG91WTFVaWt4anJpT0pRYWhiQVYxOA?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "items": [
+      {
+       "title": "FAA to Use John Wayne Airport’s Name on Aviation Charts After California County’s Name Change Vote",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcFNRR1ZNbmRUV05mOHdUTFhnNnRCNHFkN200U2JDc1k4aExsbS1Jcy1MR3d3YzdSdUhXa1ktMUNwUDAtRS1VY3A0T0RBQnIwcmp0ekRuV3NLOVdIU0VWZlppR1lmaDY4a2oxclM5UE9BOFpIYVNINXpTc2FBTmtVUUM5STZiSTVyVkdyM1pSZ0hReURmalR4Nk1wc2dtUVZiRTFMYzlNWUFKSWZNRzczOExaZ2FQQzNEUkdobFVYN3J6NzR6aVl6cnlJSjJmV3l5a3Bz?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "items": [
+      {
+       "title": "Trump renames California forest, peak for John Wayne",
+       "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
+       "via": "rss",
+       "time": "2026-12-05T01:42:31Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "items": [
+      {
+       "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x1Q0hTdEVFUFZocmw5Rk5VeG5ldGdMd0pDMDh5a2RvSmdEcEx1c0hZX05pOWlhMDJFd0I1dldBeG5OY2pSa1FDMHlULVFFNTRieVhSYXk5dGFSNWFCWnNzZ21LX3Z5aGpQR0VDdkx2TEtEVXhtWVh3eUUwY2RqMGVvVks1ZVVqUmI5MURDd0JfbjFLN3c?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "inquirer",
+     "outlet": "The Philadelphia Inquirer",
+     "items": [
+      {
+       "title": "Trump renames California national forest after John Wayne days after airport removal",
+       "url": "https://www.inquirer.com/wires/ap/president-trump-renames-california-national-forest-after-john-wayne-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T01:46:30Z"
+      },
+      {
+       "title": "Trump renames California national forest after John Wayne days after airport removal",
+       "url": "https://www.inquirer.com/wires/ap/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T02:41:51Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "seattletimes",
+     "outlet": "The Seattle Times",
+     "items": [
+      {
+       "title": "Trump renames California national forest after John Wayne days after airport removal",
+       "url": "https://www.seattletimes.com/nation-world/nation/president-trump-renames-california-national-forest-after-john-wayne/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+       "via": "rss",
+       "time": "2026-12-05T01:20:04Z"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "items": [
+      {
+       "title": "Trump Renames California Forest After John Wayne",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVW5CQnpQYmNOdkg1cXkyV2dmSTMwaUxUNnE3bGx5eWUwOFlPY2hXTmF2VUJNWnJlMHlQUXhqOEJEcmVTbDZsYjIxQ0RlX3hlT050dFphOEpmLVBlemthR0x0emJlSnR2NUtRZ2hZMzNXN0RibHFGWi04WVBUa0lmdWRxVkNET1YxZ2R4YWV3?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "items": [
+      {
+       "title": "Trump renames California national forest after John Wayne days after airport removal",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlpmS2V6MkRxOW1RN1pEYnU2b3U5aUxUSy1qREowYjMybWhTVUlyNFp3XzdZbmpuMjg4UnBmOUdJWDhVclg4Nl9QTlZHMmJVbDhvVHJtZUFYMEFMaWVxTU1WNEdrSGdaQnoxZmlHcXJOWUlCMlh5N0ltY2RuM2w5aS1WUkFJeWdrNHd4Q0pTSVlBNF9sUFpDclMtWDl1RVQtcG9WeGJnLWtrMnBqMmdqSmF1ME5TWU5sR2NoSFRUMlJINzlNUVd3ZUxLRkV2WmlMVWgzeXZlZVpOZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "items": [
+      {
+       "title": "FAA won’t recognize removal of John Wayne’s name from airport in California",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTFqYkhMTnBtamJNNUlSV3hvTm91SllqenVlT05ZN2s5ZFJGTENVUEdrSGVjUnJnRWstLVJlbDJLNVpsbVEwcnBrTjdrYzhCSUNoMTlhTFUtdWNXTktsVXBOQlVXUmd2UjVSeUtqbkFzLVdqel9YQkljOUpUQjFHeXRpZ2hxVVBWbHhIdmlCdDYzb1BkVVN1SVZqbEVCQmVHUkZwd0lvZmJidG1tZW9CZw?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
+     "outlet_id": "blaze",
+     "outlet": "TheBlaze",
+     "items": [
+      {
+       "title": "Trump administration strikes back at California county trying to erase John Wayne",
+       "url": "https://www.theblaze.com/news/john-wayne-trump-federal-removal",
+       "via": "rss",
+       "time": "2026-12-04T19:45:00Z"
+      }
+     ]
+    }
+   ],
+   "not_found": [
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "4 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "1 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
+    }
+   ],
+   "buried": true,
+   "n_covered": 26,
+   "n_not_found": 10
+  },
+  {
    "id": "e31c5f8878",
    "headline": "Judge allows Kennedy Center to close for two years for renovations",
    "first_report": "2026-12-04T17:14:04Z",
@@ -2243,17 +2266,6 @@
      ]
     },
     {
-     "outlet_id": "nypost",
-     "outlet": "New York Post",
-     "items": [
-      {
-       "title": "Trump gets partial win when judge rules Kennedy Center can close for two-year renovation project",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2tqdHZEQUFPd1ppRnNfV2lwZjk3cVU5V2IxWGVUeFBHUXZOU3B5bHJKVkFRY0ZOb3E1dG03U3JnM0lGNzdNMlVsZE01U2lZOHJsQXcyMDh6UW8tc01ZZ2E1LXpERUVrQVRrRTFsWWJyVk82c2dYZFJ0MHRQMm1IQ0JWY3pVYXQzWko4Q2t2WGl5TU5ZZDBqSy1td1VoQUxRMWZvWGhQQ0pKY1MxMmM3NVVwaGgxNlk2RzNDQVpQVzFsbS1TTU1OWGFnUTBHYlly?oc=5",
-       "via": "gnews-site-check"
-      }
-     ]
-    },
-    {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "items": [
@@ -2406,61 +2418,68 @@
      "outlet_id": "fox",
      "outlet": "Fox News",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "newsweek",
      "outlet": "Newsweek",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "status": "check failed: URLError",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "pattern": "2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     }
    ],
    "buried": true,
-   "n_covered": 25,
+   "n_covered": 24,
    "n_not_found": 8
   },
   {
@@ -2469,8 +2488,8 @@
    "first_report": "2026-12-03T06:39:00Z",
    "signature": [
     "supreme",
-    "hood",
-    "fort"
+    "fort",
+    "hood"
    ],
    "summary": "",
    "facts": [],
@@ -2523,13 +2542,13 @@
      "outlet": "Bloomberg",
      "items": [
       {
-       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
+       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEhKd09HclQ1UEZfaGFHQ1drZUF3MWpKVG1PV202MXdPUmNRR0tLaVNnQ1ZOTTlVMjdwcHg3Q0FQRDZxMGZ1ZHlMaVNzNzlPeE5rblFNb3U0WG1sMU4wT3J6SnQ5c1NYRzVCRk1vaGY5YlVvOE5BS1MtcTVxVmYxbkNHd3JQWVpPUmJIbHkwekF4UVc2ZE5nMGMyUmhjb0FPT285Skt5bE51bUxpbFREaUcyaTU?oc=5",
+       "title": "Fort Hood Shooter Asks US Supreme Court to Delay His Execution",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QzRF9ETGFPd3VKUTBZeUFzVnZjUDZXajdCMDJkZkdqV3BGZkNiUjBQaDFlVEJIeWhxM0dsZ1Z6bU5hMDE4RERJZXNhQ0laX0lSVEMwT0tKbWdZTE5EOXRsNkx1aEg0VWxwMElCMUJFLUIxcDFrdkV6UW1YQzlnRjJJeWdMZEF2dG04RzZqOFF2c3hkMjNiV05jRmhKUE5meWRPRUVJQkpwOW5icU1UWWpRdw?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2573,13 +2592,13 @@
      "outlet": "CNN",
      "items": [
       {
-       "title": "Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUN6QzAzcWhSQldYM2VkbF9lcFFPZkFtVzdWdTVoeGhiUUVSdUhLR0ZsVTkxUXkwX1JUXzJHNUlyc01HbTJ3cW1CUU9KSFpqdVVVNE5IcVd5OFB5TW5LcE5vd3p4TnFYZVdjbDVsbHJad0JIblVZMTZEUTNETU1GMFJVZ2RILWVTSXZ4NkZ2M1ZZUDFwWkl3QQ?oc=5",
+       "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court declines to pause firing squad execution of Fort Hood shooter Nidal Hasan",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+       "title": "Fort Hood shooter Nidal Hasan files emergency Supreme Court appeal seeking to pause his firing squad execution",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUN6QzAzcWhSQldYM2VkbF9lcFFPZkFtVzdWdTVoeGhiUUVSdUhLR0ZsVTkxUXkwX1JUXzJHNUlyc01HbTJ3cW1CUU9KSFpqdVVVNE5IcVd5OFB5TW5LcE5vd3p4TnFYZVdjbDVsbHJad0JIblVZMTZEUTNETU1GMFJVZ2RILWVTSXZ4NkZ2M1ZZUDFwWkl3QQ?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2679,13 +2698,13 @@
      "outlet": "New York Post",
      "items": [
       {
-       "title": "Fort Hood terrorist Nidal Hasan’s execution set for Saturday as Supreme Court weighs emergency appeal",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGhOeWpwcElPT09WLUREb2FjZ3V5M0VRX2NoVksydy1veXVOdmZBVWpnbk51VnRmU2tXT3pHYm9FMzRtVk9Ibk4xUlRsWVJ0V3EzSV9PSmM1YXBkTHVKeEx6OHd2MXFpQkZEb19VWkFXNmtqOGM4aXlJbUVuaF9FZmx2NDlQdERacTBDeU0xcjE2dzRDS0ZQTk5Jd2pzQXlzQUV0RGtQQldpTjBpMFdjOFduVXZUWnZsY2ZDUnNvMk1xSTBIZDMxcVZKc1lUc0l3WjBiUndB?oc=5",
+       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGNvYTg4M1hJR09BbFpqOFpjc0lnVDhib2VYZEZnTWJBbnU4bmhPaG8yWnExWmV5T1VPLTkzTU53MmZIUmE5T0l1M2lYSl9nQ1pIaTZKc0c0QXBIZ0hnVVJmN213Wi1VM2xYVVhfU0hYUldTeGIyem5qSmJVNkEyXzJtVnU2MXZlenVhMndKazR4a3lvS3M5RVJPQUgwTzBoZ0s2azRMSGhmMnJ6ZlRLZFhJTHU2ZFBuaFBtQlY0NFdLdldEcXlWWm8yZU5XZWM?oc=5",
        "via": "gnews-site-check"
       },
       {
-       "title": "Supreme Court allows firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGNvYTg4M1hJR09BbFpqOFpjc0lnVDhib2VYZEZnTWJBbnU4bmhPaG8yWnExWmV5T1VPLTkzTU53MmZIUmE5T0l1M2lYSl9nQ1pIaTZKc0c0QXBIZ0hnVVJmN213Wi1VM2xYVVhfU0hYUldTeGIyem5qSmJVNkEyXzJtVnU2MXZlenVhMndKazR4a3lvS3M5RVJPQUgwTzBoZ0s2azRMSGhmMnJ6ZlRLZFhJTHU2ZFBuaFBtQlY0NFdLdldEcXlWWm8yZU5XZWM?oc=5",
+       "title": "Fort Hood terrorist Nidal Hasan’s execution set for Saturday as Supreme Court weighs emergency appeal",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGhOeWpwcElPT09WLUREb2FjZ3V5M0VRX2NoVksydy1veXVOdmZBVWpnbk51VnRmU2tXT3pHYm9FMzRtVk9Ibk4xUlRsWVJ0V3EzSV9PSmM1YXBkTHVKeEx6OHd2MXFpQkZEb19VWkFXNmtqOGM4aXlJbUVuaF9FZmx2NDlQdERacTBDeU0xcjE2dzRDS0ZQTk5Jd2pzQXlzQUV0RGtQQldpTjBpMFdjOFduVXZUWnZsY2ZDUnNvMk1xSTBIZDMxcVZKc1lUc0l3WjBiUndB?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2955,35 +2974,35 @@
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
      "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],
@@ -2997,8 +3016,8 @@
    "first_report": "2026-12-04T12:55:08Z",
    "signature": [
     "former",
-    "months",
-    "bolton"
+    "bolton",
+    "months"
    ],
    "summary": "",
    "facts": [],
@@ -3436,14 +3455,14 @@
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:01 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:16 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],

@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T03:00:00Z",
+ "last_updated": "2026-12-05T03:15:00Z",
  "feeds": [
   {
    "outlet_id": "ap",
@@ -88,7 +88,7 @@
    "kind": "rss",
    "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
    "status": "ok",
-   "items": 25,
+   "items": 0,
    "error": null
   },
   {
@@ -196,7 +196,7 @@
    "kind": "rss",
    "url": "https://thehill.com/news/feed/",
    "status": "ok",
-   "items": 0,
+   "items": 15,
    "error": null
   },
   {
@@ -286,7 +286,7 @@
    "kind": "rss",
    "url": "https://www.washingtontimes.com/rss/headlines/news/",
    "status": "ok",
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -592,7 +592,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 81,
+   "items": 82,
    "error": null
   },
   {

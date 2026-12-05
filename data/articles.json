@@ -1,6 +1,96 @@
 {
-"last_updated": "2026-12-05T03:00:00Z",
+"last_updated": "2026-12-05T03:15:00Z",
 "items": [
+{
+"title": "Brooklyn chef dies following brutal subway assault; 3 minors arrested",
+"url": "https://www.upi.com/Top_News/US/2026/12/04/brooklyn-chef-subway-attack-NYC/8541796439756/",
+"outlet_id": "upi",
+"outlet": "UPI",
+"time": "2026-12-05T03:11:40Z",
+"summary": "A Brooklyn chef died Friday, more than a week after he was severely beaten in a New York City subway station, allegedly by a trio of minors.",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Jaxson Dart already ramping up for Giants — two months removed from ACL surgery",
+"url": "https://nypost.com/2026/12/04/sports/jaxson-dart-already-ramping-up-for-giants-two-months-after-acl-surgery/",
+"outlet_id": "nypost",
+"outlet": "New York Post",
+"time": "2026-12-05T03:11:35Z",
+"summary": "Dart has not conducted any media interviews since he was injured in Week 2, preferring not to draw attention away from his teammates’ winning performances and quarterback J.J. McCarthy’s leadership.",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Highlights from Nvidia CEO Jensen Huang's 12-hour interview with House lawmakers",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNnhsTVg4c2FORzd1VEVia0VjbUstdHZfZnJOUTdCS21zWjNOYjBFbDNOeEQ2dzN6cVRHQmtubzBYSHZxaTNua3N4NkZUMmRaQ3JoZlJzeTFGUkI4U2hvZEFqMXMzWG4zeVAwcnV3?oc=5",
+"outlet_id": "cbs",
+"outlet": "CBS News",
+"time": "2026-12-05T03:11:00Z",
+"summary": "Highlights from Nvidia CEO Jensen Huang's 12-hour interview with House lawmakers CBS News",
+"via": "gnews-search",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Lakers’ second year forward, battling knee injuries, makes one thing clear: Cameron Carr is the rookie now",
+"url": "https://nypost.com/2026/12/04/sports/adou-thiero-jokingly-passes-rookie-tasks-to-cameron-carr/",
+"outlet_id": "nypost",
+"outlet": "New York Post",
+"time": "2026-12-05T03:09:39Z",
+"summary": "Adou Thiero isn't a rookie anymore, and he's placing that title strictly on Cameron Carr.",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "AP Top Headlines at 10:05 p.m. EST",
+"url": "https://www.inquirer.com/wires/ap/ap-top-headlines-933-pm-est-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T03:05:02Z",
+"summary": "AP Top Headlines at 10:05 p.m. EST",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "AP Top News at 10:05 p.m. EST",
+"url": "https://www.inquirer.com/wires/ap/ap-top-news-933-pm-est-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T03:05:01Z",
+"summary": "AP Top News at 10:05 p.m. EST",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Ibukunoluwa scores 33, Siena knocks off Merrimack 78-75",
+"url": "https://www.inquirer.com/wires/ap/ibukunoluwa-scores-33-siena-knocks-off-merrimack-78-75-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T03:03:30Z",
+"summary": "The Siena Saints defeated the Merrimack Warriors 78-75 on Friday led by Tim Ibukunoluwa's 33 points",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Hatchett scores 21, Fairfield takes down Manhattan 81-70",
+"url": "https://www.inquirer.com/wires/ap/hatchett-scores-21-fairfield-takes-down-manhattan-81-70-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T03:03:29Z",
+"summary": "Led by Jah Hatchett's 21 points, the Fairfield Stags defeated the Manhattan Jaspers 81-70 on Friday",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
+"url": "https://www.inquirer.com/wires/ap/wiggins-scores-18-fourth-quarter-spoils-lebrons-28-hawks-beat-76ers-107-98-nba-cup-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T02:59:35Z",
+"summary": "Aaron Wiggins scored all 18 of his points in the fourth quarter, leading the Atlanta Hawks to a 107-98 win over the Philadelphia 76ers in the NBA Cup quarterfinals",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
 {
 "title": "NYC-area golf duo quietly topping PGA Tour rankings",
 "url": "https://nypost.com/2026/12/04/sports/dont-sleep-on-this-nyc-area-golf-duo-topping-pga-rankings/",
@@ -20,6 +110,46 @@
 "summary": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by the country's criminal cartels to war with rival groups and authori",
 "via": "rss",
 "first_seen": "2026-12-05T03:00:00Z"
+},
+{
+"title": "Wiggins erupts in fourth as Hawks down 76ers to advance in NBA Cup",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0ZrLVg3cWZKaHJPQ1ZmZ3puT3gwVWU4ckg2b081SDE4dEtjU3ZhZ19sUE1sUkRlYlNocHhZLUlCQi0tMmJjQUU4eUo0b184RXpTUkVtNTBUZHdmdTJOc3dwWDEwUVltOHppWDk2X2cwaVhQVG1zaW9wekVXenFQY0duQl9OOTRvcnZMbGJqWHFFUFZxR0c1SncweVhwSW04VlZHcQ?oc=5",
+"outlet_id": "ajc",
+"outlet": "The Atlanta Journal-Constitution",
+"time": "2026-12-05T02:56:35Z",
+"summary": "Wiggins erupts in fourth as Hawks down 76ers to advance in NBA Cup The Atlanta Journal-Constitution",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "AP Top International News at 9:56 p.m. EST",
+"url": "https://www.inquirer.com/wires/ap/ap-top-international-news-944-pm-est-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T02:56:20Z",
+"summary": "AP Top International News at 9:56 p.m. EST",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico",
+"url": "https://www.inquirer.com/wires/ap/video-drone-bombing-offers-glimpse-into-modern-criminal-warfare-mexico-20261204.html",
+"outlet_id": "inquirer",
+"outlet": "The Philadelphia Inquirer",
+"time": "2026-12-05T02:55:46Z",
+"summary": "A video recorded by a drone attacking a house in central Mexico is capturing the country's attention, providing a rare window into the ever more sophisticated tools used by the country's criminal cartels to war with rival groups and authori",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+"url": "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
+"outlet_id": "nbc",
+"outlet": "NBC News",
+"time": "2026-12-05T02:53:17Z",
+"summary": "BEIJING — A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people, state media reported Saturday.",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "You may not know his name, but you’ve seen his work. Meet the man who has been building Boston from the street on up.",
@@ -140,6 +270,16 @@
 "summary": "President Donald Trump is renaming a national forest in California to honor actor John Wayne",
 "via": "rss",
 "first_seen": "2026-12-05T03:00:00Z"
+},
+{
+"title": "Jensen Huang Faces Classified House Intel Hearing Closed to the Public",
+"url": "https://www.breitbart.com/tech/2026/12/04/jensen-huang-classified-house-intel-hearing/",
+"outlet_id": "breitbart",
+"outlet": "Breitbart News",
+"time": "2026-12-05T02:39:41Z",
+"summary": "CEO of Nvidia, Jensen Huang, will go before the House Permanent Select Committee on Intelligence behind closed doors Thursday for a classified hearing shut to the public, Chairman Rick Crawford (R-AR) said Friday. The post Jensen Huang Face",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Calif.: Trump delivers keynote address at Reagan National Defense Forum",
@@ -402,6 +542,26 @@
 "first_seen": "2026-12-05T02:30:01Z"
 },
 {
+"title": "Huang's 'I don't recall' testimony offers legal cover but angers Congress",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUYyWURuVXBWbmVlQkhuMUpNRkhpT2JjMllCcklQUjF4Y04ycVpFUXFnSEtSemNLcnNFVW5IZVdpQkIzQmNPSmswaTJqYzV4WElzeWpaVVViSHFjU2cwV3lFYUxmWXFJcTUxdHVPaXpwXzBtd1dTYlBYaENoQ3oxTHloLVhkMjVLNkt3TEhFX0REY0JuLThJYjl2aDhKdnN6bDJUaFFIMUNMcDdXYlktM3o2QkRwdE02SkE?oc=5",
+"outlet_id": "reuters",
+"outlet": "Reuters",
+"time": "2026-12-05T02:25:20Z",
+"summary": "Huang's 'I don't recall' testimony offers legal cover but angers Congress Reuters",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "ICE Officer Shoots Illegal Alien After Foot Pursuit Alleged Assault in San Antonio",
+"url": "https://www.breitbart.com/border/2026/12/04/ice-officer-shoots-illegal-alien-after-foot-pursuit-alleged-assault-in-san-antonio/",
+"outlet_id": "breitbart",
+"outlet": "Breitbart News",
+"time": "2026-12-05T02:25:08Z",
+"summary": "United States Immigration and Customs Enforcement (ICE) officer shot a man after an attempted traffic stop Friday afternoon near a shopping complex located on the city’s North Side. According to authorities, the unidentified man remains hos",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Rams Provide Update on Myles Garrett’s Hamstring Injury",
 "url": "https://www.newsweek.com/sports/nfl/rams-provide-update-on-myles-garretts-hamstring-injury-12796336",
 "outlet_id": "newsweek",
@@ -490,6 +650,16 @@
 "summary": "Luxury is in the eye of the beholder. Or is it the begifter?",
 "via": "rss",
 "first_seen": "2026-12-05T02:30:01Z"
+},
+{
+"title": "Parents Filing $44.5 Million Lawsuit Against Arizona State After NHL Prospect Son Collapsed During Workout",
+"url": "https://www.breitbart.com/sports/2026/12/04/parents-filing-44-5-million-lawsuit-against-arizona-state-after-nhl-prospect-son-collapsed-during-workout/",
+"outlet_id": "breitbart",
+"outlet": "Breitbart News",
+"time": "2026-12-05T02:14:00Z",
+"summary": "The parents of Arizona State University hockey player Matthew Mayich are seeking $44.5 million from the school and eight of its current and former staff members over an August team workout that left the 21-year-old with a \"catastrophic, irr",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Neal: Gophers women’s hockey is a title contender because of players like this",
@@ -670,6 +840,16 @@
 "summary": "Green Bay Packers pass rusher Micah Parsons emphasized his team's urgency following the Rams' critical Week 13 loss.",
 "via": "rss",
 "first_seen": "2026-12-05T02:16:46Z"
+},
+{
+"title": "President Trump renames California national forest after John Wayne",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iRHBrWW56LUFERW9aci1oVUxUTllLZGZjc2RSSk1WdmJIdWZ0VlRScXpGbXVoM2Q2eDRjVFJrbmY1ODlTX3FBTG1fQm1hMElBVmpPUjBvTlRWY2VSeE1Ya0VYUE5kRzctR0IycDBUWWxvR0lrT0xn?oc=5",
+"outlet_id": "cnn",
+"outlet": "CNN",
+"time": "2026-12-05T02:06:00Z",
+"summary": "President Trump renames California national forest after John Wayne CNN",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Lawmakers consider subpoena for Nvidia board after Huang's contentious Senate testimony",
@@ -1122,6 +1302,26 @@
 "first_seen": "2026-12-05T01:59:59Z"
 },
 {
+"title": "Givemas gives Naperville-area nonprofits a shopping spree",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXFWcm1Va2hmTm1RWnJiTTVxai1vMWw1WGx3OG5oalA4TFBJYnl2WGJNRWVuQ3E0QlNacGVRWXdKTFN4cEJrUVRXNjhSY00zQXRfRldUSmVfOF9FeVUwLWJQdjNwX3RpWFIwQ1p1QVpsY2xSWGltaE1CYlVIeTNYNDZka0RWbVVlSWlFeXZrajcxclU?oc=5",
+"outlet_id": "chicagotribune",
+"outlet": "Chicago Tribune",
+"time": "2026-12-05T01:36:44Z",
+"summary": "Givemas gives Naperville-area nonprofits a shopping spree Chicago Tribune",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
+"title": "Man sentenced to life for killing Woodlawn couple in presence of 2 children",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYTNCRGpBWFIyVkhpUXZOWkJvMHlYSG14cV83THFNelljMTJuQ25MUnhCSW1XTzE1aEJkRzlsMFFhNkg5ZFZtNmJ1Q1o0cjR1a3RsTHMySE41cW95WUJfWDRxZVk0dHVqcW9MT0NaV1ZoVTNMbWtOSTAxVmhGV24xQUpBOFg?oc=5",
+"outlet_id": "baltsun",
+"outlet": "The Baltimore Sun",
+"time": "2026-12-05T01:35:11Z",
+"summary": "Man sentenced to life for killing Woodlawn couple in presence of 2 children Baltimore Sun",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
 "url": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
 "outlet_id": "cbs",
@@ -1242,6 +1442,16 @@
 "first_seen": "2026-12-05T01:59:59Z"
 },
 {
+"title": "Jacksonville Jaguars' Parker Washington (shoulder) out vs. Titans",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NZHJoREltcmlZelZpam54OHpCODNJYy1ORGkwVHdWY2x2eXo1bEIydkJsUXhJbjYwODlVSG5vSU9QY0tfUi1nSzlkNTE3U0hJQUxHeHU4WDkydFBvZjhMcEprRQ?oc=5",
+"outlet_id": "jaxtu",
+"outlet": "The Florida Times-Union",
+"time": "2026-12-05T01:27:54Z",
+"summary": "Jacksonville Jaguars' Parker Washington (shoulder) out vs. Titans The Florida Times-Union",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Extreme weather slams Southeast with flooding, tornadoes",
 "url": "https://www.cbsnews.com/video/extreme-weather-slams-southeast-with-flooding-tornadoes/",
 "outlet_id": "cbs",
@@ -1350,6 +1560,16 @@
 "summary": "Judge Strikes Down Trump Policy Allowing Detention of Legal Refugees Newsmax",
 "via": "gnews-site",
 "first_seen": "2026-12-05T03:00:00Z"
+},
+{
+"title": "Chinese National Completes Self-Deportation After Encountering ICE Officer Who Arrested Him",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDhuMmYzamx6aHplb0NydzZZWmdERGt5VFF2RWpXUFdCaHFLYndVdnZrajZ5bDYtLUtib1VyUERLTFd2S0ZCM0N6NzJQOXdLX29BelZyZE9vUFdWcGtvSEJiSVhMU05kb3VUUkVaUWlnNFV3OEdVQ213R0tGMkF1Snk2NnhNbElxajFjUWktMDdRWTcwZmIzVm9DaEVCNHVWMG4zU29adVBBNXpfX1FTVENMODdCNUxMWHRxUkdlajFYVDI5RlE?oc=5",
+"outlet_id": "epoch",
+"outlet": "The Epoch Times",
+"time": "2026-12-05T01:24:36Z",
+"summary": "Chinese National Completes Self-Deportation After Encountering ICE Officer Who Arrested Him The Epoch Times",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
@@ -1760,6 +1980,16 @@
 "summary": "The House Foreign Affairs Committee and Select Committee on the Chinese Communist Party on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony from Tuesday. The CEO then testified publicly before the Senate ban",
 "via": "rss",
 "first_seen": "2026-12-05T01:59:59Z"
+},
+{
+"title": "Florida women's basketball's Moriah Murray releases statement in response to video",
+"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdXRLWEtjMWdRTHJjbHZtZng2WHdkbUowVlJmVXhMbXhCWi1lblEtbS1FTG1oUEdIaDJLYU5fSFpxM09hSzM3RHBKRjRzU2JjbWZyaHh2clVXaUlPbklySW5BUzRxajNXN2IyRjJtUXVRR0NXRnZSSktVUTJ4SmN6RTBnc1pZcy1lYlhEVUVyTnNjUjdiY181Y2hGTVY0VjdxY0djT1lnOWt6ci1CNTBGY2FZN01sNGlJblExc3BZRExrOXY1cmlSZi1GR0lkV25wM0d1X2t0R1VEYlBIdUw1ckhqR2lDaVNxQkV6YnlVOHp5OE94azRLOGVDT2R1alpka1E?oc=5",
+"outlet_id": "jaxtu",
+"outlet": "The Florida Times-Union",
+"time": "2026-12-05T01:02:06Z",
+"summary": "Florida women's basketball's Moriah Murray releases statement in response to video The Florida Times-Union",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Desmond Howard Calls Utah 'Equally Impressive' as Georgia Before CFP",
@@ -3890,6 +4120,16 @@
 "summary": "Punishing rains are flooding Gaza as conditions in the destroyed strip remain atrocious. More than three years into the war, and one year after a U.S.-brokered ceasefire which Israel routinely violates, hundreds of thousands of Palestinians",
 "via": "rss",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "Gaza's suffering deepens as heavy rains flood tent camps",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW9tRG9SS0tLWGdfMFhKMzJmVEJBajZfTHJZUDZoMHZSUlExeklHRURyaVJ6eUJQSXlUOUhaQjg2dEc5a0ZGR29POXhYTFozMk1YZ3FEcno4bHV5NDlPQVNaOVRyOXVEZVhXbW8wbFVpbW4xZmZIbmFBVFBUYzI2eEZvcHhlRmM5VEN6OEV6dVMybG8?oc=5",
+"outlet_id": "pbs",
+"outlet": "PBS NewsHour",
+"time": "2026-12-04T23:40:55Z",
+"summary": "Gaza's suffering deepens as heavy rains flood tent camps PBS",
+"via": "gnews-search",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
@@ -6172,6 +6412,16 @@
 "first_seen": "2026-12-05T00:16:41Z"
 },
 {
+"title": "Trump pardons Billie Holiday drug conviction some 70 years after her death",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTZPLTJzSDBaS19xbU14MGVXZ1pLZV9aZ2RfRjJKRXk0YUpqajNLSjgxS3ZXaE0wN29naUd0b3dxWW43Z0lvOFN5S25fUndUd0wtcERpSC1ZMGlOU2VHZm1sOGtQUHZDT1EtZEVQQ3lNUk0wMVZYVjNHblhrd082ZnNuWnJBOEhpTEJsR1ZYel9oS0NYeE5vV2swS1FfeXVxajVQVzU0WQ?oc=5",
+"outlet_id": "usatoday",
+"outlet": "USA Today",
+"time": "2026-12-04T22:26:00Z",
+"summary": "Trump pardons Billie Holiday drug conviction some 70 years after her death USA Today",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Man shot by ICE agent in San Antonio, police say",
 "url": "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/",
 "outlet_id": "thehill",
@@ -6240,6 +6490,16 @@
 "summary": "Nvidia is investigating Jensen Huang over conflicts of interest CNN",
 "via": "gnews-site",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "Will Trump take pages from Reagan's playbook during his final years?",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdFlHeXB1LTVKM1VqeDgxcXN5eURGX3VUZ1NTdWhhN3J6b0hsbm50eVJTdm94YkJWd1RfS3E0NEkwX1QwVWwxbXNQN0d5bmpLWGJEaDlNb05UUlExaWZjSWhtNVNZTlBVNXVRWWp2SUhGX2xBd3VScHBkOEJkV0hVdlV1TlFkSjZtYkNBYnBPbDVObmFSOU1sZTJrUXJwdE1hd3Z1NkVzQnpnNlE?oc=5",
+"outlet_id": "usatoday",
+"outlet": "USA Today",
+"time": "2026-12-04T22:24:00Z",
+"summary": "Will Trump take pages from Reagan's playbook during his final years? USA Today",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "FACT FOCUS: A look at Trump’s misleading claims as he renews calls to build the Keystone XL pipeline",
@@ -7962,6 +8222,16 @@
 "first_seen": "2026-12-05T00:16:41Z"
 },
 {
+"title": "Democrat Jake Johnson Wins Minnesota US House Seat After Recount",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGY1NVJ1U25mQnpTMXRycDRhbklGcEJjRExjcDUySzNwWVpoS1V4WTVsN3ZSd0JVTGtXcVM3M2h3TFZyMUc0MEJsM0x0N0RlRzdlNktla05nLUk5bEl1UXFtSXl0VzJwZ3Jaa1ZIU2lLWnFKRGx6UjlNclhOUmFCTjIzRzFQeV9kSkRGYjhoNEx3XzBhbzQwYU5ucklPaXNZVFA4YzQ4cXc?oc=5",
+"outlet_id": "epoch",
+"outlet": "The Epoch Times",
+"time": "2026-12-04T21:39:07Z",
+"summary": "Democrat Jake Johnson Wins Minnesota US House Seat After Recount The Epoch Times",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Trump Denies January 6 Remarks in BBC Lawsuit: What Videos Show",
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZU1kLVRsdTlUYVJzVHVKS1lKVWlpSTNmekZXcmhoMlJmeVZJMXNfUUpTRC1ZNzB6RTc1LUh6UDRuampreFh5NWNfX3JyeXQzWF9RN01lYlBJdXpvN1UxRkl6SDlZdThEbDRXWEs5dHVxbmExWXVCSkRBSG9oMWQxVTRXRXNPdW1Ec1E?oc=5",
 "outlet_id": "newsweek",
@@ -8542,6 +8812,16 @@
 "first_seen": "2026-12-05T00:16:41Z"
 },
 {
+"title": "$8 million Agricultural Barn debuts at the Jacksonville Fairgrounds",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xVDhtQ0dydkNYTXBjcEY2THpXUC11dUpCbUdvOXZ2RkZtek5LMFFaY3VGMG11RWYwX2lPcHB1Tll3MWdNRG9Ua3RIWWo1c21xSXBCMXlRWnMxUjlVSWFYTloyUQ?oc=5",
+"outlet_id": "jaxtu",
+"outlet": "The Florida Times-Union",
+"time": "2026-12-04T21:22:05Z",
+"summary": "$8 million Agricultural Barn debuts at the Jacksonville Fairgrounds FL Times-Union",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Netflix’s ‘Honey Trap’ Is Entertaining, But Often Cruel",
 "url": "https://www.forbes.com/sites/rickellis/2026/12/04/netflixs-honey-trap-is-entertaining-but-often-cruel/",
 "outlet_id": "forbes",
@@ -9040,6 +9320,16 @@
 "summary": "The streaming giant might have created a meet-cute scenario for future couplings when it unveiled to millions of listeners that they had a twin across the world that shared their musical tastes.",
 "via": "rss",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "Stocks Fall Sharply as Nvidia Sparks Fresh AI Worries",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONERwY21ZRHNJV3Y0ODd0QnZKT0EzOTJaZVFsNDEwcHU4N2xKeVRwZHBURnFlWm04RHZjcEVqMWZ5MVRqenFOUFIzRmRTZXFWTnp4VmpyWXZaWlp4cmh0cEpfTnVyZFJHQXJ0YlBiRlY1TndLbkJnNTZwVGdtampJNk1HYW41YkMwSG9wYg?oc=5",
+"outlet_id": "newsmax",
+"outlet": "Newsmax",
+"time": "2026-12-04T21:08:40Z",
+"summary": "Stocks Fall Sharply as Nvidia Sparks Fresh AI Worries Newsmax",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "BEDS Plus partners with Budget Box for resale fundraising effort",
@@ -11862,6 +12152,16 @@
 "first_seen": "2026-12-05T00:16:41Z"
 },
 {
+"title": "Everything That Happens to Your Body When You Stop Ingesting THC",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUgwQzhsbFRjUU5hdUNWM1NQWWtvWGIxenRnRUpoMDB6Z1k0LVRoME51eXVEYkxNQTkzMXNKU2NJcTd2X2pXZ0xZaEJQVGFwZXF1MWVQVnNKeDdHNWY1aWpIUlJKSXQ5R1lULXNXWWQtaVRkZVQ3NFY1UWdjVWVuRDdOWkwzWWdBSm93UkZIZHNyQV9qbzd0aUV2S1c0aGM?oc=5",
+"outlet_id": "newsweek",
+"outlet": "Newsweek",
+"time": "2026-12-04T19:39:00Z",
+"summary": "Everything That Happens to Your Body When You Stop Ingesting THC Newsweek",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Prince Harry Loses Latest Bid For U.K. Taxpayer-Funded Security",
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQndNRlUxSmRMR2J6STJ0eXBacFhkQTBBT1BhTlFzZkM1MXVTb3UyWFctSWhQb3BtWXZMN0t4cmdUb3lTeHE5MWVBQVNXRlVDMllTX2NISFBiZWJPTU9KazJXd3NXTkVOWXJmZXVWdWVoSl90dGxvbS00eUtSQmIxb0ZVdWZRMUJGcjVMd2o2MFNBYTl1NEs4M2R1cEpPd9IBowFBVV95cUxQM1JNX0pBTlNuODhvN05leVRPdnNKT012TG80bWRmaXpmaWdZSFVCdGFIbE5adGFwSHVrNmczcXdMQ3ZJa1BkVGVHVDBYdkxIRDN1M09NdFd6ZU9NaUlDZlN4VGRPZ3BtaVZxc2lfMDJMaFp2dUZhWVRrNDd6eDhicTg0V2JJMUxGdnlyRHFJYTdLUEM3SWs2ai1CVjhIOS05d0Nv?oc=5",
 "outlet_id": "huffpost",
@@ -13940,6 +14240,16 @@
 "summary": "‘Hey, y’all, I’m still here.’ Miami-Dade Sheriff’s Office honors fallen sergeant Miami Herald",
 "via": "gnews-site",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "‘Hey, y’all, I’m still here.’ Miami-Dade Sheriff’s Office honors fallen sergeant",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTBETEhVdktoNUJ2Tm53TnhZeDdkdHBpZWlhbmtNZDRBZG1qRkFjVFhyWlFwUHFjMkYzMGNyalY5NmZfTlYzZUlGdFZGNEg4VjBEZ2tYOEhxSDNpOWk1c2hPT1ZCelB3RzFlQmxwM1JMN09sZXRpSVlhN1dWM2dGdnlwOVU1c2dL0gGIAUFVX3lxTE9DN1pfTk1kM0lTTFVmWC1zV1JwWnJvZ3NiYzRmdXZLbHk0bVRPRGl1MlJ0bElvc0dWaGNKVnpuazZOdW1kOEpsSmxsWE5aUXUxbmlTeWV6SGExam1tOU5nNTIwODl0SkxDc1c0NXpLNUp5ckc5eW5iSDNWSU1qNC1PTGtHWl9sMWI?oc=5",
+"outlet_id": "miamiherald",
+"outlet": "Miami Herald",
+"time": "2026-12-04T18:21:00Z",
+"summary": "‘Hey, y’all, I’m still here.’ Miami-Dade Sheriff’s Office honors fallen sergeant Miami Herald",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Lithonia ex-judge jailed in police data theft, illegal client solicitation case",
@@ -16910,6 +17220,16 @@
 "summary": "Will it be an awkward reunion between the Red Wings and Simon Edvinsson? Detroit Free Press",
 "via": "gnews-site",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenRmcXNmNmMxMVNuczdIbTQ5M0pOOE5FcjJ3a2J5VzY5QjRwclBnVlllSWxtTEhtSzUwVlBaN0NuZ3NpSDgyRm9qZnhvcWFjMmpVZWFXclFUM1FhOUQtdDZ6cVNMQmx3eDQ5OFBpZHpuNnJBanBVeDRrN1VVRHlpNTZHQi1mSEJOTFFUXw?oc=5",
+"outlet_id": "orlandosentinel",
+"outlet": "Orlando Sentinel",
+"time": "2026-12-04T16:10:44Z",
+"summary": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms Orlando Sentinel",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Former American Airlines executive takes over as Michigan’s athletic director",
@@ -21372,6 +21692,16 @@
 "first_seen": "2026-12-05T00:16:41Z"
 },
 {
+"title": "Most-sighted backyard birds in Pittsylvania County, Virginia during winter, spring",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjR4SHVtUHNOWGk4cXl5M1BOTzJxNElXTEo0VXh0YTRxeUF3c0pkbXI3UFlIQ0xkTVBCc3ZxbHkzTjVUcmpBSUJvcXYtdWNGTHZEMkVqOGQ1V1VKSkVUdVYyZk1SbnA5MjMwTUF6V3hCMlRnbjh4VktvSEhJMzJkVG1OdzNlbkpzMWZkZUc3LVJWaTNWTHloWHNadVNqZ2JOWEFoZ0YwRUVoamZjdXR4T3hwdGVPTmFuOEc1TUg5SVlaQ0E?oc=5",
+"outlet_id": "jaxtu",
+"outlet": "The Florida Times-Union",
+"time": "2026-12-04T11:22:52Z",
+"summary": "Most-sighted backyard birds in Pittsylvania County, Virginia during winter, spring The Florida Times-Union",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "U.S.-led force to enter Gaza in small step for Trump’s peace plan",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnkwbHBxZXdOczVzVVc3X3RodUh5dUFKb3VSNVBDcWJOeEFSWmdlY0F0LXZDckw1WFdXc0pYRHRoaDhCT1l5YXJ1QjNsb0pUQm42YmV6UjE2ckJ5TE9zS0ljSzJNcVFkNWFDQmVjbEJBSnlMdVZrQWNNVi1pTUFZN1BOS1ZWY2lOcE9zNjVTbjRmNTZmbGlLbWZ6UC1Ub0plNkdJ?oc=5",
 "outlet_id": "wapo",
@@ -21670,6 +22000,16 @@
 "summary": "Holiday lights 2026: Our top 10 displays in and around Chicago Chicago Tribune",
 "via": "gnews-site",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "Sam Weller: How a trip to a suburban Chicago department store conjures a bygone era",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVy1KUlctTzA1Ml83SUZmN3NTREJENEVobVZyTU1BUGxHUE5FTFdvdVJsajVIMjczYkd0R0hWemtLLWdjVTRkMkx4MERSSTExTHpNcjUxanpTeWJ0Skd5aDhDc0lvT1YtZy1uaXpLTmJYYWMtR1BNamNvQ1QycjlrSkNCMmw1Yi1CS0RwOENGbFBrUmFGdldVcGQ2QQ?oc=5",
+"outlet_id": "chicagotribune",
+"outlet": "Chicago Tribune",
+"time": "2026-12-04T11:00:23Z",
+"summary": "Sam Weller: How a trip to a suburban Chicago department store conjures a bygone era Chicago Tribune",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "These Easy And Foolproof Stocking Stuffers Are All $25 Or Less",
@@ -25610,6 +25950,16 @@
 "summary": "Renck: Sign Aaron Rodgers? Stop. But Broncos must end Bo Nix’s regression or exit early in postseason. The Denver Post",
 "via": "gnews-site",
 "first_seen": "2026-12-05T00:16:41Z"
+},
+{
+"title": "Agent: Aikman 'Gone After The Season’s Over. He’s Not Going To Be Returning To ESPN'",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1cFhvVEVDNXhvUGxLNk4wank3dV9wT0NKa05XaVhjeGNHN0xjSk5wd0s4LWhRSjVXSGthR3UyVl9vT3J4UkpBYWplY2hNbDNiLXNKZHdlUk9QSEFHY0ItNlRVUFMzRlRTM0o5Q1gwY2oyQWloNkV0bE1XcVdDQm_SAYQBQVVfeXFMTkFBeWZLREs5OWZtVzJUUldTdnlmc1VQYTFGZUg5YWNIUmtTVVdjSl9rWVFCQ001X2V0SkstaUh4MjFDYXBQNXBSOEUxanlQWkMzaUZaM20tSXN2UVA4UktYN0w3VmlfZzNpVE52UEhjLWVwZzU3TjJ6WVo0eWFsWkg1M215?oc=5",
+"outlet_id": "huffpost",
+"outlet": "HuffPost",
+"time": "2026-12-04T01:07:38Z",
+"summary": "Agent: Aikman 'Gone After The Season’s Over. He’s Not Going To Be Returning To ESPN' HuffPost",
+"via": "gnews-site",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "Nvidia director urged Huang to resign",
@@ -32362,6 +32712,16 @@
 "first_seen": "2026-12-05T00:16:41Z"
 },
 {
+"title": "‘Very discouraging’: Immigrants in Spain worry after election results",
+"url": "https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610",
+"outlet_id": "nbc",
+"outlet": "NBC News",
+"time": "2026-12-03T17:23:32Z",
+"summary": "The victory of the conservative People’s Party and its potential alliance with the far-right Vox party to run the government has sparked anxiety among some immigrants.",
+"via": "rss",
+"first_seen": "2026-12-05T03:15:00Z"
+},
+{
 "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaW85czliRDR4UFN1aFVaM0twUGo2V2Y2MzRLYWxRdUlqbVVQOENGc2xDQnRiVE0yeXM2N3YxSmFCbldzejFFMDlGZnZVMUpNM1BodGcxWHEtT0dxeUk3RW5zWVMyTDlpeW80VUNDYzhCLUVzZWN2T29uaVhCcTN2dDFBaDJMUnZKQmt2bjJpVjRUdw?oc=5",
 "outlet_id": "ap",
@@ -38760,6 +39120,16 @@
 "summary": "‘I can’t sleep at night’: Carroll commissioner presses state lawmakers on South Carroll growth Baltimore Sun",
 "via": "gnews-site",
 "first_seen": "2026-12-05T02:16:46Z"
+},
+{
+"title": "Nvidia faces new congressional push to curb China's access to AI chips",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWRpb0tnOTktd0RYZWM1ekluaERCeFdOUl9CRTh0STFGaFAtT2lIZ05BSVRMbVRaNklrNHRGSmpSYm1sT1RmTzl5dTNMMnVaalRCUUt5cE83MERycGY2YWY5aTY3bnFYNkZqcy0xdm95eEtONVZxQWNZTERabktZdkVKMHNqY0dNQXNRS0YwY2t2bVJmaVN1SWRYWmV6OURTb2NjLVJPVWNERWRTNV9zS3R6cw?oc=5",
+"outlet_id": "reuters",
+"outlet": "Reuters",
+"time": "2026-12-03T08:00:00Z",
+"summary": "Nvidia faces new congressional push to curb China's access to AI chips Reuters",
+"via": "gnews-search",
+"first_seen": "2026-12-05T03:15:00Z"
 },
 {
 "title": "New round of rain, snow hitting Northern California. Here are the details",

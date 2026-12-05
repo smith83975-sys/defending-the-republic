@@ -16,11 +16,11 @@
 "lm": "Mon, 27 Jan 2025 19:24:55 GMT"
 },
 "https://feeds.bloomberg.com/markets/news.rss": {
-"etag": "W/\"4098-uVvxK0t4c8DSgsUskXrvVmqu3TM\"",
+"etag": "W/\"4098-4ytAx3RsBljoVg7LN4A6ITk9KJk\"",
 "lm": null
 },
 "https://feeds.bloomberg.com/politics/news.rss": {
-"etag": "W/\"3fb1-ztVODyoXGqy4YTA3CoMTw6IvjfA\"",
+"etag": "W/\"3fb1-kCK1UH11gmDRPt/UvW83L2AcADU\"",
 "lm": null
 },
 "https://feeds.businessinsider.com/custom/all": {
@@ -271,6 +271,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -311,6 +315,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -344,6 +352,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Aapnews.com+bolton+former+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aapnews.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -507,6 +519,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Abusinessinsider.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -575,6 +591,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Acnn.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Acnn.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -616,6 +636,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Adailycaller.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -711,6 +735,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Afoxnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -763,6 +791,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ahuffpost.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -808,6 +840,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Alatimes.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -859,6 +895,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ams.now+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ams.now+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -892,6 +932,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Amsnbc.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -947,6 +991,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsmax.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -980,6 +1028,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anewsweek.com+california+trump+wayne+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1059,6 +1111,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anypost.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anypost.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1104,6 +1160,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anytimes.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1195,6 +1255,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Apolitico.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Apolitico.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1239,6 +1303,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Areuters.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Areuters.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1268,6 +1336,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Atheepochtimes.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1323,6 +1395,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Athehill.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Athehill.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1372,6 +1448,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Atime.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1431,6 +1511,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ausatoday.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1464,6 +1548,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1551,6 +1639,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Awashingtontimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1592,6 +1684,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awsj.com+execution+nidal+hood+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+former+bolton+months+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1728,8 +1824,8 @@
 "lm": null
 },
 "https://nypost.com/feed/": {
-"etag": "\"7fac92e2313c1dbf5706c012c3303926\"",
-"lm": "Sat, 05 Dec 2026 02:59:01 GMT"
+"etag": "\"ebbb8550ce17b28413e9837c348bf3ec\"",
+"lm": "Sat, 05 Dec 2026 03:11:50 GMT"
 },
 "https://reason.com/feed/": {
 "etag": "\"2ccc3b4dd2c95dd4c607b1ec2e9fb057\"",
@@ -1745,23 +1841,23 @@
 },
 "https://rss.politico.com/politics-news.xml": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 02:59:16 GMT"
+"lm": "Sat, 05 Dec 2026 03:14:17 GMT"
 },
 "https://rss.upi.com/news/top_news.rss": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 02:59:01 GMT"
+"lm": "Sat, 05 Dec 2026 03:13:27 GMT"
 },
 "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
 "etag": null,
 "lm": null
 },
 "https://thefederalist.com/feed/": {
-"etag": "W/\"9442cd4cab28eff9efaebd2ed62df4c7\"",
-"lm": "Sat, 05 Dec 2026 02:49:39 GMT"
+"etag": "W/\"56e6303b5f1dcf1ef6d7ddc8874c64ba\"",
+"lm": "Sat, 05 Dec 2026 03:00:27 GMT"
 },
 "https://thehill.com/news/feed/": {
-"etag": "\"0f90699fce8518aa34436e3d5e41f4da\"",
-"lm": "Sat, 05 Dec 2026 02:08:34 GMT"
+"etag": "\"d44fbc66e091d538a5a304cc7067c355\"",
+"lm": "Sat, 05 Dec 2026 02:57:44 GMT"
 },
 "https://theintercept.com/feed/?lang=en": {
 "etag": "\"97b236a7d43f60ee9e73dea81c4f3eb9\"",
@@ -1772,16 +1868,16 @@
 "lm": null
 },
 "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"bf103-SfZRivY1gActZ1HB09Kq317LiKA\"",
-"lm": "Sat, 05 Dec 2026 02:59:41 GMT"
+"etag": "W/\"bf404-UFzaraa/M72eS/pgxb2+Q/Ma74I\"",
+"lm": "Sat, 05 Dec 2026 03:12:00 GMT"
 },
 "https://www.breitbart.com/feed/": {
 "etag": null,
-"lm": "Sat, 5 Dec 2026 02:11:27 GMT"
+"lm": "Sat, 5 Dec 2026 03:04:23 GMT"
 },
 "https://www.cbsnews.com/latest/rss/main": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 02:58:01 GMT"
+"lm": "Sat, 05 Dec 2026 03:11:35 GMT"
 },
 "https://www.dailysignal.com/feed/": {
 "etag": "\"c6c460c3b6e50ef6ce49b9ac519897a7\"",
@@ -1800,8 +1896,8 @@
 "lm": null
 },
 "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"89f11-Ic0BBapELjYFLCZmsFHSpB3OSb4\"",
-"lm": "Sat, 05 Dec 2026 02:56:10 GMT"
+"etag": "W/\"8545a-nAxOtclgcBmB9Huk7G2zCTjDk5U\"",
+"lm": "Sat, 05 Dec 2026 03:12:59 GMT"
 },
 "https://www.latimes.com/world-nation/rss2.0.xml": {
 "etag": null,
@@ -1828,8 +1924,8 @@
 "lm": "Sat, 05 Dec 2026 02:41:36 GMT"
 },
 "https://www.pbs.org/newshour/feeds/rss/headlines": {
-"etag": "\"96263919934f45045cd3d0fe902dd922\"",
-"lm": "Sat, 05 Dec 2026 02:57:32 GMT"
+"etag": "\"1a1fac2e1f020cf8455385eea91085bc\"",
+"lm": "Sat, 05 Dec 2026 03:12:35 GMT"
 },
 "https://www.propublica.org/feeds/propublica/main": {
 "etag": "W/\"4c8ed9e9742df9ecd01810c39fd4a15e\"",
@@ -1840,20 +1936,20 @@
 "lm": "Thu, 03 Dec 2026 14:08:57 GMT"
 },
 "https://www.seattletimes.com/feed/": {
-"etag": "W/\"64a46bdabc8a71148a0fe10694f2cf50-gzip\"",
-"lm": "Sat, 05 Dec 2026 02:59:49 GMT"
+"etag": "W/\"3e8b8faf235e99953a10908fd62996e2-gzip\"",
+"lm": "Sat, 05 Dec 2026 03:13:38 GMT"
 },
 "https://www.semafor.com/rss.xml": {
 "etag": "\"0dcbfe28590f4b42a66ac66184e6b1ba\"",
 "lm": "Fri, 04 Dec 2026 22:53:23 GMT"
 },
 "https://www.startribune.com/rss/?sf=1&s=/": {
-"etag": "W/\"2785-9aCcIkDUUbZSG3gMAMvni6jUWXQ\"",
+"etag": "W/\"2785-eNqZ7MD+dLI6bQi1dT2TKafRaGI\"",
 "lm": null
 },
 "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"41694-IH4bXTNQMRimOd+iDjPCP78EZ90\"",
-"lm": "Sat, 05 Dec 2026 02:56:40 GMT"
+"etag": "W/\"41694-oEm41FNjngh6B/o1eS2FJ928Puo\"",
+"lm": "Sat, 05 Dec 2026 03:14:30 GMT"
 },
 "https://www.theatlantic.com/feed/all/": {
 "etag": null,
