@@ -238,12 +238,12 @@
    ],
    "social": [
     {
-     "value": "http://www.facebook.com/LouisianaStatePolice",
+     "value": "https://www.facebook.com/LouisianaStatePolice",
      "source_url": "https://lsp.org/",
      "checked": "2026-12-04"
     },
     {
-     "value": "http://www.twitter.com/LAStatePolice",
+     "value": "https://www.twitter.com/LAStatePolice",
      "source_url": "https://lsp.org/",
      "checked": "2026-12-04"
     },
@@ -755,12 +755,12 @@
    ],
    "social": [
     {
-     "value": "http://twitter.com/AGLizMurrill",
+     "value": "https://twitter.com/AGLizMurrill",
      "source_url": "https://www.ag.state.la.us/Contact",
      "checked": "2026-12-04"
     },
     {
-     "value": "http://www.facebook.com/AGLizMurrill",
+     "value": "https://www.facebook.com/AGLizMurrill",
      "source_url": "https://www.ag.state.la.us/Contact",
      "checked": "2026-12-04"
     }

@@ -59,7 +59,7 @@ const tally = { get() { try { return JSON.parse(localStorage.getItem("dtr_tally"
   add(kind) { const t = this.get(); t[kind] = (t[kind] || 0) + 1; t.total = (t.total || 0) + 1; localStorage.setItem("dtr_tally", JSON.stringify(t)); renderTally(); } };
 const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 function check(item) { const k = "dtr_check_" + today(); let c = {}; try { c = JSON.parse(localStorage.getItem(k) || "{}"); } catch {} c[item] = true; localStorage.setItem(k, JSON.stringify(c)); renderChecklist(); }
-function mailto(to, subject, body) { return `mailto:${to ? enc(to) : ""}?subject=${enc(subject)}&body=${enc(body)}`; }
+function mailto(to, subject, body) { return `mailto:${to ? String(to).replace(/[^A-Za-z0-9._%+@,-]/g, "") : ""}?subject=${enc(subject)}&body=${enc(body)}`; }
 function shareText(it) {
   if (it.kind === "match") {
     const g = it.goal_ids.map(id => S.goalById[id]).filter(Boolean)[0]; const a = it.area_ids.map(id => S.areaById[id]).filter(Boolean)[0];

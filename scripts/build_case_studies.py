@@ -51,7 +51,7 @@ case = dict(
    dict(label="Mediaite: Conservatives call out media silence (Sept. 7, 2025)", url="https://www.mediaite.com/media/conservatives-call-out-media-silence-on-murder-of-ukrainian-refugee-amid-release-of-horrifying-video/"),
    dict(label="The Hill, Robby's Radar (opinion)", url="https://thehill.com/opinion/robbys-radar/5494025-iryna-zarutska-stabbing-charlotte/", note="The site blocks automated fetches, so we could not read it to confirm the text."),
    dict(label="UnHerd: Why is the media silent about Iryna Zarutska's murder? (Sept. 8, 2025)", url="https://unherd.com/newsroom/why-is-the-media-silent-about-iryna-zarutskas-murder/", note="The piece misnames the suspect 'Decarlos Williams', age 35. DOJ gives Decarlos Dejuan Brown Jr., 34."),
-   dict(label="Straight Arrow News: video sparks debate on media coverage (archived; SAN shut down Nov. 2026)", url="http://web.archive.org/web/20260719211011/https://san.com/cc/video-of-a-ukrainian-refugees-charlotte-killing-sparks-debate-on-media-coverage/"),
+   dict(label="Straight Arrow News: video sparks debate on media coverage (archived; SAN shut down Nov. 2026)", url="https://web.archive.org/web/20260719211011/https://san.com/cc/video-of-a-ukrainian-refugees-charlotte-killing-sparks-debate-on-media-coverage/"),
   ],
   x_post=dict(url="https://x.com/DeepLeaksHQ/status/2128979577619775778", author="Deep Leaks (@DeepLeaksHQ)", date="2026-12-04",
               text="We'll never forget you, Iryna! 🕊", warning="Graphic content: the clip is from the attack footage. Tap to load the post from X. Nothing loads or plays until you tap."),
