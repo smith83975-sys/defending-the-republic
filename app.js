@@ -33,7 +33,7 @@ async function load(first) {
   const jr = await J0("jfk_research.json", null);
   S.jfkMeta = jr; S.jfkR = (jr?.items || []).filter(e => e.id && e.title && e.summary && ["DOCUMENTED", "REPORTED", "UNPROVEN"].includes(e.status) && e.sources?.length)
     .map(e => ({ ...e, counter: [], clauses: [], goals: [], cost: "", note: "", country: "United States", track: "intel", block: "jfk-research", research: true }));
-  S.own = await J0("ownership.json", null); S.ownByOutlet = S.own ? Object.fromEntries(S.own.outlets.map(o => [o.outlet_id, o])) : {};
+  S.ctl = await J0("ownership_controllers.json", { owners: {}, outlets: {}, legend: {} }); S.own = await J0("ownership.json", null); S.ownByOutlet = S.own ? Object.fromEntries(S.own.outlets.map(o => [o.outlet_id, o])) : {};
   S.goals = g.goals; S.goalById = Object.fromEntries(S.goals.map(x => [x.id, x]));
   S.matches = m.items; S.meta = m.meta;
   S.outlets = c.outlets; S.outletById = Object.fromEntries(S.outlets.map(o => [o.id, o]));
@@ -76,7 +76,7 @@ function shareText(it) {
   if (it.kind === "data") return `${it.area} front: ${it.stat} (${it.source})`;
   return it.title || "";
 }
-function shareLinks(it, full) { return share1(it) + mediaBar(it); }
+function shareLinks(it, full) { return share1(it) + ownLine(it) + mediaBar(it); }
 function donateBtn(big) {
   if (CFG.DONATE_URL) return `<a class="btn btn-donate ${big ? "btn-big" : ""}" href="${esc(CFG.DONATE_URL)}" ${NEWTAB} data-act="donate" data-toast="Opening secure checkout…">Donate</a>`;
   return `<a class="btn btn-donate soon ${big ? "btn-big" : ""}" href="#enlist" title="Donation link not configured yet">Donate</a>`;
@@ -359,9 +359,9 @@ const POP = {
     const w = S.own?.owners[id]; if (!w) return { title: "Owner not found", html: "" };
     const it = { kind: "owner", title: "Who owns: " + w.name, route: "owner/" + id };
     const outs = w.outlets.map(o => S.ownByOutlet[o]?.outlet || o);
-    return { title: w.name, html: `<p class="kicker">Masters of the Press · ${esc(w.type)} · HQ ${esc(w.hq)}${w.ticker ? " · " + esc(w.ticker) : ""}</p>
+    return { title: w.name, html: `<p class="kicker">Who Owns the Media · ${esc(w.type)} · HQ ${esc(w.hq)}${w.ticker ? " · " + esc(w.ticker) : ""}</p>
       ${outs.length ? `<p><b>Tracked outlets it owns (${outs.length}):</b> ${outs.map(esc).join(", ")}</p>` : `<p><b>Platform or station group</b> (not a tracked outlet, but it carries news to millions of Americans).</p>`}
-      <div class="cld"><h3>Who controls it</h3><p>${esc(w.control)}</p></div>
+      <div class="cld"><h3>Who controls it</h3>${(() => { const x = ctlOf((w.outlets || [])[0]) || null; const c = S.ctl?.owners?.[id] || {}; const lab = c.label || ""; return `<p>${esc(c.controller || w.control)} ${lab ? statusTag(lab) : ""}</p>${c.basis ? `<p class="src">${esc(c.basis)}</p>` : `<p>${esc(w.control)}</p>`}${(c.holders || []).length ? `<h4>Largest holders (proxy)</h4><ul class="mini">${c.holders.map(h => `<li>${esc(h.name)}: <b>${esc(h.pct)}</b> <a href="${esc(h.src)}" ${NEWTAB}>[filing]</a></li>`).join("")}</ul>` : ""}${(c.extra || []).length ? `<p class="src">${c.extra.map(s => `<a href="${esc(s.url)}" ${NEWTAB}>${esc(s.title)}</a>`).join(" · ")}</p>` : ""}`; })()}</div>
       ${w.people.length ? `<h3>Controlling people</h3><ul class="plist">${w.people.map(p => `<li class="pl">${face(p.name, 48)}<div><b>${esc(p.name)}</b>: ${esc(p.note)}<br>${faceCredit(p.name)}</div></li>`).join("")}</ul><p class="src">Private individuals: no personal contact details are listed. Use the company channel below.</p>` : ""}
       ${(() => { const cc = S.cc?.cards?.["co-" + id]; return cc ? `<h3>Company contact (official filing)</h3>${contactRow(cc, w.name + ": corporate headquarters")}` : ""; })()}
       ${w.foreign.length ? `<div class="leads"><h3>⚑ Foreign ties (documented)</h3><ul>${w.foreign.map(f => `<li><b>${esc(f.flag)}:</b> ${esc(f.text)} <a href="${esc(f.url)}" ${NEWTAB}>[source]</a></li>`).join("")}</ul><p class="src">${esc(S.own.method.split(". ").slice(-1)[0])}</p></div>` : ""}
@@ -407,7 +407,7 @@ const POP = {
       ${h.leads?.length ? `<h3>Leads on X (not proof)</h3><ul>${h.leads.map(s => `<li>[lead] <a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a> <span class="meta">A post that points to the record. It is not evidence.</span></li>`).join("")}</ul>` : ""}
       ${h.counter?.length ? `<h3>The other side / dispute</h3><ul>${h.counter.map(s => `<li><a href="${esc(s.url)}" ${NEWTAB}>${esc(s.label)}</a></li>`).join("")}</ul>` : ""}
       ${intel ? peopleBlock(peopleIn(h.title + " " + h.summary), true) : ""}
-      ${intel ? `<p class="src">${esc(S.intel.statement)} See also <a href="#ownership">Masters of the Press</a>.</p>` : ""}
+      ${intel ? `<p class="src">${esc(S.intel.statement)} See also <a href="#ownership">Who Owns the Media</a>.</p>` : ""}
       ${clauseBlock(h.clauses, 3).replace("Constitutional Line of Defense", "The American parallel: the clause that stands in the way")}
       ${intel ? "" : `<h3>Related Stated Objectives</h3>`}<div>${h.goals.map(gid => S.goalById[gid]).filter(Boolean).map(g => `<button class="tag party-${g.party}" data-open="goal/${g.id}">${g.party}: ${esc(g.title)}</button>`).join("") || "<span class='meta'>None mapped.</span>"}</div>
       ${actBar(it, { clauses: h.clauses })}` };
@@ -631,7 +631,7 @@ function intelSection() {
   const proven = I.events.filter(e => e.proven && e.id !== I.latest);
   const unp = I.events.filter(e => e.status === "UNPROVEN" && e.block === "jfk");
   return sec("intel-press", "Intelligence & the Press", "Know the record: intelligence agencies and the American press",
-    `${esc(I.statement)} Every entry is labeled: ${Object.entries(I.legend).map(([k, v]) => `${statusTag(k)} ${esc(v)}`).join(" · ")}. Defended by the <button class="linklike" data-open="clause/am1-speech">First Amendment (freedom of the press)</button>. See also <a href="#ownership">Masters of the Press</a>.`,
+    `${esc(I.statement)} Every entry is labeled: ${Object.entries(I.legend).map(([k, v]) => `${statusTag(k)} ${esc(v)}`).join(" · ")}. Defended by the <button class="linklike" data-open="clause/am1-speech">First Amendment (freedom of the press)</button>. See also <a href="#ownership">Who Owns the Media</a>.`,
     `<h3>The record, 1950 to 1996</h3><ol class="timeline">${press.map(li).join("")}</ol>
      ${L ? `<div class="latest"><span class="latest-tag">LATEST · ${esc(L.years)}</span> ${statusTag(L.status)}<h3><button class="linklike" data-open="history/${esc(L.id)}">${esc(L.title.replace("LATEST: ", ""))}</button></h3><p>${esc(L.summary)}</p><p><button class="btn btn-red" data-open="history/${esc(L.id)}">ACT NOW: Back the report and full release →</button> <a class="btn btn-navy" href="${HOUSE}" ${NEWTAB} data-act="reps" data-check="reps">Contact your Rep</a> <a class="btn btn-navy" href="${SENATE}" ${NEWTAB} data-act="reps" data-check="reps">Contact your Senators</a></p>${truthSeal(L.sources.length)}</div>` : ""}
      <h3>The Kennedy assassination: what the investigations found</h3><ol class="timeline">${jfk.map(li).join("")}</ol>
@@ -664,10 +664,48 @@ function caseCard2() {
     <p class="src">Photo: family-provided, as published by ABC News (credit linked under the portrait). No hospital or attack images are used. The suspects are minors and are not named or pictured. Suspects' race: not reported by police, the DA or the outlets checked.</p>
     <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
 }
+
+/* ---------- Who Owns the Media: controller layer (data/ownership_controllers.json over ownership.json) ---------- */
+function ctlOf(outletId) {
+  const row = S.ownByOutlet?.[outletId]; if (!row) return null; const O = S.own.owners[row.owner_id] || {}; const C = S.ctl || { owners: {}, outlets: {} };
+  const c = C.outlets[outletId] || C.owners[row.owner_id] || {};
+  const controller = c.controller || row.controller || ""; const label = c.label || (controller ? "REPORTED" : "UNPROVEN");
+  const src = []; const add = (s) => { if (s?.url && !src.some(x => x.url === s.url)) src.push(s); };
+  (c.sources || []).forEach(add); (c.extra || []).forEach(add); (O.sources || []).forEach(add);
+  const names = (c.people && c.people.length) ? c.people : (O.people || []).map(p => p.name);
+  const short = !controller ? "not published" : /^Widely held/.test(controller) ? "widely held" : /^No (single )?owner/.test(controller) ? "nonprofit, no owner" : controller.split(/ \(| through|, through|; | took | after /)[0];
+  return { id: outletId, outlet: row.outlet, parent: row.parent, owner_id: row.owner_id, owner: O.name || row.owner, controller, short, label, basis: c.basis || O.control || "", holders: c.holders || [], people: names.slice(0, 3), people_note: c.people_note || "", src };
+}
+function ownLine(it) {
+  if (!S.own) return ""; let cov = [], ign = [];
+  if (it.kind === "blackout") { cov = (it.covered || []).map(c => c.outlet_id); ign = (it.not_found || []).filter(n => n.status === "not found").map(n => n.outlet_id); }
+  else if (it.kind === "case") { const c = it.c || S.caseById[(it.route || "").split("/")[1]]; (c?.timeline || []).forEach(r => { if (!r.outlet_id) return; (r.days_after != null && r.days_after < 14 ? cov : ign).push(r.outlet_id); }); }
+  else return "";
+  const fmt = (ids) => { const u = [...new Set(ids)].map(ctlOf).filter(Boolean); if (!u.length) return "none found"; const shown = u.slice(0, 4).map(x => `<button class="linklike" data-open="owner/${esc(x.owner_id)}">${esc(x.outlet)}</button> <span class="ol-o">(owned by ${esc(x.owner.replace(/ \(.*$/, ""))}, controlled by ${esc(x.short)})</span>`).join("; "); return shown + (u.length > 4 ? ` <a href="#ownership">+${u.length - 4} more</a>` : ""); };
+  if (!cov.length && !ign.length) return "";
+  return `<p class="own-line"><b>Outlets covering this:</b> ${fmt(cov)}. <b>${it.kind === "case" ? "Waited 14+ days or not found" : "Not found in"}:</b> ${fmt(ign)}. <a href="#ownership">Who owns the media</a></p>`;
+}
+const OWN_FRONT = ["abc", "cbs", "nbc", "fox", "cnn", "msnow", "cnbc", "pbs", "npr", "nyt", "wapo", "wsj", "ap", "reuters", "usatoday", "latimes", "politico"];
+function ownCard(id) {
+  const x = ctlOf(id); if (!x) return "";
+  const pf = x.people.find(n => photoOf(n)) || x.people[0] || ""; const srcs = x.src.slice(0, 3);
+  return `<article class="oc"><div class="oc-h">${pf ? face(pf, 44) : ""}<div><b>${esc(x.outlet)}</b><div class="oc-p">Parent: ${esc(x.parent)}${x.owner && x.owner.replace(/ \(.*$/, "") !== x.parent ? " → " + esc(x.owner.replace(/ \(.*$/, "")) : ""}</div></div></div>
+    <p class="oc-c"><b>Controlled by:</b> ${esc(x.controller || "Not published")} ${statusTag(x.label)}</p>
+    ${x.holders.length ? `<p class="oc-k"><b>Largest holders:</b> ${x.holders.slice(0, 3).map(h => `${esc(h.name)} ${esc(h.pct)}`).join(", ")}</p>` : ""}
+    ${x.people.length ? `<p class="oc-k"><b>Key people:</b> ${x.people.map(esc).join(", ")}${x.people_note ? ` <span class="src">(${esc(x.people_note)})</span>` : ""}</p>` : ""}
+    <p class="oc-s">${srcs.map((s, i) => `<a href="${esc(s.url)}" ${NEWTAB} title="${esc(s.title)}">[${i + 1}] ${esc(trimTo(s.title, 44))}</a>`).join(" ")} <button class="linklike" data-open="owner/${esc(x.owner_id)}">Details</button></p></article>`;
+}
+function ownFront() {
+  if (!S.own) return ""; const n = S.own.outlets.length;
+  return `<section class="sec own-front" id="own-front"><div class="kicker">Follow the ownership</div><h2 class="sec-h">Who Owns the Media</h2>
+    <p class="intro">The parent company, controlling family or person, and key people behind the major outlets. Each line carries a label and a source: ${statusTag("DOCUMENTED")} primary filing or company page, ${statusTag("REPORTED")} credible press only, ${statusTag("UNPROVEN")} not published, so we do not guess. This describes ownership, never intent.</p>
+    <div class="oc-grid">${OWN_FRONT.map(ownCard).join("")}</div>
+    <p><a class="btn btn-red btn-big" href="#ownership">See all ${n} outlets →</a></p></section>`;
+}
 function ownHero() {
   const O = S.own; if (!O) return ""; const st = O.stats;
   const big = st.controllers.slice(0, 3);
-  return `<section class="sec own-hero" id="own-hero"><div class="kicker">Masters of the Press</div><h2 class="sec-h">Follow the money behind the headlines</h2>
+  return `<section class="sec own-hero" id="own-hero"><div class="kicker">Who Owns the Media</div><h2 class="sec-h">Follow the money behind the headlines</h2>
     <div class="stats">
       <div class="stat"><b>${st.tv_news_networks.parents.length}</b><span>companies own all ${st.tv_news_networks.networks.length} national TV news networks we track</span></div>
       <div class="stat"><b>${st.top8_share}</b><span>of ${st.tracked_outlets} tracked outlets belong to just 8 owners</span></div>
@@ -680,9 +718,9 @@ function ownHero() {
 }
 function ownSection() {
   const O = S.own; if (!O) return "";
-  const rows = O.outlets.slice().sort((a, b) => (a.controller || a.owner).localeCompare(b.controller || b.owner)).map(o => `<tr data-own="${esc((o.outlet + " " + o.parent + " " + o.owner + " " + (o.controller || "")).toLowerCase())}"><td><b>${esc(o.outlet)}</b></td><td>${esc(o.parent)}</td><td><button class="linklike" data-open="owner/${esc(o.owner_id)}">${esc(o.owner)}</button>${o.controller && o.controller !== o.owner ? `<br><span class="src">Control: ${esc(o.controller)}</span>` : ""}</td><td>${o.foreign ? '<b class="red">⚑ documented</b>' : "—"}</td></tr>`).join("");
+  const rows = O.outlets.map(o => ({ ...o, _c: ctlOf(o.outlet_id) })).sort((a, b) => (a._c.short || a.owner).localeCompare(b._c.short || b.owner)).map(o => `<tr data-own="${esc((o.outlet + " " + o.parent + " " + o.owner + " " + (o._c.controller || "")).toLowerCase())}"><td><b>${esc(o.outlet)}</b></td><td>${esc(o.parent)}</td><td><button class="linklike" data-open="owner/${esc(o.owner_id)}">${esc(o.owner)}</button><br><span class="src">Controlled by: ${esc(o._c.controller || "Not published")}</span> ${statusTag(o._c.label)}${o._c.src[0] ? ` <a href="${esc(o._c.src[0].url)}" ${NEWTAB}>[source]</a>` : ""}</td><td>${o.foreign ? '<b class="red">⚑ documented</b>' : "—"}</td></tr>`).join("");
   const plats = Object.values(O.owners).filter(w => w.platform);
-  return sec("ownership", "Masters of the Press", "Know who owns the outlet before you trust the outlet",
+  return sec("ownership", "Who Owns the Media", "Know who owns the outlet before you trust the outlet",
     `Every outlet we track, traced to its parent company and the people or funds that control it. Each claim links its source (SEC filings, FCC rulings, company releases, major-outlet reporting). ${esc(O.method)} Last rebuilt ${esc(fmtET(O.last_updated))}.`,
     `<h3>The roll-up: who really controls several outlets at once</h3><ul class="mini">${O.stats.controllers.filter(c => c.outlets.length > 1).map(c => `<li><b>${esc(c.controller)}</b>: ${c.outlets.map(o => esc(S.ownByOutlet[o].outlet)).join(", ")}</li>`).join("")}</ul>
      <h3>Platforms and station groups that carry the news</h3><div class="hchips">${plats.map(w => `<button class="hchip" data-open="owner/${esc(w.id)}"><b>${esc(w.name)}</b><span>${w.foreign.length ? "⚑ foreign stake documented" : esc(w.type)}</span></button>`).join("")}</div>
@@ -695,7 +733,7 @@ function renderAll() {
   const wk = (p) => S.matches.filter(m => new Date(m.time) >= Date.now() - 7 * DAY && m.goal_ids.some(id => S.goalById[id]?.party === p)).length;
   const D = S.demo; const bo = S.bo;
   const html = [
-    caseHero(), caseCard2(),
+    caseHero(), ownFront(), caseCard2(),
     `<section class="hero" id="war-room"><div class="kicker">The Arena of Truth</div><h1>What we do here echoes in history. Stand and be counted, citizen.</h1>
       <p>We track the stated objectives of the <b>Chinese Communist Party</b> and the <b>Communist Party USA</b> in their own words. We match them every 15 minutes against what America's newsrooms publish, and measure them against the <b>U.S. Constitution</b>. Then you take your stand. <b>Strength and Honor. Truth and Liberty.</b></p>
       <blockquote class="verse">“And ye shall know the truth, and the truth shall make you free.” <cite>— John 8:32 (KJV)</cite></blockquote>
@@ -1047,5 +1085,5 @@ setInterval(() => {
   if ($("#modal").hidden) load(false).catch(() => {});
   else J0("matches.json", null).then(m => { if (m?.meta) { S.meta = m.meta; updateClock(); } });
 }, CFG.REFRESH_MS || 60000);
-window.__PT = { S, accKey, emailBatches, mailParts, mediaList, accusedPanel }; /* read-only test hook */
+window.__PT = { ctlOf, ownLine, S, accKey, emailBatches, mailParts, mediaList, accusedPanel }; /* read-only test hook */
 })();

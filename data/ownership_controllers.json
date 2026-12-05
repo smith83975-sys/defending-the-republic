@@ -1,0 +1,654 @@
+{
+ "checked": "2026-12-04",
+ "legend": {
+  "DOCUMENTED": "From a primary source: an SEC filing, company release or company page.",
+  "REPORTED": "From credible press or a company page only; no filing lists the holding.",
+  "UNPROVEN": "Ownership is not published in any source we could open. We do not guess."
+ },
+ "owners": {
+  "ap": {
+   "controller": "No single owner: a member cooperative owned by its U.S. newspaper and broadcast members",
+   "label": "DOCUMENTED",
+   "basis": "AP describes itself as an independent, not-for-profit news cooperative.",
+   "sources": [
+    {
+     "title": "AP: about",
+     "url": "https://www.ap.org/about/"
+    }
+   ],
+   "people": [],
+   "extra": []
+  },
+  "thomson": {
+   "controller": "The Thomson family, through The Woodbridge Company (majority shareholder)",
+   "label": "DOCUMENTED",
+   "basis": "Thomson Reuters' company history and SEC filings name The Woodbridge Company as the controlling shareholder; Woodbridge is the Thomson family holding company.",
+   "people": [
+    "David Thomson"
+   ],
+   "extra": []
+  },
+  "disney": {
+   "controller": "Widely held: no controlling shareholder or family",
+   "label": "DOCUMENTED",
+   "basis": "One class of common stock. Holders above 5% in the Jan. 2026 proxy are listed.",
+   "holders": [
+    {
+     "name": "The Vanguard Group",
+     "pct": "8.5%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm"
+    },
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "6.9%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm"
+    }
+   ],
+   "extra": [
+    {
+     "title": "Disney 2026 proxy statement (DEF 14A, filed Jan. 22, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm"
+    }
+   ],
+   "people": [
+    "Robert A. Iger",
+    "James P. Gorman"
+   ],
+   "people_note": "Chief Executive Officer and Chairman, as named in the Jan. 22, 2026 proxy."
+  },
+  "pubmedia": {
+   "controller": "No owner: independent nonprofit organizations",
+   "label": "DOCUMENTED",
+   "basis": "NPR and PBS each describe themselves as private, nonprofit organizations on their About pages.",
+   "people": [],
+   "extra": []
+  },
+  "newsmaxinc": {
+   "controller": "Christopher Ruddy (founder, chairman and CEO); the company calls itself a 'controlled company' under NYSE rules",
+   "label": "REPORTED",
+   "basis": "The 2026 proxy states Newsmax is a 'controlled company' and that Class A shares carry 10 votes (Class B, 1 vote). Mr. Ruddy's controlling position is the company's earlier-sourced description; check the proxy's ownership table for current percentages.",
+   "extra": [
+    {
+     "title": "Newsmax 2026 proxy statement (DEF 14A, filed Mar. 27, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000033/nmax-20260327.htm"
+    }
+   ],
+   "people": [
+    "Christopher Ruddy"
+   ]
+  },
+  "nytco": {
+   "controller": "The Ochs-Sulzberger family trust (94.6% of Class B stock, which elects most of the board)",
+   "label": "DOCUMENTED",
+   "basis": "Proxy: Class A holders elect 30% of the board and Class B holders elect the rest. The Ochs-Sulzberger Trust holds 738,810 Class B shares (94.6%).",
+   "holders": [
+    {
+     "name": "The Vanguard Group",
+     "pct": "9.8%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/71691/000007169126000016/nyt-20260313.htm"
+    },
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "8.8%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/71691/000007169126000016/nyt-20260313.htm"
+    },
+    {
+     "name": "T. Rowe Price Investment Management",
+     "pct": "6.4%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/71691/000007169126000016/nyt-20260313.htm"
+    }
+   ],
+   "extra": [
+    {
+     "title": "NYT Co. 2026 proxy statement (DEF 14A, filed Mar. 13, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/71691/000007169126000016/nyt-20260313.htm"
+    }
+   ],
+   "people": [
+    "A.G. Sulzberger",
+    "Meredith Kopit Levien"
+   ],
+   "people_note": "Chairman and chief executive, as named in the 2026 proxy."
+  },
+  "nash": {
+   "controller": "Jeff Bezos (sole owner of Nash Holdings)",
+   "label": "REPORTED",
+   "basis": "The Post reported that Mr. Bezos bought the paper personally in 2013; Nash Holdings is the vehicle he owns. Private company: no filing lists holdings.",
+   "people": [
+    "Jeff Bezos"
+   ],
+   "extra": []
+  },
+  "usatodayco": {
+   "controller": "Widely held: no controlling shareholder (largest holders listed)",
+   "label": "DOCUMENTED",
+   "basis": "Holders above 5% in the 2026 proxy.",
+   "holders": [
+    {
+     "name": "Two Seas Capital LP et al.",
+     "pct": "9.7%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    },
+    {
+     "name": "Apollo Management Holdings GP et al.",
+     "pct": "8.3%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    },
+    {
+     "name": "Alta Fundamental Advisers LLC",
+     "pct": "7.6%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    },
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "7.3%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    },
+    {
+     "name": "The Vanguard Group",
+     "pct": "5.8%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    },
+    {
+     "name": "Miller Value Partners / W.H. Miller III Living Trust",
+     "pct": "5.2%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    }
+   ],
+   "extra": [
+    {
+     "title": "USA TODAY Co. 2026 proxy statement (DEF 14A, filed Apr. 17, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm"
+    }
+   ],
+   "people": [
+    "Michael E. Reed"
+   ],
+   "people_note": "Chair and CEO, as named in the 2026 proxy."
+  },
+  "soonshiong": {
+   "controller": "Patrick Soon-Shiong (owner, through Nant Capital)",
+   "label": "REPORTED",
+   "basis": "The Los Angeles Times' own 2018 release says he completed the purchase. Private: no filing lists current holdings.",
+   "people": [
+    "Patrick Soon-Shiong"
+   ],
+   "extra": []
+  },
+  "axelspringer": {
+   "controller": "Springer family and CEO Mathias Döpfner (after the 2025 split)",
+   "label": "DOCUMENTED",
+   "basis": "Axel Springer's April 2025 release on its new corporate structure.",
+   "people": [
+    "Friede Springer",
+    "Mathias Döpfner"
+   ],
+   "extra": []
+  },
+  "cox": {
+   "controller": "The Cox family (Cox Enterprises is privately held)",
+   "label": "DOCUMENTED",
+   "basis": "Cox Enterprises' own release on the Axios purchase; The Washington Post reported the 2022 stake at about 70%.",
+   "people": [
+    "Alex Taylor"
+   ],
+   "extra": []
+  },
+  "nexstar": {
+   "controller": "Widely held: no controlling shareholder (largest holders listed)",
+   "label": "DOCUMENTED",
+   "basis": "Holders above 5% in the 2026 proxy.",
+   "holders": [
+    {
+     "name": "The Vanguard Group",
+     "pct": "11.0%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1142417/000114241726000016/nxst-20260430.htm"
+    },
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "10.5%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1142417/000114241726000016/nxst-20260430.htm"
+    },
+    {
+     "name": "Perry A. Sook (chairman and CEO)",
+     "pct": "6.1%",
+     "cls": "common",
+     "src": "https://www.sec.gov/Archives/edgar/data/1142417/000114241726000016/nxst-20260430.htm"
+    }
+   ],
+   "extra": [
+    {
+     "title": "Nexstar 2026 proxy statement (DEF 14A, filed Apr. 30, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/1142417/000114241726000016/nxst-20260430.htm"
+    }
+   ],
+   "people": [
+    "Perry Sook"
+   ]
+  },
+  "bloomberglp": {
+   "controller": "Michael R. Bloomberg (majority owner)",
+   "label": "REPORTED",
+   "basis": "Bloomberg L.P. says it is majority owned by its founder. Private: no filing lists holdings.",
+   "people": [
+    "Michael R. Bloomberg"
+   ],
+   "extra": []
+  },
+  "iwm": {
+   "controller": "Integrated Whale Media Investments, an investor group (majority since 2014)",
+   "label": "REPORTED",
+   "basis": "Reported by The Washington Post in coverage of the failed 2023 sale; individual investors are not named in the sources we read.",
+   "people": [
+    "Steve Forbes"
+   ],
+   "people_note": "Editor-in-chief; not the controlling owner.",
+   "extra": []
+  },
+  "hearst": {
+   "controller": "The Hearst family trust (Hearst Communications is private)",
+   "label": "DOCUMENTED",
+   "basis": "Hearst's own About page.",
+   "people": [],
+   "extra": []
+  },
+  "alden": {
+   "controller": "Alden Global Capital (hedge fund)",
+   "label": "REPORTED",
+   "basis": "Reported by AP and others; private fund, no filing lists holdings.",
+   "people": [
+    "Randall Smith",
+    "Heath Freeman"
+   ],
+   "extra": []
+  },
+  "chatham": {
+   "controller": "Chatham Asset Management (hedge fund) took over McClatchy in 2020",
+   "label": "DOCUMENTED",
+   "basis": "McClatchy's own release on the acquisition.",
+   "people": [
+    "Anthony Melchiorre"
+   ],
+   "extra": []
+  },
+  "smithdd": {
+   "controller": "David D. Smith (executive chairman of Sinclair), personally",
+   "label": "REPORTED",
+   "basis": "Reported by AP when he bought the paper in 2024.",
+   "people": [
+    "David D. Smith"
+   ],
+   "extra": []
+  },
+  "henry": {
+   "controller": "John W. Henry and Linda Pizzuti Henry",
+   "label": "DOCUMENTED",
+   "basis": "The New York Times Co. release announcing the 2013 sale to John Henry; the Henrys remain the owners per the Globe.",
+   "people": [
+    "John W. Henry",
+    "Linda Pizzuti Henry"
+   ],
+   "extra": []
+  },
+  "lenfest": {
+   "controller": "No owner: a nonprofit (the Lenfest Institute) owns the paper",
+   "label": "DOCUMENTED",
+   "basis": "Lenfest Institute About page.",
+   "people": [],
+   "extra": []
+  },
+  "blethen": {
+   "controller": "The Blethen family (family-owned since 1896)",
+   "label": "DOCUMENTED",
+   "basis": "Seattle Times masthead and About pages.",
+   "people": [
+    "Frank Blethen"
+   ],
+   "extra": []
+  },
+  "taylor": {
+   "controller": "Glen Taylor (owner since 2014)",
+   "label": "REPORTED",
+   "basis": "CBS Minnesota report on the sale.",
+   "people": [
+    "Glen Taylor"
+   ],
+   "extra": []
+  },
+  "poynter": {
+   "controller": "No owner: The Poynter Institute (nonprofit) owns the paper",
+   "label": "DOCUMENTED",
+   "basis": "Poynter About page.",
+   "people": [],
+   "extra": []
+  },
+  "nwc": {
+   "controller": "Operations Holdings and News World Communications (private companies)",
+   "label": "REPORTED",
+   "basis": "Founded in 1976 by Sun Myung Moon of the Unification Church; ownership has changed since, and the current holders are not published in a source we could open. Cited as corporate history only.",
+   "people": [],
+   "extra": []
+  },
+  "buzzfeed": {
+   "controller": "Jonah Peretti (holds the super-voting Class B shares)",
+   "label": "DOCUMENTED",
+   "basis": "BuzzFeed's SEC proxy filings.",
+   "people": [
+    "Jonah Peretti"
+   ],
+   "extra": []
+  },
+  "anschutz": {
+   "controller": "Philip Anschutz (Clarity Media Group)",
+   "label": "REPORTED",
+   "basis": "The outlet's About page names Clarity Media; Mr. Anschutz's ownership is widely reported. Private company.",
+   "people": [
+    "Philip Anschutz"
+   ],
+   "extra": []
+  },
+  "benioff": {
+   "controller": "Marc and Lynne Benioff (personally)",
+   "label": "DOCUMENTED",
+   "basis": "Meredith's release on the 2018 sale of TIME.",
+   "people": [
+    "Marc Benioff"
+   ],
+   "extra": []
+  },
+  "emerson": {
+   "controller": "Laurene Powell Jobs, through Emerson Collective (majority stake)",
+   "label": "DOCUMENTED",
+   "basis": "The Atlantic's 2017 release on the Emerson Collective stake.",
+   "people": [
+    "Laurene Powell Jobs"
+   ],
+   "extra": []
+  },
+  "condenast": {
+   "controller": "The Newhouse family (Advance Publications, private)",
+   "label": "DOCUMENTED",
+   "basis": "Condé Nast About page.",
+   "people": [],
+   "extra": []
+  },
+  "skyeditorial": {
+   "controller": "Dev Pragad (CEO) and Johnathan Davis",
+   "label": "REPORTED",
+   "basis": "Newsweek About page; private company.",
+   "people": [
+    "Dev Pragad"
+   ],
+   "extra": []
+  },
+  "herring": {
+   "controller": "The Herring family (private)",
+   "label": "REPORTED",
+   "basis": "OAN's About page could not be opened by our checker; family ownership is as previously sourced.",
+   "people": [
+    "Robert Herring Sr."
+   ],
+   "extra": []
+  },
+  "epochmg": {
+   "controller": "Epoch Media Group (private; individual owners are not published in a source we could open)",
+   "label": "UNPROVEN",
+   "basis": "The outlet's About page names the company but not its holders.",
+   "people": [],
+   "extra": []
+  },
+  "dailywirellc": {
+   "controller": "Private company co-founded by Ben Shapiro and Jeremy Boreing; ownership shares are not published",
+   "label": "UNPROVEN",
+   "basis": "Daily Wire About page lists co-founders; no source we opened gives the ownership split.",
+   "people": [
+    "Ben Shapiro"
+   ],
+   "extra": []
+  },
+  "breitbartllc": {
+   "controller": "Private company; ownership is not publicly disclosed in full",
+   "label": "UNPROVEN",
+   "basis": "Breitbart's own pages do not disclose holders.",
+   "people": [],
+   "extra": []
+  },
+  "dcnf": {
+   "controller": "Neil Patel (co-founder; bought out Tucker Carlson's stake in 2020)",
+   "label": "REPORTED",
+   "basis": "Daily Caller About page and press reports.",
+   "people": [
+    "Neil Patel"
+   ],
+   "extra": []
+  },
+  "voxmedia": {
+   "controller": "Private and venture-backed; no single controller published",
+   "label": "UNPROVEN",
+   "basis": "Vox Media's corporate page; Penske Media took a minority stake in 2023.",
+   "people": [],
+   "extra": []
+  },
+  "semaforinc": {
+   "controller": "Private; co-founders Ben Smith and Justin Smith; holdings not published",
+   "label": "UNPROVEN",
+   "basis": "Semafor About page.",
+   "people": [],
+   "extra": []
+  },
+  "fox": {
+   "label": "DOCUMENTED",
+   "extra": [
+    {
+     "title": "Fox Corp. 2026 proxy statement (DEF 14A, filed Sept. 17, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026062480/fox-20260917.htm"
+    }
+   ],
+   "holders": [
+    {
+     "name": "State Street Corporation",
+     "pct": "8.68% of Class A",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026062480/fox-20260917.htm"
+    },
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "8.44% of Class A",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026062480/fox-20260917.htm"
+    }
+   ],
+   "basis": "LGC Holdco, LLC (Murdoch family trust interest attributed to Lachlan Murdoch) holds 38.76% of voting Class B stock.",
+   "people": [],
+   "only_extras": true
+  },
+  "newscorp": {
+   "label": "DOCUMENTED",
+   "extra": [
+    {
+     "title": "News Corp 2026 proxy statement (DEF 14A, filed Sept. 23, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1564708/000110465926109969/tm2624691-1_def14a.htm"
+    }
+   ],
+   "holders": [],
+   "basis": "The Murdoch Family Trust held about 40.7% of Class B stock before a Sept. 2025 sale by beneficiary trusts.",
+   "people": [],
+   "only_extras": true
+  },
+  "comcast": {
+   "label": "DOCUMENTED",
+   "extra": [
+    {
+     "title": "Comcast 2026 proxy statement (DEF 14A, filed Apr. 24, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+    }
+   ],
+   "holders": [
+    {
+     "name": "The Vanguard Group",
+     "pct": "10.0%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+    },
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "7.4%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+    },
+    {
+     "name": "State Street Corporation",
+     "pct": "5.1%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm"
+    }
+   ],
+   "basis": "Brian L. Roberts holds 100% of Class B stock (9,444,375 shares).",
+   "people": [],
+   "only_extras": true
+  },
+  "versant": {
+   "label": "DOCUMENTED",
+   "extra": [
+    {
+     "title": "Versant 2026 proxy statement (DEF 14A, filed Apr. 23, 2026), beneficial ownership table",
+     "url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000019/vsnt-20260422.htm"
+    }
+   ],
+   "holders": [
+    {
+     "name": "BlackRock, Inc.",
+     "pct": "10.8%",
+     "cls": "Class A",
+     "src": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000019/vsnt-20260422.htm"
+    }
+   ],
+   "basis": "Brian L. Roberts holds 100% of Class B stock (377,745 shares).",
+   "people": [],
+   "only_extras": true
+  },
+  "skydance": {
+   "label": "DOCUMENTED",
+   "extra": [],
+   "holders": [],
+   "basis": "Per Skydance's release and the WBD 8-K, both cited on the owner page.",
+   "people": [],
+   "only_extras": true
+  }
+ },
+ "outlets": {
+  "federalist": {
+   "controller": "FDRLST Media (private); ownership is not published in a source we could open",
+   "label": "UNPROVEN",
+   "basis": "The Federalist's About page was blocked to our checker.",
+   "sources": [
+    {
+     "title": "The Federalist: about",
+     "url": "https://thefederalist.com/about/"
+    }
+   ]
+  },
+  "csm": {
+   "controller": "The Christian Science Publishing Society, owned by The First Church of Christ, Scientist (legal name; stated on the Monitor's own About page)",
+   "label": "DOCUMENTED",
+   "basis": "The Monitor's About page: 'The Monitor is owned by The First Church of Christ, Scientist.'",
+   "sources": [
+    {
+     "title": "CSM: about",
+     "url": "https://www.csmonitor.com/About"
+    }
+   ]
+  },
+  "nationalreview": {
+   "controller": "National Review, Inc. (private); holders not published in a source we could open",
+   "label": "UNPROVEN",
+   "basis": "No ownership page was reachable.",
+   "sources": []
+  },
+  "reason": {
+   "controller": "No owner: Reason Foundation, a 501(c)(3) nonprofit",
+   "label": "DOCUMENTED",
+   "basis": "Reason Foundation's About page.",
+   "sources": [
+    {
+     "title": "Reason Foundation: about",
+     "url": "https://reason.org/about/"
+    }
+   ]
+  },
+  "dailysignal": {
+   "controller": "The Heritage Foundation (nonprofit)",
+   "label": "REPORTED",
+   "basis": "The Daily Signal identifies Heritage as its parent; Heritage's page was blocked to our checker.",
+   "sources": []
+  },
+  "blaze": {
+   "controller": "Blaze Media (private); ownership split not published in a source we could open",
+   "label": "UNPROVEN",
+   "basis": "No ownership page was reachable.",
+   "sources": [
+    {
+     "title": "Blaze Media: about",
+     "url": "https://www.theblaze.com/about"
+    }
+   ]
+  },
+  "motherjones": {
+   "controller": "No owner: Foundation for National Progress, a nonprofit",
+   "label": "DOCUMENTED",
+   "basis": "Mother Jones' About page: 'Mother Jones is a nonprofit, reader-supported newsroom.'",
+   "sources": [
+    {
+     "title": "Mother Jones: about",
+     "url": "https://www.motherjones.com/about/"
+    }
+   ]
+  },
+  "intercept": {
+   "controller": "No owner: The Intercept is a nonprofit organization",
+   "label": "DOCUMENTED",
+   "basis": "The Intercept's About page: 'As a nonprofit organization...'",
+   "sources": [
+    {
+     "title": "The Intercept: about",
+     "url": "https://theintercept.com/about/"
+    }
+   ]
+  },
+  "propublica": {
+   "controller": "No owner: ProPublica is a nonprofit",
+   "label": "DOCUMENTED",
+   "basis": "ProPublica's About page.",
+   "sources": [
+    {
+     "title": "ProPublica: about",
+     "url": "https://www.propublica.org/about"
+    }
+   ]
+  },
+  "salon": {
+   "controller": "Salon.com LLC (private); holders not published in a source we could open",
+   "label": "UNPROVEN",
+   "basis": "Salon's About page does not name its holders.",
+   "sources": [
+    {
+     "title": "Salon: about",
+     "url": "https://www.salon.com/about/"
+    }
+   ]
+  }
+ }
+}

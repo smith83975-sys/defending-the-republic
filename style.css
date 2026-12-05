@@ -542,3 +542,12 @@ h2{border-bottom-color:var(--gold)}
 .acc-ro{margin:10px 14px;padding:8px 10px;background:#eef2fa;border-radius:10px;color:#111}.acc-ro a{color:#16264a;text-decoration:underline}
 .accused .src{color:#333}.accused a{overflow-wrap:anywhere}
 .on-notice-mail{margin:8px 0}
+
+/* who owns the media: front panel */
+.own-front{padding:22px 0}.oc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:12px 0}
+.oc{background:#fff;color:#111;border:2px solid #16264a;border-radius:12px;padding:10px 12px;font-size:.88rem;line-height:1.35}
+.oc-h{display:flex;gap:10px;align-items:center}.oc-h b{font-size:1.05rem;color:#16264a}.oc-p{color:#333;font-size:.82rem}
+.oc p{margin:.35em 0}.oc-c{font-weight:600}.oc-k,.oc-s{font-size:.8rem;color:#222}.oc-s a{display:inline-block;margin-right:6px;text-decoration:underline;color:#16264a;min-height:28px}
+.oc .linklike{min-height:32px;font-weight:700}
+.own-line{font-size:.85rem;margin:6px 0;color:inherit}.own-line .ol-o{opacity:.85}
+@media(max-width:600px){.oc-grid{grid-template-columns:1fr}}
