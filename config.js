@@ -3,7 +3,7 @@ window.SITE_CONFIG = {
   SITE_NAME: "Defending the Republic",
   TAGLINE: "Tracking Communist Goals in American Media",
   // Public URL once published (used in share links / Open Graph). Leave "" to use the current page URL.
-  SITE_URL: "",
+  SITE_URL: "https://smith83975-sys.github.io/defending-the-republic/",
   // Stripe Payment Link (or other hosted donation page). Leave "" and every donate button shows "Donations opening soon".
   DONATE_URL: "",
   // Optional PayPal donation link. Leave "" to hide.

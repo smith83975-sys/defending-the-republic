@@ -4,7 +4,7 @@ Usage: python3 scripts/make_ads.py [site_url]. Output: ads/*.png at 1200x675 and
 import os, sys, shutil, html
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = sys.argv[1] if len(sys.argv) > 1 else "[SITE LINK]"
+SITE = sys.argv[1] if len(sys.argv) > 1 else "(link in post)"
 PHOTO = "file://" + os.path.join(ROOT, "ads", "img", "iryna-zarutska-portrait.jpg")
 FLAG = "file://" + os.path.join(ROOT, "assets", "flag.svg")
 CSS = """
