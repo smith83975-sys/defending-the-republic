@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T03:15:00Z",
+ "last_updated": "2026-12-05T03:30:19Z",
  "feeds": [
   {
    "outlet_id": "ap",
@@ -133,7 +133,7 @@
    "kind": "rss",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
    "status": "ok",
-   "items": 15,
+   "items": 14,
    "error": null
   },
   {
@@ -196,7 +196,7 @@
    "kind": "rss",
    "url": "https://thehill.com/news/feed/",
    "status": "ok",
-   "items": 15,
+   "items": 0,
    "error": null
   },
   {
@@ -268,7 +268,7 @@
    "kind": "rss",
    "url": "https://nypost.com/feed/",
    "status": "ok",
-   "items": 20,
+   "items": 21,
    "error": null
   },
   {
@@ -591,9 +591,9 @@
    "outlet": "The Atlanta Journal-Constitution",
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en",
-   "status": "ok",
-   "items": 82,
-   "error": null
+   "status": "fail",
+   "items": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "outlet_id": "miamiherald",
@@ -655,7 +655,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:staugustine.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 46,
+   "items": 47,
    "error": null
   }
  ]

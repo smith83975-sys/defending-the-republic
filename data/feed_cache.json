@@ -16,11 +16,11 @@
 "lm": "Mon, 27 Jan 2025 19:24:55 GMT"
 },
 "https://feeds.bloomberg.com/markets/news.rss": {
-"etag": "W/\"4098-4ytAx3RsBljoVg7LN4A6ITk9KJk\"",
+"etag": "W/\"4098-P8zx9GQ8ArJ8G18+9/IeEx/3DvY\"",
 "lm": null
 },
 "https://feeds.bloomberg.com/politics/news.rss": {
-"etag": "W/\"3fb1-kCK1UH11gmDRPt/UvW83L2AcADU\"",
+"etag": "W/\"3fb1-b+Sr50ErCMTxYOuBNzt7f7EP6l0\"",
 "lm": null
 },
 "https://feeds.businessinsider.com/custom/all": {
@@ -291,6 +291,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -335,6 +339,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Aabcnews.go.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -364,6 +372,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Aapnews.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aapnews.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -543,6 +555,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Abusinessinsider.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -607,6 +623,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Acnn.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Acnn.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -660,6 +680,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Adailycaller.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -755,6 +779,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Afoxnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -804,6 +832,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Ahuffpost.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -859,6 +891,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Alatimes.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Alatimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -911,6 +947,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ams.now+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ams.now+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -948,6 +988,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Amsnbc.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1015,6 +1059,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anewsmax.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1052,6 +1100,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anewsweek.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1135,6 +1187,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Anypost.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Anypost.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1184,6 +1240,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Anytimes.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1279,6 +1339,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Apolitico.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Apolitico.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1312,6 +1376,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Areuters.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Areuters.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1360,6 +1428,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Atheepochtimes.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1419,6 +1491,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Athehill.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Athehill.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1475,6 +1551,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Atime.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Atime.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1527,6 +1607,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Ausatoday.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1572,6 +1656,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1663,6 +1751,10 @@
 "etag": null,
 "lm": null
 },
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
 "https://news.google.com/rss/search?q=site%3Awashingtontimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
@@ -1708,6 +1800,10 @@
 "lm": null
 },
 "https://news.google.com/rss/search?q=site%3Awsj.com+months+bolton+former+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+months+former+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
 "etag": null,
 "lm": null
 },
@@ -1824,8 +1920,8 @@
 "lm": null
 },
 "https://nypost.com/feed/": {
-"etag": "\"ebbb8550ce17b28413e9837c348bf3ec\"",
-"lm": "Sat, 05 Dec 2026 03:11:50 GMT"
+"etag": "\"ca5d5c4df014e4751e7f5b970496e6e3\"",
+"lm": "Sat, 05 Dec 2026 03:29:50 GMT"
 },
 "https://reason.com/feed/": {
 "etag": "\"2ccc3b4dd2c95dd4c607b1ec2e9fb057\"",
@@ -1841,19 +1937,19 @@
 },
 "https://rss.politico.com/politics-news.xml": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:14:17 GMT"
+"lm": "Sat, 05 Dec 2026 03:30:19 GMT"
 },
 "https://rss.upi.com/news/top_news.rss": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:13:27 GMT"
+"lm": "Sat, 05 Dec 2026 03:29:44 GMT"
 },
 "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
 "etag": null,
 "lm": null
 },
 "https://thefederalist.com/feed/": {
-"etag": "W/\"56e6303b5f1dcf1ef6d7ddc8874c64ba\"",
-"lm": "Sat, 05 Dec 2026 03:00:27 GMT"
+"etag": "W/\"01121d72c6d2a639e2e3d883ea3c4ca1\"",
+"lm": "Sat, 05 Dec 2026 03:10:54 GMT"
 },
 "https://thehill.com/news/feed/": {
 "etag": "\"d44fbc66e091d538a5a304cc7067c355\"",
@@ -1868,8 +1964,8 @@
 "lm": null
 },
 "https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"bf404-UFzaraa/M72eS/pgxb2+Q/Ma74I\"",
-"lm": "Sat, 05 Dec 2026 03:12:00 GMT"
+"etag": "W/\"bf366-ovk/+Bqqsu41pksFIs3ZlCVhxGs\"",
+"lm": "Sat, 05 Dec 2026 03:28:58 GMT"
 },
 "https://www.breitbart.com/feed/": {
 "etag": null,
@@ -1877,7 +1973,7 @@
 },
 "https://www.cbsnews.com/latest/rss/main": {
 "etag": null,
-"lm": "Sat, 05 Dec 2026 03:11:35 GMT"
+"lm": "Sat, 05 Dec 2026 03:27:00 GMT"
 },
 "https://www.dailysignal.com/feed/": {
 "etag": "\"c6c460c3b6e50ef6ce49b9ac519897a7\"",
@@ -1896,8 +1992,8 @@
 "lm": null
 },
 "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"8545a-nAxOtclgcBmB9Huk7G2zCTjDk5U\"",
-"lm": "Sat, 05 Dec 2026 03:12:59 GMT"
+"etag": "W/\"828ca-8Nv8X8k5SUCU1tsI9KGdLc42KNU\"",
+"lm": "Sat, 05 Dec 2026 03:29:19 GMT"
 },
 "https://www.latimes.com/world-nation/rss2.0.xml": {
 "etag": null,
@@ -1924,8 +2020,8 @@
 "lm": "Sat, 05 Dec 2026 02:41:36 GMT"
 },
 "https://www.pbs.org/newshour/feeds/rss/headlines": {
-"etag": "\"1a1fac2e1f020cf8455385eea91085bc\"",
-"lm": "Sat, 05 Dec 2026 03:12:35 GMT"
+"etag": "\"d8ca953f79758f761c4bd91e3a0117a2\"",
+"lm": "Sat, 05 Dec 2026 03:27:39 GMT"
 },
 "https://www.propublica.org/feeds/propublica/main": {
 "etag": "W/\"4c8ed9e9742df9ecd01810c39fd4a15e\"",
@@ -1936,20 +2032,20 @@
 "lm": "Thu, 03 Dec 2026 14:08:57 GMT"
 },
 "https://www.seattletimes.com/feed/": {
-"etag": "W/\"3e8b8faf235e99953a10908fd62996e2-gzip\"",
-"lm": "Sat, 05 Dec 2026 03:13:38 GMT"
+"etag": "W/\"39feb2119f39b55ceaf30138733d671e-gzip\"",
+"lm": "Sat, 05 Dec 2026 03:23:03 GMT"
 },
 "https://www.semafor.com/rss.xml": {
 "etag": "\"0dcbfe28590f4b42a66ac66184e6b1ba\"",
 "lm": "Fri, 04 Dec 2026 22:53:23 GMT"
 },
 "https://www.startribune.com/rss/?sf=1&s=/": {
-"etag": "W/\"2785-eNqZ7MD+dLI6bQi1dT2TKafRaGI\"",
+"etag": "W/\"2785-1qq/Wb2uPvygm6ALoN5gEqMiSqQ\"",
 "lm": null
 },
 "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
-"etag": "W/\"41694-oEm41FNjngh6B/o1eS2FJ928Puo\"",
-"lm": "Sat, 05 Dec 2026 03:14:30 GMT"
+"etag": "W/\"41694-fpCo7nrFTaRml6naxtpP6c3RKUw\"",
+"lm": "Sat, 05 Dec 2026 03:29:17 GMT"
 },
 "https://www.theatlantic.com/feed/all/": {
 "etag": null,

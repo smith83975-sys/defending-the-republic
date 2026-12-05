@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-05T03:16:43Z",
+ "generated": "2026-12-05T03:32:01Z",
  "title": "What They Didn't Tell You Today",
  "method": "Stories carried by 3+ tracked outlets (or 2+ including a wire service) are checked against the major national outlets' RSS/top feeds and a targeted Google News site search. 'Not found' means it was not found in what we checked in the window shown. RSS feeds do not capture every article an outlet publishes, so absence is a data point, not proof, and never a claim about intent. Corrections: data/blackout_overrides.json.",
  "stories": [
@@ -480,139 +480,139 @@
      "outlet_id": "ap",
      "outlet": "Associated Press",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "reuters",
      "outlet": "Reuters",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "msnow",
      "outlet": "MS NOW (formerly MSNBC)",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "status": "not found",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
+     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wapo",
      "outlet": "The Washington Post",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "politico",
      "outlet": "Politico",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "thehill",
      "outlet": "The Hill",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "3 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bloomberg",
      "outlet": "Bloomberg",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "examiner",
      "outlet": "Washington Examiner",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "epoch",
      "outlet": "The Epoch Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "huffpost",
      "outlet": "HuffPost",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 3 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    },
-    {
-     "outlet_id": "npr",
-     "outlet": "NPR",
-     "status": "check failed: HTTPError",
-     "checked": "RSS/top feeds + Google News site index, Nov 29 02:29 UTC to Dec 05 03:16 UTC",
-     "pattern": "0 headline(s) matched to 'Law and order' in our 14-day data (tracked-outlet average 1.5); 0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     }
    ],
    "buried": true,
    "n_covered": 17,
-   "n_not_found": 18
+   "n_not_found": 19
   },
   {
    "id": "0e45f62ee9",
@@ -1096,35 +1096,35 @@
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:32 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:32 UTC",
      "pattern": "5 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 00:44 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],
@@ -1517,7 +1517,7 @@
      "items": [
       {
        "title": "Something Went Huang: Nvidia CEO Says He Believes Smugglers Imported Chips Into China",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeW5zYlZRY045MmRXYlhrcEFHQmNOUWRWSzBpX3FLcDJxVkZyX2kxMHpFbzZvWmN1WWxXUTBLbVV0NDdQbURXTTd1a0t0YWU3ZnJ2NEhqZEVtZWdOemswN1hXcVE5YW9YV1RPZVoxQl9HVEVER1gwUmVGckZfUGRCUkE0LWFkOGNjTUllMjNSS2QxOXBfM0RzaVNpRVd6Vjh0RkNCX1ZWN0xzMnFzcHpocmdvcE85bW5EY0VOZDRtLW9JSEF2Sjl3?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0lpWFcwdC1PdWtpZm1OUUtXU3pSaXdkOHIzQnpNUzJQdEF6WEtRRTBiQzhpaENvR0gzZ1RNWVo4czdMWEszUHl4WVlMaUw4SENvcHp6NkVsNnlmZlNnczJRRXhveFZhSVBxdGM3YjNhbEJBcTVmcENKUEdqV19pX3BzaUNCNEkzTW9hUWlYVlg3VTAxWFhZZDg5NF9qeEFicjczTlpYVF85dXlyM0ZFQ2w4OEEtVGJDcV8yNno5cUpKeU40LXc?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2032,70 +2032,70 @@
      "outlet_id": "msnow",
      "outlet": "MS NOW (formerly MSNBC)",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "npr",
      "outlet": "NPR",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "4 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "usatoday",
      "outlet": "USA Today",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "examiner",
      "outlet": "Washington Examiner",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "huffpost",
      "outlet": "HuffPost",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 19:45 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],
@@ -2266,6 +2266,17 @@
      ]
     },
     {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "items": [
+      {
+       "title": "Trump gets partial win when judge rules Kennedy Center can close for two-year renovation project",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2tqdHZEQUFPd1ppRnNfV2lwZjk3cVU5V2IxWGVUeFBHUXZOU3B5bHJKVkFRY0ZOb3E1dG03U3JnM0lGNzdNMlVsZE01U2lZOHJsQXcyMDh6UW8tc01ZZ2E1LXpERUVrQVRrRTFsWWJyVk82c2dYZFJ0MHRQMm1IQ0JWY3pVYXQzWko4Q2t2WGl5TU5ZZDBqSy1td1VoQUxRMWZvWGhQQ0pKY1MxMmM3NVVwaGgxNlk2RzNDQVpQVzFsbS1TTU1OWGFnUTBHYlly?oc=5",
+       "via": "gnews-site-check"
+      }
+     ]
+    },
+    {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "items": [
@@ -2352,6 +2363,12 @@
        "url": "https://www.inquirer.com/news/nation-world/trump-kennedy-center-closure-judge-ruling-two-years-no-demolition-20261204.html",
        "via": "rss",
        "time": "2026-12-04T22:07:08Z"
+      },
+      {
+       "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+       "url": "https://www.inquirer.com/wires/ap/judge-allows-trump-close-not-immediately-demolish-kennedy-center-20261204.html",
+       "via": "rss",
+       "time": "2026-12-05T03:06:38Z"
       }
      ]
     },
@@ -2418,68 +2435,61 @@
      "outlet_id": "fox",
      "outlet": "Fox News",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "newsweek",
      "outlet": "Newsweek",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailywire",
      "outlet": "The Daily Wire",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "4 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:32 UTC",
      "pattern": "1 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
-    },
-    {
-     "outlet_id": "nypost",
-     "outlet": "New York Post",
-     "status": "check failed: URLError",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 17:14 UTC to Dec 05 03:16 UTC",
-     "pattern": "2 headline(s) matched to 'Social life' in our 14-day data (tracked-outlet average 1.1)"
     }
    ],
    "buried": true,
-   "n_covered": 24,
+   "n_covered": 25,
    "n_not_found": 8
   },
   {
@@ -2674,6 +2684,12 @@
        "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189",
        "via": "rss",
        "time": "2026-12-04T19:22:03Z"
+      },
+      {
+       "title": "Fort Hood mass shooter's execution set for Saturday",
+       "url": "https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756",
+       "via": "rss",
+       "time": "2026-12-05T02:45:09Z"
       }
      ]
     },
@@ -2814,8 +2830,8 @@
        "via": "gnews-site-check"
       },
       {
-       "title": "Fort Hood Shooter Asks Supreme Court to Halt Execution After Appeals Court Allows It to Proceed",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTN0Z1BkUlBWY0RBNm5YUXpudXA2M051eFhUTmotcU5jVlIza1VZX2Y3bFBVcFZRQ0gtS09xa18wNXpxUURKRTR1QmJmZkxYNkJKb1luU1djMGhsRmhGaFJqOS15V2Ewa3plVjJDZnVOaDZmUW5QZ1NHRzJ0VG56SnhpVWpoUERRN0Q4aFM4NTNzS1oxOWs0dlE4U1N0YXB0LTlCQlgwcUwtX3hBeHlpN19EaW5XYkE?oc=5",
+       "title": "Supreme Court Allows Execution of Fort Hood Shooter to Proceed. - The Epoch Times",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSDhyVDJVdVBCdmZKQjJqTFdYYW5aVHdTX01TWDg2QzdDX19MNU80TnBHNG1YOXpJQl90eWFfTG80ZVdBOGJWbmh1NVM4UVFKOXludUV1YnFNaHdtREM3RkFaTDViSnRvMXJKZzRmRGJQc09wRDB2Rlkzd0g3NTRxUVVMTlVKVUZLWDhraWRZY1ZhenBpU2RhRVFUTVBOOGZJNXRHd09TRnVFTW9sNjZFUTh0YzV6Z0tWVzU1Qzh1QURfMkppNE1QdmNPbXp1RVRmQTFLLTlVOFY?oc=5",
        "via": "gnews-site-check"
       }
      ]
@@ -2974,35 +2990,35 @@
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:32 UTC",
      "pattern": "2 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "axios",
      "outlet": "Axios",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:32 UTC",
      "pattern": "3 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 03 06:39 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],
@@ -3015,9 +3031,9 @@
    "headline": "Former Trump National Security Advisor John Bolton Sentenced To Six Months In Prison",
    "first_report": "2026-12-04T12:55:08Z",
    "signature": [
+    "months",
     "former",
-    "bolton",
-    "months"
+    "bolton"
    ],
    "summary": "",
    "facts": [],
@@ -3455,14 +3471,14 @@
      "outlet_id": "time",
      "outlet": "TIME",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     },
     {
      "outlet_id": "bi",
      "outlet": "Business Insider",
      "status": "not found",
-     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:16 UTC",
+     "checked": "RSS/top feeds + Google News site index, Dec 04 12:55 UTC to Dec 05 03:32 UTC",
      "pattern": "0 headline(s) matched to 'Power structure' in our 14-day data (tracked-outlet average 1.7)"
     }
    ],

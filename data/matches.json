@@ -1,13 +1,47 @@
 {
 "meta": {
-"last_updated": "2026-12-05T03:15:00Z",
-"items": 804,
-"articles_scanned": 3392,
-"feeds_ok": 72,
-"feeds_failed": 1,
+"last_updated": "2026-12-05T03:30:19Z",
+"items": 807,
+"articles_scanned": 3305,
+"feeds_ok": 71,
+"feeds_failed": 2,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
+{
+"id": "7ab7042fafb7",
+"title": "East Chicago, Indiana, police officer charged with sexual battery",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQckRudDhCOXNrY2RPUUFnVVk0MzA4a24yclQ2SVYxbHk0dURDYmxvYUdjalhjTWp4QjZfaFpLYVZ2dE15LUNLYVhZVXo2TldrcFJFTmZJMUJsTmo1S21UYmNLS1lOLVloM24yaTlPSDdRakRUTG50UUJURFRCdHFxcl9tUHA0UVJQWjZfWHhVM1NRLUdaV3ZQajk5Qm5ucjFYLUJxMDlOMjdzd2xqclkzQQ?oc=5",
+"time": "2026-12-05T03:23:20Z",
+"summary": "East Chicago, Indiana, police officer charged with sexual battery CBS News",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "31326f9d0e62",
+"title": "Fort Hood mass shooter's execution set for Saturday",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756",
+"time": "2026-12-05T02:45:09Z",
+"summary": "The execution of Fort Hood mass shooter Nidal Hasan will proceed after the Supreme Court rejected his appeal. NBC News’ Courtney Kube reports.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
 {
 "id": "51cba1b4059e",
 "title": "Trump Renames Forest, Mountain for John Wayne After Airport Snub",
@@ -119,11 +153,13 @@
 "time": "2026-12-05T02:18:19Z",
 "summary": "Pilot’s daring Cuba flyover NBC News",
 "goal_ids": [
-"cpusa-cuba"
+"cpusa-cuba",
+"cpusa-socialism"
 ],
 "area_ids": [],
 "terms": [
-"Cuba"
+"Cuba",
+"communist"
 ],
 "via": "gnews-search"
 },
@@ -1391,7 +1427,7 @@
 "title": "Gaza's suffering deepens as heavy rains flood tent camps",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW9tRG9SS0tLWGdfMFhKMzJmVEJBajZfTHJZUDZoMHZSUlExeklHRURyaVJ6eUJQSXlUOUhaQjg2dEc5a0ZGR29POXhYTFozMk1YZ3FEcno4bHV5NDlPQVNaOVRyOXVEZVhXbW8wbFVpbW4xZmZIbmFBVFBUYzI2eEZvcHhlRmM5VEN6OEV6dVMybG8?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85TGdTbU5TeGI0TkRNdWFpejJRdjBqSTU0UFRzWjgxWnNxR19QZEpmQzE5X1FKVVZlUzJFZFdTMlhNeDhHZ1RrTEYwRUFVWHRLUkIwa09hbU9kODJ6R0Jzcw?oc=5",
 "time": "2026-12-04T23:40:55Z",
 "summary": "Gaza's suffering deepens as heavy rains flood tent camps PBS",
 "goal_ids": [
@@ -2610,9 +2646,9 @@
 "title": "Cuban fighter jet scrambles after plane drops leaflets over Havana",
 "outlet": "UPI",
 "outlet_id": "upi",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWtMVmp6cmlEQlYycjBUTnRBcDNsN3VITHpJV00wcWJBT0lpeW9mamFacGVvcVhkQnJPT1BNcFNWaEg3enpEUHZ1TVk5UHVocEJraTZpUDNFZFZ3Sl9GOW1fUFpaT3FXSHVSNjNWdXpGdHFJMUw4M3VQbE5ZVGVMYnpFdzJDR24tM3ZXa1hxMzR1d3NCTl80M3ZMY9IBoAFBVV95cUxOZ1BEX0lHRjdNWUpvV01qbEFvMzNvMWxscFZJTjhONENub0MzUDJkUk9FbU0tWWFDQTJlVktLU0ViaVFvOGVzUEp0WFVLc3M1R2hLNncyZzdFUy1aSUMtam5YOFU5cjNYWU4taTlSUG5QQVppOXZIVE96SzlmLVJ2VUMxX0pMeVB2OEJrUDQ3MHhTdmF6TUZfSG1uRjl2R1JX?oc=5",
+"url": "https://www.upi.com/Top_News/World-News/2026/12/04/latam-cuba-jet-leaflet-flight/4091796407850/",
 "time": "2026-12-04T22:01:48Z",
-"summary": "Cuban fighter jet scrambles after plane drops leaflets over Havana upi",
+"summary": "A small plane dropped leaflets calling for free elections over Havana before a military jet appeared, independent Cuban media reported Friday.",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -2621,7 +2657,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "9625dee8d906",
@@ -2927,7 +2963,7 @@
 "outlet_id": "inquirer",
 "url": "https://www.inquirer.com/wires/ap/trump-highlights-jobs-tied-ai-boom-arizona-after-week-bruising-nvidia-headlines-20261204.html",
 "time": "2026-12-04T21:47:39Z",
-"summary": "President Donald Trump has spoken at a computer chip factory in Arizona to highlight Taiwan Semiconductor Manufacturing Company's U.S. expansion",
+"summary": "President Donald Trump spoke at a computer chip factory in Arizona to highlight Taiwan Semiconductor Manufacturing Company's U.S. expansion",
 "goal_ids": [
 "ccp-chips",
 "ccp-future-industries",
@@ -5818,7 +5854,7 @@
 "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFME83c3lsa2xwbDFqaVJWV2xlX0xqWTdBNjFSRmw2XzI3aklSazhaRENnTmtmcERZbnBBQmUwNXJUNWpsc2xKdDA2VnFqY0FWLUM2NjhQYmxkTldZQUs1bmZ5N04xeEJBdnJ2aHcwbEpSMGFpeHFQd1N2YmRicW8?oc=5",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjhWY0JkdU1DUUp4d3NGTDE4VHFJYWhsQXgyLW1CdHhxMkJfN1E2UDA4OUVSYjJqbEhlMGhzUEhTVS10Ml9xRTRsakdPckFnbTRrUW9QOU1FSTkxX1RJbUdGbDZob19HSElrMGMtbE5tZDFzbHdfNDc4X2ZmV3dYa1UwTTE?oc=5",
 "time": "2026-12-04T17:12:18Z",
 "summary": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana CNN",
 "goal_ids": [
@@ -6624,7 +6660,7 @@
 "outlet_id": "jaxtu",
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQelRWVVE4dGlHdWM1T1N0SDY0M0o3czlMaEhIeFNIZEJYRllEbUpKN3V3MWtoQWpPM0tXUzRZZFNGaEg5cXlSYXNEbWVOX29yWlM2ekR2S1Bnc3A1c3pGREg2SXpTM1BxdVBNTjEzQXRTajBKLUlJWVNFMlVGeHRUSlBsdE5RUDh4MkFaRkxMUlVmWjZUaGJsbGd2bmhSZ2hkTUxnd1A4UFJfX2daRk1Za2ZTMVdfVnd0bHRDV3JCdm40WW1CeUxVelpXZUd2NTB1T3BlZ2xZcktrbHYxdWpCUE93?oc=5",
 "time": "2026-12-04T15:20:55Z",
-"summary": "From family recipes to San Marco bakery, couple takes a leap of faith FL Times-Union",
+"summary": "From family recipes to San Marco bakery, couple takes a leap of faith The Florida Times-Union",
 "goal_ids": [],
 "area_ids": [
 "dm-social"
@@ -6797,9 +6833,9 @@
 "title": "Gaza's tent camps are inundated with mud, trash and sewage",
 "outlet": "CBS News",
 "outlet_id": "cbs",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iNFlmM1FmckU1OG5vUWdNdTRmTXhSTlZQVGV2aE14bkNsUDNuV2NTT2RNX3Rlc1QwWUt6YUpFSThHSm5lXzlRaG9zM19COUZ5NUdCcEZvcVR4eE5ZYTdWYVkwRFVldw?oc=5",
+"url": "https://www.cbsnews.com/video/gaza-flooding-tent-camps/",
 "time": "2026-12-04T14:52:00Z",
-"summary": "Gaza's tent camps are inundated with mud, trash and sewage CBS News",
+"summary": "Gaza's tent camps are turning into rivers of mud, trash and raw sewage as heavy flooding sweeps through makeshift shelters along the coastline. More than a year after the ceasefire, around 1.4 million Palestinians are still living in tents or makeshift shelters, while much of Gaza's infrastructure r",
 "goal_ids": [
 "cpusa-gaza"
 ],
@@ -6807,7 +6843,7 @@
 "terms": [
 "Gaza"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "767a70ca04d8",
@@ -8116,7 +8152,7 @@
 "title": "Woman recalls her friendship with 'America’s littlest diplomat' during the Cold War",
 "outlet": "NPR",
 "outlet_id": "npr",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3SFBqTjFmazBEUHN3QTJXUkV6YXp5Xzl5aXBWY1gtVDRlNzlsWm9SSzFyb3l6YmY5bkl3N2l4TW9vejRZRkRsSGtoWTBuS00wZ3FiczNnUHM?oc=5",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVdVa0JYWTRzSm8xb2RqUjFpUEFYcWRBenN2MVJRQ3FYVEhnTmJwTk0tWDB0Q0xqcTRDNmFRQUNsaVpGcE80MUI3a1ZCMERscS04M1BwbVZQYml2bWxJalA0MGROMjJBSU9lMEFwLVVsM0dXbXNNVW1MX2paeWswUTFJQk11OFBuZF9rMU5XVGg3MURfTlY1T21iOEg1R01BOFlsYnZXbUFFWmVwTmxkUExxS1B5VkZMMF9VblVYclNZSWM?oc=5",
 "time": "2026-12-04T09:41:13Z",
 "summary": "Woman recalls her friendship with 'America’s littlest diplomat' during the Cold War NPR",
 "goal_ids": [
@@ -8460,7 +8496,7 @@
 "title": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlZNd1RmckFGUElNTkV6ZVVvV0hENDhTZVpMR2REMHU0cTRMQXl1cktDY2xUcndPd21HYjJodF9WZ2F3ekcwT2syaUlzeEF4TGhxNVppV2VBeFN1V3VmQkJkU1J1NkZjQ2VXdUNQV1NTLXBKWGZUQ2lMZ0JnTV9Cb2s3OUxWYlk?oc=5",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOblFndkdXczk3M2F2VUxMMkRLYTdtc01uZDBXaU0xNzkxdUsyYS0wV2MzdmdYb2lUekhYS3k2RHJBZnBmc09tdEpid3lrdFNMV0czRXFrOVloMWNESmk2MXlKS09vRWVZalRoSExNSmJpb29tZW4xSFhldTNxT0pZakg0V3V5VTVubjdoNg?oc=5",
 "time": "2026-12-04T04:16:00Z",
 "summary": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite CNN",
 "goal_ids": [
@@ -9282,6 +9318,23 @@
 "terms": [
 "Supreme Court",
 "religious"
+],
+"via": "gnews-search"
+},
+{
+"id": "edaba8ba0abd",
+"title": "You think gas is expensive? Wait until you hear how much it costs in Gaza",
+"outlet": "NPR",
+"outlet_id": "npr",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDJEZElBV0JxSUNQOGlMTnFpRjQ0X09jZ0Rna3IyTnQ4SWV4bVVoRnEwUE1jX19kYk5SU29YSkh3Z3BzR3E4Z0xKOVR0YTFaYmt4bEkyRFFEYTNZSGloZGc3bVQzN1hZSGVPT0tWbFRHSXdMZ0VVR0dGSm9SRi1DTU92Y1lMUC1RaUh2VHRUV1pIU09PUUh0anJDYkVNVzFfc2l2T0sxaFRCa21BM25fNVRzVlJmeThv?oc=5",
+"time": "2026-12-03T21:53:54Z",
+"summary": "You think gas is expensive? Wait until you hear how much it costs in Gaza NPR",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
 ],
 "via": "gnews-search"
 },
