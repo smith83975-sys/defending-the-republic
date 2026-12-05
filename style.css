@@ -495,3 +495,4 @@ h2{border-bottom-color:var(--gold)}
 .mission .btn,.mission a.btn{color:#1c2a44;text-shadow:none}.mission .btn-navy{color:#fff}
 .malf.none{background:#fffbe9;border-color:#e0c878;border-left-color:var(--gold-d)}.malf.none h4{color:#5a4010}
 .btn-red,.btn-fire,.btn-donate,.main-nav a.nav-enlist,.btn-enlist{background:linear-gradient(180deg,#f8e88a 0%,#d9b455 55%,#bd9632 100%)}
+.site-footer .wrap,.site-footer>*:not(svg):not(.stripes-bottom){padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));box-sizing:border-box}
