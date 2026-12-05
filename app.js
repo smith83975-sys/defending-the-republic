@@ -78,8 +78,8 @@ function shareText(it) {
 }
 function shareLinks(it, full) { return share1(it) + mediaBar(it); }
 function donateBtn(big) {
-  if (CFG.DONATE_URL) return `<a class="btn btn-donate ${big ? "btn-big" : ""}" href="${esc(CFG.DONATE_URL)}" data-act="donate" data-toast="Opening secure checkout…">★ Stand With the Republic: Donate</a>`;
-  return `<a class="btn btn-donate soon ${big ? "btn-big" : ""}" href="#enlist" title="Donation link not configured yet">★ Stand With the Republic: Donations opening soon</a>`;
+  if (CFG.DONATE_URL) return `<a class="btn btn-donate ${big ? "btn-big" : ""}" href="${esc(CFG.DONATE_URL)}" ${NEWTAB} data-act="donate" data-toast="Opening secure checkout…">Donate</a>`;
+  return `<a class="btn btn-donate soon ${big ? "btn-big" : ""}" href="#enlist" title="Donation link not configured yet">Donate</a>`;
 }
 function repsTemplate(it, clauses) {
   const cl = (clauses || []).map(id => S.clauseById[id]).filter(Boolean)[0];
@@ -753,7 +753,7 @@ function enlistHTML() {
   return `<p><b>This is a war for America's future, and it is an information war.</b> Every day the Arena of Truth tracks the objectives the CCP and CPUSA say they hold. It measures each move against the Constitution and arms every patriot with the facts and official contacts to answer back. Your support keeps it running.</p>
     <div class="tiers">${tiers.map(t => `<div class="tier">$${t}</div>`).join("")}<div class="tier">Custom</div></div>
     <p>${donateBtn(true)}${CFG.PAYPAL_URL ? ` <a class="btn btn-ghost btn-big" href="${esc(CFG.PAYPAL_URL)}" data-act="donate">Donate with PayPal</a>` : ""} <span class="meta">${CFG.DONATE_URL ? "Secure hosted checkout, where you choose your amount. No card data touches this site." : "The donation link is not live yet."}</span></p>
-    <p><b>Contributions are not tax-deductible.</b></p><h3>Stand with us</h3>
+    <p class="src">Donations are processed by Stripe. Defending the Republic is not a registered charity, so donations are not tax-deductible.</p><h3>Stand with us</h3>
     ${nl ? `<form class="filters" method="POST" action="${esc(nl)}"><label>Email <input type="email" name="email" required placeholder="you@example.com"></label><button class="btn btn-red" type="submit" data-check="signup">Stand with us: get updates</button></form>`
          : `<div class="notice">Email sign-up turns on when a hosted form endpoint is set (NEWSLETTER_ENDPOINT in config.js). This site never stores emails itself.</div>`}`;
 }
