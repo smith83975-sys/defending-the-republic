@@ -539,6 +539,14 @@ h2{border-bottom-color:var(--gold)}
 .acc-photo img{width:160px;max-width:100%;height:auto;display:block;border:1px solid #16264a;background:#e8edf6}
 .acc-photo figcaption{font-size:.75rem;line-height:1.35;color:#333;padding:6px 0 0}
 .acc-meta{flex:1;min-width:200px}
+.acc-lead{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;margin:12px 0;padding:12px;background:#f5efe3;color:#1c2a44;border:1px solid #c8a24a99;border-radius:14px}
+.acc-lead-photo{margin:0;flex:none;width:140px}
+.acc-lead-photo img{width:140px;height:auto;display:block;border:1px solid #16264a;background:#e8edf6}
+.acc-lead-name{font-weight:700;font-size:1.08rem;margin:0 0 6px;color:#1c2a44}
+.acc-lead p{margin:0 0 6px;color:#1c2a44;line-height:1.4}
+.acc-lead .src,.acc-lead .src a{color:#333!important}
+.acc-lead a{text-decoration:underline}
+@media (max-width:420px){.acc-lead-photo,.acc-lead-photo img{width:120px}}
 .acc-kv{display:grid;grid-template-columns:minmax(110px,32%) 1fr;gap:4px 10px;margin:6px 0}
 .acc-kv dt{font-weight:700;color:#16264a}.acc-kv dd{margin:0;overflow-wrap:anywhere;color:#111}
 .acc-kv .na{color:#555;font-style:italic}

@@ -344,6 +344,7 @@ const POP = {
       <div class="stats"><div class="stat"><b>${late}</b><span>of ${nat.length} national outlets first ran it ${th}+ days after the first report</span></div><div class="stat"><b>${none}</b><span>national outlets with no item found in the index</span></div></div>
       ${malfFor("case", c)}
       <h3>Reported facts (cited)</h3><ul>${c.facts.map(f => `<li>${f.label ? statusTag(f.label) + " " : ""}${esc(f.text)} ${f.url ? `<a href="${esc(f.url)}" ${NEWTAB}>[source]</a>` : ""}</li>`).join("")}</ul>
+      ${accusedLead("case:" + c.id)}
       ${xEmbed(c)}
       <h3>Coverage timeline: first story found per outlet${c.times ? " (date and time, ET)" : ""}</h3><div class="tblwrap"><table class="tbl"><tr><td><b>Outlet / owner</b></td><td><b>First found</b></td><td><b>Days after</b></td><td><b>Story</b></td></tr>${caseRows(c)}</table></div>
       <p class="src">${esc(c.method)}</p>
@@ -650,6 +651,7 @@ function caseHero() {
   const it = { kind: "case", title: c.title, route: "case/" + c.id, c };
   return `<section class="sec case-hero flag-top" id="flagship"><div class="kicker">Flagship case · What They Didn't Tell You</div><div class="memorial">${portrait("Iryna Zarutska", 200)}<div><h2 class="sec-h">Iryna Zarutska, 23</h2>
     <p class="big">A Ukrainian refugee who fled war, killed on Charlotte's light rail on Aug. 22, 2025. Local outlets reported it the same night. ${late} of ${nat.length} national outlets we checked first ran it 14 or more days later.</p>
+    ${accusedLead("case:" + c.id)}
     <ol class="strip">${caseStrip(c)}</ol>
     <p class="src">First-found dates from Google News site searches; every date is in the full case file. Nothing graphic is shown.</p>
     <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
@@ -999,6 +1001,26 @@ function mediaBar(it) {
 }
 function fld(f) { if (!f || !f.v) return `<span class="na">Not reported</span>`; return `${esc(f.v)} <span class="lbl l-${esc(f.label)}">${esc(f.label)}</span> ${(f.src || []).slice(0, 3).map((u, i) => `<a href="${esc(u)}" ${NEWTAB} aria-label="Source ${i + 1}">[${i + 1}]</a>`).join(" ")}`; }
 function accusedMini(k) { return ""; }
+function accusedLead(key) {
+  if (key !== "case:iryna-zarutska") return "";
+  const p = S.acc?.entries?.[key]?.persons?.[0];
+  if (!p || p.adult === false) return "";
+  const info = p.booking_photo || {};
+  const file = info.file || photoOf(p.name?.v)?.file;
+  if (!file) return "";
+  const name = p.name?.v || "Decarlos Dejuan Brown Jr.";
+  const credit = info.credit_line || "Booking photo: Mecklenburg County Sheriff's Office";
+  const src = info.url || "";
+  const alt = info.alt || ("Booking photo of " + name);
+  return `<aside class="acc-lead" id="acc-lead-iryna-zarutska">
+    <figure class="acc-lead-photo"><img src="${esc(file)}" width="140" alt="${esc(alt)}"></figure>
+    <div>
+      <p class="acc-lead-name">${esc(name)}</p>
+      <p>Charged with first-degree murder (N.C.) and a federal mass-transit violence charge. Not convicted.</p>
+      <p class="src">${esc(credit)}${src ? ` <a href="${esc(src)}" ${NEWTAB}>source</a>` : ""}</p>
+    </div>
+  </aside>`;
+}
 function accusedPanel(key, open) {
   let a = S.acc?.entries?.[key];
   if (!a && key.startsWith("blackout:")) a = { kind: "pending", note: "Accused details for this story have not been researched yet; the daily check adds them. If the story involves a crime, treat anything not listed as Not reported. Charges are allegations until proven in court.", persons: [], checked: "pending" };
@@ -1027,7 +1049,7 @@ function accusedPanel(key, open) {
     const om = (ro.omitted_by || []).map(x => `<a href="${esc(x.articles[0].url)}" ${NEWTAB}>${esc(x.outlet)}</a>`).join(", ");
     rline = `<div class="acc-ro"><b>Race omitted by:</b> ${om || "none found"}.<br><span class="src">Race was stated by: ${st || "no outlet checked"}${ro.official_silent?.length ? "; official statements checked that do not state it: " + ro.official_silent.map(esc).join(", ") : ""}. Outlets could not be fetched for this check: ${ro.unchecked?.length ? ro.unchecked.map(esc).join(", ") : "none"}. Method: we fetched the articles linked per outlet and searched their text for a race or ethnicity word describing the accused. “Omitted” means we found none in the articles we checked, dated ${esc(ro.checked)}. It claims nothing about why. Click an outlet name to read the article we checked.</span></div>`;
   }
-  return `<section class="accused" id="acc-${esc(key.replace(/[^a-z0-9]/gi, "-"))}"><details${open ? " open" : ""}><summary><b>Accused</b> <span class="src">${named.length ? esc(named.join("; ")) + " · " : ""}who the sources say did it · every field cited and labeled</span></summary>
+  return `<section class="accused" id="acc-${esc(key.replace(/[^a-z0-9]/gi, "-"))}"><details${open ? " open" : ""}><summary><b>Accused</b> <span class="src">${named.length ? esc(named.join("; ")) + " · " : ""}${key === "case:iryna-zarutska" ? "the man charged in her death" : "charged persons, as cited in the sources"} · every field cited and labeled</span></summary>
     <p class="notice">${a.kind === "persons" || a.kind === "pending" ? "Accused or charged persons are presumed innocent until convicted. Charges are allegations until proven in court." : esc(a.note || "")}</p>
     ${a.kind === "none" ? `<p>${esc(a.note)}</p>` : P}${a.kind === "persons" || a.kind === "pending" ? (a.kind === "pending" ? `<p class="src">${esc(a.note)}</p>` : "") : ""}${rline}
     <p class="src">Rules: names only for adults; minors are never named or pictured, even where a source printed a name; race or ethnicity only when a credible source or official record states it (never inferred from a photo or a name); a booking photo only when police or prosecutors released it. Checked ${esc(a.checked)}.</p></details></section>`;
