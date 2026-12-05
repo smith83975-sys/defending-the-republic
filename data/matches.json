@@ -1,13 +1,556 @@
 {
 "meta": {
-"last_updated": "2026-12-05T00:16:41Z",
-"items": 718,
-"articles_scanned": 3975,
+"last_updated": "2026-12-05T01:59:59Z",
+"items": 777,
+"articles_scanned": 3977,
 "feeds_ok": 72,
 "feeds_failed": 1,
 "note": "Keyword/phrase matches only: 'related coverage'. A match does not mean an outlet or journalist supports, opposes, or acts for any party."
 },
 "items": [
+{
+"id": "0fc4b5f30d1d",
+"title": "Woman arrested at Sea-Tac joins fight against warrantless ICE arrests",
+"outlet": "The Seattle Times",
+"outlet_id": "seattletimes",
+"url": "https://www.seattletimes.com/seattle-news/woman-arrested-at-sea-tac-joins-fight-against-warrantless-ice-arrests/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+"time": "2026-12-05T01:55:08Z",
+"summary": "ICE didn't even seem to know Sofia Larrondo Hernandez Mejia's name until she was handcuffed, says a lawyer in the proposed class-action suit.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
+{
+"id": "4ec0b91c8b0b",
+"title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+"outlet": "The Seattle Times",
+"outlet_id": "seattletimes",
+"url": "https://www.seattletimes.com/nation-world/fire-breaks-out-in-chinese-traffic-tunnel-killing-22/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+"time": "2026-12-05T01:50:07Z",
+"summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people.",
+"goal_ids": [
+"ccp-soft-power"
+],
+"area_ids": [],
+"terms": [
+"Chinese state media"
+],
+"via": "rss"
+},
+{
+"id": "822e4340b71c",
+"title": "Fire breaks out in Chinese traffic tunnel, killing 22",
+"outlet": "The Philadelphia Inquirer",
+"outlet_id": "inquirer",
+"url": "https://www.inquirer.com/wires/ap/fire-breaks-out-chinese-traffic-tunnel-killing-22-20261204.html",
+"time": "2026-12-05T01:49:08Z",
+"summary": "Chinese state media reports that a truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 22 people",
+"goal_ids": [
+"ccp-soft-power"
+],
+"area_ids": [],
+"terms": [
+"Chinese state media"
+],
+"via": "rss"
+},
+{
+"id": "1ee80f431aa5",
+"title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
+"outlet": "Bloomberg",
+"outlet_id": "bloomberg",
+"url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts",
+"time": "2026-12-05T01:48:28Z",
+"summary": "Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president, an admission that may add pressure on Lutnick to explain whether he knowingly aided the sale of microchips to China.",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia"
+],
+"via": "rss"
+},
+{
+"id": "1cfbb2dd2a50",
+"title": "Read: Huang's over 250-page testimony from his closed-door House hearing",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing/",
+"time": "2026-12-05T01:47:16Z",
+"summary": "Ahead of his public grilling on Thursday before the Senate Banking Committee, Nvidia CEO Jensen Huang participated in a closed-door interview with members of the House Foreign Affairs and China Select committees on Tuesday. Huang spent nearly 12 hours behind closed doors on Tuesday fielding question",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"spy"
+],
+"via": "rss"
+},
+{
+"id": "ee03275f512b",
+"title": "Plane drops leaflets in Cuba calling for free elections",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDhvdlZkUU04OW13UGctc1lUUFJnMkNjbEpQckhTdFJGMWl4WVFQY3NHSjg0V012UFQtM2VjU0h5VEdZSXE5U1dQRldBUm1YSWxIZjNjOVhzYjhRdm00WlV6RW1vUGpjVHJtR3doUk41U3FQdHhqd1RSNTB1aHNVWVBIS3Fud2VycUFqMDlEc1J1OXJIWVhwX05xWm9zLWdSYjNtY2dWcFE?oc=5",
+"time": "2026-12-05T01:45:02Z",
+"summary": "Plane drops leaflets in Cuba calling for free elections NBC News",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba"
+],
+"via": "gnews-search"
+},
+{
+"id": "26ac2eac92be",
+"title": "Trump renames California forest, peak for John Wayne",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
+"time": "2026-12-05T01:42:31Z",
+"summary": "President Trump renamed California’s San Bernardino National Forest and Santiago Peak after John Wayne on Friday, signing an executive order while speaking in the Golden State. The order, signed at the Ronald Reagan National Defense Forum at the Ronald Reagan Presidential Library and Museum, renames",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"executive order"
+],
+"via": "rss"
+},
+{
+"id": "935b156350d2",
+"title": "Man in critical condition after shooting by ICE officer in San Antonio",
+"outlet": "The Washington Post",
+"outlet_id": "wapo",
+"url": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/",
+"time": "2026-12-05T01:32:13Z",
+"summary": "The shooting marks at least the third time since July that federal immigration officers have fired at an immigrant during enforcement operations in Texas.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
+{
+"id": "00227e0b8b71",
+"title": "Minnesota gunman kills off-duty police chief; kidnapping suspect wounds 4 officers in Texas",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://www.cbsnews.com/video/minnesota-gunman-kills-off-duty-police-chief-kidnapping-suspect-wounds-4-officers-in-texas/",
+"time": "2026-12-05T01:30:10Z",
+"summary": "A Minnesota police chief was shot and killed Friday after he confronted a person who was allegedly breaking into cars. Meanwhile, four Texas officers were wounded while responding to a possible kidnapping. Tom Hanson reports.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
+"id": "47e5d0589b1b",
+"title": "Man in critical condition after being shot by ICE officer during pursuit, police say",
+"outlet": "ABC News",
+"outlet_id": "abc",
+"url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
+"time": "2026-12-05T01:27:33Z",
+"summary": "The man was shot in the torso and transported to a hospital in critical condition, according to San Antonio Police Chief Jesse Salame.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"ICE",
+"police"
+],
+"via": "rss"
+},
+{
+"id": "90586ef0a31b",
+"title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+"outlet": "The Philadelphia Inquirer",
+"outlet_id": "inquirer",
+"url": "https://www.inquirer.com/wires/ap/fort-hood-shooter-nidal-hasan-makes-last-ditch-legal-attempt-block-saturday-execution-20261204.html",
+"time": "2026-12-05T01:27:24Z",
+"summary": "The Supreme Court has refused to halt the execution of former Army Maj. Nidal Hasan at Fort Hood",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
+{
+"id": "605aae229f4c",
+"title": "Skeletal remains linked to 1990 California murder suspect who was on ‘America’s Most Wanted’",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://www.nbcnews.com/news/us-news/skeletal-remains-linked-1990-california-murder-suspect-americas-wanted-rcna612923",
+"time": "2026-12-05T01:22:09Z",
+"summary": "Human remains found decades ago in Northern California have been identified as those of a homicide suspect featured on “America’s Most Wanted,” authorities said Thursday.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"homicide"
+],
+"via": "rss"
+},
+{
+"id": "d8d669045791",
+"title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+"outlet": "The Philadelphia Inquirer",
+"outlet_id": "inquirer",
+"url": "https://www.inquirer.com/wires/ap/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-private-interview-20261204.html",
+"time": "2026-12-05T01:20:28Z",
+"summary": "Nvidia CEO Jensen Huang testified more than 200 times that he did not know or could not recall during a lengthy private interview with two House committees investigating the national security risks of his company’s chip sales and his affair with a suspected spy for China",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chip",
+"national security",
+"spy"
+],
+"via": "rss"
+},
+{
+"id": "23ff3b90805e",
+"title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
+"outlet": "The Hill",
+"outlet_id": "thehill",
+"url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
+"time": "2026-12-05T01:18:36Z",
+"summary": "Energy Secretary Chris Wright said Friday Nvidia CEO Jensen Huang lost the security clearance needed for government lab access when he resigned amid a high-profile scandal surrounding his extramarital affairs, one of which involved an alleged Chinese intelligence asset. “It was revoked when he left ",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia"
+],
+"via": "rss"
+},
+{
+"id": "481745c4cce5",
+"title": "China space weapons test puts spotlight on Trump's Golden Dome",
+"outlet": "Axios",
+"outlet_id": "axios",
+"url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+"time": "2026-12-05T01:11:14Z",
+"summary": "China reportedly fired a space weapon at an Earth-launched missile during an October test, a notable revelation as the U.S. pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes ",
+"goal_ids": [
+"ccp-national-security",
+"ccp-aerospace",
+"cpusa-military-budget"
+],
+"area_ids": [],
+"terms": [
+"Golden Dome",
+"national security",
+"satellite"
+],
+"via": "rss"
+},
+{
+"id": "4edb2304d4d5",
+"title": "Camp Pendleton Marine cop accused of unlawfully taking ICE detainee’s vehicle",
+"outlet": "The San Diego Union-Tribune",
+"outlet_id": "sdut",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR00zT0dlMlZFaGJENXF1ejJBTkZ6ZkFMS2hEMEhKUTAtRVpBN3cydlVycUdRMXFrWnFzZnVqdTg0cjlvUDhPemp6b1ZCWlk1YWlfNnotY1pRalk2cUdITXJseHlXaG55ZXFWeFEwMnBBcjNjZUNRTEVyTFJfQ2xFZVhUaVRlQjJoREhJWkJCOGxWZjRrNEd2cHdkNFMwZzRFTElwbHM0ekh5WTVoQzNaYVdlc21XM0tiT05abk1JNDhES1U?oc=5",
+"time": "2026-12-05T01:06:40Z",
+"summary": "Camp Pendleton Marine cop accused of unlawfully taking ICE detainee’s vehicle San Diego Union-Tribune",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "gnews-site"
+},
+{
+"id": "edc4295a6923",
+"title": "ICE officer shoots man near a San Antonio strip mall",
+"outlet": "The Philadelphia Inquirer",
+"outlet_id": "inquirer",
+"url": "https://www.inquirer.com/wires/ap/ice-officer-shoots-injures-man-san-antonio-20261204.html",
+"time": "2026-12-05T01:03:46Z",
+"summary": "Officials say an ICE officer shot a man he was pursuing near a San Antonio strip mall",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
+{
+"id": "157075bc3a1f",
+"title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+"outlet": "CNN",
+"outlet_id": "cnn",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXk0VDQwNU13dTl5Yzcya1lXczE2UDE2dGh2TEx0TGs4NmVVZmJpSnA0aGQ0aHBTNi1PRlZaOTNqbUVudzhsWFVNb2J6NzljVl91MlJPYk1KcVgyV3o0ZnVudzFPT3BYZk44VnpCWXZYNjJiY29xNldjSFN5VkNwY1dGcmtXQXc?oc=5",
+"time": "2026-12-05T01:03:00Z",
+"summary": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say CNN",
+"goal_ids": [
+"ccp-chips",
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI",
+"Nvidia",
+"chips"
+],
+"via": "gnews-search"
+},
+{
+"id": "0af248fb0325",
+"title": "READ IN FULL: Jensen Huang’s full closed-door testimony transcript",
+"outlet": "Washington Examiner",
+"outlet_id": "examiner",
+"url": "https://www.washingtonexaminer.com/news/house/4824061/jensen-huang-closed-door-testimony-transcript/",
+"time": "2026-12-05T01:02:17Z",
+"summary": "The House Foreign Affairs Committee and Select Committee on the Chinese Communist Party on Friday released the transcript of Nvidia CEO Jensen Huang’s closed-door testimony from Tuesday. The CEO then testified publicly before the Senate banking committee on Thursday. Huang said “I do not recall” 138",
+"goal_ids": [
+"ccp-chips",
+"ccp-party-leadership",
+"cpusa-socialism"
+],
+"area_ids": [],
+"terms": [
+"Chinese Communist Party",
+"Nvidia",
+"communist"
+],
+"via": "rss"
+},
+{
+"id": "dd28dab02b93",
+"title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
+"outlet": "Orlando Sentinel",
+"outlet_id": "orlandosentinel",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBLVcwcUNYM0J1d0ZUQVFnNHhScGw3b0RPS01UYlJNWEYtdnNNU3A2d0I0VWVLcm5WV3NKcER1cmQxdHkxbkJSUFh5bkd3SGlKTlNhWS0wTmFVXzVWcjZPaXQ4cmptUnJi?oc=5",
+"time": "2026-12-05T01:00:20Z",
+"summary": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections Orlando Sentinel",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Havana"
+],
+"via": "gnews-site"
+},
+{
+"id": "5ce94a6386eb",
+"title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce",
+"outlet": "The Wall Street Journal",
+"outlet_id": "wsj",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tVjFqSUo1WXp1aVJFYTVZeWlUaVI5Nmd1TUw4SDRzRlVBbmp6RmhoMlZLSk5KLWpfUFNfTjV2ZVNSRHhqelRSWGljb09WYnZKMmN0ZTR1NTRNVm9DQ2VHVU5wT3RxeFRxa3cwWXlueUZ0TXpnbkFmTFZnaV9NUQ?oc=5",
+"time": "2026-12-05T01:00:00Z",
+"summary": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce WSJ",
+"goal_ids": [
+"ccp-chips",
+"cpusa-china-cold-war"
+],
+"area_ids": [],
+"terms": [
+"China hawks",
+"Nvidia"
+],
+"via": "gnews-search"
+},
+{
+"id": "71fc95d9250c",
+"title": "Two men get five years in case tied to Oakland police officer’s killing",
+"outlet": "San Francisco Chronicle",
+"outlet_id": "sfchronicle",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmt5VmVuVGFNa05wc1h3WkhWdURMTFo3VEo0ZUJmaTgzODJxbEJFcGZZbktGMXZfQ0VGWi0tcFdBT1dpLXkwNVcyRHdHbFVDS3RhcGVCdkpFanU2SXpXTTNvbXFRdWVSa1hiUklReFNJOWM1NVRUUG5VaU15eW9sRDhkeFVfM3Y2ZGc?oc=5",
+"time": "2026-12-05T00:59:39Z",
+"summary": "Two men get five years in case tied to Oakland police officer’s killing San Francisco Chronicle",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
+},
+{
+"id": "68a9d203f27b",
+"title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+"outlet": "The New York Times",
+"outlet_id": "nyt",
+"url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+"time": "2026-12-05T00:49:20Z",
+"summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba",
+"Cuban",
+"Havana"
+],
+"via": "rss"
+},
+{
+"id": "0d0c59aa5314",
+"title": "Cuba expert reacts to plane dropping leaflets on the island",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDVCSkhvT1FLMkJlZ1ZIVDZ6dldWLXB0aWtNYXFDQ0J6SHpucGctY2pzckpvaEQyTUZ2VHJLXzFieHpZNHo2czhxMmlnUHI4ckRpSlB5QmR3UGpqLWNRWUNTbVRPN1AxZWRzVzdMZ1lzaERrbXBVYW91LXdhQ2lIYlpyTTBCWk9sQXdsa0lJMXNVS0MxVmQ3ZDFyc20?oc=5",
+"time": "2026-12-05T00:46:00Z",
+"summary": "Cuba expert reacts to plane dropping leaflets on the island CBS News",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba"
+],
+"via": "gnews-search"
+},
+{
+"id": "9bf70e30ffa2",
+"title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+"outlet": "The Seattle Times",
+"outlet_id": "seattletimes",
+"url": "https://www.seattletimes.com/nation-world/ice-agent-shoots-a-man-in-san-antonio-the-police-say/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+"time": "2026-12-05T00:40:02Z",
+"summary": "The circumstances of the shooting or what led ICE agents to pursue the man were not immediately known, the chief of police said at a news conference.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"ICE",
+"police"
+],
+"via": "rss"
+},
+{
+"id": "437f9f2e1f54",
+"title": "Thieves, vandals and homeless encampments put the brakes on LA’s $31 million electric car-sharing program",
+"outlet": "New York Post",
+"outlet_id": "nypost",
+"url": "https://nypost.com/2026/12/04/us-news/la-lawmakers-halt-funding-for-31m-bluela-electric-car-program/",
+"time": "2026-12-05T00:34:22Z",
+"summary": "Vandalism, theft, homeless encampments and even needles left inside cars plagued LA’s $31 million electric car-sharing program.",
+"goal_ids": [
+"cpusa-housing"
+],
+"area_ids": [],
+"terms": [
+"homeless"
+],
+"via": "rss"
+},
+{
+"id": "6678f0e6646e",
+"title": "U.S. Christian Aid Worker Denied Entry on Israel Trip",
+"outlet": "Newsweek",
+"outlet_id": "newsweek",
+"url": "https://www.newsweek.com/u-s-christian-aid-worker-denied-entry-on-israel-trip-12796303",
+"time": "2026-12-05T00:27:45Z",
+"summary": "Lex Pouliot says Israeli authorities banned her from entry while she was traveling to Christmas celebrations in the West Bank.",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"West Bank"
+],
+"via": "rss"
+},
+{
+"id": "d24dcfb2401c",
+"title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+"outlet": "The Seattle Times",
+"outlet_id": "seattletimes",
+"url": "https://www.seattletimes.com/business/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
+"time": "2026-12-05T00:27:45Z",
+"summary": "Nvidia CEO Jensen Huang testified more than 200 times that he did not know or could not recall during a lengthy private interview with two House committees investigating the national security risks of his company’s chip sales and his affair with a suspected spy for China.",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chip",
+"national security",
+"spy"
+],
+"via": "rss"
+},
+{
+"id": "f2ca78c1cde3",
+"title": "Woman seriously injured in Salem hit-and-run, driver arrested",
+"outlet": "The Boston Globe",
+"outlet_id": "bostonglobe",
+"url": "https://www.bostonglobe.com/2026/12/04/metro/woman-seriously-injured-man-arrested-salem-hit-and-run/",
+"time": "2026-12-05T00:25:54Z",
+"summary": "The woman, 64, remains in very serious condition, Salem police said Friday.",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "rss"
+},
+{
+"id": "4cb2d4650bc4",
+"title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report",
+"time": "2026-12-05T00:23:40Z",
+"summary": "China-linked hackers likely breached CIA, FBI and USDA networks using Artex, an AI framework that automates cyberattacks in minutes, according to reports.",
+"goal_ids": [
+"ccp-future-industries",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"AI",
+"hackers"
+],
+"via": "rss"
+},
 {
 "id": "abb72785f8a6",
 "title": "Kathy Hochul can unleash a unique power to school Albany’s educrats",
@@ -26,13 +569,99 @@
 "via": "rss"
 },
 {
+"id": "3661c443b882",
+"title": "Plane that dropped pamphlets in Cuba isn't the first time leaflets were dropped in the island",
+"outlet": "CBS News",
+"outlet_id": "cbs",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRUp4TDd2aHF3ZUw0NU15aUFzOFFRNXZQXzE4OWVmOW53YmlBMGpEMFdONWY5dzRqRVJPMGFRckdJaktLRkl2dE84VDlzeko4d2VXb3l4SmN3SWpROVpLWVhEb1lRMllaMzItaXprSlk0SmFJVE1qNnZUTGVkeVJQeFBvOWVmeGE0RmV2WWY4Ti1HMWV0YjdzWDQzMWJieUQwY2VRRDFDNjR6LWw1ZVBIc3RER3hPTkU2VVJNTTl3eDlHWW1GMERQRg?oc=5",
+"time": "2026-12-05T00:16:00Z",
+"summary": "Plane that dropped pamphlets in Cuba isn't the first time leaflets were dropped in the island CBS News",
+"goal_ids": [
+"cpusa-cuba"
+],
+"area_ids": [],
+"terms": [
+"Cuba"
+],
+"via": "gnews-search"
+},
+{
+"id": "da717ffa3060",
+"title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+"outlet": "Bloomberg",
+"outlet_id": "bloomberg",
+"url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+"time": "2026-12-05T00:13:10Z",
+"summary": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a fre",
+"goal_ids": [
+"cpusa-housing"
+],
+"area_ids": [],
+"terms": [
+"affordable housing"
+],
+"via": "rss"
+},
+{
+"id": "b201d711a9e9",
+"title": "NVIDIA investigating former senior level executive",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://www.nbcnews.com/nightly-news/video/nvidia-investigating-former-senior-level-executive-274692677988",
+"time": "2026-12-05T00:12:46Z",
+"summary": "In a new SEC filing, NVIDIA disclosed it is investigating a relationship between a former Executive Vice President and a sales executive at another company connected to an investigation into alleged chips smuggling into China. NBC News’ Ryan Nobles reports.",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chips"
+],
+"via": "rss"
+},
+{
+"id": "c5410ce93133",
+"title": "EXCLUSIVE: Christian convert faces possible execution in Egypt as US lawmakers demand his freedom",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
+"time": "2026-12-05T00:11:55Z",
+"summary": "As Christians celebrate Jesus Christ's birth, Said Abdelrazek faces possible execution in Egypt after prosecutors sought the maximum penalty.",
+"goal_ids": [],
+"area_ids": [
+"dm-religion"
+],
+"terms": [
+"Christians"
+],
+"via": "rss"
+},
+{
+"id": "263d9e1ca6db",
+"title": "Exclusive — Wynton Hall: There Is a 'Very Dark Ideology' in Silicon Valley Pushing 'Transhumanism'",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://www.breitbart.com/politics/2026/12/04/exclusive-wynton-hall-there-is-a-very-dark-ideology-in-silicon-valley-pushing-transhumanism/",
+"time": "2026-12-05T00:10:30Z",
+"summary": "There is a \"very dark ideology\" in Silicon Valley that pushes \"transhumanism,\" Code Red: The Left, the Right, China, and the Race to Control AI author Wynton Hall said during an appearance on Breitbart News Daily. The post Exclusive — Wynton Hall: There Is a ‘Very Dark Ideology’ in Silicon Valley Pu",
+"goal_ids": [
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI"
+],
+"via": "rss"
+},
+{
 "id": "101bb174016e",
-"title": "ICE officer shoots and badly injures man in San Antonio, police say",
+"title": "ICE officer shoots man near a San Antonio strip mall",
 "outlet": "San Francisco Chronicle",
 "outlet_id": "sfchronicle",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzRTbmotaGQyeUZ1Z2laellGb3hQTUVIQ0RMbllEMXdLU2V6ZnhVcWNnNy1Xcl9yYzEyZjhOckU5QVBzeDFodkpmek1uRUxfTDFQQ1F6LUNBcmZlbkZsS1U5RHl2U1RhZU02LXE3SGswcTRQd3pzbTFkbEJBUkVJMHJfYTN3ZmFRajlCejFlNlkzQQ?oc=5",
 "time": "2026-12-05T00:09:59Z",
-"summary": "ICE officer shoots and badly injures man in San Antonio, police say San Francisco Chronicle",
+"summary": "ICE officer shoots man near a San Antonio strip mall San Francisco Chronicle",
 "goal_ids": [
 "cpusa-immigrants"
 ],
@@ -131,6 +760,23 @@
 "via": "gnews-search"
 },
 {
+"id": "a3bb4e1d8166",
+"title": "Influencer who rafted raging LA River during rainstorm has been detained by ICE",
+"outlet": "TheBlaze",
+"outlet_id": "blaze",
+"url": "https://www.theblaze.com/news/ice-influencer-raft-la-river",
+"time": "2026-12-05T00:00:00Z",
+"summary": "A man who performed a life-threatening stunt in a raging river caused by a rainstorm in Los Angeles was arrested after federal authorities said he was illegally present in the U.S. Jacob Hillhouse posted a video of himself whitewater rafting in the Los Angeles River, a waterway formed by a concrete ",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"ICE"
+],
+"via": "rss"
+},
+{
 "id": "b986284ab6a3",
 "title": "Chef brutally beaten in subway assault dies, his family announces",
 "outlet": "CBS News",
@@ -180,6 +826,23 @@
 "homicide"
 ],
 "via": "gnews-site"
+},
+{
+"id": "5e3117d9f698",
+"title": "Firing squad execution of Ft. Hood mass shooter set for Saturday",
+"outlet": "NBC News",
+"outlet_id": "nbc",
+"url": "https://www.nbcnews.com/nightly-news/video/firing-squad-execution-of-ft-hood-mass-shooter-set-for-saturday-274691141812",
+"time": "2026-12-04T23:53:16Z",
+"summary": "The execution of the Ft. Hood mass shooter will proceed after the Supreme Court rejected his appeal. NBC News’ Courtney Kube reports.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
 },
 {
 "id": "7e776b58808c",
@@ -299,6 +962,23 @@
 "spy"
 ],
 "via": "rss"
+},
+{
+"id": "15a164acdbde",
+"title": "East Chicago police officer faces sexual battery charges",
+"outlet": "Chicago Tribune",
+"outlet_id": "chicagotribune",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM0dNaE5MZmxZODVGMmxnR0NXT2pDQ3YtZndBcm5xemFfdlFCNXNseW02TUZDMlVuVG5BNXVwbm1ObUlQOTVPbk81U0lSY1pDLU5VQ1RONG9FOFlWX3YwbW5YMi1lSTkzT20zWVpGaFg4TW1JRzJ6QnR1elphN09kT2sxYmczZEtDZ0JlN1BTRmlOSGFrcldMLWJsSXRvSnRa?oc=5",
+"time": "2026-12-04T23:44:28Z",
+"summary": "East Chicago police officer faces sexual battery charges Chicago Tribune",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
 },
 {
 "id": "d5265ffde2f8",
@@ -682,9 +1362,9 @@
 "title": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://www.pbs.org/newshour/nation/san-antonio-police-say-a-person-shot-by-ice-officer-is-hospitalized-in-critical-condition",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObExCSUVDZms1bDhGLUhVelFCUndIQVljbnFqa2ZNOW91ODVWbGxUTGpjSWpvenNpOTcyNGU0b0QyVHgxcHlUNXdJRWQtMkZFRDBwNzVqWENvQVlxZlNwdVB4Qk9ialpXYncwX1o2MVlGbVhtNzFFMFpNak9EQXMxbnFWeURIV0pMaGY3Y2dYY0VCMXhhY1FhdzA3cFlGanB5TF9qdjltWWJYNld5S25VV2hFMVF4LUNMUUJMVy1LcFMtUVE?oc=5",
 "time": "2026-12-04T23:09:16Z",
-"summary": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned to office.",
+"summary": "San Antonio police say a person shot by ICE officer is hospitalized in critical condition PBS",
 "goal_ids": [
 "cpusa-immigrants"
 ],
@@ -695,7 +1375,7 @@
 "ICE",
 "police"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "907565f5eefd",
@@ -716,7 +1396,7 @@
 },
 {
 "id": "75056a94f7fc",
-"title": "San Antonio police say an ICE officer shot someone",
+"title": "ICE officer shoots man near a San Antonio strip mall",
 "outlet": "The Boston Globe",
 "outlet_id": "bostonglobe",
 "url": "https://www.bostonglobe.com/2026/12/04/nation/san-antonio-ice-shooting/",
@@ -754,13 +1434,54 @@
 "via": "gnews-search"
 },
 {
+"id": "22a85a3a046e",
+"title": "San Antonio police say an ICE officer shot someone Friday",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://www.washingtontimes.com/news/2026/dec/4/san-antonio-police-say-ice-officer-shot-someone-friday/",
+"time": "2026-12-04T23:00:12Z",
+"summary": "A person was shot by an ICE officer and taken to a hospital, authorities said Friday after the latest in a string of shootings since President Donald Trump launched a nationwide immigration crackdown after he returned to office.",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"ICE",
+"police"
+],
+"via": "rss"
+},
+{
+"id": "341b706373db",
+"title": "Trump headlines ceremony at TSMC’s semiconductor manufacturing campus in Ariz.",
+"outlet": "One America News",
+"outlet_id": "oan",
+"url": "https://www.oann.com/newsroom/recap-trump-headlines-ceremony-at-tsmcs-semiconductor-manufacturing-campus-in-ariz/",
+"time": "2026-12-04T23:00:00Z",
+"summary": "President Donald Trump traveled to Phoenix on Friday to headline the groundbreaking ceremony for the fifth fabrication facility at Taiwan Semiconductor Manufacturing Company’s (TSMC) north Phoenix campus, celebrating a major domestic expansion fueled by super intelligence (SI) demand.",
+"goal_ids": [
+"ccp-taiwan",
+"ccp-chips",
+"ccp-mic2025"
+],
+"area_ids": [],
+"terms": [
+"Taiwan",
+"manufacturing",
+"semiconductor"
+],
+"via": "rss"
+},
+{
 "id": "3d1cd2e33df5",
-"title": "Live: Two people in custody after shooting death of officer",
+"title": "The latest: Two people in custody after shooting death of officer",
 "outlet": "Minnesota Star Tribune",
 "outlet_id": "startribune",
 "url": "https://www.startribune.com/large-police-presence-in-south-minneapolis/601936801",
 "time": "2026-12-04T22:53:55Z",
-"summary": "Elko New Market Police Chief Craig Bell died Friday after a shooting in the Kingfield neighborhood of south Minneapolis. A press conference was set for 5:30 p.m.",
+"summary": "Elko New Market Police Chief Craig Bell died Friday after a shooting in the Kingfield neighborhood of south Minneapolis. The investigation is ongoing.",
 "goal_ids": [],
 "area_ids": [
 "dm-law"
@@ -806,12 +1527,12 @@
 },
 {
 "id": "c35ab6e02e79",
-"title": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
+"title": "Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida",
 "outlet": "The Washington Post",
 "outlet_id": "wapo",
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZHlncFRob1hXMldRdk8zODkxOGs5VDhybDViYkZRVEIyRkVxQVJ0UUlQN0pCOVFUT0k0RV83UW54X085ZWZRQWlqbVU0RzFsNExRaVRNM2xmcjRNbGhzWlY1QmRVMkFjdGE2aU1LTm41RlI3WFBRU1dQX29Mc0tqZS1UUUY5TmJvRlc0em96VHlMVDZoREs4ZExFeWhnUncxcGFkRVowRWl1eDdScEVGbmpvWVpNb0Jua1E?oc=5",
 "time": "2026-12-04T22:50:01Z",
-"summary": "Plane flies over Cuba, dropping leaflets that challenge communist rule The Washington Post",
+"summary": "Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida The Washington Post",
 "goal_ids": [
 "cpusa-cuba",
 "cpusa-socialism"
@@ -844,12 +1565,12 @@
 },
 {
 "id": "f4f162a0374e",
-"title": "ICE officer shoots and badly injures man in San Antonio, police say",
+"title": "ICE officer shoots and injures man in San Antonio",
 "outlet": "The San Diego Union-Tribune",
 "outlet_id": "sdut",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByaXEtU040V0pET1R4dENuVzU0U1dteGFKdWlNYTM1VTktcVp2RWRCVExXWWp3cjh5Z3RDZmRpdlg3cnlHZE91MDlKYmxMRnlpVFhidFNhbXV0ZzRzVFRkYW8tSV9aYlhJRFdGVXhfTGhfRXE2a0hhaTNqRzhmUQ?oc=5",
 "time": "2026-12-04T22:49:18Z",
-"summary": "ICE officer shoots and badly injures man in San Antonio, police say San Diego Union-Tribune",
+"summary": "ICE officer shoots and injures man in San Antonio San Diego Union-Tribune",
 "goal_ids": [
 "cpusa-immigrants"
 ],
@@ -859,6 +1580,23 @@
 "terms": [
 "ICE",
 "police"
+],
+"via": "gnews-site"
+},
+{
+"id": "f64dc09c46d0",
+"title": "US Officials Link China Hackers to CIA, FBI Breaches",
+"outlet": "Newsmax",
+"outlet_id": "newsmax",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFZsc2hnSlRrelRZNmd5MHM3Zm1mSjB0UUV5UmI0MXFaV3BTUjRXckNiWEhjZzVSZ0RpbENtXzl0NGkwZWlOQ0xKcUFURHFMNzU3MWpVSjZfMUNSZ2VVdGlLR3hLcHV3M2RYVUtnd0xRQXdQNTBhXy1jREZfSzdPU1gwZVBWSnhmdkJpeV9BSmVUVzVRd1VTZUpyREFPR3Vyemdj?oc=5",
+"time": "2026-12-04T22:48:37Z",
+"summary": "US Officials Link China Hackers to CIA, FBI Breaches Newsmax",
+"goal_ids": [
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"hackers"
 ],
 "via": "gnews-site"
 },
@@ -916,12 +1654,12 @@
 },
 {
 "id": "68a9d203f27b",
-"title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+"title": "‘Operation Meat Stick’: Antigovernment Leaflets Fall From the Sky in Havana",
 "outlet": "The New York Times",
 "outlet_id": "nyt",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZrMEMzQ080RFdJMzFydEVLcDRDOGFweEdNOWgwUlNRTHA4OXBoYXNKSmdrUUE0Vkk1NXZNUFdsWnFSSjdUOGxKQ0hZbGJ0V2d5c1V1aTlhRENrNkVQMnBFTl9KejJVa2F6OEZsZjBuckZIRXZyNng0MW5yLWJFaW5nVklFazhuamdLQ2hiU2M1YzJzS2g5RzA2SjI?oc=5",
 "time": "2026-12-04T22:41:13Z",
-"summary": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions The New York Times",
+"summary": "‘Operation Meat Stick’: Antigovernment Leaflets Fall From the Sky in Havana The New York Times",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -1075,6 +1813,43 @@
 "via": "rss"
 },
 {
+"id": "461aefff03d9",
+"title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+"outlet": "MS NOW (formerly MSNBC)",
+"outlet_id": "msnow",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFVDMktaejhEM1dvT011V21VZWlabzBGTUk4SzQ2a1VCckFZMlFsckg0X2tRdG9xODlsX3d0aXRiZ2pMcU5oZlJWempTOUhnVWR3cWotWXRNNHNyTkdJWGs2cnZydXg3OEF5QkNZSFFHYUgzX0UzbHRDOTZUSFc3YWJmc2lWQngzYkxDc3VEZnJwUWc0dDdIOE9yVzdWWE5PV3JtMlRrNTk?oc=5",
+"time": "2026-12-04T22:33:47Z",
+"summary": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone MS NOW",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"ICE",
+"police"
+],
+"via": "gnews-search"
+},
+{
+"id": "5ea264073b15",
+"title": "Hakeem Jeffries: Democrats Will Ram through Amnesty for Illegal Aliens 'in First 100 Days' of Next Congress",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://www.breitbart.com/politics/2026/12/04/hakeem-jeffries-democrats-will-ram-through-amnesty-for-illegal-aliens-in-first-100-days-of-next-congress/",
+"time": "2026-12-04T22:30:42Z",
+"summary": "House Minority Leader Hakeem Jeffries (D-NY) says Democrats plan to ram through an amnesty for millions of illegal aliens \"in the first 100 days\" of the next Democrat-controlled Congress. The post Hakeem Jeffries: Democrats Will Ram through Amnesty for Illegal Aliens ‘in First 100 Days’ of Next Cong",
+"goal_ids": [
+"cpusa-immigrants"
+],
+"area_ids": [],
+"terms": [
+"amnesty"
+],
+"via": "rss"
+},
+{
 "id": "8bcb4cd185af",
 "title": "Man shot by ICE agent in San Antonio, police say",
 "outlet": "The Hill",
@@ -1149,6 +1924,23 @@
 "via": "gnews-search"
 },
 {
+"id": "7395c2df3703",
+"title": "Slaying of small-town police chief outside his Minneapolis home rattles the state",
+"outlet": "Minnesota Star Tribune",
+"outlet_id": "startribune",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjhELTJGZk0tRndUS3hUOVdXU0xDZVpmTnJPMzJmQmtCMjYtNHhnTkdCa3QwNlVLVWppLWswVDNMd19tSmZnWjROSVU4UlFfRmt2UHdma1czbUdFUVBjd2Y4bUdNRmpQMzJrNXU0cmh2TkNJRmdmLUJtYWYtLThaTDd0enVZTk8tMFdXZTgtWG1KMFQwa093aUVpNkdzLUpiWDIzS21tbVdjckxpZ0RLUVVoQnhHZDJJY004?oc=5",
+"time": "2026-12-04T22:22:34Z",
+"summary": "Slaying of small-town police chief outside his Minneapolis home rattles the state Star Tribune",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-search"
+},
+{
 "id": "f668f1ed6c37",
 "title": "China tech spat sinks SK Hynix’s planned $45B chip plant in New York: sources",
 "outlet": "New York Post",
@@ -1183,6 +1975,23 @@
 "police"
 ],
 "via": "gnews-search"
+},
+{
+"id": "21006876cee5",
+"title": "HHS Report Slams Democrats' Whitewash of Rampant Smuggling of 'Unaccompanied Migrant Children'",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://www.breitbart.com/immigration/2026/12/04/hhs-report-slams-democrats-whitewash-of-rampant-smuggling-of-unaccompanied-migrant-children/",
+"time": "2026-12-04T22:21:04Z",
+"summary": "The Trump Department of Health and Human Services (HHS) and its Office of Refugee Resettlement (ORR) recently published a report detailing the massive fraud and abuse in the Biden administration's Unaccompanied Alien Children (UAC) program that includes falsified documents, filings fraudulently clai",
+"goal_ids": [],
+"area_ids": [
+"dm-social"
+],
+"terms": [
+"family"
+],
+"via": "rss"
 },
 {
 "id": "29232e1262a3",
@@ -1377,7 +2186,7 @@
 "ICE",
 "police"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "453aab65beb1",
@@ -1470,9 +2279,9 @@
 "title": "NYC Subway Attack Victim Dies Before Family Secures US Visas",
 "outlet": "Newsweek",
 "outlet_id": "newsweek",
-"url": "https://www.newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMk9QMXc5Y2VuZXJmdmFINWdXbzZINWZTTkZBUlBDNnhYMGkzbnhiZ3M1eDJETzI2cEJ3TndBNFI1TldXOFhJMjhSUHdfNzNvdzJGcTVsN2NoQzByNEh4RHJET2lyU3JTVGtmLThrSFBIRlNESll4dWQ3UFpTME8wSHM0WVJHRHNZb1hoY3llT21UWUdiQ3paVXlB?oc=5",
 "time": "2026-12-04T22:00:34Z",
-"summary": "The 42-year-old chef who was brutally beaten at a New York City subway station last week has died from his extensive injuries.",
+"summary": "NYC Subway Attack Victim Dies Before Family Secures US Visas Newsweek",
 "goal_ids": [],
 "area_ids": [
 "dm-social"
@@ -1480,7 +2289,7 @@
 "terms": [
 "family"
 ],
-"via": "rss"
+"via": "gnews-site"
 },
 {
 "id": "aa0d67d630fa",
@@ -1611,7 +2420,7 @@
 "outlet_id": "dailycaller",
 "url": "https://dailycaller.com/2026/12/04/ice-arrests-indiana-criminal-illegal-aliens",
 "time": "2026-12-04T21:53:56Z",
-"summary": "‘That’s what President Trump promised the American people’",
+"summary": "EXCLUSIVE: ICE Arrests Dozens Of Illegal Aliens In Indiana, Including 9 With Final Deportation Orders",
 "goal_ids": [
 "cpusa-immigrants"
 ],
@@ -1693,12 +2502,12 @@
 },
 {
 "id": "dcf32ee7c09e",
-"title": "ICE officer shoots and badly injures man in San Antonio, police say",
+"title": "ICE officer shoots man near a San Antonio strip mall",
 "outlet": "The Seattle Times",
 "outlet_id": "seattletimes",
 "url": "https://www.seattletimes.com/nation-world/nation/san-antonio-police-say-preliminary-information-indicates-ice-officer-shot-someone/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_all",
 "time": "2026-12-04T21:49:08Z",
-"summary": "Police say an Immigration and Customs Enforcement officer shot and badly wounded a man he was pursuing in a San Antonio strip mall.",
+"summary": "Officials say an ICE officer shot a man he was pursuing near a San Antonio strip mall.",
 "goal_ids": [
 "cpusa-immigrants"
 ],
@@ -1776,9 +2585,9 @@
 "title": "Small plane drops leaflets over Havana calling for free elections in Cuba",
 "outlet": "PBS NewsHour",
 "outlet_id": "pbs",
-"url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTk3WGlRVVlJR0ttZWRFOEs5c1VOeFg2RnozZFBhUDZONnMtS1h1QVNhdG1CQVBVcHlGMXkyOFlndk8zZW5yenJzWVoteTFpcTNFVWJ6X0dPQV9EM1h0WDlXSlRfZXphZVpHTFQ5eWNOaWlxQk1BclFTeDZMT0U0WS1YQTE1NjFCQ1hudlJqY1YzNlU0T0pzLWN4aG9zdHlWNjhqODMwbUxFTEx30gGyAUFVX3lxTE5LSS1NZ1FZWnJFcjU5WnFoS29Ja2E1OTBhaFJOa00yVG4zeXpzOFh2V2gyN2I0T2NmbEhkYlM1b3hnMUEwZENCMzJFamxDMlRxdkdESXFhQWFOcXJHVEpfdnBQQjZLS3Q5TmxxemF3UkZDbUJNSk90aEZ5czMtNEpwSzlZUVN0WmNTZHhYaDhsQUxRaUVDSTZRV3Jod2ljU3JKU1IzdUFpN1pLaFFPVnRZQnc?oc=5",
 "time": "2026-12-04T21:40:52Z",
-"summary": "A small plane dropped leaflets over Havana on Friday demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+"summary": "Small plane drops leaflets over Havana calling for free elections in Cuba PBS",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -1788,7 +2597,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "rss"
+"via": "gnews-search"
 },
 {
 "id": "70402e0071d9",
@@ -1812,7 +2621,7 @@
 "title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
 "outlet": "The Philadelphia Inquirer",
 "outlet_id": "inquirer",
-"url": "https://www.inquirer.com/wires/ap/plane-drops-leaflets-over-havana-calling-free-elections-20261204.html",
+"url": "https://www.inquirer.com/wires/ap/canadian-pilot-flying-with-dog-drops-leaflets-over-havana-calling-free-elections-20261204.html",
 "time": "2026-12-04T21:35:41Z",
 "summary": "A Canadian man with his dog in tow flew a small plane over Havana and dropped leaflets demanding rights like free elections and free speech",
 "goal_ids": [
@@ -1826,12 +2635,12 @@
 },
 {
 "id": "c4e789c2b123",
-"title": "Plane drops leaflets over Havana calling for free elections; Cuba's president condemns move",
+"title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections",
 "outlet": "Associated Press",
 "outlet_id": "ap",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnU4eHhQdDFnSURqMWpQUWc2cjdGZjRhVjFkZlZSOE5fWFJNV3I2ZlJhb0F1QkpnVndJSUtOWDRkWlAxSHpUZXctbDdkUTBOaXFRZ3Q4Z0tDZTFqRFdGUTlSSjdKN2NFZHA2UU02RW1sRjRUdUZuMXF0WUthUm1OcUN0NFB3VG9CemFmRVIzdjZUSHRkb0E0?oc=5",
 "time": "2026-12-04T21:35:00Z",
-"summary": "Plane drops leaflets over Havana calling for free elections; Cuba's president condemns move AP News",
+"summary": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections AP News",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -1877,6 +2686,23 @@
 "Supreme Court"
 ],
 "via": "rss"
+},
+{
+"id": "82229ac48bcc",
+"title": "3 Seattle-area women arrested because police say they stole $50k from vehicles at Boulder County trailheads",
+"outlet": "The Denver Post",
+"outlet_id": "denverpost",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2OHAyeFQ5TXlSOC14SDVDZDlOVVo1Z2xRcHNnUktlVVRlbjZrdktFaUJnZkhUMkhna3Ata1MtQUxVYUlrNGI3dXg5TUNJd0RwRnozRXk3XzlMMGd2TWZBSE9DTVpJNU5qVFlyQjJhQ0lNN1kzUEtPVVE5TG0?oc=5",
+"time": "2026-12-04T21:30:50Z",
+"summary": "3 Seattle-area women arrested because police say they stole $50k from vehicles at Boulder County trailheads The Denver Post",
+"goal_ids": [],
+"area_ids": [
+"dm-law"
+],
+"terms": [
+"police"
+],
+"via": "gnews-site"
 },
 {
 "id": "5cad8c49d3a6",
@@ -2059,6 +2885,26 @@
 "via": "rss"
 },
 {
+"id": "1b121f9d93a1",
+"title": "Mystery Pilot and His Dog Breach Cuban Airspace to Drop Anti-Communist Pamphlets",
+"outlet": "Breitbart News",
+"outlet_id": "breitbart",
+"url": "https://www.breitbart.com/latin-america/2026/12/04/mystery-pilot-his-dog-breach-cuba-airspace-drop-anti-communist-pamphlets/",
+"time": "2026-12-04T21:19:43Z",
+"summary": "A small aircraft engaged in an unauthorized flight over Cuba on Friday, dropping leaflets quoting the U.S. Declaration of Independence. The post Mystery Pilot and His Dog Breach Cuban Airspace to Drop Anti-Communist Pamphlets appeared first on Breitbart .",
+"goal_ids": [
+"cpusa-cuba",
+"cpusa-socialism"
+],
+"area_ids": [],
+"terms": [
+"Cuba",
+"Cuban",
+"communist"
+],
+"via": "rss"
+},
+{
 "id": "657f38b7e852",
 "title": "Miami News: Breaking Stories, Sports & Crime | Miami Herald",
 "outlet": "Miami Herald",
@@ -2170,12 +3016,12 @@
 },
 {
 "id": "6a74254c65a7",
-"title": "Russians say Pantone’s 2027 Color of the Year revives Cold War ‘Soviet Green’",
+"title": "Color of what year? Russians say Pantone’s new ‘Aqua Splash’ revives Cold War ‘Soviet Green’",
 "outlet": "CNN",
 "outlet_id": "cnn",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0Z3SmkyTzg4dmUwbW4tM0lRRldxY3NnVkpncVBYVWxkcXRjYWIwZnRPdkI3ejB0VjZGY040YUpIZG01YmhMLXpIdFdNbWFPaEZMU2t4eEZ6ZnItSWtadmlxM3U3NzZDSXBLSHpqLUwzcDlUUWViUjM0NllUZ1JYV2h1eDJIMERMZWlmaERVUjl6SU95d2c?oc=5",
 "time": "2026-12-04T21:11:42Z",
-"summary": "Russians say Pantone’s 2027 Color of the Year revives Cold War ‘Soviet Green’ CNN",
+"summary": "Color of what year? Russians say Pantone’s new ‘Aqua Splash’ revives Cold War ‘Soviet Green’ CNN",
 "goal_ids": [
 "cpusa-china-cold-war"
 ],
@@ -2437,7 +3283,7 @@
 "outlet_id": "nyt",
 "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
 "time": "2026-12-04T20:48:48Z",
-"summary": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.",
+"summary": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.",
 "goal_ids": [],
 "area_ids": [
 "dm-power"
@@ -2975,6 +3821,23 @@
 "via": "rss"
 },
 {
+"id": "a66d364a2704",
+"title": "House Republicans look to extend stock trading restrictions to president, Supreme Court",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://www.washingtontimes.com/news/2026/dec/4/house-republicans-looking-extend-stock-trading-restrictions-president/",
+"time": "2026-12-04T19:56:59Z",
+"summary": "While they still have the majority, House Republicans are expected to take one final crack next week at passing a bill to curb stock trading by members of Congress and the Supreme Court, as well as the president and vice president.",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
+],
+"via": "rss"
+},
+{
 "id": "f30ef209158a",
 "title": "Daily on Energy, presented by PAGE: Interior teases public land sales for affordable housing",
 "outlet": "Washington Examiner",
@@ -3006,6 +3869,23 @@
 "terms": [
 "Gaza",
 "Gaza ceasefire"
+],
+"via": "rss"
+},
+{
+"id": "b1d0c0cb3786",
+"title": "International force could enter Gaza in a month, Board of Peace head tells the AP",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://www.washingtontimes.com/news/2026/dec/4/international-force-could-enter-gaza-month-board-peace-head-tells-ap/",
+"time": "2026-12-04T19:55:12Z",
+"summary": "A long-awaited international stabilization force for Gaza should enter the war-shattered territory in the next 30 to 60 days, the head of the U.S.-created Board of Peace overseeing the ceasefire told The Associated Press on Friday.",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
 ],
 "via": "rss"
 },
@@ -3042,6 +3922,23 @@
 "Nvidia"
 ],
 "via": "rss"
+},
+{
+"id": "48c0b53463fa",
+"title": "The Kansas newspaper raid was a press freedom scandal. ‘Seized’ finds a messier story",
+"outlet": "San Francisco Chronicle",
+"outlet_id": "sfchronicle",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPakNuTktDTXZXbGdpSHFRR0VYTHF4QUlLX0JuUUhQT0lIWDhuX3h1WmJ1SlBEVXZ3b0thT3dISW9zTUY2a1ZSTTZoT3F1bGJrRktUVTlYVXYzSG1Fd1ZtdzM2T0l5ZzgtMTU3WlViVFV4bjRyMVdMUUYwUkl2RENVcjk4d1pZZ0VKYzVfMFdkN09xd3BvcUE2dzkySnRqNXF4VFVJ?oc=5",
+"time": "2026-12-04T19:48:37Z",
+"summary": "The Kansas newspaper raid was a press freedom scandal. ‘Seized’ finds a messier story San Francisco Chronicle",
+"goal_ids": [],
+"area_ids": [
+"dm-media"
+],
+"terms": [
+"press freedom"
+],
+"via": "gnews-site"
 },
 {
 "id": "51761c30b55f",
@@ -3494,12 +4391,12 @@
 },
 {
 "id": "b59dab5a204a",
-"title": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered",
+"title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
 "outlet": "Reuters",
 "outlet_id": "reuters",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmRpYk1UMG9tLTBzZDU1M29jTGR5SGdrVTJWQmN4SkhEVTZ6Vm43RlJESERPQS1xZTdjYlhFX2lxOWRBR3YwdUtWRUVId1pMazFYRE5JNXpBYWZ1Y2pDX0pfOHdOM1p5cmwwUmRwSzJ3ODI0ZEVIZlViZFFNUGhKNGNHVjdKZzlENkJHNXdnN0h2cUlOUUhRXzlwdzEwZDQ?oc=5",
 "time": "2026-12-04T19:13:01Z",
-"summary": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered Reuters",
+"summary": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered Reuters",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -3982,12 +4879,12 @@
 },
 {
 "id": "57b1990fab9c",
-"title": "Trump Says TSMC Is Boosting US Investment to $365 Billion",
+"title": "Trump Touts TSMC Investment in US Chip Plant to Support AI Boom",
 "outlet": "Bloomberg",
 "outlet_id": "bloomberg",
 "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
 "time": "2026-12-04T18:06:10Z",
-"summary": "Taiwan Semiconductor Manufacturing Co. is boosting its US investment pledge to $365 billion, President Donald Trump said at a groundbreaking ceremony for a new chipmaking plant in Arizona that would increase the company’s capacity for making artificial intelligence chips in the US.",
+"summary": "President Donald Trump underscored his support for the US artificial intelligence boom at a groundbreaking ceremony for a new chipmaking plant in Arizona on Friday, heralding — and falsely inflating — an investment by Taiwan Semiconductor Manufacturing Co. while pledging to win the race for dominanc",
 "goal_ids": [
 "ccp-chips",
 "ccp-future-industries",
@@ -3996,8 +4893,10 @@
 ],
 "area_ids": [],
 "terms": [
+"AI",
 "Taiwan",
 "artificial intelligence",
+"chip",
 "chips",
 "manufacturing",
 "semiconductor"
@@ -4143,7 +5042,7 @@
 "community",
 "police"
 ],
-"via": "gnews-search"
+"via": "gnews-site"
 },
 {
 "id": "a65aa0a5b8de",
@@ -4168,9 +5067,9 @@
 "title": "Planes drop leaflets over Havana calling for free Cuban elections",
 "outlet": "NPR",
 "outlet_id": "npr",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fTXFfZ3RfanliNEJKQVRYSFN0WmlRV2YxNkNQTkhqei1OWlB4YjRHN191cU9PaTBiOVJDYmszZkN5RXZSaThnLTNmVFFSQnRzRTRNX0YyVGJpeEdSb0F2Nm9xcm8wWGZva3I1ZEQyTGVSMkFTV2FtM1J3?oc=5",
+"url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
 "time": "2026-12-04T17:45:22Z",
-"summary": "Planes drop leaflets over Havana calling for free Cuban elections NPR",
+"summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
 "goal_ids": [
 "cpusa-cuba"
 ],
@@ -4179,7 +5078,7 @@
 "Cuban",
 "Havana"
 ],
-"via": "gnews-search"
+"via": "rss"
 },
 {
 "id": "9d36989e4ae3",
@@ -4197,6 +5096,23 @@
 "executive order"
 ],
 "via": "gnews-site"
+},
+{
+"id": "22e1a25ae451",
+"title": "China’s reported weapons test in orbit raises stakes for Taiwan",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VTHU1U2M4TURDM0VMdUxpbm5tSkZLQXhSZm9ORXdYbFdqQXRmUHNIOW8yVzhmT2JHbE1ad1RibG5zbmRTalB4Qnh0V1Bfc3g5bnpXbDdn?oc=5",
+"time": "2026-12-04T17:40:55Z",
+"summary": "China’s reported weapons test in orbit raises stakes for Taiwan Fox News",
+"goal_ids": [
+"ccp-taiwan"
+],
+"area_ids": [],
+"terms": [
+"Taiwan"
+],
+"via": "gnews-search"
 },
 {
 "id": "9f6ae3c8c514",
@@ -4344,7 +5260,7 @@
 "title": "Could population decline deepen Social Security’s problems? | WHOLE HOG POLITICS",
 "outlet": "The Hill",
 "outlet_id": "thehill",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaDJKVVFDUENPV2VXdjd2Rjk5LVgzdlMzSWdud1V0UF8tUXpMZlNkdlpwdXhhZF9mUVl0VjdvQUVRU0Z3MW9qdVhma0lPWEQyblF1b1p3NmdBUDdGSV9xcU5WUzF5NEp1LW5IUTBVb0xMMDZJRWh0Wkt1QmpMbTEyc0lSWkVZS09fdlduM3YxNlJfb0ltSVBJb01lV2M2NW9CRm8tbEtnNXRCM3NZVTVkbDFnTkU4cnc0LW0zUEFB0gHDAUFVX3lxTE4tOTBzNnpZZzR4WmVhQ2RBS09zVjdWMjVxSi1wM0JpaUVHNDJCdmdxbWdjZFg3bDZKR21BY01Sa1R5anhrZXlqU3hXT3hiYlpaYndWa24tSFdKU0NGa19JN0VjWGoxalpvMUF6UFZoY3Y2di12aHhRdWdfVUpSRHU2NW9TMURQUzQ3VmFSY1NlMnludW9xV1pyQXFYWEpJVFFRc2JlZm9RaUxUM1BHZWF0UjdvN0dEVHdpcW9sYktsR2o1MA?oc=5",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDNRQ3ctTGdSZVptb1V3NFBtRzUwWGVScGl6SkhYbTRuZ3lCS2lZanNhbHQycWdUV2ZFZmFTTWRuYUVpRmVrQmsxUEhLZVQxR29JYmMwNS1FalhhSHhrNXFqa2xDXzJxdFN0WlptUzhMajJiSnNSVmx3R19nRDFWbjNWWEFGeGhxYjROcS1iNGJzb0pCX0ZZQm5KSXBlbEVpdjVQaWRIUWN6aUdMa2Y1WG53?oc=5",
 "time": "2026-12-04T17:21:00Z",
 "summary": "Could population decline deepen Social Security’s problems? | WHOLE HOG POLITICS The Hill",
 "goal_ids": [
@@ -4449,7 +5365,7 @@
 "title": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana",
 "outlet": "CNN",
 "outlet_id": "cnn",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFME83c3lsa2xwbDFqaVJWV2xlX0xqWTdBNjFSRmw2XzI3aklSazhaRENnTmtmcERZbnBBQmUwNXJUNWpsc2xKdDA2VnFqY0FWLUM2NjhQYmxkTldZQUs1bmZ5N04xeEJBdnJ2aHcwbEpSMGFpeHFQd1N2YmRicW8?oc=5",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjhWY0JkdU1DUUp4d3NGTDE4VHFJYWhsQXgyLW1CdHhxMkJfN1E2UDA4OUVSYjJqbEhlMGhzUEhTVS10Ml9xRTRsakdPckFnbTRrUW9QOU1FSTkxX1RJbUdGbDZob19HSElrMGMtbE5tZDFzbHdfNDc4X2ZmV3dYa1UwTTE?oc=5",
 "time": "2026-12-04T17:12:18Z",
 "summary": "Cuba scrambles fighter jet after mystery plane drops leaflets demanding freedom over Havana CNN",
 "goal_ids": [
@@ -4477,6 +5393,24 @@
 "terms": [
 "Cuba",
 "Havana"
+],
+"via": "gnews-search"
+},
+{
+"id": "0ee8abd2bb4c",
+"title": "California issues subpoena to Nvidia over alleged chip diversion to China",
+"outlet": "MS NOW (formerly MSNBC)",
+"outlet_id": "msnow",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSERkMlQ2QUZPSlExQjBocVVDOWYwZFM1TXpDTzVYbnNwOTBsUEdHak11UFJLbjh2WVVSZUVfRVNVSGlTN0g1Q1A2dXo4b2hIb21NeHVZSEdNclZmekdVR09OVlhlT1ZZS3pGWDBJQ3dsS1NYMGs1QXlvX0dheVMwYjRqMjJFc25mUDVOVVY0bmVGR1ZRd2ZFaDVEM3FqTnBwbkpfVEZYZzJIWEdZV1RrSWJaM3ZLVzVrTzdUYTM3dEhYVnE4?oc=5",
+"time": "2026-12-04T17:05:32Z",
+"summary": "California issues subpoena to Nvidia over alleged chip diversion to China MS NOW",
+"goal_ids": [
+"ccp-chips"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"chip"
 ],
 "via": "gnews-search"
 },
@@ -4800,6 +5734,25 @@
 "abortion"
 ],
 "via": "rss"
+},
+{
+"id": "e27087bbb29d",
+"title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+"outlet": "The Washington Times",
+"outlet_id": "washtimes",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRBUzVkNnJiY0dTX0UyM1FKMXgycjE3UkUyU05GTmg5QV9qSmowU2FhRTF4aDZrbHZFSTJOMXFyLWpKYzZhUGstRG9say1qMUJjRmNfUGZoaVgtbWhmaFJqYmVXQnlYRFJHbEU5MVZra05LZE0zSzd6Zm9HQUJGOVB1blZDZ2luRWVhd0hGYjBTbm5INWxhSzRwU1k5SnMwSGxiME9lMENEUGl3aXpYN2xHZw?oc=5",
+"time": "2026-12-04T16:30:43Z",
+"summary": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements Washington Times",
+"goal_ids": [],
+"area_ids": [
+"dm-religion",
+"dm-power"
+],
+"terms": [
+"Supreme Court",
+"religious"
+],
+"via": "gnews-search"
 },
 {
 "id": "3ee2f623cf72",
@@ -5714,6 +6667,23 @@
 "via": "gnews-search"
 },
 {
+"id": "b556a08d0e8b",
+"title": "From stand-up to virtual singers, Chinese creators turn to AI",
+"outlet": "Associated Press",
+"outlet_id": "ap",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVHp5OUJkYXA1cy0xcVNuQWNMRmdQM1FNbThsb1hVQ2ppU0wybEFmb3hibmZDSVN0RUxhUTNNSmdIeHJFSUpOWmFOdTRYWVRETHhqQWk5TFhiZ3h0Q0dPN2ZxMmRGcElGRm12SzJCWU5pcGhnNS1Ia25Gcm9VRlBnb2JPa3hWeHphT3JEMzBTX1RQN21tQUNTOFBlSWcyNDZsNk5TelBLMjQxQUhzeEhBMTJpcDFuZkxGZFE?oc=5",
+"time": "2026-12-04T13:43:00Z",
+"summary": "From stand-up to virtual singers, Chinese creators turn to AI AP News",
+"goal_ids": [
+"ccp-future-industries"
+],
+"area_ids": [],
+"terms": [
+"AI"
+],
+"via": "gnews-search"
+},
+{
 "id": "a96c05f0f373",
 "title": "Seattle mayor has unbelievable response when told trans-identifying homeless people are 'retraumatized' by removals",
 "outlet": "TheBlaze",
@@ -6012,6 +6982,23 @@
 "via": "gnews-site"
 },
 {
+"id": "e546bc6ad725",
+"title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+"outlet": "Associated Press",
+"outlet_id": "ap",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUNVRFVCY3NlSFRseFhFV2RhbmZYWWxjMFg1ekhLZVFTVE84MDQydEhaRGZWR0JZNHZVUkwxVGVuTE5veUkxazhHWW5zSjVtUFZHOTVBMDU2c0p6aDNBU0RuWFVkUjFjdDZwUVY3aXVSVE10bU9pcEtyWWpxcF9NTnM3R3ROclFlRTg5U3hsVmFTb1YtN3Q3aDR3?oc=5",
+"time": "2026-12-04T12:02:00Z",
+"summary": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder AP News",
+"goal_ids": [
+"ccp-hong-kong"
+],
+"area_ids": [],
+"terms": [
+"Hong Kong"
+],
+"via": "gnews-site"
+},
+{
 "id": "6821ce635f2a",
 "title": "Today in Supreme Court History: December 4, 1933",
 "outlet": "Reason",
@@ -6255,6 +7242,23 @@
 "area_ids": [],
 "terms": [
 "Gaza"
+],
+"via": "gnews-search"
+},
+{
+"id": "9e27cac7326d",
+"title": "Supreme Court Argentina YPF Case Tests the Integrity of U.S. Capital Markets",
+"outlet": "National Review",
+"outlet_id": "nationalreview",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQm5nc0xNU2NWWFBxWTdHcEF1dkxZSGRla1hpQ0VoYndpY1MxejNwelpQZFJ4aVlvdldxZDVDWUoyUF9xdlFvSE1vQktWQnhDemFVNlVMWUxEMURKb09CeTU5Mi1nRGpZUjZwUDBHQUZ0eUVGbUpLakRqbk52dnBRSTBDNlJvLVg2aFNrbG5Ec3M5bHZGYU9KR1BfZGdSdnlLUS1kN0hxUEdWdw?oc=5",
+"time": "2026-12-04T11:03:49Z",
+"summary": "Supreme Court Argentina YPF Case Tests the Integrity of U.S. Capital Markets National Review",
+"goal_ids": [],
+"area_ids": [
+"dm-power"
+],
+"terms": [
+"Supreme Court"
 ],
 "via": "gnews-search"
 },
@@ -6860,7 +7864,7 @@
 },
 {
 "id": "5878b98cf2ee",
-"title": "Trump’s arch blocked, as federal judge sides with D.C. and Virginia",
+"title": "Trump administration appeals after federal judge blocks arch",
 "outlet": "The Washington Post",
 "outlet_id": "wapo",
 "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/",
@@ -7962,6 +8966,23 @@
 "terms": [
 "Nvidia",
 "chip"
+],
+"via": "gnews-search"
+},
+{
+"id": "fa2ea854448b",
+"title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+"outlet": "Fox News",
+"outlet_id": "fox",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWN2TE5MVVBVeTQ2WGFIOTNGOS1JRTg3eTJfSXRXdThUNk9xdU1CdERwejVqRHJ3NHZVVEk3NXNhWl94YmsyaEpKZUM0WXlPUHk4M2ljMzd1ekVsSGNYM2RvYy1Zc0xXalZtblhsN19OWmJlN0VqdHZQQ0c5Zi1JWWhvd2lKQnNsY2s5emFxQWtPOVhpdGllVm4wTVVUVmRrRnJGUW1ZTTJpUzTSAbABQVVfeXFMT0gwTXctR3J1QklqTUl4SzQwbFREdWlUcTFJbmk1SzItVlVVSHN6NjRLMkJUdHlTUDdOSUdvOS1QaFZpeDVLZEdwZkRnN2FPaloxak1DMDJGM0stcHE0bDgzSWtoZ2VyRDVNS25ncFV6RUhNN1dUYlV1Y0NNWHNTMFM1NTlZZnlTczVib0d0dEd5X2xpNlV6N1dSWUpXeUN0bEhwNVo2Y211ck0wbmlDaTQ?oc=5",
+"time": "2026-12-03T21:28:59Z",
+"summary": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission Fox News",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [],
+"terms": [
+"Gaza"
 ],
 "via": "gnews-search"
 },
@@ -9149,6 +10170,25 @@
 "terms": [
 "layoffs",
 "unemployment"
+],
+"via": "gnews-site"
+},
+{
+"id": "0a7fcf1e3dc5",
+"title": "Sen. John Kennedy grills Nvidia CEO over alleged Chinese spy ties",
+"outlet": "Detroit Free Press",
+"outlet_id": "freep",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdExXb2s1Q2VjdWJBdWVyMXd5eDNNRUh2M00zcFBEQ2RacjVzVHVOcXpxaVE1bU5DMmVsV3FoM2xTREJSdkhBdlBIMHg2T2JjTHhWVTM5QzVRek1tT21yRWdISS1rY0kzUVMweGp6b2ZEdF9KYy03U3RZMUdsWHY5S0lqOGtPbXhqWWZ6YWtZTDNVQm0zZWFzMWpJZzcxRV9NeHBRT2JKOW8?oc=5",
+"time": "2026-12-03T17:01:18Z",
+"summary": "Sen. John Kennedy grills Nvidia CEO over alleged Chinese spy ties Detroit Free Press",
+"goal_ids": [
+"ccp-chips",
+"ccp-national-security"
+],
+"area_ids": [],
+"terms": [
+"Nvidia",
+"spy"
 ],
 "via": "gnews-site"
 },
@@ -11329,6 +12369,27 @@
 "Nvidia",
 "chip",
 "chips"
+],
+"via": "rss"
+},
+{
+"id": "b7be114266eb",
+"title": "EXCLUSIVE: American Religious Freedom Advocate Detained For Seven Hours, Tormented By Israeli Authorities Before Being Denied Entry For West Bank Christmas Celebrations",
+"outlet": "The Daily Caller",
+"outlet_id": "dailycaller",
+"url": "https://dailycaller.com/2026/12/02/vulnerable-people-project-west-bank-israel-alexandrya-pouliot-taybeh-detained-christian-persecution-mike-huckabee",
+"time": "2026-12-02T21:11:38Z",
+"summary": "EXCLUSIVE: American Religious Freedom Advocate Detained For Hours, Tormented By Israeli Authorities, Denied Entry For Xmas Celebrations",
+"goal_ids": [
+"cpusa-gaza"
+],
+"area_ids": [
+"dm-religion"
+],
+"terms": [
+"West Bank",
+"religious",
+"religious freedom"
 ],
 "via": "rss"
 },

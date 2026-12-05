@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T00:16:41Z",
+ "last_updated": "2026-12-05T01:59:59Z",
  "feeds": [
   {
    "outlet_id": "ap",
@@ -133,7 +133,7 @@
    "kind": "rss",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
    "status": "ok",
-   "items": 16,
+   "items": 17,
    "error": null
   },
   {
@@ -151,7 +151,7 @@
    "kind": "rss",
    "url": "https://feeds.washingtonpost.com/rss/politics",
    "status": "ok",
-   "items": 34,
+   "items": 33,
    "error": null
   },
   {
@@ -160,7 +160,7 @@
    "kind": "rss",
    "url": "https://feeds.washingtonpost.com/rss/national",
    "status": "ok",
-   "items": 25,
+   "items": 26,
    "error": null
   },
   {
@@ -223,7 +223,7 @@
    "kind": "rss",
    "url": "https://www.breitbart.com/feed/",
    "status": "ok",
-   "items": 49,
+   "items": 50,
    "error": null
   },
   {
@@ -268,7 +268,7 @@
    "kind": "rss",
    "url": "https://nypost.com/feed/",
    "status": "ok",
-   "items": 22,
+   "items": 20,
    "error": null
   },
   {
@@ -511,7 +511,7 @@
    "kind": "rss",
    "url": "https://www.seattletimes.com/feed/",
    "status": "ok",
-   "items": 33,
+   "items": 32,
    "error": null
   },
   {
@@ -529,7 +529,7 @@
    "kind": "rss",
    "url": "https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml",
    "status": "ok",
-   "items": 37,
+   "items": 36,
    "error": null
   },
   {
@@ -592,7 +592,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 81,
+   "items": 82,
    "error": null
   },
   {
@@ -655,7 +655,7 @@
    "kind": "gnews-site",
    "url": "https://news.google.com/rss/search?q=site:staugustine.com+when:2d&hl=en-US&gl=US&ceid=US:en",
    "status": "ok",
-   "items": 44,
+   "items": 46,
    "error": null
   }
  ]

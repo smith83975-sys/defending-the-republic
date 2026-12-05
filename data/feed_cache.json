@@ -1,0 +1,1198 @@
+{
+"https://abcnews.go.com/abcnews/topstories": {
+"etag": null,
+"lm": null
+},
+"https://api.axios.com/feed/": {
+"etag": null,
+"lm": "Sat, 05 Dec 2026 01:49:26 GMT"
+},
+"https://dailycaller.com/feed/": {
+"etag": null,
+"lm": null
+},
+"https://feeds.a.dj.com/rss/RSSWorldNews.xml": {
+"etag": "\"4af2feceebacee87160ab5c387fb1931\"",
+"lm": "Mon, 27 Jan 2025 19:24:55 GMT"
+},
+"https://feeds.bloomberg.com/markets/news.rss": {
+"etag": "W/\"40b9-/wugXlGy5l4b3qV9D2A5A00OXII\"",
+"lm": null
+},
+"https://feeds.bloomberg.com/politics/news.rss": {
+"etag": "W/\"40f9-Qyi/4vnsrXoUDohEujQuIId2L/4\"",
+"lm": null
+},
+"https://feeds.businessinsider.com/custom/all": {
+"etag": null,
+"lm": null
+},
+"https://feeds.nbcnews.com/nbcnews/public/news": {
+"etag": null,
+"lm": null
+},
+"https://feeds.npr.org/1001/rss.xml": {
+"etag": null,
+"lm": null
+},
+"https://feeds.washingtonpost.com/rss/national": {
+"etag": null,
+"lm": null
+},
+"https://feeds.washingtonpost.com/rss/politics": {
+"etag": null,
+"lm": null
+},
+"https://moxie.foxnews.com/google-publisher/latest.xml": {
+"etag": "28d664c69ae8f183bce87d48e76f9d2d",
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Belt+and+Road%22+OR+%22BRI%22+OR+%22Chinese+loans%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Chinese+Communist+Party%22+OR+%22Communist+Party+of+China%22+OR+%22CCP%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Chinese+economy%22+OR+%22China%27s+economy%22+OR+%22China+economy%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Citizens+United%22+OR+%22campaign+finance%22+OR+%22super+PAC%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Cold+War%22+OR+%22China+hawk%22+OR+%22China+hawks%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Cuba%22+OR+%22Cuban%22+OR+%22Havana%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22D.C.+statehood%22+OR+%22DC+statehood%22+OR+%22court+packing%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Electoral+College%22+OR+%22National+Popular+Vote%22+OR+%22popular+vote%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Gaza%22+OR+%22Gaza+ceasefire%22+OR+%22military+aid+to+Israel%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Global+Security+Initiative%22+OR+%22Global+Development+Initiative%22+OR+%22Global+Governance+Initiative%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Green+New+Deal%22+OR+%22climate+change%22+OR+%22renewable+energy%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Hong+Kong%22+OR+%22Jimmy+Lai%22+OR+%22Macao%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Made+in+China+2025%22+OR+%22manufacturing%22+OR+%22factories%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Medicare+for+All%22+OR+%22single-payer%22+OR+%22universal+health+care%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22NATO%22+OR+%22NATO+expansion%22+OR+%22NATO+allies%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22PLA%22+OR+%22People%27s+Liberation+Army%22+OR+%22Chinese+military%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Roe+v.+Wade%22+OR+%22abortion%22+OR+%22reproductive+rights%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Social+Security%22+OR+%22Medicare+Advantage%22+OR+%22payroll+tax%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Taiwan%22+OR+%22Taiwan+Strait%22+OR+%22cross-Strait%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22Voting+Rights+Act%22+OR+%22John+Lewis+Voting+Rights%22+OR+%22gerrymander%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22artificial+intelligence%22+OR+%22AI%22+OR+%22quantum%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22carbon+emissions%22+OR+%22emissions%22+OR+%22climate%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22chip%22+OR+%22chips%22+OR+%22semiconductor%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22church+attendance%22+OR+%22religion%22+OR+%22religious%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22consumer+spending%22+OR+%22consumption%22+OR+%22retail+sales%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22corporate+tax%22+OR+%22tax+the+rich%22+OR+%22billionaire+tax%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22crime%22+OR+%22crime+rate%22+OR+%22police%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22defense+budget%22+OR+%22military+budget%22+OR+%22Pentagon+budget%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22digital+yuan%22+OR+%22e-CNY%22+OR+%22yuan%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22espionage%22+OR+%22spy%22+OR+%22spies%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22eviction%22+OR+%22evictions%22+OR+%22affordable+housing%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22filibuster%22+OR+%22nuclear+option%22+OR+%22supermajority%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22foreign+investment%22+OR+%22market+access%22+OR+%22US+companies%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22jobs+guarantee%22+OR+%22job+guarantee%22+OR+%22public+works%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22labor+union%22+OR+%22labor+unions%22+OR+%22unionize%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22loneliness%22+OR+%22isolation%22+OR+%22marriage+rate%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22minimum+wage%22+OR+%22tipped+wage%22+OR+%22living+wage%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22misinformation%22+OR+%22disinformation%22+OR+%22media+bias%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22pathway+to+citizenship%22+OR+%22noncitizen+voting%22+OR+%22non-citizen+voting%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22qualified+immunity%22+OR+%22police+reform%22+OR+%22police+violence%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22ranked-choice%22+OR+%22ranked+choice%22+OR+%22proportional+representation%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22self-reliance%22+OR+%22Chinese+tech%22+OR+%22China+tech%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22socialism%22+OR+%22socialist%22+OR+%22democratic+socialist%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22soft+power%22+OR+%22TikTok%22+OR+%22CGTN%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22soybean%22+OR+%22soybeans%22+OR+%22grain%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22space+station%22+OR+%22Tiangong%22+OR+%22lunar%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22student+debt%22+OR+%22student+loan%22+OR+%22student+loans%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22supply+chain%22+OR+%22supply+chains%22+OR+%22rare+earth%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22tariff%22+OR+%22tariffs%22+OR+%22trade+war%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22test+scores%22+OR+%22NAEP%22+OR+%22reading+scores%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22too+big+to+fail%22+OR+%22nationalize%22+OR+%22nationalization%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22trust+in+government%22+OR+%22Congress+approval%22+OR+%22approval+rating%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22united+front%22+OR+%22overseas+police+station%22+OR+%22transnational+repression%22%29+%28China+OR+Chinese+OR+Beijing%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=%28%22workers+strike%22+OR+%22on+strike%22+OR+%22labor+union%22%29+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aabcnews.go.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aapnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aapnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aapnews.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Aaxios.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abloomberg.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abreitbart.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Abusinessinsider.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acbsnews.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acbsnews.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acbsnews.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acbsnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acnn.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acnn.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acnn.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Acnn.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailycaller.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Adailywire.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Afoxnews.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ahuffpost.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Alatimes.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ams.now+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ams.now+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ams.now+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ams.now+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ams.now+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Amsnbc.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anbcnews.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anbcnews.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsmax.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anewsweek.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anpr.org+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anypost.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Anytimes.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apbs.org+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Apolitico.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Areuters.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Areuters.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Areuters.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atheepochtimes.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Athehill.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Atime.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Ausatoday.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtonpost.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awashingtontimes.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+execution+nidal+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+former+months+bolton+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+jensen+nvidia+ceo+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+judge+kennedy+allows+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+nvidia+jensen+huang+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+subway+%28Liang+OR+chef%29+Brooklyn+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site%3Awsj.com+supreme+court+fort+when%3A5d&hl=en-US&gl=US&ceid=US%3Aen": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:ajc.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:apnews.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:azcentral.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:baltimoresun.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:chicagotribune.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:cnn.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:dallasnews.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:denverpost.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:freep.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:houstonchronicle.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:huffpost.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:jacksonville.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:miamiherald.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:ms.now+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:newsmax.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:newsweek.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:orlandosentinel.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:sandiegouniontribune.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:sfchronicle.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:staugustine.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:theepochtimes.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://news.google.com/rss/search?q=site:usatoday.com+when:2d&hl=en-US&gl=US&ceid=US:en": {
+"etag": null,
+"lm": null
+},
+"https://nypost.com/feed/": {
+"etag": "\"b543c3e44ca1a87c679da5b58dee8101\"",
+"lm": "Sat, 05 Dec 2026 01:59:55 GMT"
+},
+"https://reason.com/feed/": {
+"etag": "\"2ccc3b4dd2c95dd4c607b1ec2e9fb057\"",
+"lm": "Fri, 04 Dec 2026 21:55:32 GMT"
+},
+"https://rss.csmonitor.com/feeds/usa": {
+"etag": null,
+"lm": null
+},
+"https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml": {
+"etag": null,
+"lm": null
+},
+"https://rss.politico.com/politics-news.xml": {
+"etag": null,
+"lm": "Sat, 05 Dec 2026 01:59:10 GMT"
+},
+"https://rss.upi.com/news/top_news.rss": {
+"etag": null,
+"lm": "Sat, 05 Dec 2026 01:59:11 GMT"
+},
+"https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114": {
+"etag": null,
+"lm": null
+},
+"https://thefederalist.com/feed/": {
+"etag": "W/\"84c7ad05914a755cdc2bba650895d295\"",
+"lm": "Fri, 04 Dec 2026 23:32:08 GMT"
+},
+"https://thehill.com/news/feed/": {
+"etag": "\"3a33be34dc77f9f1f337a8962957af31\"",
+"lm": "Sat, 05 Dec 2026 01:52:41 GMT"
+},
+"https://theintercept.com/feed/?lang=en": {
+"etag": "\"97b236a7d43f60ee9e73dea81c4f3eb9\"",
+"lm": "Fri, 04 Dec 2026 21:31:39 GMT"
+},
+"https://time.com/feed/": {
+"etag": null,
+"lm": null
+},
+"https://www.bostonglobe.com/arc/outboundfeeds/rss/?outputType=xml": {
+"etag": "W/\"bc345-y48g2qNiyhmu7VGq1fDPBDytEXQ\"",
+"lm": "Sat, 05 Dec 2026 01:59:01 GMT"
+},
+"https://www.breitbart.com/feed/": {
+"etag": null,
+"lm": "Sat, 5 Dec 2026 00:50:40 GMT"
+},
+"https://www.cbsnews.com/latest/rss/main": {
+"etag": null,
+"lm": "Sat, 05 Dec 2026 01:55:54 GMT"
+},
+"https://www.dailysignal.com/feed/": {
+"etag": "\"2c0dc4be3f93ca279093db7c3c3b1708\"",
+"lm": "Sat, 05 Dec 2026 01:04:43 GMT"
+},
+"https://www.dailywire.com/feeds/rss.xml": {
+"etag": null,
+"lm": null
+},
+"https://www.forbes.com/business/feed/": {
+"etag": "W/\"c860-hh4jaTfFWauMZhNtJGt0WJ0bZ0M\"",
+"lm": null
+},
+"https://www.huffpost.com/section/front-page/feed": {
+"etag": "W/\"224-OkvYSTcqmYlQsLNXrfwomwzcZzI\"",
+"lm": null
+},
+"https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml": {
+"etag": "W/\"987d7-G0hrkNtSb8Bmx7N9lO1T+lLCHYc\"",
+"lm": "Sat, 05 Dec 2026 01:59:30 GMT"
+},
+"https://www.latimes.com/world-nation/rss2.0.xml": {
+"etag": null,
+"lm": null
+},
+"https://www.motherjones.com/feed/": {
+"etag": "\"c8560700f740dff621a2e99d11d90c16\"",
+"lm": "Fri, 04 Dec 2026 23:51:17 GMT"
+},
+"https://www.nationalreview.com/feed/": {
+"etag": "W/\"91a74091e775971dc0a75109e88b1f10690a9348cf54719779eeb0714033e195\"",
+"lm": null
+},
+"https://www.newsweek.com/rss": {
+"etag": null,
+"lm": null
+},
+"https://www.newyorker.com/feed/news": {
+"etag": null,
+"lm": null
+},
+"https://www.oann.com/feed/": {
+"etag": "\"86f26d80aad3014dc37c59996c4c2126\"",
+"lm": "Sat, 05 Dec 2026 01:29:47 GMT"
+},
+"https://www.pbs.org/newshour/feeds/rss/headlines": {
+"etag": "\"f9c9193f0018d6002345b289d1ee569b\"",
+"lm": "Sat, 05 Dec 2026 00:27:03 GMT"
+},
+"https://www.propublica.org/feeds/propublica/main": {
+"etag": "W/\"4c8ed9e9742df9ecd01810c39fd4a15e\"",
+"lm": "Fri, 04 Dec 2026 23:26:14 GMT"
+},
+"https://www.salon.com/feed/": {
+"etag": "\"620cfcfd656211cb657605948d28b065\"",
+"lm": "Thu, 03 Dec 2026 14:08:57 GMT"
+},
+"https://www.seattletimes.com/feed/": {
+"etag": "W/\"d6171ef08c6d79c55cd47e33823d0c2f-gzip\"",
+"lm": "Sat, 05 Dec 2026 01:58:29 GMT"
+},
+"https://www.semafor.com/rss.xml": {
+"etag": "\"0dcbfe28590f4b42a66ac66184e6b1ba\"",
+"lm": "Fri, 04 Dec 2026 22:53:23 GMT"
+},
+"https://www.startribune.com/rss/?sf=1&s=/": {
+"etag": "W/\"2778-h3vJ7hxwnB+zQ9XAvgJXBVtQOO0\"",
+"lm": null
+},
+"https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml": {
+"etag": "W/\"41694-8xOIHn58m8FU6sGZpQrS3Xt8QWo\"",
+"lm": "Sat, 05 Dec 2026 01:57:26 GMT"
+},
+"https://www.theatlantic.com/feed/all/": {
+"etag": null,
+"lm": "Fri, 04 Dec 2026 22:47:19 GMT"
+},
+"https://www.theblaze.com/feeds/feed.rss": {
+"etag": "\"10fa00b0df391390fd3fa9f45926f681\"",
+"lm": "Sat, 05 Dec 2026 00:00:00 GMT"
+},
+"https://www.vox.com/rss/index.xml": {
+"etag": "\"7b0033150050e41dfc76d4e5979ffb51\"",
+"lm": null
+},
+"https://www.washingtonexaminer.com/feed/": {
+"etag": "W/\"e982494f03b65e9615d785db6213533e\"",
+"lm": "Sat, 05 Dec 2026 01:29:05 GMT"
+},
+"https://www.washingtontimes.com/rss/headlines/news/": {
+"etag": "W/\"ddc29868057c4dc3ed93c68967c9ffd6\"",
+"lm": "Fri, 04 Dec 2026 23:48:32 GMT"
+}
+}
