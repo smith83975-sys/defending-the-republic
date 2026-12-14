@@ -208,7 +208,7 @@
    "kind": "persons",
    "place": "Brooklyn, N.Y.",
    "note": "Charges are allegations until proven in court.",
-   "mail_line": "Three minors (ages 12, 15 and 17) were arrested; the 17-year-old was indicted for second-degree attempted murder. Charges are allegations until proven in court.",
+   "mail_line": "Three minors (ages 12, 15 and 17) were arrested; on Dec. 14, 2026 the 17-year-old was arraigned on murder charges and a judge ordered him prosecuted as an adult. Charges are allegations until proven in court.",
    "persons": [
     {
      "ref": "Accused minor 1 (the 17-year-old)",
@@ -233,11 +233,13 @@
      "nationality": null,
      "charges": [
       {
-       "v": "Attempted murder and three counts of assault at arrest; Dec. 4, 2026: indicted on second-degree attempted murder; the DA will return to the grand jury for second-degree murder after the medical examiner's report",
+       "v": "Attempted murder and three counts of assault at arrest; Dec. 4, 2026: indicted on second-degree attempted murder; the DA will return to the grand jury for second-degree murder after the medical examiner's report. Dec. 7, 2026: indicted on murder charges including second-degree murder, manslaughter and assault (Brooklyn DA, per USA Today and Gothamist). Dec. 14, 2026: arraigned on an indictment charging two counts of second-degree murder, first-degree manslaughter, second-degree attempted murder, several assault and attempted assault charges and theft of services (Brooklyn DA)",
        "label": "DOCUMENTED",
        "src": [
         "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
-        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma",
+        "https://www.usatoday.com/story/news/crime/2026/12/07/teen-charged-murder-brooklyn-chef-attack/93133536007/",
+        "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
        ]
       }
      ],
@@ -250,11 +252,11 @@
       ]
      },
      "status": {
-      "v": "Indicted Dec. 4; the DA told WABC he intends to try him as an adult. Next court date Dec. 14, 2026, Brooklyn Supreme Court, part YP1.",
+      "v": "Dec. 14, 2026: arraigned; pleaded not guilty (ABC News). The judge ordered the case prosecuted in adult court, kept him held without bail, and ordered him to return Feb. 8, 2027. An indictment is an accusation, not proof of guilt.",
       "label": "DOCUMENTED",
       "src": [
-       "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
-       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+       "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+       "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
       ]
      }
     },
@@ -281,11 +283,12 @@
      "nationality": null,
      "charges": [
       {
-       "v": "Attempted murder and three counts of assault",
+       "v": "Attempted murder and three counts of assault. Dec. 7, 2026: the city's Law Department charged him in Family Court with two counts of second-degree murder and one count of first-degree manslaughter (Gothamist)",
        "label": "REPORTED",
        "src": [
         "https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/",
-        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma"
+        "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma",
+        "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
        ]
       }
      ],
@@ -297,10 +300,11 @@
       ]
      },
      "status": {
-      "v": "Arraigned in Brooklyn Family Court; entered a general denial (the juvenile equivalent of not guilty). Under age 13 at the time, he cannot be tried as an adult, per the family's attorney.",
+      "v": "Family Court. Dec. 7: judge denied the city's request to move him to secure detention. Dec. 14: ordered to remain in custody at a juvenile facility, back in court Thursday, Dec. 17. (Gothamist; ABC News)",
       "label": "REPORTED",
       "src": [
-       "https://www.fox5ny.com/news/12-year-old-faces-attempted-murder-charge-brooklyn-subway-beating-cannot-be-tried-adult"
+       "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+       "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
       ]
      }
     },
@@ -333,11 +337,12 @@
      "nationality": null,
      "charges": [
       {
-       "v": "Attempted murder, gang assault and assault (Fox News: a 16-year-old girl surrendered Dec. 2); ABC: charged with attempted murder",
+       "v": "Attempted murder, gang assault and assault (Fox News: a 16-year-old girl surrendered Dec. 2); ABC: charged with attempted murder. As of Dec. 7-13, 2026: reported facing menacing, attempted assault and theft of services (Gothamist)",
        "label": "REPORTED",
        "src": [
         "https://www.foxnews.com/us/michael-ruiz-brooklyn-prosecutors-seek-adult-charges-teen-thanksgiving-assault-left-chef-coma",
-        "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+        "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+        "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
        ]
       }
      ],
@@ -349,15 +354,15 @@
       ]
      },
      "status": {
-      "v": "Charged; case status beyond the arrest not reported in the sources we read.",
+      "v": "Family Court. Dec. 11: judge declined to release her and rejected the city's claim that she set the attack in motion. Dec. 14: ordered to remain in custody at a juvenile facility, back in court Thursday, Dec. 17. (ABC News)",
       "label": "REPORTED",
       "src": [
-       "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+       "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
       ]
      }
     }
    ],
-   "checked": "2026-12-05",
+   "checked": "2026-12-14",
    "race_omitted": {
     "stated_by": [
      {

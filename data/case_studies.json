@@ -607,7 +607,7 @@
    "date": "2026-11-25",
    "title": "The Chef Who Never Made It Home: Jacky Jie Cai Liang",
    "hero": "Jacky Jie Cai Liang, 42, a Chinese immigrant chef and father, was beaten on a Brooklyn subway platform on Thanksgiving Eve and died Dec. 4, 2026. Three minors are charged.",
-   "summary": "Jacky Jie Cai Liang, 42, an immigrant from Enping, Guangdong, and a chef who sent money home to his family, was attacked around 9:20 p.m. on Nov. 25, 2026 after a northbound D train reached the Fort Hamilton Parkway station in Brooklyn, and died Dec. 4 (Brooklyn DA). Police arrested a 12-year-old boy, a 17-year-old boy and a 15-year-old girl. The 17-year-old was indicted on second-degree attempted murder, and the DA says he will seek a murder charge once the medical examiner reports. The DA is not ruling out a hate crime but says there is not enough evidence now to conclude bias was the motive.",
+   "summary": "Jacky Jie Cai Liang, 42, an immigrant from Enping, Guangdong, and a chef who sent money home to his family, was attacked around 9:20 p.m. on Nov. 25, 2026 after a northbound D train reached the Fort Hamilton Parkway station in Brooklyn, and died Dec. 4 (Brooklyn DA). Police arrested a 12-year-old boy, a 17-year-old boy and a 15-year-old girl. The 17-year-old was first indicted on second-degree attempted murder; on Dec. 7, after the medical examiner ruled the death a homicide, a grand jury indicted him on murder charges, and on Dec. 14 a judge ruled he will be prosecuted as an adult (Brooklyn DA). On Dec. 7 the DA said his office is not pursuing a hate crime charge (USA Today).",
    "facts": [
     {
      "text": "Attack: about 9:20 p.m. Wed., Nov. 25, 2026 (the night before Thanksgiving), a northbound D train toward Fort Hamilton Parkway; two people punched and kicked Liang in the face and body, and he was taken to Maimonides Medical Center in critical condition. Per NYPD.",
@@ -620,12 +620,12 @@
      "label": "REPORTED"
     },
     {
-     "text": "Died Dec. 4, 2026. A grand jury indicted the 17-year-old on second-degree attempted murder; after the medical examiner's report the DA will return to the grand jury to seek second-degree murder. Next court date Dec. 14, 2026, Brooklyn Supreme Court. Per Brooklyn DA.",
-     "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+     "text": "Died Dec. 4, 2026. A grand jury indicted the 17-year-old on second-degree attempted murder; the DA said he would return to the grand jury to seek second-degree murder after the medical examiner's report. Update: on Dec. 7 a grand jury indicted the 17-year-old on murder charges (USA Today; Gothamist). On Dec. 14 he was arraigned on an indictment charging two counts of second-degree murder, first-degree manslaughter, second-degree attempted murder, assault and attempted assault counts and theft of services; the judge ordered the case prosecuted in adult court, kept him held without bail, and set his next court date for Feb. 8, 2027. The medical examiner ruled the death a homicide. Per Brooklyn DA.",
+     "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
      "label": "DOCUMENTED"
     },
     {
-     "text": "The DA said there is no doubt in his mind the defendants were the aggressors and Liang acted in self-defense. He is not ruling out a hate crime but says there is not sufficient evidence at this time that bias was the motive. Investigators have video with audio of the lead-up. Per Brooklyn DA to WABC (ABC7 NY).",
+     "text": "The DA said there is no doubt in his mind the defendants were the aggressors and Liang acted in self-defense. He is not ruling out a hate crime but says there is not sufficient evidence at this time that bias was the motive. Investigators have video with audio of the lead-up. Per Brooklyn DA to WABC (ABC7 NY). On Dec. 7 the DA said his office is not pursuing a hate crime charge, noting that a hate crime charge would not add punishment for the Class A felony (USA Today).",
      "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
      "label": "REPORTED"
     },
@@ -640,12 +640,12 @@
      "label": "REPORTED"
     },
     {
-     "text": "The suspects are minors and are not named here. Their ages are reported as 12 (turned 13 on Dec. 3), 17, and 15 (initially said to be 16). Suspects' race or ethnicity: not reported by police, the DA or the outlets checked. This site does not state or guess it.",
+     "text": "The suspects are minors and are not named here. Their ages are reported as 12 (turned 13 on Dec. 3), 17, and 15 (initially said to be 16). Suspects' race or ethnicity: not reported by police, the DA or the outlets checked. This site does not state or guess it. On Dec. 14 the Brooklyn DA's press release identified the 17-year-old defendant by name; this site still does not name him because he is 17 and no official booking photo has been found.",
      "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
      "label": "REPORTED"
     },
     {
-     "text": "A GoFundMe organized by his cousin had raised more than $975,000 from over 15,000 donors in four days. A march was planned for Sat., Dec. 5, 1 p.m. at Cadman Plaza to City Hall. Per Documented.",
+     "text": "A GoFundMe organized by his cousin had raised more than $975,000 from over 15,000 donors in four days. A march was planned for Sat., Dec. 5, 1 p.m. at Cadman Plaza to City Hall. Per Documented. Later: thousands rallied at Cadman Plaza over the weekend, and the GoFundMe had raised more than $2 million by Saturday, Dec. 5 (Gothamist, Dec. 7).",
      "url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/",
      "label": "REPORTED"
     }
@@ -693,13 +693,48 @@
     },
     {
      "date": "2026-12-05",
-     "text": "Scheduled: a community march from Cadman Plaza in Brooklyn to City Hall, 1 p.m. (Documented)",
-     "url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/"
+     "text": "Community march: thousands rallied at Brooklyn's Cadman Plaza over the weekend to remember Liang (the march had been planned for Dec. 5, 1 p.m., Cadman Plaza to City Hall). (Gothamist, Dec. 7; Documented)",
+     "url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
+    },
+    {
+     "date": "2026-12-07",
+     "text": "The Brooklyn DA announced that a grand jury indicted the 17-year-old on murder charges (including second-degree murder, manslaughter and assault) after the medical examiner ruled the death a homicide. In Family Court, the city's Law Department charged the younger boy (12 at the time, now 13) with second-degree murder and first-degree manslaughter; the 15-year-old girl faces menacing, attempted assault and theft of services. The DA said his office is not pursuing a hate crime charge. (USA Today; Gothamist)",
+     "url": "https://www.usatoday.com/story/news/crime/2026/12/07/teen-charged-murder-brooklyn-chef-attack/93133536007/"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Family Court: a judge declined to release the 15-year-old girl and rejected the city's claim that she set the attack in motion (ABC News, citing WABC; ABC7 Bay Area headline, Dec. 11).",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Liang's relatives, including his 11-year-old son, arrived in New York from China for his funeral after visas were arranged; thousands rallied in the city and around the country on Saturday. His funeral is set for Friday, Dec. 18. (Gothamist; ABC News)",
+     "url": "https://gothamist.com/news/family-of-slain-brooklyn-chef-jie-cai-liang-arrives-in-nyc-ahead-of-friday-funeral"
     },
     {
      "date": "2026-12-14",
-     "text": "Scheduled: next court date, part YP1, Brooklyn Supreme Court. (Brooklyn DA)",
-     "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+     "text": "Court date held: the 17-year-old was arraigned before Brooklyn Supreme Court Justice Craig Walker on an indictment charging two counts of second-degree murder, first-degree manslaughter, second-degree attempted murder, several assault and attempted assault charges and theft of services. He pleaded not guilty (ABC News; NBC News). The judge ordered the case to be prosecuted in adult court, kept him held without bail, and ordered him back on Feb. 8, 2027. Maximum sentence if convicted of the top count: 25 years to life. (Brooklyn DA)",
+     "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "The Brooklyn DA released surveillance video and its account: prosecutors say the 17-year-old was allegedly the first to chase Liang off the train and that he and a younger accomplice allegedly punched and stomped Liang's head on the platform. The DA's office has no jurisdiction over the two younger defendants' Family Court cases. (Brooklyn DA; FOX 5 NY)",
+     "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "Family Court, afternoon: a judge ordered both younger defendants to remain in custody at juvenile facilities; both were ordered back Thursday, Dec. 17. (ABC News)",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Scheduled: Liang's funeral in Brooklyn, Friday, Dec. 18. (ABC News; Gothamist)",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+    },
+    {
+     "date": "2027-02-08",
+     "text": "Scheduled: the 17-year-old's next court date in the adult case. (Brooklyn DA)",
+     "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
     }
    ],
    "commentary": [
@@ -711,6 +746,14 @@
     {
      "label": "Brooklyn DA statement (Dec. 4, 2026)",
      "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
+    },
+    {
+     "label": "Brooklyn DA press release (Dec. 14, 2026): teenager to be prosecuted as an adult for murder",
+     "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+    },
+    {
+     "label": "ABC News (Dec. 14, 2026): 17-year-old suspect pleads not guilty; younger defendants kept in custody",
+     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
     }
    ],
    "timeline": [
@@ -928,91 +971,91 @@
      "outlet_id": "reuters",
      "outlet": "Reuters",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T12:44:45-05:00",
+     "title": "Mamdani condemns 'despicable' NY subway assault that killed Brooklyn chef",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JRVlyOExWV0gxbE13ZTRtZWlrR00xYWx0bHNuTWpnMHEyQ1A5WVc2RzVSNGcwVjV6WUw3dVR3WUkyRHhid0JScld3ZWgteWkyYVR5LUpCT1IyU0NCeFhMZlRFV1hrMjA?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "msnow",
      "outlet": "MS NOW (formerly MSNBC)",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T17:49:29-05:00",
+     "title": "Teenager indicted for murder in death of Chinese chef in New York subway",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MWUJBN0syRTJFaHZQUTlhelcwNDEwRjg5c3ZkMnJ0Q3VwR0pQMjhVcXpWdWRjTTRIcW5kVzRHQnBtbllvVENhWVY5SHhQOUU0c3BxMGwxOEk0TWNxVU5QazE2bw?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "npr",
      "outlet": "NPR",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T15:00:00-05:00",
+     "title": "Subway beating death of Chinese chef sparks protests : Here & Now Anytime",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjlfbU84MFBoRnNwU3dOTXREN1pOZmt4WUhFNGZ1bC1zUFpCNlI4YjlPd0h6Mi1rSmZZa1BIRjMxVWlpSDM3RklXNWM4N2h1R01zTnBvWjRZTjgtd3FyYS1DUkRvUzJNMnM0MnpHbmdMbEc3dXZ3R0ZxNzM0SGZVVTRTWWFRcGxSOXdhQnJqUXJkc09FR01EOF95WUZkZw?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "pbs",
      "outlet": "PBS NewsHour",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-05T03:00:00-05:00",
+     "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHhtR1lfVW1QS1pieGR3cTZ3bFNGdmk2OURKN3ZYYklXZGxkbFFmcmN5eF9Pd0I3aWh2anhhZlRSbFNzT3ktWC0zbFN6LUkyVFRLN1F2SFVibUN1cGpEaEtlM1YxNnJIOE1YeVVtdHJkLS10M01iNVBXdHF6TG5RVm1haG4yRG11X3JQZXJ6c0d4a3Z0UDN2NGNGbTdFb2g5aHZXeExWTzIwX0tOMUxsQjZhdw?oc=5",
+     "days_after": 7,
+     "how": "Google News site search, rechecked Dec. 14, 2026 (time not shown; date only)"
     },
     {
      "outlet_id": "wsj",
      "outlet": "The Wall Street Journal",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-08T13:01:00-05:00",
+     "title": "Grand Jury Indicts 17-Year-Old on Murder Charge in Subway Beating Death",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzZGQUdnaEFuNnFvYmJocE80T19zNVBlY0NTRi1TV1pwNlREZi1yWFhnM3d2UGRRQWRobVhrUGhKdEtRbXhUYkZjMjlWZHpyWUhYSTJoRlJRZGhsbTA2TTR2ODFkb24xX3Nzdm1rYWRNWmc5aUF2UUMzUmd2Q0dfeHp5VTBQUTZocllvTFRtS0JhaGpzU2o1VXRMMjVibHFRTlFXYXhpNFprVUd4?oc=5",
+     "days_after": 10,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "wapo",
      "outlet": "The Washington Post",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-05T03:31:57-05:00",
+     "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVlUeElNWnZ5ay1CWl9jeFdIRkswQTRjR1Zma3RZXzAxUDRnUmlNWHJSd281VkpleGhhSk1PdGg5MXlyeWt6WXZlak1wNWlDaElESmFDYWlyWE4xelJVT2ZCdzZOMDV3UURPMllDZXVDQWR2NGVNRldKTjFSMXk2bGx0ak9zdTZHUHBzS3phY1hvVUhnMGtGdzRvZ2RFMFd1VlNzeHZlZlhjc2NQQUlmQ2ZwbURxV1NsaWpHa3pEQkNBbWVUYmJzcG1sSjFfeEhL?oc=5",
+     "days_after": 7,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "latimes",
      "outlet": "Los Angeles Times",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-05T17:35:00-05:00",
+     "title": "An immigrant chef dies after New York subway attack; 12-year-old among those charged",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVW9qdWxHNkpwZW1Lc0tfaXpLRVR6Y25LcWZwRS1kS3dZMmtGZ05HQ2dIU1JxY3R3UGZIdTBaM28xTVh4a0xySU5hTEZ1OThPUldZY0Z0RmlUNWxySjhMZG8zeExWVmFONjVVaFROMGoxTHJneGdpbHhlOEg5TDZMV09yc3VvREpBSVFHS042VzJOYjRTT1ZmaEZJOUFGLW8ydHJyNnJCdUx6ZkRoU0dxVXBfNFZZZ2pSMWc?oc=5",
+     "days_after": 7,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "politico",
      "outlet": "Politico",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-08T17:42:00-05:00",
+     "title": "Hochul and Mamdani boost security in NYC subway system after fatal stomping attack",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDlPLW1maG8tNWRMVUxnQ3B4X2dEaGM5dF95dnFueXNWazNfbHU3X0FFQmtGSUpPNDlfU2NaWFFrRjVyaURLZmhzVWdNTWRha19xbDV3ZmJFQVhXV0dnR3J3R1djOVJBVy1WcjJOT2dTWmtGX2N3a1JjVzNOVU1ybHFvMkZ1SWZjdVZ4LW5Zdw?oc=5",
+     "days_after": 10,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "thehill",
      "outlet": "The Hill",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T09:34:00-05:00",
+     "title": "Insane leftists make excuses for murder of Jacky Jie Cai Liang on NYC subway! Robby Soave | RISING",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1VXTGxPQU9YaUVvcHBfTGcxWnRpLWp1VFhZZklLY2xKa0phR3Q3ZkJLVkI3WFFEdk1GVU8wSnBNZ2tTVEJ0Q25vd1lIWlFDUnVIeWl6eEtsUHppRXZOeWtDSmFYR19FbXBhaGZNRGJjZEpFLXB1Z1k3Vk80TUp4SVRSMzl4cnZmRmVOR1VobERXZnVzZjhKUU1INnRGalhZM0k5WHFWWXJBMksza2xuTjk2ZHBVWVJRUGV1dXZGbVpFUFlkOE44WUJDcw?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "axios",
@@ -1022,77 +1065,77 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026, and not found in Google News site searches rechecked Dec. 14, 2026 (Nov. 24 to Dec. 14). Feeds miss articles; this records what we could find and says nothing about why."
     },
     {
      "outlet_id": "bloomberg",
      "outlet": "Bloomberg",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T20:08:00-05:00",
+     "title": "Trump Offers to Help NYC With Crime After Fatal Subway Attack",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaFZ1eDlvOFhtS0tlYzlSNVhSRUFlaWV5eEpaZnBIVG0wOHJWdkR1b2NGeERwcjdCT2E2aWtCMVVfNHlyV251dHVYem1UTXUwWk9SWmR3OXNfQ3BVeXJfU3NDWWcyRGdURlBtMVgxeHdFM1BERDkxYzZJdHdHeXF5SjFBVzlHclFIYjdzMTgxbmJUSFpxTmlPU3JPZ1g0d3dISF9aZno1MHRmWS1iMWxIUG53?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "examiner",
      "outlet": "Washington Examiner",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-05T09:13:58-05:00",
+     "title": "Man dies from injuries after brutal New York subway attack",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMGJ5YVpUbmZnV1lkdHFldGY1LU92aldzSHhndTdPMnNRQUR6NVE5RjQ5MXVWdVM4Q3d0dEFBd0UtN3VzTWltaGF5X3ZabE9yQnVvY1dQSEtXQnZVbXk2M1lqWFJIcUlRM0ZiVnU4bk9kZ0lHWHpCdUF2U3BkVXJjTDl0T1oxSDJGV1Axb3FFbEstSUdRU3JPbjBR?oc=5",
+     "days_after": 7,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "dailycaller",
      "outlet": "The Daily Caller",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T10:52:00-05:00",
+     "title": "‘AOC Was Quick To Assign Me A Murderer’: Daniel Penny Calls Out Congresswoman After Three Teens Beat Chef To Death",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMDJXTEFVN3JpSkRUaUdVLVJFQ0FEbFB4cEhVMVRpSU1aZDVDODRINm1XTVZEMzJHeEl6M1A2djVaeDRsZHVvLVVBOGwtam5CS0tQRjV1Y1dQODRZVWhUUG9PdG9wampCM3hFcWxjZjFhZG1TdEc0LXJGOEluRXlPUzR2MGRTTDZUZWdnTFlkd3duUWJGQ2NWWHdPekVPU3F2TGVYVGUtZlJ5TlYzM0oxM09UN1F3UkhMbm9OSkVwQUpkc3NaVEpvdS15aDAycGNBWVF5MV92dUJVclc3c3JTY1V3?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "newsmax",
      "outlet": "Newsmax",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-05T13:37:23-05:00",
+     "title": "NYC Subway Attack Kills Chinese Immigrant Chef",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjI4dF9saEdBUmxwS2VOenhoWjJzYUJYQ3N3MVh2WnQzelkwdFRiSzBwQzVYZWlDdG0xV0NXVWFlLU56aHAxZ1ZNQUlicVdtSU5UcnY3cnF2TU9LTFVCcUFCbUQ4aDVBTW1Rc3ZFaWhBQ24tSlI2WHA5ZlJQZjJXQUdJT3VfNEYtZktUV2VwMGQ?oc=5",
+     "days_after": 7,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "epoch",
      "outlet": "The Epoch Times",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T17:04:20-05:00",
+     "title": "13-Year-Old and 17-Year-Old Charged With Murder in Fatal Beating of Chef on NYC Subway",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGxaSTlIUmN3STc4LVhkTG4yVmNuaW41aW5TQUhTaHpjUThiekg0MWV6OFB1WWszaW4yNTZ6a2c1dnVpd0U0Z1pKS25HNnhFbHJIc3lXeTJIaGwybHdXMjRxQkNOT3Nfb1B5RGJscHlySG9fMWFlRGhWdnZsdm11YWw0bXB0RFJaTlBhcjhHVXRLdF9CWGZDdktxNVZUdUFhMWdrdm5KYUp2MEY2STlJdg?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "huffpost",
      "outlet": "HuffPost",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-07T15:06:35-05:00",
+     "title": "17-Year-Old Indicted On Murder Charges In NYC Subway Beating Death Of Chinese Chef",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbGJOX05SN3hva0lZQ1JtelZ6RGlwVXNTemlLVEhTQTJWWEliMXBIcjlMSEdvdGZWUUNXWGpCU2JfU044MHVtR3dMTmRHdEZiX096SUlkZXNNM2xJZEttYnhGekw2LWEtX1g0T1JxNFUwR3dpTjQ1b0piZHJNMFlHRzJ4blluMm1pUEtiVHIxT3VqU1BsTzg0dkQyUXZsUVZfVnBCa0l3aXpQNzh5SzFHRXY5ZHNkQdIBuwFBVV95cUxPYnBuWkQwdV9JcVpkd2I0ZGMta3lVQTVYT2xqSkVIX05mOFJ2OWQzby00ZFZhVnk0QXN6aUxrSlBJV1MwMUwzeXJKc01NeHp3UUh6Qm9fUEtQR21ScThlRDNISEg5dGxDbW05VUJXb3RCanUzRHE5ejd3SW42a0hGbVlsTGcyVHdBN25DSW4tT2JIZWtHUmJmQUhINkNkcWFvWTM3MV9faVY4MkktUXQwS3JITFRmS0VuTTE0?oc=5",
+     "days_after": 9,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "time",
      "outlet": "TIME",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-08T05:30:00-05:00",
+     "title": "NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0dvVWVrT3ZMV01JQlhhMUdQek9vSGxfclFyZE4yU3VjbTRBZEFyYWljSi04MzZPQ1FOWUptWWtXTnRMa2lpZXRCdXRieVh6OFhWazFBUEViWVlYcWROLUZWejMzNUVURVFOajZHc18xajROQmdocUZFY3A3QUJ5UTZSemtta1FhckhiLWhCajlUNDVYVzdHdjdER1dKWktBdUZrYmV5WkFZZkRGSnBnaFhYN2lQcEJZMEY1UWRpSGxGNUNaWm9pd1VR?oc=5",
+     "days_after": 10,
+     "how": "Google News site search, rechecked Dec. 14, 2026"
     },
     {
      "outlet_id": "bi",
@@ -1102,7 +1145,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026. Feeds miss articles; this records what we could find and says nothing about why."
+     "note": "Not found in the outlet's RSS/top feeds or a Google News site search for Nov 28 to Dec 5, 2026, and not found in Google News site searches rechecked Dec. 14, 2026 (Nov. 24 to Dec. 14). Feeds miss articles; this records what we could find and says nothing about why."
     }
    ],
    "contacts": [
@@ -1201,7 +1244,7 @@
      }
     ]
    },
-   "method": "First-found times come from Google News site: searches (story about Liang, Brooklyn, subway; Nov 24 to Dec 5, 2026) plus the time shown on the article page where we opened it. 'Not found' means the story did not turn up in the outlet's RSS/top feeds or that search. Feeds miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Nov 28, 2026, the first public coverage we found (police released the arrest Nov 27). Minors are never named or pictured.",
+   "method": "First-found times come from Google News site: searches (story about Liang, Brooklyn, subway; Nov 24 to Dec 5, 2026) plus the time shown on the article page where we opened it. Update Dec. 14, 2026: outlets that had no item found were rechecked with Google News site: searches covering Nov. 24 to Dec. 14, 2026; later first-found dates (Dec. 5 to Dec. 9) were added where a story turned up. 'Not found' means the story did not turn up in the outlet's RSS/top feeds or those searches. Feeds miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Nov 28, 2026, the first public coverage we found (police released the arrest Nov 27). Minors are never named or pictured.",
    "related": [
     "dm-law",
     "dm-social"
