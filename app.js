@@ -669,6 +669,15 @@ function caseCard2() {
     <p><button class="btn btn-red btn-big" data-open="case/${esc(c.id)}">Enter the Record →</button> ${donateBtn()}</p><div class="actbar">${shareLinks(it, true)}</div></div></div>${accusedPanel("case:" + c.id, false)}${truthSeal((c.facts || []).length)}</section>`;
 }
 
+function caseMore() {
+  const cs = (S.cases || []).filter(c => !["iryna-zarutska", "jacky-liang"].includes(c.id)); if (!cs.length) return "";
+  return `<section class="sec" id="case-files"><div class="kicker">More case files · Local outlets reported it. Did the national press?</div>${cs.map(c => {
+    const nat = c.timeline.filter(r => r.scope === "national"); const th = c.late_after || 3; const late = nat.filter(r => r.first && r.days_after >= th).length; const none = nat.filter(r => !r.first).length;
+    const it = { kind: "case", title: c.title, route: "case/" + c.id, c };
+    return `<div class="memorial">${portrait(c.person, 110)}<div><h3>${esc(c.title)}</h3><p>${esc(c.hero)} Of ${nat.length} national outlets we checked, ${late} first ran it ${th}+ days after the first report and ${none} had no item found.</p>
+      <p><button class="btn btn-red" data-open="case/${esc(c.id)}">Enter the Record →</button></p><div class="actbar">${shareLinks(it, true)}</div></div></div>${truthSeal((c.facts || []).length)}`; }).join("")}</section>`;
+}
+
 /* ---------- Who Owns the Media: controller layer (data/ownership_controllers.json over ownership.json) ---------- */
 function ctlOf(outletId) {
   const row = S.ownByOutlet?.[outletId]; if (!row) return null; const O = S.own.owners[row.owner_id] || {}; const C = S.ctl || { owners: {}, outlets: {} };
@@ -769,7 +778,7 @@ function renderAll() {
   const wk = (p) => S.matches.filter(m => new Date(m.time) >= Date.now() - 7 * DAY && m.goal_ids.some(id => S.goalById[id]?.party === p)).length;
   const D = S.demo; const bo = S.bo;
   const html = [
-    goals63Section(), caseHero(), ownFront(), caseCard2(),
+    goals63Section(), caseHero(), ownFront(), caseCard2(), caseMore(),
     `<section class="hero" id="war-room"><div class="kicker">The Arena of Truth</div><h1>What we do here echoes in history. Stand and be counted, citizen.</h1>
       <p>We track the stated objectives of the <b>Chinese Communist Party</b> and the <b>Communist Party USA</b> in their own words. We match them every 15 minutes against what America's newsrooms publish, and measure them against the <b>U.S. Constitution</b>. Then you take your stand. <b>Strength and Honor. Truth and Liberty.</b></p>
       <blockquote class="verse">“And ye shall know the truth, and the truth shall make you free.” <cite>— John 8:32 (KJV)</cite></blockquote>
