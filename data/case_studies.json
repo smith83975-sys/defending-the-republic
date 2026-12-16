@@ -747,6 +747,11 @@
      "url": "https://www.nbcnewyork.com/new-york-city/deadly-subway-attack-hochul-more-police-subway-mamdani-disagrees/6585206/"
     },
     {
+     "date": "2026-12-16",
+     "text": "The NYPD said it will move 200 more officers into the subway system starting next week; they were due to join the Transit Bureau in February after field training. That brings the Transit Bureau to more than 2,500 officers, on top of the 100 added after the Nov. 25 attack. ABC News reported 10 subway homicides this year, including Liang's, double the 2025 number. Commissioner Jessica Tisch: \"Ten murders is unacceptable. Nothing changes if we don't address the underlying factors that we know are driving them: the mental health crisis, recidivism and in the case, unfortunately, of Mr. Liang, the explosion of juvenile violence.\" Mayor Zohran Mamdani said he remains confident in the budgeted headcount of 35,000 officers. (CBS New York; ABC News/WABC; amNewYork)",
+     "url": "https://www.cbsnews.com/newyork/news/nypd-more-officers-subway-jacky-liang-murder/"
+    },
+    {
      "date": "2026-12-18",
      "text": "Scheduled: Liang's funeral in Brooklyn, Friday, Dec. 18. (ABC News; Gothamist)",
      "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
@@ -2401,6 +2406,583 @@
     ]
    },
    "method": "Local first-found times come from the article pages. National outlets were checked with Google News site: searches (\"Brittany Lane\"; Tacoma bat Jenkins) for Nov. 27 to Dec. 16, 2026, and with general Google News searches on the case on Dec. 16, 2026. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Nov. 28, 2026, the first public coverage we found. The accused is presumed innocent. No photos are used.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14",
+    "am5-due",
+    "am6"
+   ]
+  },
+  {
+   "id": "jillanna-lane",
+   "times": true,
+   "share": "Jillanna Lane, 62, a grandmother driving for Uber, was shot dead on Dec. 11, 2026 in North Versailles, Pa. The man charged had been let out of jail on nonmonetary bail weeks earlier in a strangulation case, after a judge first denied him bail. See who covered it:",
+   "person": "Jillanna Lane",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-11",
+   "title": "The 280-Foot Ride: Jillanna Lane",
+   "hero": "Jillanna Lane, 62, of Wilkinsburg, Pa., a retired mother and grandmother who drove for Uber, was found shot in the head inside a North Versailles home on Dec. 11, 2026. The 22-year-old charged had been released on nonmonetary bail and electronic home monitoring in a November strangulation case, after a magisterial district judge first denied him bail as a danger to the victim.",
+   "summary": "On Fri., Dec. 11, 2026, Jillanna Lane, 62, an Uber driver from Wilkinsburg, Pa., picked up a rider at his home on First Street in North Versailles Township shortly before 11 a.m.; the ride was canceled about 280 feet later, according to the criminal complaint. About 3:30 p.m. a member of the household found her shot in the head just inside the back door; she was pronounced dead at the scene. Allegheny County Police charged Isaiah Thomas, 22, who lived at the home, with criminal homicide, robbery, robbery of a motor vehicle and carrying a firearm without a license. He was arrested that night at a traffic stop in Minersville, Schuylkill County, driving her SUV with a loaded pistol, hours after police there say he threatened to kill his ex-girlfriend's family. He is held without bail and is presumed innocent. At the time, he was awaiting a hearing on November strangulation charges: a magisterial district judge denied bail on Nov. 9 as a danger to the victim, but on Nov. 16 the Court of Common Pleas changed it to nonmonetary bail with electronic home monitoring and an 11 a.m.-3 p.m. leave window. Pittsburgh-area outlets covered the case from Dec. 11; of the 32 tracked national outlets, we found no story through Dec. 16.",
+   "facts": [
+    {
+     "text": "Official account: Allegheny County 911 was notified at 3:35 p.m. on Fri., Dec. 11, 2026 of a woman found dead inside a home in the 90 block of First Street, North Versailles. She had been shot and was pronounced dead at the scene; the medical examiner identified her as Jillanna Lane, 62, of Wilkinsburg, who did not live at the home. County homicide detectives determined a resident, Isaiah Thomas, 22, was responsible; he was located that evening in Schuylkill County by Minersville police and charged with criminal homicide, robbery, robbery of a motor vehicle and carrying a firearm without a license. Per Allegheny County Police (KDKA-TV; Pittsburgh Post-Gazette; WPXI).",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "The ride: per the criminal complaint, Thomas requested an Uber from his home at 10:23 a.m.; Lane started the trip outside the house at 10:52 a.m., the same minute his home-monitoring device showed him leaving. At 11:08 a.m. the ride was canceled about 280 feet from the pickup point, and at 11:12 a.m. Lane's Toyota RAV4 passed a license-plate reader about four minutes away. Detectives found a bullet hole in a pillow and recovered a bullet and a 9mm casing in the home. (Coal Region Canary; WPXI)",
+     "url": "https://coalregioncanary.com/2026/12/13/minersville-arrest-uber-driver-killing-court-records/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Statements: per the complaint, Thomas told a sister on Instagram that he \"did a bad thing\" and, asked who was in the house, \"I don't know her\"; he told his mother he had \"messed up\" and had taken a car from an Uber driver. A relative told police Thomas had taken the relative's 9mm Taurus pistol from a vehicle two days earlier. These are allegations; he is presumed innocent. (Pittsburgh Post-Gazette; Coal Region Canary)",
+     "url": "https://www.post-gazette.com/criminal-justice/north-versailles-uber-homicide-NO7QZMPC4JGMFNMCP3ARDKCOBU/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Arrest: Minersville police say Thomas went to his ex-girlfriend's family home that afternoon and told her father, \"I have every intention of killing every one of us.\" That night officers stopped the RAV4 (about 10 p.m., per the Republican Herald) in a high-risk felony stop and found a Taurus pistol with a round chambered, two magazines and a glove that appeared bloodstained. No one was hurt. Minersville Police Chief Jeffrey Bowers: \"I think our guys saved some lives today with their quick response and sound judgement.\" (Republican Herald; Coal Region Canary)",
+     "url": "https://www.republicanherald.com/2026/12/14/man-accused-of-killing-uber-driver-in-western-pennsylvania-arrested-in-minersville/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Earlier release: North Versailles police arrested Thomas Nov. 8 after his girlfriend said he choked her until she lost consciousness; he was charged with strangulation, simple assault, unauthorized use of a motor vehicle and harassment. A magisterial district judge denied bail on Nov. 9, finding him a danger to the victim. On Nov. 16, court records show, Common Pleas Judge Ed Borkowski changed it to nonmonetary bail with electronic home monitoring; the terms allowed him out of the house from 11 a.m. to 3 p.m. (Coal Region Canary; KDKA-TV; WPXI). Dates differ in reports: the docket shows his jail stay ended Nov. 16 (Coal Region Canary), while the Post-Gazette, citing the homicide complaint, says he was released Nov. 24 (KDKA-TV later wrote \"17 days earlier\"). The court's stated reasons for the bail change have not been reported; UNPROVEN.",
+     "url": "https://coalregioncanary.com/2026/12/13/minersville-arrest-uber-driver-killing-court-records/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "District Attorney: on Dec. 14, Allegheny County DA Stephen Zappala told WPXI his office had to seek a protective order to keep Thomas away from the strangulation victim's home: \"That bothers me. That, we could've done better or different.\" He said a Pennsylvania Supreme Court ruling requires prosecutors to show a defendant would likely be dangerous even with release conditions before bail can be denied on safety grounds, and that the county has not funded prosecutors at preliminary arraignments. (WPXI)",
+     "url": "https://www.wpxi.com/news/local/da-raises-concerns-over-decision-letting-isaiah-thomas-out-bond-month-before-uber-drivers-murder/V3G3NFF4E5ELHC4GCYW62S3D3Q/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Family: Lane's daughter, Tiffany Lane, said for the family: \"She always put everyone else ahead of herself. She didn't deserve this tragic ending.\" She told KDKA her parents were retired and married more than 40 years, her mother drove for Uber because she enjoyed talking with people, and the family tracked her location when she did not come home for Friday dinner. \"Her name needs to continue to be in people's mouths so people understand.\" Uber said Thomas is banned from the app and it is supporting the investigation. (KDKA-TV; Pittsburgh Post-Gazette; WPXI)",
+     "url": "https://www.cbsnews.com/pittsburgh/news/uber-driver-shot-killed-family/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Court: Thomas is held without bail in the Allegheny County Jail; the Post-Gazette reported a preliminary hearing set for Dec. 30, 2026, and no attorney listed as of Dec. 14. The November case's preliminary hearing was continued twice, to Jan. 14 (Coal Region Canary). He is presumed innocent.",
+     "url": "https://www.post-gazette.com/criminal-justice/north-versailles-uber-homicide-NO7QZMPC4JGMFNMCP3ARDKCOBU/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Race or ethnicity of the victim or the accused: not stated by police or prosecutors in the reports checked. This site does not state or guess it. No photos are shown: no family-released or official photo was provided to this site, and no booking photo is used. The accused's juvenile sibling who found Lane is not named.",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Media record: Pittsburgh-area and Schuylkill County outlets (KDKA-TV, WPXI, Post-Gazette, TribLive, WTAE, Coal Region Canary, Republican Herald) covered the case from Dec. 11. Of the 32 tracked national outlets, no story turned up in our searches through Dec. 16; every cbsnews.com story found is a KDKA-TV (CBS Pittsburgh) local page. Outside the tracked list, Law&Crime, Townhall, Patch and PennLive ran stories Dec. 14, and DailyVoice and The Root on Dec. 15. Why outlets did or did not cover it: UNPROVEN; this records what we found and says nothing about intent.",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/",
+     "label": "REPORTED"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-11-08",
+     "text": "North Versailles police arrest the man later charged in this case after his girlfriend says he choked her until she lost consciousness; he is charged with strangulation and other counts. (criminal complaint via Coal Region Canary)",
+     "url": "https://coalregioncanary.com/2026/12/13/minersville-arrest-uber-driver-killing-court-records/"
+    },
+    {
+     "date": "2026-11-09",
+     "text": "A magisterial district judge denies bail, finding him a danger to the victim. (docket via Coal Region Canary; KDKA-TV)",
+     "url": "https://coalregioncanary.com/2026/12/13/minersville-arrest-uber-driver-killing-court-records/"
+    },
+    {
+     "date": "2026-11-16",
+     "text": "The Court of Common Pleas changes bail to nonmonetary with electronic home monitoring and an 11 a.m.-3 p.m. leave window (court records via KDKA-TV, WPXI). The homicide complaint, per the Post-Gazette, gives Nov. 24 as his release date.",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "10:52 a.m.: Lane, driving for Uber, picks him up; the ride is canceled 280 feet later. 3:35 p.m.: 911 is told a woman was found dead in the home. That night he is arrested in Minersville in her SUV. KDKA-TV reports it at 11:40 p.m. (first coverage we found). (Allegheny County Police; Minersville police)",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/"
+    },
+    {
+     "date": "2026-12-13",
+     "text": "KDKA-TV reports renewed scrutiny of nonmonetary bail releases in Allegheny County; the court administrator declined to comment.",
+     "url": "https://www.cbsnews.com/pittsburgh/news/allegheny-county-non-monetary-bail-scrutiny-uber-driver-murder/"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "DA Stephen Zappala tells WPXI \"we could've done better or different\"; the family speaks to KDKA-TV, TribLive and the Post-Gazette. A preliminary hearing is reported set for Dec. 30.",
+     "url": "https://www.wpxi.com/news/local/da-raises-concerns-over-decision-letting-isaiah-thomas-out-bond-month-before-uber-drivers-murder/V3G3NFF4E5ELHC4GCYW62S3D3Q/"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Scheduled: preliminary hearing in the homicide case. (Pittsburgh Post-Gazette)",
+     "url": "https://www.post-gazette.com/criminal-justice/north-versailles-uber-homicide-NO7QZMPC4JGMFNMCP3ARDKCOBU/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "KDKA-TV / CBS Pittsburgh (Dec. 11, 2026): Man arrested after woman found shot to death inside North Versailles home",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/"
+    },
+    {
+     "label": "Coal Region Canary (Dec. 13, 2026): Court Records Trace Path From Western PA Murder to Schuylkill County Arrest at Gunpoint",
+     "url": "https://coalregioncanary.com/2026/12/13/minersville-arrest-uber-driver-killing-court-records/"
+    },
+    {
+     "label": "KDKA-TV / CBS Pittsburgh (Dec. 13, 2026): Uber driver's killing renews scrutiny of non-monetary bond releases in Allegheny County",
+     "url": "https://www.cbsnews.com/pittsburgh/news/allegheny-county-non-monetary-bail-scrutiny-uber-driver-murder/"
+    },
+    {
+     "label": "WPXI (Dec. 14, 2026): DA raises concerns over decision letting Isaiah Thomas out on bond month before Uber driver's murder",
+     "url": "https://www.wpxi.com/news/local/da-raises-concerns-over-decision-letting-isaiah-thomas-out-bond-month-before-uber-drivers-murder/V3G3NFF4E5ELHC4GCYW62S3D3Q/"
+    },
+    {
+     "label": "Pittsburgh Post-Gazette (Dec. 14, 2026): North Versailles man killed 62-year-old Uber driver before fleeing in her vehicle, police say",
+     "url": "https://www.post-gazette.com/criminal-justice/north-versailles-uber-homicide-NO7QZMPC4JGMFNMCP3ARDKCOBU/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "KDKA-TV (CBS Pittsburgh)",
+     "scope": "local",
+     "first": "2026-12-11T23:40:00-05:00",
+     "title": "Man arrested after woman found shot to death inside North Versailles home",
+     "url": "https://www.cbsnews.com/pittsburgh/news/man-arrested-fatal-shooting-north-versailles/",
+     "days_after": 0,
+     "how": "article page (Dec. 11, 11:40 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WPXI-TV (Pittsburgh)",
+     "scope": "local",
+     "first": "2026-12-12T08:19:00-05:00",
+     "title": "Man arrested after woman was found shot and killed inside North Versailles home",
+     "url": "https://www.wpxi.com/news/local/man-arrested-after-woman-was-found-shot-killed-inside-north-versailles-home/H2NNX2GZGRA4BDNX7TRDFNP67I/",
+     "days_after": 1,
+     "how": "Google News time for the first WPXI headline at this URL (Dec. 12, 8:19 a.m. EST); later retitled"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Pittsburgh Post-Gazette",
+     "scope": "local",
+     "first": "2026-12-12T08:56:00-05:00",
+     "title": "North Versailles man charged with homicide in death of a woman",
+     "url": "https://www.post-gazette.com/criminal-justice/homicide-north-versailles-man-arrested-schuylkill-CMX2Z37GDRGYZF474LER34MNCA/",
+     "days_after": 1,
+     "how": "article page (Dec. 12, 8:56 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Coal Region Canary (Schuylkill County)",
+     "scope": "local",
+     "first": "2026-12-13T08:44:00-05:00",
+     "title": "Court Records Trace Path From Western PA Murder to Schuylkill County Arrest at Gunpoint",
+     "url": "https://coalregioncanary.com/2026/12/13/minersville-arrest-uber-driver-killing-court-records/",
+     "days_after": 2,
+     "how": "article page (Dec. 13, 8:44 a.m. EST); it says it first reported the arrest Dec. 12"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Republican Herald (Pottsville)",
+     "scope": "local",
+     "first": "2026-12-14T13:57:00-05:00",
+     "title": "Man accused of killing Uber driver in western Pennsylvania arrested in Minersville",
+     "url": "https://www.republicanherald.com/2026/12/14/man-accused-of-killing-uber-driver-in-western-pennsylvania-arrested-in-minersville/",
+     "days_after": 3,
+     "how": "article page (Dec. 14, 1:57 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "TribLive (Pittsburgh)",
+     "scope": "local",
+     "first": "2026-12-14T15:09:00-05:00",
+     "title": "'Absolutely heartbroken': Family mourns Uber driver killed in North Versailles",
+     "url": "https://triblive.com/local/absolutely-heartbroken-family-mourns-uber-driver-killed-in-north-versailles/",
+     "days_after": 3,
+     "how": "article page (Dec. 14, 3:09 p.m.); an earlier TribLive story appears in Google News without a reliable time"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why. All cbsnews.com stories found are KDKA-TV (CBS Pittsburgh) local-station pages, listed above as local."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News searches of the outlet's site (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "acpd",
+     "org": "Allegheny County Police Department",
+     "emails": [
+      {
+       "value": "ACPDMedia@alleghenycounty.us",
+       "role": "media inquiries",
+       "source_url": "https://www.alleghenycounty.us/Government/Police-and-Emergency-Services/Police",
+       "checked": "2026-12-16"
+      }
+     ],
+     "phones": [
+      {
+       "value": "412-350-4636",
+       "role": "main (INFO)",
+       "source_url": "https://www.alleghenycounty.us/Government/Police-and-Emergency-Services/Police",
+       "checked": "2026-12-16"
+      },
+      {
+       "value": "1-833-255-8477",
+       "role": "anonymous tip line (1-833-ALL-TIPS)",
+       "source_url": "https://www.alleghenycounty.us/Government/Police-and-Emergency-Services/Police",
+       "checked": "2026-12-16"
+      }
+     ],
+     "web": "https://www.alleghenycounty.us/Government/Police-and-Emergency-Services/Police",
+     "form_only": false
+    },
+    {
+     "id": "allegheny-da",
+     "org": "Allegheny County District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "412-350-4401",
+       "role": "main office",
+       "source_url": "https://alleghenycountyda.us/directory/",
+       "checked": "2026-12-16"
+      }
+     ],
+     "web": "https://alleghenycountyda.us/directory/",
+     "form_only": false
+    }
+   ],
+   "action": {
+    "text": "Lawful civil action: write your U.S. Representative and Senators, and your Pennsylvania state legislators if you live in Pennsylvania, and ask what is being done about pretrial release of people charged with violent crimes. Be polite and factual.",
+    "links": [
+     {
+      "label": "Find your U.S. Representative (house.gov)",
+      "url": "https://www.house.gov/representatives/find-your-representative"
+     },
+     {
+      "label": "Contact your U.S. Senators (senate.gov)",
+      "url": "https://www.senate.gov/senators/senators-contact.htm"
+     },
+     {
+      "label": "Find your PA legislators (palegis.us)",
+      "url": "https://www.palegis.us/find-my-legislator"
+     }
+    ]
+   },
+   "method": "Local first-found times come from the article pages (WPXI: Google News time). National outlets were checked with Google News site: searches (\"Jillanna\"; Uber driver \"North Versailles\"; \"Isaiah Thomas\" Uber) for Dec. 10 to Dec. 16, 2026, and with general Google News searches on the case on Dec. 16, 2026. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Dec. 11, 2026, the first public coverage we found. The accused is presumed innocent. No photos are used.",
    "related": [
     "dm-law"
    ],
