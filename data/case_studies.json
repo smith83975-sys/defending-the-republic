@@ -65,6 +65,11 @@
      "date": "2026-11-16",
      "text": "The City of Charlotte filed a motion in Mecklenburg County Superior Court to dismiss, in whole or in part, the lawsuit Zarutska's uncle, Frank Scott Haskell, brought against the city and its transit security contractor after mediation ended in an impasse. The city cites governmental immunity and the public-duty doctrine, says Brown's intentional act was a superseding cause, and asks that any payout be held to a $1 million cap. A judge has not ruled. (Charlotte Observer; Carolina Journal; WSOC)",
      "url": "https://www.charlotteobserver.com/news/state/north-carolina/article318117376.html"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "West Boulevard Ministry (executive director Bart Noonan) reports that City of Charlotte and CATS officials went silent for two months after October on a privately funded ($9,000), family-approved bronze memorial plaque at the East-West Light Rail Station; the Zarutska family's attorney confirmed the family approved the plaque and expressed sadness at the stall. Neither the city nor CATS provided a statement to WBTV or Queen City News as of publication. (Queen City News; WBTV)",
+     "url": "https://www.wbtv.com/2026/12/18/charlotte-nonprofit-says-iryna-zarutska-memorial-plans-stalled-by-city-transit-leaders/"
     }
    ],
    "commentary": [
@@ -94,6 +99,14 @@
      "label": "Carolina Journal: Charlotte seeks dismissal of Zarutska family lawsuit (Nov. 17, 2026)",
      "url": "https://www.carolinajournal.com/charlotte-seeks-dismissal-of-zarutska-family-lawsuit/",
      "note": "Quotes the city's motion, filed Mon., Nov. 16, 2026."
+    },
+    {
+     "label": "WBTV (Dec. 17-18, 2026): Charlotte nonprofit says Iryna Zarutska memorial plans stalled by city, transit leaders",
+     "url": "https://www.wbtv.com/2026/12/18/charlotte-nonprofit-says-iryna-zarutska-memorial-plans-stalled-by-city-transit-leaders/"
+    },
+    {
+     "label": "Queen City News (Dec. 15, 2026): Charlotte officials 'radio silent' on agreed-upon Iryna Zarutska memorial",
+     "url": "https://www.qcnews.com/charlotte/plans-for-permanent-iryna-zarutska-memorial-in-south-end-stalled/"
     }
    ],
    "x_post": {
@@ -763,8 +776,8 @@
     },
     {
      "date": "2026-12-18",
-     "text": "Scheduled: Liang's funeral in Brooklyn, Friday, Dec. 18. (ABC News; Gothamist)",
-     "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399"
+     "text": "Funeral and public visitation held in Brooklyn for Jie Cai \"Jacky\" Liang, with mourners gathering from New York and China. (CNN; CBS New York; PIX11)",
+     "url": "https://www.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral"
     },
     {
      "date": "2027-01-11",
@@ -810,6 +823,10 @@
     {
      "label": "NBC New York / AP (Dec. 17, 2026): 15-year-old girl tied to Jacky Liang subway death released to her mother's custody",
      "url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-case-update-girl-release-subway-beating-death/6585843/"
+    },
+    {
+     "label": "CNN (Dec. 18, 2026): Jacky Liang funeral - loved ones from China to New York honor slain Brooklyn chef",
+     "url": "https://www.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral"
     }
    ],
    "timeline": [
@@ -3124,6 +3141,11 @@
      "url": "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/"
     },
     {
+     "date": "2026-12-17",
+     "text": "The Korean American Federation of Los Angeles (KAFLA) issues a statement condemning the fatal assault on Hong Min, calling for strict punishment, and raising the possibility of a hate crime. (SBS News)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008899732"
+    },
+    {
      "date": "2027-01-13",
      "text": "Scheduled: next court date for the accused, per jail records. (The LA Local)",
      "url": "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/"
@@ -3149,6 +3171,10 @@
     {
      "label": "The LA Local (Dec. 16, 2026): 85-year-old security guard dies after police say he was attacked at Koreatown shopping center",
      "url": "https://thelalocal.org/neighborhoods/koreatown/koreatown-attack-suspect-85-year-old-security-guard-december-2026/"
+    },
+    {
+     "label": "SBS News (Dec. 18, 2026): LA Korean American Federation calls for strict punishment in Hong Min's death",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008899732"
     }
    ],
    "timeline": [
@@ -3595,6 +3621,578 @@
     ]
    },
    "method": "Local first-found times come from Google News or the article pages, as noted per row. National outlets were checked with Google News site: searches (Koreatown security guard; \"Anthony Chapman\"; \"Hong Min\") for Nov. 27 to Dec. 17, 2026, and with general Google News searches on the case on Dec. 17, 2026. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Dec. 15, 2026, the LAPD release and the first public coverage we found; the attack was Nov. 28. The accused is presumed innocent. No photos are used.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14",
+    "am5-due",
+    "am6"
+   ]
+  },
+  {
+   "id": "wong-brown",
+   "times": true,
+   "share": "Eugene Wong, 71, and Suzanne \"Sue\" Brown, 73, were killed during a weekly Bible study at Wong's San Francisco home on Dec. 11, 2026; the accused had prior felony death-threat convictions and an FBI prison-threat investigation. Only 2 of 32 tracked national outlets covered it (6 days later). See who covered it:",
+   "person": "Eugene Wong & Sue Brown",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-11",
+   "title": "The Weekly Bible Study: Eugene Wong & Sue Brown",
+   "hero": "Eugene Wong, 71, and Suzanne \"Sue\" Brown, 73, longtime members of Vietnamese Alliance Church San Francisco who hosted a weekly Bible study at Wong's Haight-Ashbury apartment, were fatally attacked on Dec. 11, 2026; officers found the accused holding a knife to Wong's sister's throat while a fire burned inside. Court records show the accused had felony death-threat convictions dating to 2004, including against a former congresswoman's staff, and an FBI investigation into death threats mailed from prison.",
+   "summary": "On Friday, Dec. 11, 2026, around 5:18 p.m. PT, San Francisco police responded to an assault report at 142 Central Avenue in Haight-Ashbury, where Eugene Wong, 71, Suzanne Elizabeth \"Sue\" Brown, 73, and Wong's sister Sylvia Wong had gathered for their weekly Bible study. Prosecutors say Ronald Joseph Lafaye, 64, fatally bludgeoned Eugene Wong, fatally stabbed Brown, set the apartment on fire, and held a knife to Sylvia Wong's throat until an officer shot and detained him. On Dec. 16, San Francisco District Attorney Brooke Jenkins charged Lafaye with two counts of murder with a multiple-murder special circumstance, attempted murder, and arson of an inhabited structure; he is presumed innocent. Court records reported by ABC7 San Francisco on Dec. 18 show felony death-threat convictions in 2004 (Sonoma County) and 2019 (against former U.S. Rep. Jackie Speier's San Mateo staff, resulting in a 28-month prison sentence), a 2018 federal indictment, and a 2022-2023 FBI investigation into threats he allegedly mailed from prison. Bay Area outlets covered the attack from Dec. 12; of the 32 tracked national outlets, only ABC News and USA Today turned up in our searches, both on Dec. 17 - six days after the killings.",
+   "facts": [
+    {
+     "text": "Official account (San Francisco District Attorney charging release, Dec. 16, 2026): on Dec. 11, 2026, three individuals gathered for their weekly Bible study at 142 Central Avenue. Around 5:18 p.m., SFPD responded to a report of a male assaulting a female, saw Ronald Joseph Lafaye (64) throwing objects from a window and starting a fire inside, and after de-escalation failed entered to find him holding a knife to a female victim's throat. An officer shot Lafaye, who was detained. Officers found a second female victim unresponsive with severe head and neck injuries and a male victim in the kitchen with multiple severe injuries; both later died at the hospital. Lafaye is charged with two counts of murder (PC 187(a)) with a multiple-murder special circumstance and deadly-weapon allegations (knife and unknown blunt hard object), attempted murder (PC 664/187(a)), and arson of an inhabited structure (PC 451(b)). He is presumed innocent.",
+     "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/",
+     "label": "DOCUMENTED"
+    },
+    {
+     "text": "Victims: NBC Bay Area and The San Francisco Standard identified the two people killed as homeowner Eugene Wong, 71 (who died Dec. 12), and his friend Suzanne Elizabeth \"Sue\" Brown, 73 (who died Dec. 11). Both were longtime members of Vietnamese Alliance Church San Francisco who had led weekly Bible studies at Wong's home for years, according to Wong's daughter, Michelle Wong (ABC7 San Francisco). The surviving third victim is Eugene Wong's sister, Sylvia Wong, who has dementia and was cared for by her brother; she was hospitalized for smoke inhalation (The San Francisco Standard; ABC7 San Francisco).",
+     "url": "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Prior criminal record and prison threats: court records reviewed by ABC7 San Francisco show Lafaye was convicted in Sonoma County of felony death threats (2004) and misdemeanor obscene/threatening phone calls (2010), and in San Mateo County of felony death threats (2019) against staff of former U.S. Rep. Jackie Speier, receiving a 28-month state prison sentence (confirmed by San Mateo County DA Steve Wagstaffe). NBC Bay Area reports he was also federally indicted in 2018 for threats to federal officials, per the U.S. DOJ. ABC7 San Francisco further reports FBI investigation records from 2022-2023 alleging he mailed death threats from prison promising that after release he would go to a VA facility and \"kill every last person in the building,\" counting down \"two more years\" and \"one year to go.\"",
+     "url": "https://abc7news.com/post/suspect-san-francisco-haight-ashbury-bible-study-killings-has-history-death-threats-court-records-show/20173757/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Post-release supervision: after leaving prison, Lafaye participated in the Harbor Light Treatment program in San Francisco. As of Sept. 2, 2026, records showed no issues with program staff, though a court had ordered him evaluated for mental health treatment and whether he needed a chaperone on passes to leave the facility (ABC7 San Francisco). Whether he was under active supervision or had a chaperone on Dec. 11 is UNPROVEN from public records cited so far.",
+     "url": "https://abc7news.com/post/suspect-san-francisco-haight-ashbury-bible-study-killings-has-history-death-threats-court-records-show/20173757/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Manifesto: District Attorney Brooke Jenkins said investigators recovered a manifesto believed to be Lafaye's inside the home and that Brown appeared to be the focus of his animus; Jenkins did not release its contents (The San Francisco Standard; NBC Bay Area). What the manifesto says and whether the killings were premeditated remain under investigation (UNPROVEN).",
+     "url": "https://sfstandard.com/2026/12/16/navy-vet-charged-murdering-2-haight-ashbury-bible-study/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Court status & defense statement: Lafaye remained hospitalized with life-threatening injuries after the officer-involved shooting; his arraignment was continued on Dec. 17 until Monday, Dec. 21, 2026, with victims' family members attending via Zoom (NBC Bay Area). San Francisco Public Defender Diamond Ward said she plans to request a court-ordered mental health evaluation, noted his Navy service and history of mental health issues, and urged the public not to prejudge him. The DA's Office said it will move to detain him pending trial.",
+     "url": "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/",
+     "label": "REPORTED"
+    },
+    {
+     "text": "Race or ethnicity: neither the San Francisco District Attorney's release nor the local outlets cited state the race of the victims or the accused, so race is not stated here. No photos are shown: no family-released or official photo was provided to this site, and no booking photo is used.",
+     "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/",
+     "label": "DOCUMENTED"
+    },
+    {
+     "text": "Media record: Bay Area outlets (ABC7 San Francisco, CBS News Bay Area, San Francisco Chronicle, KTVU, The San Francisco Standard, SFGATE, NBC Bay Area) covered the killings from Dec. 12 through Dec. 18. Across the 32 tracked national outlets, Google News site: searches through the morning of Dec. 18 found only two stories - ABC News (Dec. 17, 3:35 p.m. EST) and USA Today (Dec. 17, 3:59 p.m. EST), both six days after the Dec. 11 attack and one day after the DA's press conference; 30 of 32 tracked national outlets had no story found. Why outlets covered it late or did not cover it: UNPROVEN; this records what we found and says nothing about intent.",
+     "url": "https://www.usatoday.com/story/news/crime/2026/12/17/san-francisco-bible-study-attack/93281190007/",
+     "label": "REPORTED"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-12-11",
+     "text": "About 5:18 p.m. PT: SFPD responds to 142 Central Ave. in Haight-Ashbury during a weekly Bible study; officers shoot and detain Ronald Joseph Lafaye, 64, after finding him holding a knife to Sylvia Wong's throat amid a fire. Suzanne \"Sue\" Brown, 73, dies at the hospital that night. (SF DA; The San Francisco Standard)",
+     "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Eugene Wong, 71, dies at the hospital from his injuries. ABC7 San Francisco publishes the first local story we found (2:47 a.m. EST). (The San Francisco Standard; ABC7 San Francisco)",
+     "url": "https://abc7news.com/post/4-hurt-house-fire-police-shooting-san-franciscos-upper-haight-neighborhood-officials-say/20150499/"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "San Francisco DA Brooke Jenkins charges Lafaye with two counts of murder (multiple-murder special circumstance), attempted murder, and arson of an inhabited structure, moving to detain him pending trial; prosecutors confirm investigators found a manifesto at the scene. (SF DA; The San Francisco Standard)",
+     "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Lafaye remains hospitalized; arraignment continued to Monday, Dec. 21. Public Defender Diamond Ward says she will request a mental health evaluation. ABC News (3:35 p.m. EST) and USA Today (3:59 p.m. EST) run the first national stories we found - six days after the attack. (NBC Bay Area; ABC News; USA Today)",
+     "url": "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "ABC7 San Francisco reports court and FBI records detailing Lafaye's 2004 and 2019 felony death-threat convictions (including against former U.S. Rep. Jackie Speier's staff), 28-month prison sentence, and 2022-2023 prison-mailed threats against a VA facility. (ABC7 San Francisco)",
+     "url": "https://abc7news.com/post/suspect-san-francisco-haight-ashbury-bible-study-killings-has-history-death-threats-court-records-show/20173757/"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "Scheduled: continued arraignment hearing for Ronald Joseph Lafaye in San Francisco Superior Court. (NBC Bay Area)",
+     "url": "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "San Francisco District Attorney (Dec. 16, 2026): Charging release (two counts of murder, attempted murder, arson)",
+     "url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/"
+    },
+    {
+     "label": "ABC7 San Francisco (Dec. 18, 2026): Suspect in deadly SF Bible study attack has history of death threats, court records show",
+     "url": "https://abc7news.com/post/suspect-san-francisco-haight-ashbury-bible-study-killings-has-history-death-threats-court-records-show/20173757/"
+    },
+    {
+     "label": "NBC Bay Area (Dec. 17, 2026): Attorney for suspect in deadly SF Bible study attack to seek mental evaluation",
+     "url": "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/"
+    },
+    {
+     "label": "The San Francisco Standard (Dec. 16, 2026): Navy vet charged with murdering 2 at Bible study in Haight-Ashbury",
+     "url": "https://sfstandard.com/2026/12/16/navy-vet-charged-murdering-2-haight-ashbury-bible-study/"
+    },
+    {
+     "label": "USA Today (Dec. 17, 2026): Man shot by police after killing 2 at San Francisco Bible study, DA says",
+     "url": "https://www.usatoday.com/story/news/crime/2026/12/17/san-francisco-bible-study-attack/93281190007/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "ABC7 San Francisco (KGO)",
+     "scope": "local",
+     "first": "2026-12-12T02:47:21-05:00",
+     "title": "Woman killed, 3 injured in San Francisco Haight-Ashbury hostage situation, house fire; suspect shot by police",
+     "url": "https://abc7news.com/post/4-hurt-house-fire-police-shooting-san-franciscos-upper-haight-neighborhood-officials-say/20150499/",
+     "days_after": 1,
+     "how": "Google News time (Dec. 12, 2:47 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "CBS News Bay Area (local station)",
+     "scope": "local",
+     "first": "2026-12-13T23:44:00-05:00",
+     "title": "San Francisco bible study turns deadly after altercation, fire set inside building",
+     "url": "https://www.cbsnews.com/sanfrancisco/video/san-francisco-bible-study-turns-deadly-after-altercation-fire-set-inside-building/",
+     "days_after": 2,
+     "how": "Google News time (Dec. 13, 11:44 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "San Francisco Chronicle",
+     "scope": "local",
+     "first": "2026-12-15T00:21:40-05:00",
+     "title": "Navy veteran arrested in Haight-Ashbury killings had troubling past, records show",
+     "url": "https://www.sfchronicle.com/sf/article/haight-double-homicide-arrest-22581334.php",
+     "days_after": 4,
+     "how": "Google News time (Dec. 15, 12:21 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "KTVU FOX 2 (Bay Area)",
+     "scope": "local",
+     "first": "2026-12-16T08:40:41-05:00",
+     "title": "Victims killed at Haight-Ashbury home during Bible study gave second chances",
+     "url": "https://www.ktvu.com/news/2-victims-killed-sf-haight-ashbury-home-during-bible-study-remembered-giving-people-2nd-chances",
+     "days_after": 5,
+     "how": "Google News time (Dec. 16, 8:40 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The San Francisco Standard",
+     "scope": "local",
+     "first": "2026-12-16T15:40:24-05:00",
+     "title": "Navy vet charged with murdering 2 at Bible study in Haight-Ashbury",
+     "url": "https://sfstandard.com/2026/12/16/navy-vet-charged-murdering-2-haight-ashbury-bible-study/",
+     "days_after": 5,
+     "how": "Google News time (Dec. 16, 3:40 p.m. EST; 12:40 p.m. PST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "SFGATE",
+     "scope": "local",
+     "first": "2026-12-16T17:16:09-05:00",
+     "title": "New details emerge on suspect in deadly SF Bible study hostage standoff",
+     "url": "https://www.sfgate.com/bayarea/article/suspect-sf-hostage-standoff-22584699.php",
+     "days_after": 5,
+     "how": "Google News time (Dec. 16, 5:16 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "NBC Bay Area (local station)",
+     "scope": "local",
+     "first": "2026-12-16T20:08:28-05:00",
+     "title": "Attorney for suspect in deadly SF Bible study attack to seek mental evaluation",
+     "url": "https://www.nbcbayarea.com/news/local/man-charged-deadly-attack-arson-san-francisco/4192189/",
+     "days_after": 5,
+     "how": "Google News time (Dec. 16, 8:08 p.m. EST; updated Dec. 17)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why. The only cbsnews.com item found is a CBS News Bay Area local-station video page, listed above as local."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": "2026-12-17T15:59:00-05:00",
+     "title": "Man shot by police after killing 2 at San Francisco Bible study, DA says",
+     "url": "https://www.usatoday.com/story/news/crime/2026/12/17/san-francisco-bible-study-attack/93281190007/",
+     "days_after": 6,
+     "how": "article & Google News time (Dec. 17, 3:59 p.m. EST)"
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": "2026-12-17T15:35:41-05:00",
+     "title": "Murder charges brought against man who allegedly killed 2 at San Francisco Bible study",
+     "url": "https://abcnews.com/US/murder-charges-brought-man-allegedly-killed-2-san/story?id=139007065",
+     "days_after": 6,
+     "how": "Google News time (Dec. 17, 3:35 p.m. EST)"
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why. NBC Bay Area (local station) is listed above as local."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "sfpd",
+     "org": "San Francisco Police Department",
+     "emails": [],
+     "phones": [
+      {
+       "value": "415-553-0123",
+       "role": "non-emergency",
+       "source_url": "https://www.sanfranciscopolice.org/contact-and-directory",
+       "checked": "2026-12-18"
+      },
+      {
+       "value": "415-575-4444",
+       "role": "anonymous tip line",
+       "source_url": "https://sfdistrictattorney.org/man-charged-with-murder-attempted-murder-and-arson-following-deadly-incident-in-haight-ashbury-neighborhood/",
+       "checked": "2026-12-18"
+      }
+     ],
+     "web": "https://www.sanfranciscopolice.org/contact-and-directory",
+     "form_only": false
+    },
+    {
+     "id": "sf-da",
+     "org": "San Francisco District Attorney's Office",
+     "emails": [
+      {
+       "value": "districtattorney@sfgov.org",
+       "role": "general office",
+       "source_url": "https://sfdistrictattorney.org/contact/",
+       "checked": "2026-12-18"
+      }
+     ],
+     "phones": [
+      {
+       "value": "628-652-4000",
+       "role": "main office",
+       "source_url": "https://sfdistrictattorney.org/contact/",
+       "checked": "2026-12-18"
+      }
+     ],
+     "web": "https://sfdistrictattorney.org/contact/",
+     "form_only": false
+    }
+   ],
+   "action": {
+    "text": "Lawful civil action: write your U.S. Representative and Senators, and your California state legislators if you live in California, and ask how courts, prisons, and post-release treatment programs track and supervise repeat felony threat offenders after release. Be polite and factual.",
+    "links": [
+     {
+      "label": "Find your U.S. Representative (house.gov)",
+      "url": "https://www.house.gov/representatives/find-your-representative"
+     },
+     {
+      "label": "Contact your U.S. Senators (senate.gov)",
+      "url": "https://www.senate.gov/senators/senators-contact.htm"
+     },
+     {
+      "label": "Find your California legislators (legislature.ca.gov)",
+      "url": "https://findyourrep.legislature.ca.gov/"
+     }
+    ]
+   },
+   "method": "Local first-found times come from Google News RSS site: searches (data/raw/wong_brown_gnews.json). National outlets were checked with Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Dec. 11, 2026, the date of the attack. The accused is presumed innocent. No photos are used. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
