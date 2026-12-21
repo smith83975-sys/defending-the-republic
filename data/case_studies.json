@@ -1944,7 +1944,7 @@
    "date": "2026-11-28",
    "title": "Sixteen Days Out: Brittany Lane",
    "hero": "Brittany Lane, 37, was struck in the head with a metal baseball bat on South G Street in Tacoma, Wash. on Nov. 28, 2026 and died Dec. 10. The man charged with her murder had been released on personal recognizance in a theft case 16 days before the attack, after prosecutors asked for $25,000 bail.",
-   "summary": "About 11:30 a.m. on Sat., Nov. 28, 2026, a man ran up to a woman on South G Street in Tacoma's South End and struck her in the head with a metal baseball bat, a witness told police; she was hospitalized with life-threatening head injuries and died Dec. 10. Her family identified her as Brittany Lane, 37. About an hour earlier, police say, the same man hit a man in the head with a wrench outside a Pacific Avenue pawn shop and drove off in his SUV. Dayjuan Jenkins, 29, was arrested that day and charged Nov. 30 with attempted first-degree murder, first-degree assault, first-degree robbery and second-degree assault; after Lane died, first-degree murder was added and his bail was raised to $1.5 million. He has pleaded not guilty and is presumed innocent. On Nov. 12, 16 days before the attacks, a judge had released him on personal recognizance in a theft case in which prosecutors had asked for $25,000 bail. Seattle-area outlets covered the case from Nov. 28; of the 32 tracked national outlets, we found no story through Dec. 16.",
+   "summary": "About 11:30 a.m. on Sat., Nov. 28, 2026, a man ran up to a woman on South G Street in Tacoma's South End and struck her in the head with a metal baseball bat, a witness told police; she was hospitalized with life-threatening head injuries and died Dec. 10. Her family identified her as Brittany Lane, 37. About an hour earlier, police say, the same man hit a man in the head with a wrench outside a Pacific Avenue pawn shop and drove off in his SUV. Dayjuan Jenkins, 29, was arrested that day and charged Nov. 30 with attempted first-degree murder, first-degree assault, first-degree robbery and second-degree assault; after Lane died, first-degree murder was added and his bail was raised to $1.5 million. He has pleaded not guilty and is presumed innocent. On Nov. 12, 16 days before the attacks, a judge had released him on personal recognizance in a theft case in which prosecutors had asked for $25,000 bail. Seattle-area outlets covered the case from Nov. 28; of the 32 tracked national outlets, we found no story through Dec. 16; Fox News ran its first story we found on Dec. 21, 2026, and the other 31 had no story found when re-checked that morning.",
    "facts": [
     {
      "text": "Official account: on Nov. 28, 2026, Tacoma Police responded to an armed robbery and carjacking in the 3800 block of Pacific Avenue (victim struck in the head with a wrench, non-life-threatening injuries), then to the 7000 block of South G Street, where an adult male struck an adult female in the head with a metal baseball bat, rendering her unconscious. Officers found the suspect nearby and booked him for both incidents. The woman died Dec. 10; detectives are investigating it as a homicide and a first-degree murder charge would be added. Per City of Tacoma / Tacoma Police release, Dec. 10.",
@@ -1982,7 +1982,7 @@
      "label": "DOCUMENTED"
     },
     {
-     "text": "Media record: Seattle-area outlets (KIRO 7, KING 5, MyNorthwest, The News Tribune, KOMO, FOX 13) covered the case from Nov. 28 through Dec. 15. Of the 32 tracked national outlets, no story turned up in our searches through Dec. 16. Outside the tracked list, Hoodline ran a story Dec. 13. Why outlets did or did not cover it: UNPROVEN; this records what we found and says nothing about intent.",
+     "text": "Media record: Seattle-area outlets (KIRO 7, KING 5, MyNorthwest, The News Tribune, KOMO, FOX 13) covered the case from Nov. 28 through Dec. 15. Of the 32 tracked national outlets, no story turned up in our searches through Dec. 16. On Dec. 21, 2026, Fox News ran its first story we found on the case (6:00 a.m. EST); re-checking all 32 tracked national outlets with Google News site: searches that morning found the Fox News story and no story from the other 31. Outside the tracked list, Hoodline ran a story Dec. 13. Why outlets did or did not cover it: UNPROVEN; this records what we found and says nothing about intent.",
      "url": "https://www.kiro7.com/news/local/tacoma-woman-dies-injuries-violent-metal-bat-attack-death-investigated-homicide/5OCLXKTMEJGVJA35YC23GRGVKI/",
      "label": "REPORTED"
     }
@@ -2027,6 +2027,11 @@
      "date": "2026-12-15",
      "text": "Lane's mother speaks to FOX 13; she says no one in the family had seen the accused before. No next court date has been published.",
      "url": "https://www.fox13seattle.com/news/tacoma-wa-baseball-bat-attack"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "REPORTED: Fox News runs its first story we found on the case (Dec. 21, 6:00 a.m. EST), 23 days after the Nov. 28 attack and 11 days after Lane died. It quotes Pierce County Prosecuting Attorney Mary Robnett, who told Fox News Digital that prosecutors are weighing aggravated murder charges and that Jenkins is expected to be re-arraigned on upgraded murder charges in the coming days; Robnett said the strong presumption in Washington is that people are released without bail and that prosecutors had asked for $25,000 bail at the Nov. 12 hearing. Fox News reports Jenkins had five felony convictions and 13 misdemeanor convictions, and names Pierce County Superior Court Judge Andre M. Penalver as the judge who released him without bail on Nov. 12. Fox News says it reached out to the judge, the Pierce County Department of Assigned Counsel, the Washington Department of Corrections and Tacoma police for comment. Fox News also states Jenkins is held on $600,000 bail, while The News Tribune reported on Dec. 11 that bail was raised to $1.5 million after first-degree murder was added; the current bail amount is not resolved here. Google News site: searches of the 32 tracked national outlets on Dec. 21 found this Fox News story and no story from the other 31. (Fox News)",
+     "url": "https://www.foxnews.com/us/repeat-offender-18-convictions-freed-without-bail-blue-state-16-days-before-alleged-fatal-rampage"
     }
    ],
    "commentary": [
@@ -2049,6 +2054,10 @@
     {
      "label": "FOX 13 Seattle (Dec. 15, 2026): Tacoma, WA mother mourns daughter killed in random baseball bat attack",
      "url": "https://www.fox13seattle.com/news/tacoma-wa-baseball-bat-attack"
+    },
+    {
+     "label": "Fox News (Dec. 21, 2026): Repeat offender with 18 convictions freed without bail in blue state 16 days before alleged fatal rampage",
+     "url": "https://www.foxnews.com/us/repeat-offender-18-convictions-freed-without-bail-blue-state-16-days-before-alleged-fatal-rampage"
     }
    ],
    "timeline": [
@@ -2126,11 +2135,11 @@
      "outlet_id": "fox",
      "outlet": "Fox News",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Google News searches of the outlet's site (\"Brittany Lane\"; Tacoma bat Jenkins) for Nov. 27 to Dec. 16, 2026, or in general Google News searches on the case run Dec. 16, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-21T06:00:00-05:00",
+     "title": "Repeat offender with 18 convictions freed without bail in blue state 16 days before alleged fatal rampage",
+     "url": "https://www.foxnews.com/us/repeat-offender-18-convictions-freed-without-bail-blue-state-16-days-before-alleged-fatal-rampage",
+     "days_after": 23,
+     "how": "article page (Dec. 21, 6:00 a.m. EST); Google News site: search"
     },
     {
      "outlet_id": "cbs",
@@ -2482,7 +2491,7 @@
      }
     ]
    },
-   "method": "Local first-found times come from the article pages. National outlets were checked with Google News site: searches (\"Brittany Lane\"; Tacoma bat Jenkins) for Nov. 27 to Dec. 16, 2026, and with general Google News searches on the case on Dec. 16, 2026. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Nov. 28, 2026, the first public coverage we found. The accused is presumed innocent. No photos are used.",
+   "method": "Local first-found times come from the article pages. National outlets were checked with Google News site: searches (\"Brittany Lane\"; Tacoma bat Jenkins) for Nov. 27 to Dec. 16, 2026, and with general Google News searches on the case on Dec. 16, 2026; re-checked Dec. 21, 2026 with Google News site: searches (\"Brittany Lane\"; Tacoma bat Jenkins; \"Dayjuan Anthony Jenkins\"). 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. Day 0 = Nov. 28, 2026, the first public coverage we found. The accused is presumed innocent. No photos are used.",
    "related": [
     "dm-law"
    ],
