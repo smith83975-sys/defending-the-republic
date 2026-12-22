@@ -5966,6 +5966,11 @@
      "date": "2026-12-19",
      "text": "The sheriff releases the October-December timeline of threats, the protection order, monitoring, and the Dec. 11 release; NBC4, WSYX, the Scioto Valley Guardian, and the Scioto County Daily News report it. Zero tracked national outlets had covered the case as of Dec. 20. (NBC4 WCMH-TV; WSYX)",
      "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/sheriff-investigating-south-ohio-homicide-as-murder-suicide/"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "REPORTED: WSAZ airs and publishes an interview with Kleinke's niece Kelsey Swackhamer and brother Jonathan Matthews remembering Trish Kleinke, 48. The report reiterates the sheriff's office account that her estranged husband had previously been charged with domestic violence, is suspected in burning her house down in October, and allegedly cut off his ankle monitor after violating a protection order before killing her and himself. (WSAZ, published Dec. 21, 7:30 p.m. EST)",
+     "url": "https://www.wsaz.com/2026/12/22/family-remembers-murder-victim-killed-by-estranged-husband/"
     }
    ],
    "commentary": [
@@ -5996,6 +6001,10 @@
     {
      "label": "WCHS (Dec. 18-19, 2026): One dead in homicide in West Portsmouth, Ohio, deputies say",
      "url": "https://wchstv.com/news/local/one-dead-in-homicide-in-west-portsmouth-ohio-deputies-say"
+    },
+    {
+     "label": "WSAZ (Dec. 21, 2026): Family remembers murder victim Trish Kleinke",
+     "url": "https://www.wsaz.com/2026/12/22/family-remembers-murder-victim-killed-by-estranged-husband/"
     }
    ],
    "timeline": [
@@ -7663,6 +7672,11 @@
      "url": "https://www.foxnews.com/us/georgia-father-fumes-illegal-immigrant-criminal-record-charged-sons-road-rage-murder"
     },
     {
+     "date": "2026-12-21",
+     "text": "DOCUMENTED: U.S. Immigration and Customs Enforcement (@ICEgov, reposted by @DHSgov) posts a statement highlighting Tyler Sieber's killing, stating Raul Antonio Escobar-Paz was ordered removed in May 2016 before an immigration judge canceled the order, was released on cash bond in June 2026 after multiple DUI charges, and now has an ICE detainer lodged against him. (ICE / DHS official X account)",
+     "url": "https://x.com/ICEgov/status/2135100806965985405"
+    },
+    {
      "date": "2027-01-06",
      "text": "Scheduled: arraignment of Escobar-Paz in DeKalb Superior Court, 9:30 a.m. (Fox News)",
      "url": "https://www.foxnews.com/us/georgia-father-fumes-illegal-immigrant-criminal-record-charged-sons-road-rage-murder"
@@ -7696,6 +7710,10 @@
     {
      "label": "FOX 5 Atlanta (Aug. 1, 2026): Family seeks justice for 26-year-old killed in I-285 road rage shooting",
      "url": "https://www.fox5atlanta.com/news/family-seeks-justice-26-year-old-killed-i-285-road-rage-shooting"
+    },
+    {
+     "label": "ICE / DHS official statement on X (Dec. 21, 2026): Tyler Sieber / Escobar-Paz",
+     "url": "https://x.com/ICEgov/status/2135100806965985405"
     }
    ],
    "timeline": [
@@ -8176,6 +8194,644 @@
     ]
    },
    "method": "Local first-found times come from article publish timestamps. National outlets were checked on Dec. 21, 2026 (evening) with Google News site: searches (\"Tyler Sieber\"; \"Escobar-Paz\") and general Google News searches for \"Tyler Sieber\" and \"Escobar-Paz\". 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. CBS News Atlanta is the local CBS affiliate and is listed as local. Day 0 = July 23, 2026, the date of the killing. The accused is charged, not convicted, and presumed innocent. Nationality is stated only as Fox News reported it, citing ICE. No photos are used, and no minor is named or pictured. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "jin-yu",
+   "times": true,
+   "share": "Jin Yu (Jin Hua Yu), 62, was killed in her Manhattan Chinatown apartment on Nov. 20, 2026, one day after a judge ordered supervised release for the accused over prosecutors' bail request. DHS says NYC released him 7 times in 2026, 5 despite ICE detainers. 5 of 32 tracked national outlets covered it. See the record:",
+   "person": "Jin Yu",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-11-20",
+   "title": "Released the Day Before: Jin Yu",
+   "hero": "On Friday, Nov. 20, 2026, about 2:07 p.m., prosecutors say Alexander Florentino, 25, entered the Catherine Street apartment building of Jin Yu (also identified by family and local outlets as Jin Hua Yu / Jinhua Yu), 62, in Manhattan's Chinatown, killed and sexually abused her, and assaulted her 66-year-old friend. Court records and prosecutors state Florentino had been released without bail under supervision the day before (Nov. 19) on petty larceny and stolen-property charges despite prosecutors seeking $3,000 cash bail or $9,000 bond. DHS says New York released him seven times in 2026, including five times after ICE lodged detainers. Five of 32 tracked national outlets carried a story in our Dec. 22 check.",
+   "summary": "62-year-old home health aide killed in her Chinatown apartment one day after a Manhattan judge ordered supervised release without bail over prosecutors' request. Charged with first-degree murder (indicted Dec. 9, 2026); next court date Jan. 13, 2027. Five of 32 tracked national outlets found; zero found at the other 27.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "Killing and indictment (Manhattan District Attorney's Office press release, Dec. 9, 2026): on Nov. 20, 2026, at approximately 2:07 p.m., Alexander Florentino, 25, allegedly entered 62-year-old Jin Yu's Catherine Street apartment building in Chinatown, strangled and sexually abused her, and assaulted a 66-year-old friend who confronted him inside the apartment. Ms. Yu was pronounced dead at a hospital; the 66-year-old was later released from the hospital. On Dec. 9, 2026, a New York State Supreme Court indictment upgraded charges to first-degree murder, two counts of second-degree murder, attempted second-degree murder, two counts of first-degree assault, two counts of first-degree burglary, two counts of first-degree burglary as a sexually motivated felony, first- and second-degree strangulation, first-degree sexual abuse, second-degree assault (three counts), attempted second-degree burglary, endangering the welfare of a child (misdemeanor; no minor identified), and second-degree criminal trespass. Florentino is charged, not convicted, and presumed innocent.",
+     "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prior releases and ICE detainers (U.S. Department of Homeland Security press release, Nov. 24, 2026): DHS spells the accused's name Alex Alender Florentino-Maldanado and states he is a Honduran national who illegally entered the U.S. in March 2022, was deported to Mexico, and reentered at an unknown date and location. DHS lists seven 2026 NYPD arrests followed by releases from custody: five with ICE detainers lodged (Jan. 26, March 18, June 10, Sept. 2, and Sept. 28, 2026) and two in November released before ICE could lodge a detainer (Nov. 11 and Nov. 18, 2026). DHS says he is held at Rikers Island with a sixth ICE detainer lodged.",
+     "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Nov. 19 supervised release over bail request (New York Post, Nov. 22 and Nov. 24; Our Town Downtown, Dec. 5): the day before the killing, Manhattan Criminal Court Judge Juliet P. Howard ordered supervised release without bail on petty larceny and stolen-property charges despite prosecutors requesting $3,000 cash bail or $9,000 bond and citing five open criminal cases and prior failures to appear. Transcript excerpts quoted by the Post report Judge Howard said she did not want him 'to fall through the cracks' and conditioned release on attending a Harlem mental-health and substance-abuse facility.",
+     "url": "https://nypost.com/2026/11/24/us-news/lefty-judge-who-freed-illegal-migrant-before-chinatown-slay-made-now-chilling-comment-at-hearing/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Victim and family aftermath (ABC7 New York, Dec. 22; New York Post, Dec. 20; Our Town Downtown, Dec. 14): Yu, a 62-year-old home health aide who immigrated from China in the 1990s and had lived in her Catherine Street apartment for about 25 years, is identified in family and local reports as Jin Hua Yu / Jinhua Yu. Her husband, Tian Cheng Liu, 63, told ABC7 New York he slept in a McDonald's and the subway system after her killing, returned to an apartment still stained with blood, and did not begin receiving victim services until more than three weeks later (per his attorney, Elizabeth Mo). Her son, Zongzheng Liu, 35, traveled from Florida and knelt in the Financial District beginning Dec. 8 holding a flyer reading 'Punish the perpetrator!'",
+     "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Record discrepancies noted: (1) Arrest totals vary by source: NY Post (Nov. 22 / Dec. 20) reports at least 38 / nearly 40 prior criminal cases; PIX11 (Nov. 23, citing sources) reports more than 50 arrests since 2025; CBS New York (Nov. 23, citing police sources) reports roughly 60 arrests since 2025; DHS (Nov. 24) documents 7 releases in 2026. (2) Spelling differs: Manhattan DA uses 'Alexander Florentino' and 'Jin Yu'; DHS uses 'Alex Alender Florentino-Maldanado'; family and local reports also use 'Jin Hua Yu' / 'Jinhua Yu'. (3) Our Town Downtown (Dec. 5) wrote 'Friday Nov. 19' in its opening paragraphs; Nov. 20, 2026 was Friday (Nov. 19 was Thursday). (4) New York Post (Dec. 9) mislabeled Zongzheng Liu as Yu's 'daughter'; NY Post (Dec. 20), Our Town Downtown (Dec. 14), and the GoFundMe identify him as her son.",
+     "url": "https://www.cbsnews.com/newyork/news/lower-manhattan-murder-jin-yu-alexander-florentino-nypd/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Nationality/heritage: Jin Yu's Chinese immigrant background and Alexander Florentino's Honduran nationality are stated only as reported by the cited official and news sources (DHS, Fox News, CBS New York, ABC7 New York, Our Town Downtown). Race or ethnicity is not stated by the cited official sources, so none is stated here. No minor is named or pictured, and no photos are used.",
+     "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Media record: local NYC outlets (FOX 5 NY, Gothamist, NBC New York, CBS New York, PIX11, amNewYork, Our Town Downtown, ABC7 New York) covered the killing from Nov. 21 onward. Across 32 tracked national outlets checked Dec. 22, 2026 (morning), 5 carried stories: Fox News (Nov. 21, 8:10 p.m. EST), New York Post (Nov. 22, 12:43 p.m. EST), Breitbart News (Nov. 22), Washington Examiner (Nov. 25, op-ed), and The Daily Wire (Nov. 30). Zero stories were found in site: searches of the other 27 tracked national outlets, including AP, Reuters, NYT, WaPo, WSJ, CNN, NPR, PBS, USA Today, Newsweek, and the national desks of ABC News, CBS News, and NBC News. This records what searches returned and says nothing about why.",
+     "url": "https://www.foxnews.com/us/nyc-suspect-chinatown-fatal-beating-5-open-cases-mamdani-pushes-plan-close-rikers"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-11-18",
+     "text": "DOCUMENTED: NYPD arrests Alexander Florentino on charges including seventh-degree criminal possession of a controlled substance, petit larceny, and fifth-degree criminal possession of stolen property. (DHS release)",
+     "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal"
+    },
+    {
+     "date": "2026-11-19",
+     "text": "REPORTED: Manhattan Criminal Court Judge Juliet P. Howard orders supervised release without bail on petty larceny and stolen-property charges despite prosecutors requesting $3,000 cash bail or $9,000 bond and citing five open cases. (New York Post; Our Town Downtown)",
+     "url": "https://nypost.com/2026/11/24/us-news/lefty-judge-who-freed-illegal-migrant-before-chinatown-slay-made-now-chilling-comment-at-hearing/"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "DOCUMENTED: About 2:07 p.m., prosecutors say Florentino enters Jin Yu's Catherine Street apartment building in Chinatown, kills and sexually abuses Yu, 62, and assaults a 66-year-old friend. (Manhattan DA)",
+     "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/"
+    },
+    {
+     "date": "2026-11-21",
+     "text": "DOCUMENTED: NYPD arrests Florentino in the 5th Precinct. FOX 5 NY, Gothamist, and Fox News publish their first stories the same day. (DHS; Fox News; FOX 5 NY)",
+     "url": "https://www.foxnews.com/us/nyc-suspect-chinatown-fatal-beating-5-open-cases-mamdani-pushes-plan-close-rikers"
+    },
+    {
+     "date": "2026-11-22",
+     "text": "REPORTED: Florentino is arraigned and ordered held without bail. New York Post and Breitbart News publish their first stories. (New York Post; Breitbart News)",
+     "url": "https://nypost.com/2026/11/22/us-news/alleged-chinatown-stabber-was-released-day-before-killing-despite-da-asking-for-him-to-be-held-on-bail/"
+    },
+    {
+     "date": "2026-11-24",
+     "text": "DOCUMENTED: DHS issues a press release documenting seven 2026 NYPD arrests and releases (five after ICE detainers, two before detainers could be lodged) and stating a sixth ICE detainer has been lodged. (DHS)",
+     "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "REPORTED: Chinatown residents and Council Members Christopher Marte and Phil Wong rally calling for more policing and public-safety changes. (amNewYork; Our Town Downtown)",
+     "url": "https://www.amny.com/new-york/manhattan/nyc-neighborhoods/chinatown/chinatown-more-cops-following-shocking-murder/"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "DOCUMENTED: Manhattan DA Alvin Bragg announces a Supreme Court indictment upgrading charges to first-degree murder, among other counts; Florentino pleads not guilty and remains held without bail. (Manhattan DA; CBS New York)",
+     "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "REPORTED: The New York Post reports that Yu's son, Zongzheng Liu, 35, traveled from Florida and knelt in the Financial District beginning Dec. 8 passing out flyers reading 'Punish the perpetrator!' (New York Post)",
+     "url": "https://nypost.com/2026/12/20/us-news/son-of-nyc-woman-raped-strangled-by-illegal-immigrant-fights-for-justice/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "REPORTED: ABC7 New York airs an exclusive interview with Yu's husband, Tian Cheng Liu, 63, who says he slept in a McDonald's and the subway system after her killing and did not receive victim services for more than three weeks. (ABC7 New York)",
+     "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/"
+    },
+    {
+     "date": "2027-01-13",
+     "text": "Scheduled: next court date for Alexander Florentino in Manhattan Supreme Court; he remains in custody without bail. (CBS New York)",
+     "url": "https://www.cbsnews.com/newyork/news/alexander-florentino-murder-charges-jin-yu-chinatown-nyc/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "Manhattan District Attorney's Office (Dec. 9, 2026): D.A. Bragg Announces Upgraded Charges In Chinatown Murder-Burglary",
+     "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/"
+    },
+    {
+     "label": "U.S. Department of Homeland Security (Nov. 24, 2026): Release on seven 2026 NYPD releases and five prior ICE detainers",
+     "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal"
+    },
+    {
+     "label": "ABC7 New York (Dec. 22, 2026): Husband says he slept in subway after wife's brutal murder in Chinatown apartment",
+     "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/"
+    },
+    {
+     "label": "New York Post (Dec. 20, 2026): Son of NYC woman killed in Chinatown fights for justice on Wall Street",
+     "url": "https://nypost.com/2026/12/20/us-news/son-of-nyc-woman-raped-strangled-by-illegal-immigrant-fights-for-justice/"
+    },
+    {
+     "label": "New York Post (Nov. 24, 2026): Judge Howard hearing transcript report",
+     "url": "https://nypost.com/2026/11/24/us-news/lefty-judge-who-freed-illegal-migrant-before-chinatown-slay-made-now-chilling-comment-at-hearing/"
+    },
+    {
+     "label": "Fox News (Nov. 21, 2026): First national story — 5 open cases",
+     "url": "https://www.foxnews.com/us/nyc-suspect-chinatown-fatal-beating-5-open-cases-mamdani-pushes-plan-close-rikers"
+    },
+    {
+     "label": "Washington Examiner (Nov. 25, 2026, op-ed): Who answers when the judge gets it wrong?",
+     "url": "https://www.washingtonexaminer.com/op-eds/4814352/new-york-bail-law-judicial-immunity/"
+    },
+    {
+     "label": "Our Town Downtown (Dec. 14, 2026): Indictment in Jin Yu murder case, victim GoFundMe launched",
+     "url": "https://www.otdowntown.com/news/indictment-in-jin-yu-murder-case-victim-gofundme-launched-GE6475239"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "FOX 5 NY",
+     "scope": "local",
+     "first": "2026-11-21T07:09:00-05:00",
+     "title": "Homeless man charged with murdering 62-year-old woman in Chinatown: NYPD",
+     "url": "https://www.fox5ny.com/news/62-year-old-woman-found-dead-face-neck-trauma-inside-manhattan-building",
+     "days_after": 1,
+     "how": "article publish time (Nov. 21, 7:09 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Gothamist",
+     "scope": "local",
+     "first": "2026-11-21T12:00:00-05:00",
+     "title": "NYPD charges homeless man with murder after woman, 62, was killed at Chinatown apartment",
+     "url": "https://gothamist.com/news/nypd-charges-homeless-man-with-murder-after-woman-62-was-killed-at-her-chinatown-home",
+     "days_after": 1,
+     "how": "article publish date (Nov. 21; time not shown)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "NBC New York",
+     "scope": "local",
+     "first": "2026-11-22T12:00:00-05:00",
+     "title": "Chopper 4 video shows man on Chinatown rooftop as police sought murder suspect",
+     "url": "https://www.nbcnewyork.com/news/local/chopper-4-video-shows-man-on-chinatown-rooftop-as-police-sought-murder-suspect/6575355/",
+     "days_after": 2,
+     "how": "article publish date (Nov. 22; updated 10:33 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "CBS New York",
+     "scope": "local",
+     "first": "2026-11-23T00:18:00-05:00",
+     "title": "Suspect charged in Lower Manhattan killing has been arrested roughly 60 times since 2025, police sources say",
+     "url": "https://www.cbsnews.com/newyork/news/lower-manhattan-murder-jin-yu-alexander-florentino-nypd/",
+     "days_after": 3,
+     "how": "article update time (Nov. 23, 12:18 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "PIX11",
+     "scope": "local",
+     "first": "2026-11-23T19:00:00-05:00",
+     "title": "New details emerge about suspect in Chinatown killing",
+     "url": "https://pix11.com/news/local-news/new-details-emerge-about-suspect-in-chinatown-killing/",
+     "days_after": 3,
+     "how": "article publish time (Nov. 23, 7:00 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "amNewYork",
+     "scope": "local",
+     "first": "2026-12-03T12:00:00-05:00",
+     "title": "Chinatown residents demand sweeping investments, more cops following shocking murder",
+     "url": "https://www.amny.com/new-york/manhattan/nyc-neighborhoods/chinatown/chinatown-more-cops-following-shocking-murder/",
+     "days_after": 13,
+     "how": "article publish date (Dec. 3; time not shown)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Our Town Downtown",
+     "scope": "local",
+     "first": "2026-12-05T08:49:00-05:00",
+     "title": "Chinatown Murder Suspect a Recidivist, Illegal Migrant: Bragg, Feds",
+     "url": "https://www.otdowntown.com/news/crime-watch/chinatown-murder-suspect-a-recidivist-illegal-migrant-bragg-feds-EF6421879",
+     "days_after": 15,
+     "how": "article publish time (Dec. 5, 8:49 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "ABC7 New York",
+     "scope": "local",
+     "first": "2026-12-22T01:35:00-05:00",
+     "title": "Husband says he slept in subway after wife's brutal murder in Chinatown apartment",
+     "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/",
+     "days_after": 32,
+     "how": "article publish time (Dec. 22, 1:35 a.m. EST; earlier Nov. 22 arraignment story not date-checked)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": "2026-11-22T12:43:00-05:00",
+     "title": "Homeless man accused in Chinatown killing released day before attack — despite DA asking for him to be held on bail",
+     "url": "https://nypost.com/2026/11/22/us-news/alleged-chinatown-stabber-was-released-day-before-killing-despite-da-asking-for-him-to-be-held-on-bail/",
+     "days_after": 2,
+     "how": "article publish time (Nov. 22, 12:43 p.m. EST)"
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": "2026-11-21T20:10:00-05:00",
+     "title": "NYC suspect in Chinatown fatal beating had 5 open cases as Mamdani pushes plan to close Rikers",
+     "url": "https://www.foxnews.com/us/nyc-suspect-chinatown-fatal-beating-5-open-cases-mamdani-pushes-plan-close-rikers",
+     "days_after": 1,
+     "how": "article publish time (Nov. 21, 8:10 p.m. EST)"
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why. (CBS New York / WCBS is a local NYC station and is listed as local.)"
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why. (ABC7 New York / WABC is a local NYC station and is listed as local.)"
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": "2026-11-30T12:00:00-05:00",
+     "title": "Illegal Migrant Rages At Reporters For Covering Murder Charges Against Him",
+     "url": "https://www.dailywire.com/news/illegal-migrant-rages-at-reporters-for-covering-murder-charges-against-him",
+     "days_after": 10,
+     "how": "article publish date (Nov. 30; time not shown)"
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why. (NBC New York / WNBC is a local NYC station and is listed as local.)"
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": "2026-11-22T12:00:00-05:00",
+     "title": "Homeless NYC Man with 38 Prior Arrests Released by Judge Day Before He Allegedly Killed Woman, 62",
+     "url": "https://www.breitbart.com/crime/2026/11/22/34219672homeless-nyc-man-with-38-prior-arrests-released-by-judge-the-day-before-he-alleged-killed-woman-62/",
+     "days_after": 2,
+     "how": "article publish date (Nov. 22; time not shown)"
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "Politico",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": "2026-11-25T10:00:00-05:00",
+     "title": "Who answers when the judge gets it wrong? (op-ed)",
+     "url": "https://www.washingtonexaminer.com/op-eds/4814352/new-york-bail-law-judicial-immunity/",
+     "days_after": 5,
+     "how": "article publish time (Nov. 25, 10:00 a.m. EST; op-ed)"
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "The Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado checked Dec. 22, 2026 (morning). Search indexes miss articles; this records what we could find and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "manhattan-da",
+     "org": "Manhattan District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "212-335-9000",
+       "role": "main office",
+       "source_url": "https://manhattanda.org/contact-us/",
+       "checked": "2026-12-22"
+      }
+     ],
+     "web": "https://manhattanda.org/contact-us/",
+     "form_only": false
+    },
+    {
+     "id": "nypd-5pct",
+     "org": "NYPD 5th Precinct (Chinatown)",
+     "emails": [
+      {
+       "value": "5pctyco@nypd.org",
+       "role": "youth coordination",
+       "source_url": "https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/5th-precinct.page",
+       "checked": "2026-12-22"
+      }
+     ],
+     "phones": [
+      {
+       "value": "212-334-0711",
+       "role": "precinct",
+       "source_url": "https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/5th-precinct.page",
+       "checked": "2026-12-22"
+      },
+      {
+       "value": "212-334-0742",
+       "role": "detective squad",
+       "source_url": "https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/5th-precinct.page",
+       "checked": "2026-12-22"
+      }
+     ],
+     "web": "https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/5th-precinct.page",
+     "form_only": false
+    },
+    {
+     "id": "nycourts-opi",
+     "org": "New York State Unified Court System — Office of Public Information",
+     "emails": [
+      {
+       "value": "publicinformation@nycourts.gov",
+       "role": "public information",
+       "source_url": "https://www.nycourts.gov/public-information",
+       "checked": "2026-12-22"
+      }
+     ],
+     "phones": [
+      {
+       "value": "212-428-2500",
+       "role": "public information",
+       "source_url": "https://www.nycourts.gov/public-information",
+       "checked": "2026-12-22"
+      }
+     ],
+     "web": "https://www.nycourts.gov/public-information",
+     "form_only": false
+    }
+   ],
+   "action": {
+    "text": "Lawful civil action: write your U.S. Representative and Senators, and your New York State legislators if you live in New York, asking how bail and supervised-release laws weigh repeat pending cases, how ICE detainers are handled, and why victims' families can wait weeks for city victim services. Be polite and factual.",
+    "links": [
+     {
+      "label": "Find your U.S. Representative (house.gov)",
+      "url": "https://www.house.gov/representatives/find-your-representative"
+     },
+     {
+      "label": "Contact your U.S. Senators (senate.gov)",
+      "url": "https://www.senate.gov/senators/senators-contact.htm"
+     },
+     {
+      "label": "New York State Senate (nysenate.gov)",
+      "url": "https://www.nysenate.gov/"
+     },
+     {
+      "label": "New York State Assembly (nyassembly.gov)",
+      "url": "https://nyassembly.gov/"
+     }
+    ]
+   },
+   "method": "Local first-found times come from article publish/update timestamps where displayed (otherwise publish date). National outlets were checked on Dec. 22, 2026 (morning) with site: web searches for Jin Yu / Jinhua Yu / Jin Hua Yu / Alexander Florentino / Florentino-Maldonado across all 32 tracked national outlets. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and it says nothing about why. WCBS (CBS New York), WABC (ABC7 New York), and WNBC (NBC New York) are local NYC stations and are listed as local. Day 0 = Nov. 20, 2026, the date of the killing. The accused is charged, not convicted, and presumed innocent. Nationality/heritage is stated only as reported by cited sources. No minor is named or pictured, and no photos are used. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
