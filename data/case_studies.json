@@ -800,6 +800,11 @@
      "url": "https://www.theguardian.com/us-news/2026/dec/22/night-workers-subway-jacky-jie-cai-liang"
     },
     {
+     "date": "2026-12-22",
+     "text": "DOCUMENTED: Citadel Securities CEO Peng Zhao and The Asian American Foundation (TAAF) announce the launch of the Asian American Safety Fund with an initial $25 million commitment in response to Jacky Liang's death. Five stated priorities include direct support for victims' families, working with NYPD/MTA to increase subway patrols, public-safety accountability metrics for the Mayor's Office, criminal-justice reforms targeting repeat-offender gaps, and youth violence-prevention programs. Also reported Dec. 23 by South China Morning Post. (Citadel Securities; SCMP)",
+     "url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/"
+    },
+    {
      "date": "2027-01-11",
      "text": "Scheduled: the 15-year-old girl's next Family Court date. (AP via The Independent)",
      "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html"
@@ -863,6 +868,14 @@
     {
      "label": "The Guardian (Dec. 22, 2026): Night workers on taking the subway after Jacky Jie Cai Liang killing",
      "url": "https://www.theguardian.com/us-news/2026/dec/22/night-workers-subway-jacky-jie-cai-liang"
+    },
+    {
+     "label": "Citadel Securities (Dec. 22, 2026): Peng Zhao and TAAF announce $25M Asian American Safety Fund",
+     "url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/"
+    },
+    {
+     "label": "South China Morning Post (Dec. 23, 2026): Citadel Securities CEO leads donors for US$25M fund",
+     "url": "https://www.scmp.com/business/article/3379151/citadel-securities-ceo-leads-donors-us25-million-safety-fund-after-jacky-liang-death"
     }
    ],
    "timeline": [
@@ -3706,7 +3719,7 @@
   {
    "id": "wong-brown",
    "times": true,
-   "share": "Eugene Wong, 71, and Suzanne \"Sue\" Brown, 73, were killed during a weekly Bible study at Wong's San Francisco home on Dec. 11, 2026; the accused had prior felony death-threat convictions and an FBI prison-threat investigation. Only 2 of 32 tracked national outlets covered it (6 days later). See who covered it:",
+   "share": "Eugene Wong, 71, and Suzanne \"Sue\" Brown, 73, were killed during a weekly Bible study at Wong's San Francisco home on Dec. 11, 2026; the accused had prior felony death-threat convictions and an FBI prison-threat investigation. Only 4 of 32 tracked national outlets covered it (6 days later). See who covered it:",
    "person": "Eugene Wong & Sue Brown",
    "late_after": 3,
    "score": false,
@@ -3791,6 +3804,11 @@
      "date": "2026-12-21",
      "text": "DOCUMENTED: During a virtual town hall meeting on Monday, Dec. 21, SFPD Capt. Thomas Harvey presents and the department releases officer body-camera video of the Dec. 11 Haight-Ashbury Bible study attack, hostage situation, arson, and officer-involved shooting of accused Ronald Joseph Lafaye, 64. (CBS San Francisco, updated Dec. 21, 7:35 p.m. PST; also reported by SF Chronicle, NBC Bay Area, ABC7 Bay Area)",
      "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-police-shooting-bible-study-hostage-arson-haight-ashbury/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "REPORTED: Following SFPD's Dec. 21 bodycam release, the New York Post publishes its first story we found on the case (Dec. 22, 2:52 p.m. ET) and CBS News posts a national broadcast video segment by Jonathan Vigliotti (Dec. 22, 7:09 p.m. EST), 11 days after the Dec. 11 attack. Tracked national coverage rises from 2 to 4 of 32 outlets (USA Today, ABC News, New York Post, CBS News). (New York Post; CBS News)",
+     "url": "https://nypost.com/2026/12/22/us-news/bodycam-shows-bay-area-police-rescue-hostage-from-bible-study-attack/"
     }
    ],
    "commentary": [
@@ -3817,6 +3835,14 @@
     {
      "label": "CBS San Francisco (Dec. 21, 2026): SFPD releases bodycam video of officer shooting after Bible study rampage",
      "url": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-police-shooting-bible-study-hostage-arson-haight-ashbury/"
+    },
+    {
+     "label": "New York Post (Dec. 22, 2026): Bodycam shows cop shoot murder suspect holding knife to hostage",
+     "url": "https://nypost.com/2026/12/22/us-news/bodycam-shows-bay-area-police-rescue-hostage-from-bible-study-attack/"
+    },
+    {
+     "label": "CBS News national video (Dec. 22, 2026): Inside the deadly San Francisco Bible study hostage situation",
+     "url": "https://www.cbsnews.com/video/inside-deadly-san-francisco-bible-study-hostage-situation/"
     }
    ],
    "timeline": [
@@ -3894,11 +3920,11 @@
      "outlet_id": "nypost",
      "outlet": "New York Post",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why."
+     "first": "2026-12-22T14:52:41-05:00",
+     "title": "Dramatic bodycam footage shows California cop shoot murder suspect as he holds knife to hostage's throat",
+     "url": "https://nypost.com/2026/12/22/us-news/bodycam-shows-bay-area-police-rescue-hostage-from-bible-study-attack/",
+     "days_after": 11,
+     "how": "article page metadata (2026-12-22T19:52:41Z)"
     },
     {
      "outlet_id": "fox",
@@ -3914,11 +3940,11 @@
      "outlet_id": "cbs",
      "outlet": "CBS News",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Google News site: searches (\"Ronald Lafaye\" OR \"Eugene Wong\" OR \"Haight-Ashbury\" \"Bible study\") for Dec. 10 to Dec. 18, 2026. Search indexes miss articles; this records what we could find and says nothing about why. The only cbsnews.com item found is a CBS News Bay Area local-station video page, listed above as local."
+     "first": "2026-12-22T19:09:00-05:00",
+     "title": "Inside the deadly San Francisco Bible study hostage situation (national video)",
+     "url": "https://www.cbsnews.com/video/inside-deadly-san-francisco-bible-study-hostage-situation/",
+     "days_after": 11,
+     "how": "CBS News video page metadata (2026-12-22T19:09:00-0500)"
     },
     {
      "outlet_id": "nyt",
@@ -8388,6 +8414,14 @@
     {
      "label": "Our Town Downtown (Dec. 14, 2026): Indictment in Jin Yu murder case, victim GoFundMe launched",
      "url": "https://www.otdowntown.com/news/indictment-in-jin-yu-murder-case-victim-gofundme-launched-GE6475239"
+    },
+    {
+     "label": "amNewYork (Dec. 22, 2026): Devastated husband of woman murdered in Chinatown left homeless",
+     "url": "https://www.amny.com/news/husband-woman-murdered-chinatown-homeless/"
+    },
+    {
+     "label": "Townhall (Dec. 22, 2026): Wife murdered by career criminal; NYC waited weeks to help husband",
+     "url": "https://townhall.com/news/amy-curtis/2026/12/22/chinese-man-slept-on-subway-after-wife-murdered-by-illegal-alien-n2688488"
     }
    ],
    "timeline": [
@@ -9927,6 +9961,1039 @@
     ]
    },
    "method": "Local first-found times come from article publish timestamps and search excerpt metadata. All 32 tracked national outlets were checked Dec. 22, 2026 via Google News site: searches (Elke Peralta; 0 errors after retrying MS NOW and Politico) and web search cross-checks. 'Not found' means no story turned up in those searches; indexes miss articles, so this is a data point, not proof, and says nothing about why. Day 0 = Dec. 12, 2026, when Peralta was last seen entering the South Hackensack motel. Jose D. Sanchez Cordova is charged, not convicted. Nationality is reported only from DHS statements quoted in published reports; race is not stated. No photos are used, and no minor is named or pictured. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "jason-webb",
+   "times": true,
+   "share": "A Plymouth Superior Court jury convicted Jason M. Webb, 22, of two counts of rape and one count of indecent assault and battery. On Dec. 15, 2026, Judge Ira L. Gant admitted his initial suspended state prison sentence was illegal, then resentenced Webb to four years' probation and zero immediate jail time. 1 of 32 tracked national outlets covered it (New York Post, Dec. 18); 0 of 22 legacy national outlets found.",
+   "person": "Unnamed Victim (Kingston, MA)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-15",
+   "title": "Convicted of Two Rapes, Sentenced to Zero Jail Time: Kingston, MA",
+   "hero": "On Oct. 27, 2026, a Plymouth Superior Court jury convicted Jason M. Webb, 22, of Kingston, Massachusetts, of two counts of rape and one count of indecent assault and battery from a 2023 house party. After the verdict, Judge Ira L. Gant denied prosecutors' request to revoke bail or order GPS monitoring and released Webb on personal recognizance. On Dec. 15, 2026, Gant acknowledged in court that his initial two concurrent 5-to-7-year suspended state prison sentences were illegal under Massachusetts law, then resentenced Webb to probation with no immediate incarceration — despite prosecutors seeking 10 to 12 years and defense counsel requesting six months in jail (per the New York Post). Heavy Massachusetts coverage followed, including a Dec. 22 statement by defense lawyers backing the judge, while only 1 of 32 tracked national outlets (New York Post, Dec. 18) and 0 of 22 legacy national outlets were found covering it.",
+   "summary": "Jason M. Webb, 22, was convicted Oct. 27, 2026, of two counts of rape and one count of indecent assault and battery stemming from an Aug. 26, 2023 assault in Kingston, Massachusetts. On Dec. 15, 2026, Judge Ira L. Gant acknowledged an illegal initial suspended sentence and resentenced Webb to probation with zero immediate jail time. Checked Dec. 23, 2026 across 32 tracked national outlets: 1 found (New York Post, Dec. 18); 0 of 22 legacy national outlets found.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "Conviction and post-verdict release (Plymouth County District Attorney's Office, Dec. 1, 2026 release): After a three-day trial and 8.5 hours of deliberation in Plymouth Superior Court, a jury convicted Jason M. Webb, 22, of two counts of rape (max 20 years state prison each) and one count of indecent assault and battery (max 5 years). He was acquitted on two other counts of indecent assault and battery. Prosecutors asked to revoke bail, order stay-away/no-contact, and impose GPS monitoring. Judge Ira L. Gant denied the request and released Webb on personal recognizance pending sentencing. The victim is unnamed (no minors named on this site).",
+     "url": "https://plymouthda.com/uncategorized/kingston-man-found-guilty-of-violent-rape/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Illegal initial sentence and resentencing (Boston Herald, Dec. 15, 2026; NBC Boston, Dec. 17; New York Post, Dec. 18): On Tuesday, Dec. 15, 2026, Judge Ira L. Gant initially imposed two concurrent 5-to-7-year suspended state prison sentences, then acknowledged in court that suspending a state prison sentence is illegal under Massachusetts' Truth-in-Sentencing Act. Upon resentencing that afternoon, Gant imposed four years' probation on the rape charges and a 2.5-year House of Correction sentence suspended for four years on the indecent assault and battery count, with zero immediate jail or prison time. Conditions include staying away from the victim and her family, abstaining from alcohol, sex-offender registration, and therapy/rehabilitation.",
+     "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4365636?print"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Sentencing recommendations and reaction (Boston Herald; New York Post; NBC Boston): Assistant DA Jason Blanchette requested 10 to 12 years in state prison; the New York Post reported Webb's defense team had asked for six months in jail. Plymouth County DA Timothy J. Cruz called the probation sentence 'unacceptable' and said 'That is not justice.' Juror Megan E. Gajewski called it 'absolutely disgraceful' (per NY Post) and 'so disgusting' (per NBC Boston). The victim, reported as 18 at the time of the 2023 assault by the New York Post, told the Boston Globe anonymously she was 'completely blindsided.'",
+     "url": "https://nypost.com/2026/12/18/us-news/judge-lets-marine-rapist-walk-free-devastating-teen-victim-i-was-completely-blindsided/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Defense-bar response (WCVB, Dec. 22, 2026): On Dec. 22, the Massachusetts Association of Criminal Defense Lawyers issued a statement defending Judge Gant's sentencing decision after criticism from Plymouth County officials and Kingston Police Chief Brian Holmes. No race, ethnicity, or nationality of the defendant or victim is stated here because no credible mainstream outlet checked reported it.",
+     "url": "https://www.wcvb.com/article/massachusetts-defense-lawyers-defend-judge-gant/74773901"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 1 outlet covering the case: New York Post (Dec. 18, 2026, 7:51 a.m. ET). Zero of 22 legacy national outlets were found. Not found is a data point, not proof, and says nothing about why.",
+     "url": "https://nypost.com/2026/12/18/us-news/judge-lets-marine-rapist-walk-free-devastating-teen-victim-i-was-completely-blindsided/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2023-08-26",
+     "text": "DOCUMENTED: South Shore Hospital notifies Plymouth Police of a reported sexual assault at a house party in Kingston, Mass.; Kingston Police investigate. Victim unnamed (reported as 18 by the New York Post). (Plymouth County DA; New York Post)",
+     "url": "https://plymouthda.com/uncategorized/kingston-man-found-guilty-of-violent-rape/"
+    },
+    {
+     "date": "2026-10-27",
+     "text": "DOCUMENTED: Plymouth Superior Court jury convicts Jason M. Webb, 22, of two counts of rape and one count of indecent assault and battery (not guilty on two other counts). Judge Ira L. Gant denies prosecutors' request to revoke bail or impose GPS monitoring and releases Webb on personal recognizance pending sentencing. (Plymouth County DA; Boston Herald)",
+     "url": "https://www.bostonherald.com/2026/10/27/judge-releases-rape-convict-on-personal-recognizance/"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "DOCUMENTED: Plymouth County District Attorney's Office publishes its press release announcing the conviction and noting Judge Gant's post-verdict personal recognizance release. (Plymouth County DA)",
+     "url": "https://plymouthda.com/uncategorized/kingston-man-found-guilty-of-violent-rape/"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "REPORTED: Judge Ira L. Gant initially imposes two concurrent 5-to-7-year suspended state prison sentences, acknowledges the suspended state prison sentence is illegal under the Truth-in-Sentencing Act, and resentences Webb that afternoon to four years' probation plus a suspended 2.5-year House of Correction term — zero immediate jail time. (Boston Herald via ArcaMax)",
+     "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4365636?print"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "REPORTED: The Boston Globe publishes its first report on the probation sentence; DA Timothy J. Cruz and Kingston Police Chief Brian Holmes publicly condemn the outcome. (The Boston Globe)",
+     "url": "https://www.bostonglobe.com/2026/12/16/metro/kingston-rape-house-party-probation/"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "REPORTED: NBC Boston and MassLive report on the DA, police chief, and juror criticism of Judge Gant's sentencing decision. (NBC Boston; MassLive)",
+     "url": "https://www.nbcboston.com/news/local/da-police-chief-blast-judge-ira-gant-for-sparing-convicted-rapist-jason-webb-jail-time/4065543/"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "REPORTED: The New York Post publishes the first — and so far only — story found among the 32 tracked national outlets (Dec. 18, 7:51 a.m. ET), day 3 after sentencing. (New York Post)",
+     "url": "https://nypost.com/2026/12/18/us-news/judge-lets-marine-rapist-walk-free-devastating-teen-victim-i-was-completely-blindsided/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "REPORTED: The Massachusetts Association of Criminal Defense Lawyers defends Judge Gant's no-jail rape sentence (WCVB, Dec. 22), and The Boston Globe publishes an explainer on Gant and the case. (WCVB; The Boston Globe)",
+     "url": "https://www.wcvb.com/article/massachusetts-defense-lawyers-defend-judge-gant/74773901"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "Plymouth County DA (Dec. 1, 2026): Kingston Man Found Guilty Of Violent Rape",
+     "url": "https://plymouthda.com/uncategorized/kingston-man-found-guilty-of-violent-rape/"
+    },
+    {
+     "label": "Boston Herald via ArcaMax (Dec. 15, 2026): Judge admits to illegal, suspended sentence",
+     "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4365636?print"
+    },
+    {
+     "label": "NBC Boston (Dec. 17, 2026): DA, police chief blast judge for sparing convicted rapist jail time",
+     "url": "https://www.nbcboston.com/news/local/da-police-chief-blast-judge-ira-gant-for-sparing-convicted-rapist-jason-webb-jail-time/4065543/"
+    },
+    {
+     "label": "New York Post (Dec. 18, 2026): Judge lets Marine rapist walk free",
+     "url": "https://nypost.com/2026/12/18/us-news/judge-lets-marine-rapist-walk-free-devastating-teen-victim-i-was-completely-blindsided/"
+    },
+    {
+     "label": "WCVB (Dec. 22, 2026): Massachusetts defense lawyers defend judge in Kingston rape sentence",
+     "url": "https://www.wcvb.com/article/massachusetts-defense-lawyers-defend-judge-gant/74773901"
+    },
+    {
+     "label": "The Boston Globe (Dec. 22, 2026): What to know about Judge Ira Gant's probation sentence",
+     "url": "https://www.bostonglobe.com/2026/12/22/metro/judge-ira-gant-kingston-rape-probation/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "Plymouth County DA",
+     "scope": "local",
+     "first": "2026-12-01T00:00:00-05:00",
+     "title": "Kingston Man Found Guilty Of Violent Rape",
+     "url": "https://plymouthda.com/uncategorized/kingston-man-found-guilty-of-violent-rape/",
+     "days_after": -14,
+     "how": "official press release page (Dec. 1, 2026)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Boston Herald",
+     "scope": "local",
+     "first": "2026-12-15T00:00:00-05:00",
+     "title": "Massachusetts judge admits to illegal, suspended sentence for convicted rapist",
+     "url": "https://www.arcamax.com/currentnews/newsheadlines/s-4365636?print",
+     "days_after": 0,
+     "how": "syndicated wire reprint via ArcaMax (Dec. 15, 2026); original Boston Herald report"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The Boston Globe",
+     "scope": "local",
+     "first": "2026-12-16T12:36:49-05:00",
+     "title": "Kingston man convicted of rape gets probation",
+     "url": "https://www.bostonglobe.com/2026/12/16/metro/kingston-rape-house-party-probation/",
+     "days_after": 1,
+     "how": "article page metadata (2026-12-16T17:36:49.948Z)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "NBC Boston",
+     "scope": "local",
+     "first": "2026-12-17T11:29:08-05:00",
+     "title": "DA, police chief blast judge for sparing convicted rapist jail time",
+     "url": "https://www.nbcboston.com/news/local/da-police-chief-blast-judge-ira-gant-for-sparing-convicted-rapist-jason-webb-jail-time/4065543/",
+     "days_after": 2,
+     "how": "article page metadata (2026-12-17T11:29:08-05:00)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WCVB",
+     "scope": "local",
+     "first": "2026-12-22T14:57:00-05:00",
+     "title": "Massachusetts defense lawyers defend judge in controversial Kingston no-jail rape sentence",
+     "url": "https://www.wcvb.com/article/massachusetts-defense-lawyers-defend-judge-gant/74773901",
+     "days_after": 7,
+     "how": "article page (updated 2:57 p.m. EST Dec. 22, 2026); earlier WCVB coverage ran Dec. 18"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": "2026-12-18T07:51:00-05:00",
+     "title": "Judge lets Marine rapist walk free — 'devastating' teen victim: 'I was completely blindsided'",
+     "url": "https://nypost.com/2026/12/18/us-news/judge-lets-marine-rapist-walk-free-devastating-teen-victim-i-was-completely-blindsided/",
+     "days_after": 3,
+     "how": "Google News RSS + article page (Dec. 18, 2026, 7:51 a.m. ET)"
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jason Webb\" OR \"Ira Gant\") (rape OR probation OR Kingston) and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "plymouth-da",
+     "org": "Plymouth County District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "508-584-8120",
+       "role": "main",
+       "source_url": "https://plymouthda.com/the-office/our-offices/",
+       "checked": "2026-12-23"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Offices & contact (166 Main St., Brockton, MA 02301)",
+       "url": "https://plymouthda.com/the-office/our-offices/"
+      }
+     ]
+    },
+    {
+     "id": "kingston-pd",
+     "org": "Kingston Police Department",
+     "emails": [],
+     "phones": [],
+     "urls": [
+      {
+       "label": "Department page (244 Main St., Kingston, MA 02364)",
+       "url": "https://kingstonma.gov/191/Police-Department"
+      }
+     ]
+    },
+    {
+     "id": "ma-cjc",
+     "org": "Massachusetts Commission on Judicial Conduct",
+     "emails": [],
+     "phones": [],
+     "urls": [
+      {
+       "label": "How to file a judicial conduct complaint (Mass.gov)",
+       "url": "https://www.mass.gov/how-to/file-a-complaint-with-the-commission-on-judicial-conduct"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Ask the Plymouth County District Attorney's Office and Massachusetts lawmakers whether sentencing guidelines and Truth-in-Sentencing rules require legislative review for forcible rape convictions, or submit a formal written inquiry/complaint through the Massachusetts Commission on Judicial Conduct's published process. Lawful civil action only — no threats, no harassment. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Massachusetts Commission on Judicial Conduct complaint guide",
+      "url": "https://www.mass.gov/how-to/file-a-complaint-with-the-commission-on-judicial-conduct"
+     },
+     {
+      "label": "Plymouth County DA's Office",
+      "url": "https://plymouthda.com/the-office/our-offices/"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 15, 2026 (sentencing/resentencing hearing). Local timestamps come from article metadata and official press releases. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus web search cross-checks. Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated (not reported by credible outlets checked). Victim unnamed. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "jacqueline-inda-karlsen",
+   "times": true,
+   "share": "Newly sworn-in Santa Barbara Unified school board member Jacqueline Inda Karlsen was arrested Dec. 17, 2026 — two days after taking office — on 32 felony counts alleging fraudulent invoices to county behavioral health programs. She pleaded not guilty Dec. 21 and was released with a fiduciary restriction; the county Democratic Party called for her resignation Dec. 22. 1 of 32 tracked national outlets covered it (New York Post, Dec. 21); 0 of 22 legacy national outlets found.",
+   "person": "Jacqueline Inda Karlsen (public official charged)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-17",
+   "title": "32 Felony Charges Two Days After Taking Office: Santa Barbara School Board",
+   "hero": "On Dec. 15, 2026, Jacqueline Inda Karlsen (reported as 47 by Noozhawk and 46 by the New York Post) was sworn in to the Santa Barbara Unified School District Board of Trustees. Two days later, on Dec. 17, she was arrested on 32 felony counts — including forgery, grand theft, identity theft, failure to file an income tax return, and misappropriation of public funds — alongside two adult co-defendants. Prosecutors allege nearly $65,000 in fraudulent invoices were submitted to the Santa Barbara County Behavioral Wellness Department, with more than $40,000 paid out. She pleaded not guilty Dec. 21 and was released under a court order barring her from acting in a fiduciary capacity. On Dec. 22, the local Democratic Party asked her to resign weeks after endorsing her. Charged, not convicted. Checked Dec. 23, 2026: 1 of 32 tracked national outlets (New York Post, Dec. 21) and 0 of 22 legacy national outlets found.",
+   "summary": "Newly elected Santa Barbara Unified school board member Jacqueline Inda Karlsen was arrested Dec. 17, 2026, on 32 felony counts involving alleged fraudulent county invoices (~$65,000 billed, >$40,000 paid out). She pleaded not guilty Dec. 21 and was released pending trial; the county Democratic Party called for her resignation Dec. 22. 1 of 32 tracked national outlets found (New York Post, Dec. 21); 0 of 22 legacy national outlets found.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "Arrest and 32 felony counts (Santa Barbara County DA John T. Savrnoch, as reported by Santa Barbara Independent Dec. 18, Noozhawk Dec. 18 & 21, and KEYT Dec. 22): Arrested Thursday, Dec. 17, 2026 — two days after being sworn in on Dec. 15 — on 32 felony counts including misappropriation of public funds, grand theft, identity theft, failure to file an income tax return, insurance fraud, and 12 counts of forgery. Two adult co-defendants were also charged: Jennifer Marie Sanchez (16 felony counts) and Gerardo F. Menchaca (one felony count, accessory after the fact). All defendants are presumed innocent; charged, not convicted.",
+     "url": "https://www.independent.com/posts/jaqueline-inda-karlsen-new-santa-barbara-school-boardmember-is-arrested"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Alleged public-funds scheme (KEYT, Dec. 22, 2026, quoting Deputy DA Brian Cota): Prosecutors allege nearly $65,000 in fraudulent invoices were submitted to the Santa Barbara County Behavioral Wellness Department in 2023–2024, resulting in more than $40,000 in county payments. The investigation began after a referral from the Santa Barbara County Auditor-Controller's Office.",
+     "url": "https://keyt.com/news/top-stories/2026/12/22/newly-elected-santa-barbara-school-board-member-jaqueline-inda-karlsen-pleads-not-guilty-to-32-felony-charges/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Arraignment, release, and age note (Noozhawk, Dec. 21; KEYT, Dec. 22; New York Post, Dec. 21): Booked on $70,000 bail per Sheriff's logs cited by Noozhawk. On Monday, Dec. 21, Inda Karlsen pleaded not guilty to all 32 felony counts. Following a pretrial services recommendation, Superior Court Judge Stephen Foley ordered her released with a condition prohibiting her from acting in a fiduciary capacity for any person or entity while the case is pending. Age is reported as 47 by Noozhawk and 46 by the New York Post.",
+     "url": "https://www.noozhawk.com/santa-barbara-school-trustee-jacqueline-inda-karlsen-pleads-not-guilty-to-grand-theft-insurance-fraud-charges/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Resignation call (Santa Barbara Independent & New York Post, Dec. 22, 2026): On Dec. 22, the Santa Barbara County Democratic Party urged Inda Karlsen to resign from the school board, weeks after endorsing her candidacy. No race, ethnicity, or nationality is stated here because no credible outlet checked reported it as a verified fact.",
+     "url": "https://nypost.com/2026/12/22/us-news/santa-barbara-school-board-member-urged-to-resign-after-felony-charges/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 1 outlet covering the case: New York Post (Dec. 21, 2026, 6:08 p.m. ET; follow-up Dec. 22, 3:14 p.m. ET). Zero of 22 legacy national outlets — including the Los Angeles Times — were found. Not found is a data point, not proof, and says nothing about why.",
+     "url": "https://nypost.com/2026/12/21/us-news/new-santa-barbara-trustee-arrested-on-32-felony-charges/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-12-15",
+     "text": "REPORTED: Jacqueline Inda Karlsen is sworn in to the Santa Barbara Unified School District Board of Trustees. (Noozhawk; Santa Barbara Independent)",
+     "url": "https://www.noozhawk.com/santa-barbara-school-trustee-jacqueline-inda-karlsen-pleads-not-guilty-to-grand-theft-insurance-fraud-charges/"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "DOCUMENTED: Arrested alongside two adult co-defendants (Jennifer Marie Sanchez and Gerardo F. Menchaca) on 32 felony counts involving alleged public-funds misappropriation, forgery, grand theft, identity theft, insurance fraud, and failure to file an income tax return. Booked into Santa Barbara County Main Jail on $70,000 bail. (Santa Barbara Independent; Noozhawk)",
+     "url": "https://www.independent.com/posts/jaqueline-inda-karlsen-new-santa-barbara-school-boardmember-is-arrested"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "REPORTED: Local outlets (Santa Barbara Independent, Noozhawk, Santa Barbara News-Press) report the arrest and 32 felony charges. (Santa Barbara Independent; Noozhawk)",
+     "url": "https://www.independent.com/posts/jaqueline-inda-karlsen-new-santa-barbara-school-boardmember-is-arrested"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "REPORTED: Inda Karlsen pleads not guilty to all 32 felony counts and is released from custody with a court condition barring her from acting in a fiduciary capacity. The New York Post publishes the first — and only — story found among the 32 tracked national outlets (6:08 p.m. ET). (Noozhawk; KEYT; New York Post)",
+     "url": "https://nypost.com/2026/12/21/us-news/new-santa-barbara-trustee-arrested-on-32-felony-charges/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "REPORTED: The Santa Barbara County Democratic Party calls on Inda Karlsen to resign from the school board; KEYT airs details from Deputy DA Brian Cota on the nearly $65,000 in alleged fraudulent invoices and >$40,000 paid out. New York Post publishes a follow-up (3:14 p.m. ET). (KEYT; New York Post; Santa Barbara Independent)",
+     "url": "https://keyt.com/news/top-stories/2026/12/22/newly-elected-santa-barbara-school-board-member-jaqueline-inda-karlsen-pleads-not-guilty-to-32-felony-charges/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "Santa Barbara Independent (Dec. 18, 2026): Arrested on 32 Felony Charges",
+     "url": "https://www.independent.com/posts/jaqueline-inda-karlsen-new-santa-barbara-school-boardmember-is-arrested"
+    },
+    {
+     "label": "Noozhawk (Dec. 21, 2026): Pleads Not Guilty to Grand Theft, Insurance Fraud",
+     "url": "https://www.noozhawk.com/santa-barbara-school-trustee-jacqueline-inda-karlsen-pleads-not-guilty-to-grand-theft-insurance-fraud-charges/"
+    },
+    {
+     "label": "New York Post (Dec. 21, 2026): New Santa Barbara trustee arrested on 32 felony charges",
+     "url": "https://nypost.com/2026/12/21/us-news/new-santa-barbara-trustee-arrested-on-32-felony-charges/"
+    },
+    {
+     "label": "KEYT News Channel 3-12 (Dec. 22, 2026): Pleads Not Guilty to 32 Felony Charges",
+     "url": "https://keyt.com/news/top-stories/2026/12/22/newly-elected-santa-barbara-school-board-member-jaqueline-inda-karlsen-pleads-not-guilty-to-32-felony-charges/"
+    },
+    {
+     "label": "New York Post (Dec. 22, 2026): School board member urged to resign after felony charges",
+     "url": "https://nypost.com/2026/12/22/us-news/santa-barbara-school-board-member-urged-to-resign-after-felony-charges/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "Santa Barbara Independent",
+     "scope": "local",
+     "first": "2026-12-18T19:20:00-08:00",
+     "title": "Jaqueline Inda Karlsen Arrested on 32 Felony Charges of Forgery, Misappropriation of Public Funds, and Identity Theft",
+     "url": "https://www.independent.com/posts/jaqueline-inda-karlsen-new-santa-barbara-school-boardmember-is-arrested",
+     "days_after": 1,
+     "how": "article page (updated 7:20 p.m. PST Dec. 18, 2026)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Noozhawk",
+     "scope": "local",
+     "first": "2026-12-18T00:00:00-08:00",
+     "title": "New Santa Barbara School Board Member Jacqueline Inda Karlsen Charged with 32 Felonies",
+     "url": "https://www.noozhawk.com/santa-barbara-school-board-member-arrest/",
+     "days_after": 1,
+     "how": "Google News RSS + article page (Dec. 18, 2026)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Noozhawk",
+     "scope": "local",
+     "first": "2026-12-21T15:35:00-08:00",
+     "title": "Santa Barbara School Trustee Jacqueline Inda Karlsen Pleads Not Guilty to Grand Theft, Insurance Fraud",
+     "url": "https://www.noozhawk.com/santa-barbara-school-trustee-jacqueline-inda-karlsen-pleads-not-guilty-to-grand-theft-insurance-fraud-charges/",
+     "days_after": 4,
+     "how": "article page (Dec. 21, 2026, 3:35 p.m. PST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "KEYT News Channel 3-12",
+     "scope": "local",
+     "first": "2026-12-22T18:10:00-08:00",
+     "title": "Newly Elected Santa Barbara School Board Member Jaqueline Inda Karlsen Pleads Not Guilty to 32 Felony Charges",
+     "url": "https://keyt.com/news/top-stories/2026/12/22/newly-elected-santa-barbara-school-board-member-jaqueline-inda-karlsen-pleads-not-guilty-to-32-felony-charges/",
+     "days_after": 5,
+     "how": "article page (Dec. 22, 2026, 6:10 p.m. PST)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": "2026-12-21T18:08:47-05:00",
+     "title": "New Santa Barbara school board member arrested on 32 felony charges is immigration rights activist",
+     "url": "https://nypost.com/2026/12/21/us-news/new-santa-barbara-trustee-arrested-on-32-felony-charges/",
+     "days_after": 4,
+     "how": "Google News RSS + article page metadata (2026-12-21T23:08:47Z)"
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": "",
+     "url": "",
+     "days_after": null,
+     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "sb-da",
+     "org": "Santa Barbara County District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "(805) 568-2300",
+       "role": "main / victim services",
+       "source_url": "https://www.countyofsb.org/da/",
+       "checked": "2026-12-23"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official website (1112 Santa Barbara St., Santa Barbara, CA 93101)",
+       "url": "https://www.countyofsb.org/da/"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Submit lawful public-records requests (California Public Records Act) or attend public Santa Barbara Unified School District board meetings to ask about fiduciary oversight, conflict-of-interest policies, and the county Behavioral Wellness vendor-auditing process. All defendants are presumed innocent unless proven guilty. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Santa Barbara County District Attorney's Office",
+      "url": "https://www.countyofsb.org/da/"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 17, 2026 (arrest). Local first-found times come from article publish timestamps. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus web search cross-checks. Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
