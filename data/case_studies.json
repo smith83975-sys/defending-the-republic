@@ -820,6 +820,21 @@
      "url": "https://www.goodmorningamerica.com/news/story/200-extra-officers-deployed-nyc-subway-system-wake-138969745"
     },
     {
+     "date": "2026-12-24",
+     "text": "REPORTED: New York Post reports incoming U.S. Rep. Darializa Avila Chevalier's NY1 remarks asserting police failed the teens accused in Liang's killing because they had 'prior police contact and that didn't stop them.' (New York Post, 4:27 p.m. ET)",
+     "url": "https://nypost.com/2026/12/24/us-news/darializa-avila-chevalier-uses-fuzzy-logic-to-claim-cops-failed-jacky-liangs-alleged-killers/"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "REPORTED: Fox News posts video segment examining Democrats' responses to whether the fatal subway beating of Jacky Liang was a hate crime. (Fox News Video)",
+     "url": "https://www.foxnews.com/video/6410104421112"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "REPORTED: WMNF 88.5 FM reports St. Petersburg, FL Asian community held a Christmas Eve vigil honoring Jie Cai (Jacky) Liang. (WMNF 88.5 FM)",
+     "url": "https://www.wmnf.org/st-petersburg-asian-community-holds-vigil-christmas-eve-for-jie-cai-jacky-liang/"
+    },
+    {
      "date": "2027-01-11",
      "text": "Scheduled: the 15-year-old girl's next Family Court date. (AP via The Independent)",
      "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html"
@@ -911,6 +926,18 @@
     {
      "label": "ABC News / GMA (Dec. 24, 2026): 200 extra officers to be deployed to NYC subway system",
      "url": "https://www.goodmorningamerica.com/news/story/200-extra-officers-deployed-nyc-subway-system-wake-138969745"
+    },
+    {
+     "label": "New York Post (Dec. 24, 2026): Incoming Rep. Darializa Avila Chevalier remarks on police and accused teens",
+     "url": "https://nypost.com/2026/12/24/us-news/darializa-avila-chevalier-uses-fuzzy-logic-to-claim-cops-failed-jacky-liangs-alleged-killers/"
+    },
+    {
+     "label": "Fox News Video (Dec. 24, 2026): Dems respond to questions over whether fatal subway beating was a hate crime",
+     "url": "https://www.foxnews.com/video/6410104421112"
+    },
+    {
+     "label": "WMNF 88.5 FM (Dec. 24, 2026): St. Petersburg Asian community holds Christmas Eve vigil for Jacky Liang",
+     "url": "https://www.wmnf.org/st-petersburg-asian-community-holds-vigil-christmas-eve-for-jie-cai-jacky-liang/"
     }
    ],
    "timeline": [
@@ -12694,6 +12721,11 @@
      "date": "2026-12-23",
      "text": "DOCUMENTED: Circuit Judge Christopher Ferebee adjudicates Cuthbert guilty of third-degree felony grand theft and sentences him to five years of probation (zero jail time). (St. Johns Citizen; News4JAX; First Coast News; Florida Times-Union)",
      "url": "https://sjcitizen.com/anthony-cuthbert-sentenced-probation/"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "REPORTED: Action News Jax publishes regional TV report on Cuthbert's five-year probation sentence for grand theft (10:43 a.m. EST). Tracked national outlet count remains 0 of 32. (Action News Jax)",
+     "url": "https://www.actionnewsjax.com/news/local/former-st-augustine-police-assistant-chief-sentenced-5-years-probation-grand-theft-charge/T2QGDDDOCBFGFEAM7M2L4N4IRM/"
     }
    ],
    "commentary": [
@@ -12720,6 +12752,10 @@
     {
      "label": "Jacksonville Today (Feb. 6, 2026): Former assistant police chief arrested in St. Augustine",
      "url": "https://jaxtoday.org/2026/02/06/former-assistant-police-chief-arrested-in-st-augustine/"
+    },
+    {
+     "label": "Action News Jax (Dec. 24, 2026): Former St. Augustine assistant chief sentenced to 5 years probation",
+     "url": "https://www.actionnewsjax.com/news/local/former-st-augustine-police-assistant-chief-sentenced-5-years-probation-grand-theft-charge/T2QGDDDOCBFGFEAM7M2L4N4IRM/"
     }
    ],
    "timeline": [
@@ -13165,6 +13201,1098 @@
     ]
    },
    "method": "Day 0 = Dec. 23, 2026 (sentencing). Arrest reported Feb. 6, 2026. All 32 tracked national outlets (34 domains) were checked Dec. 24, 2026 via Google News RSS (0 errors, 0 hits). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "sherlyn-oplan",
+   "times": true,
+   "share": "Boston security guard Sherlyn Oplan, 42, was fatally stabbed Dec. 20, 2026 at a South End parking lot near a Mass & Cass spillover zone. On Dec. 24, prosecutors revealed the accused (45, wearing a GPS monitor) was out on bail for an unrelated stabbing — a judge had denied prosecutors' request to revoke bail after an August default. 0 of 32 tracked national outlets covered it as of Dec. 24, 2026.",
+   "person": "Sherlyn Oplan (victim); Mercado Falero, 45 (charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-20",
+   "title": "Out on Bail for Another Stabbing, Wearing a GPS Monitor: Sherlyn Oplan",
+   "hero": "Around 3 p.m. on Sunday, Dec. 20, 2026, 42-year-old LAZ Parking security guard Sherlyn Oplan was fatally stabbed in the abdomen at a parking lot at Traveler Street and North Frontage Road under Interstate 93 in Boston's South End. Prosecutors say surveillance video showed Oplan asking people to leave the area before a physical confrontation broke out. On Dec. 24, 2026, the accused — a 45-year-old Boston man named in court coverage as Ricardo Mercado Falero (Boston Globe, NBC Boston, Boston 25) and Roberto Mercado Falero / Roberto Falero (WCVB, Boston Herald body, Mass Daily News) — pleaded not guilty to murder and was ordered held without bail. Prosecutors revealed he was already awaiting trial in Suffolk Superior Court for an unrelated stabbing (trial set for August 2027), had defaulted on bail in August, and was wearing a court-ordered GPS monitor after a judge denied prosecutors' request to revoke his bail. Checked Dec. 24, 2026: 0 of 32 tracked national outlets ran a national story (only local affiliate CBS Boston posted a video).",
+   "summary": "A working security guard was fatally stabbed in broad daylight at a parking lot Mayor Michelle Wu's office confirmed is a major spillover hot spot for the Mass and Cass drug market. Four days later, at arraignment, Suffolk County prosecutors disclosed the suspect was wearing a GPS ankle monitor after a judge declined to revoke his bail in a pending non-fatal stabbing case. Seven Boston-area outlets covered the killing and arraignment; 0 of 32 tracked national outlets carried a national report as of Dec. 24, 2026.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The killing & arrest (Boston.com, Dec. 21; NBC Boston & Boston Herald, Dec. 23; WCVB, Dec. 24): Sherlyn Oplan, 42, a LAZ Parking security guard, was stabbed in the abdomen around 3 p.m. Sunday, Dec. 20, 2026 at the parking lot at Traveler Street and North Frontage Road under I-93 in Boston's South End and later died at Boston Medical Center. Note minor time discrepancy: Boston.com (citing the DA) reports 'shortly after 3 p.m.'; WCVB (citing ADA Julie Higgins) reports 'just before 3 p.m.' Massachusetts State Police detectives assigned to the Suffolk DA's Office arrested the suspect Wednesday, Dec. 23.",
+     "url": "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest-1798122453/74790081"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prior stabbing, bail default & GPS monitor (WCVB, Boston 25 News, Boston Globe, Dec. 24, 2026): At arraignment in Boston Municipal Court on Dec. 24, prosecutors said the accused had an open Suffolk Superior Court case for allegedly stabbing another man at a homeless shelter (trial scheduled August 2027). Boston 25 reported he defaulted on bail in August; WCVB reported a judge denied prosecutors' request to revoke his bail and instead ordered him fitted with a GPS monitor, which he was wearing at the time of the Dec. 20 killing.",
+     "url": "https://www.boston25news.com/news/local/suspect-boston-security-guards-killing-was-out-bail-wearing-gps-monitor-prosecutors-say/BTQVIJK5D5AWDNCGM4DUDVQE6E/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Video & alleged admission (WCVB & Boston 25 News, Dec. 24, 2026): Assistant District Attorney Julie Higgins told the court that surveillance video showed Oplan asking people to leave the walkway near the lot before a physical confrontation, and showed the suspect holding a large knife. Prosecutors said the suspect admitted to the stabbing when arrested by State Police on Dec. 23. He pleaded not guilty Dec. 24, was held without bail, and is due back in court Jan. 22, 2027. These are allegations; the defendant is charged, not convicted.",
+     "url": "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest-1798122453/74790081"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Mass & Cass spillover confirmation (Boston Herald, Dec. 24, 2026): Boston Mayor Michelle Wu's office confirmed the South End area under I-93 where Oplan was killed has become a major hot spot for Mass and Cass drug market spillover and encampments. City Councilor Ed Flynn proposed a city-state-federal task force on crime, homelessness, and treatment (NBC Boston, Dec. 23).",
+     "url": "https://www.bostonherald.com/2026/12/24/michelle-wu-confirms-south-end-stabbing-site-is-mass-and-cass-drug-market-spillover-hot-spot/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Record / reporting discrepancy — defendant's first name & spelling: Boston Globe, NBC Boston, and Boston 25 News identify the accused as 'Ricardo Mercado Falero,' while WCVB, Mass Daily News, and the Boston Herald body/caption identify him as 'Roberto Mercado Falero' or 'Roberto Falero' (and the Boston Herald subheadline misspelled his surname 'Felaro'). Verify the spelling on the official court docket before republishing.",
+     "url": "https://www.bostonherald.com/2026/12/24/suspect-in-fatal-boston-stabbing-held-without-bail-was-out-on-bail-for-unrelated-stabbing/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "National coverage check (Dec. 24, 2026): Google News RSS site: searches across 34 national domains covering all 32 tracked national outlets returned 0 errors and 0 national stories for 'Sherlyn Oplan' or 'Mercado Falero'. The single cbsnews.com result was a local affiliate video from CBS Boston (cbsnews.com/boston/). Not found is a data point, not proof, and says nothing about why.",
+     "url": "https://www.cbsnews.com/boston/video/man-charged-with-murder-in-stabbing-death-of-security-guard-in-boston-parking-lot/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-12-20",
+     "text": "DOCUMENTED: Sherlyn Oplan, 42, a security guard at a LAZ Parking lot under I-93 in Boston's South End, is fatally stabbed around 3 p.m. and dies at Boston Medical Center. (Boston.com; WCVB)",
+     "url": "https://www.boston.com/news/local-news/2026/12/21/security-guard-was-fatally-stabbed-at-south-end-parking-lot-where-he-worked-da-says/"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "DOCUMENTED: Suffolk County DA Kevin Hayden's office identifies the victim as Sherlyn Oplan, 42; no arrest yet reported. (Boston.com)",
+     "url": "https://www.boston.com/news/local-news/2026/12/21/security-guard-was-fatally-stabbed-at-south-end-parking-lot-where-he-worked-da-says/"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "DOCUMENTED: Massachusetts State Police detectives assigned to the Suffolk DA arrest a 45-year-old Boston man on a murder charge in Oplan's killing. (NBC Boston; Boston Herald; Boston Globe)",
+     "url": "https://www.nbcboston.com/news/local/boston-parking-lot-stabbing-arrest/4068079/"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "DOCUMENTED: At Boston Municipal Court arraignment, defendant pleads not guilty and is held without bail (next date Jan. 22, 2027). Prosecutors disclose he was out on bail in an open stabbing case, had defaulted in August, and was wearing a GPS monitor after a judge denied revocation. Mayor Wu's office confirms the site is a Mass & Cass spillover hot spot. (WCVB; Boston 25 News; Boston Herald; Boston Globe)",
+     "url": "https://www.boston25news.com/news/local/suspect-boston-security-guards-killing-was-out-bail-wearing-gps-monitor-prosecutors-say/BTQVIJK5D5AWDNCGM4DUDVQE6E/"
+    },
+    {
+     "date": "2027-01-22",
+     "text": "Scheduled: next court date in Boston Municipal Court. (Boston 25 News)",
+     "url": "https://www.boston25news.com/news/local/suspect-boston-security-guards-killing-was-out-bail-wearing-gps-monitor-prosecutors-say/BTQVIJK5D5AWDNCGM4DUDVQE6E/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "Boston 25 News (Dec. 24, 2026): Suspect was out on bail, wearing GPS monitor, prosecutors say",
+     "url": "https://www.boston25news.com/news/local/suspect-boston-security-guards-killing-was-out-bail-wearing-gps-monitor-prosecutors-say/BTQVIJK5D5AWDNCGM4DUDVQE6E/"
+    },
+    {
+     "label": "WCVB Channel 5 (Dec. 24, 2026): Judge denied bail revocation; defendant arraigned on murder",
+     "url": "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest-1798122453/74790081"
+    },
+    {
+     "label": "Boston Herald (Dec. 24, 2026): Held without bail; out on bail for unrelated stabbing",
+     "url": "https://www.bostonherald.com/2026/12/24/suspect-in-fatal-boston-stabbing-held-without-bail-was-out-on-bail-for-unrelated-stabbing/"
+    },
+    {
+     "label": "Boston Herald (Dec. 24, 2026): Mayor Wu confirms site is Mass and Cass spillover hot spot",
+     "url": "https://www.bostonherald.com/2026/12/24/michelle-wu-confirms-south-end-stabbing-site-is-mass-and-cass-drug-market-spillover-hot-spot/"
+    },
+    {
+     "label": "The Boston Globe (Dec. 24, 2026): Suspect was out on bail for prior homeless shelter stabbing",
+     "url": "https://www.bostonglobe.com/2026/12/24/metro/south-end-stabbing-suspect-prior-stabbing-case/"
+    },
+    {
+     "label": "NBC Boston (Dec. 23, 2026): Man arrested in deadly stabbing; Flynn proposes task force",
+     "url": "https://www.nbcboston.com/news/local/boston-parking-lot-stabbing-arrest/4068079/"
+    },
+    {
+     "label": "Boston.com (Dec. 21, 2026): DA identifies victim Sherlyn Oplan",
+     "url": "https://www.boston.com/news/local-news/2026/12/21/security-guard-was-fatally-stabbed-at-south-end-parking-lot-where-he-worked-da-says/"
+    },
+    {
+     "label": "CBS Boston local affiliate (Dec. 24, 2026): Video report on murder charge",
+     "url": "https://www.cbsnews.com/boston/video/man-charged-with-murder-in-stabbing-death-of-security-guard-in-boston-parking-lot/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "Boston.com",
+     "scope": "local",
+     "first": "2026-12-21T16:00:00-05:00",
+     "title": "Security guard was fatally stabbed at South End parking lot where he worked, DA says",
+     "url": "https://www.boston.com/news/local-news/2026/12/21/security-guard-was-fatally-stabbed-at-south-end-parking-lot-where-he-worked-da-says/",
+     "days_after": 1,
+     "how": "article date (Dec. 21, 2026)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "NBC Boston",
+     "scope": "local",
+     "first": "2026-12-23T15:42:00-05:00",
+     "title": "Man arrested in deadly stabbing of security guard in Boston parking lot",
+     "url": "https://www.nbcboston.com/news/local/boston-parking-lot-stabbing-arrest/4068079/",
+     "days_after": 3,
+     "how": "article publish/update timestamp (Dec. 23, 2026, 3:42 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Boston Herald",
+     "scope": "local",
+     "first": "2026-12-23T15:36:00-05:00",
+     "title": "South End stabbing murder suspect arrested: Suffolk DA",
+     "url": "https://www.bostonherald.com/2026/12/23/south-end-stabbing-murder-suspect-arrested-suffolk-da/",
+     "days_after": 3,
+     "how": "article publish timestamp (Dec. 23, 2026, 3:36 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The Boston Globe",
+     "scope": "local",
+     "first": "2026-12-23T18:00:00-05:00",
+     "title": "Man arrested in fatal stabbing of security guard at South End parking lot",
+     "url": "https://www.bostonglobe.com/2026/12/23/metro/south-end-fatal-stabbing-arrest/",
+     "days_after": 3,
+     "how": "article date (Dec. 23, 2026)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Boston 25 News",
+     "scope": "local",
+     "first": "2026-12-24T12:47:00-05:00",
+     "title": "Suspect in Boston security guard's killing was out on bail, wearing GPS monitor, prosecutors say",
+     "url": "https://www.boston25news.com/news/local/suspect-boston-security-guards-killing-was-out-bail-wearing-gps-monitor-prosecutors-say/BTQVIJK5D5AWDNCGM4DUDVQE6E/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 24, 2026, 12:47 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Boston Herald",
+     "scope": "local",
+     "first": "2026-12-24T14:41:00-05:00",
+     "title": "Suspect in fatal Boston stabbing held without bail, was out on bail for unrelated stabbing",
+     "url": "https://www.bostonherald.com/2026/12/24/suspect-in-fatal-boston-stabbing-held-without-bail-was-out-on-bail-for-unrelated-stabbing/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 24, 2026, 2:41 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WCVB Channel 5 Boston",
+     "scope": "local",
+     "first": "2026-12-24T17:31:00-05:00",
+     "title": "Boston man arraigned in fatal stabbing of security guard",
+     "url": "https://www.wcvb.com/article/south-end-parking-lot-stabbing-arrest-1798122453/74790081",
+     "days_after": 4,
+     "how": "article update timestamp (Dec. 24, 2026, 5:31 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "CBS Boston (local affiliate)",
+     "scope": "local",
+     "first": "2026-12-24T17:25:00-05:00",
+     "title": "Man charged with murder in stabbing death of security guard in Boston parking lot",
+     "url": "https://www.cbsnews.com/boston/video/man-charged-with-murder-in-stabbing-death-of-security-guard-in-boston-parking-lot/",
+     "days_after": 4,
+     "how": "Google News RSS pubDate (2026-12-24T22:25:00Z); local affiliate video, not CBS News national"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Local affiliate only (CBS Boston video, cbsnews.com/boston/, Dec. 24, 2026, 22:25Z); no CBS News national story found in Dec. 24, 2026 Google News site: searches. Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Sherlyn Oplan\" OR \"Ricardo Mercado Falero\" OR \"Mercado Falero\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "suffolk-da",
+     "org": "Suffolk County District Attorney's Office (Kevin Hayden)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "617-619-4000",
+       "role": "main / Superior Court",
+       "source_url": "https://www.suffolkdistrictattorney.com/about-the-office/contact-directions",
+       "checked": "2026-12-24"
+      },
+      {
+       "value": "617-227-7849",
+       "role": "Central Division, Boston Municipal Court",
+       "source_url": "https://www.suffolkdistrictattorney.com/about-the-office/contact-directions",
+       "checked": "2026-12-24"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official contact & directions page",
+       "url": "https://www.suffolkdistrictattorney.com/about-the-office/contact-directions"
+      }
+     ]
+    },
+    {
+     "id": "bpd",
+     "org": "Boston Police Department",
+     "emails": [
+      {
+       "value": "mediarelations@pd.boston.gov",
+       "role": "Office of Media Relations",
+       "source_url": "https://police.boston.gov/directory",
+       "checked": "2026-12-24"
+      }
+     ],
+     "phones": [
+      {
+       "value": "617-343-4520",
+       "role": "Office of Media Relations",
+       "source_url": "https://police.boston.gov/directory",
+       "checked": "2026-12-24"
+      },
+      {
+       "value": "617-343-4500",
+       "role": "Office of the Police Commissioner",
+       "source_url": "https://police.boston.gov/directory",
+       "checked": "2026-12-24"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official directory page",
+       "url": "https://police.boston.gov/directory"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Massachusetts residents may submit courteous public-records requests under the Massachusetts Public Records Law (M.G.L. c. 66, § 10) to the Suffolk County District Attorney's Office or Boston Municipal Court / Suffolk Superior Court Clerk for the prior-case bail order, August default record, GPS monitoring conditions, and the hearing record denying bail revocation. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Suffolk County District Attorney's Office — Contact",
+      "url": "https://www.suffolkdistrictattorney.com/about-the-office/contact-directions"
+     },
+     {
+      "label": "Boston Police Department — Directory",
+      "url": "https://police.boston.gov/directory"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 20, 2026 (fatal stabbing). Arraignment disclosed prior bail/GPS status Dec. 24, 2026. All 32 tracked national outlets (34 domains) were checked Dec. 24, 2026 via Google News RSS (0 errors, 0 national hits; 1 local affiliate hit at CBS Boston). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "antonio-mcfarland",
+   "times": true,
+   "share": "A man previously convicted of second-degree murder in Wake County, NC — Derrick Quentin McFadden, 40, released from prison in 2023 — was arrested Dec. 23, 2026 and charged with murdering Antonio McFarland, robbing him of an iPhone 17 and Samsung Galaxy S23 at gunpoint, possession of a firearm by a felon, and violating probation. 0 of 32 tracked national outlets covered it as of Dec. 24, 2026.",
+   "person": "Antonio McFarland (victim); Derrick Quentin McFadden, 40 (charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-20",
+   "title": "Convicted Murderer Charged With Killing Man & Probation Violation: Raleigh, NC",
+   "hero": "Antonio McFarland was found dead Sunday morning, Dec. 20, 2026, near Marsh Creek Road and Lark Circle in northeast Raleigh, North Carolina, after neighbors reported a weekend party and gunfire. On Wednesday, Dec. 23, police arrested Derrick Quentin McFadden, 40, charging him with murder, robbery with a dangerous weapon, possession of a firearm by a felon, and violating probation. Arrest warrants allege McFadden threatened McFarland with a firearm and stole an iPhone 17 and a Samsung Galaxy S23. According to WRAL and WPTF, McFadden was previously charged with first-degree murder in Wake County, pleaded guilty to lesser second-degree murder in 2009 (corroborated by a federal Fourth Circuit habeas record), and was released from prison in 2023. Checked Dec. 24, 2026: 0 of 32 tracked national outlets had any story indexed.",
+   "summary": "Three years after leaving prison following a prior Wake County murder conviction, a 40-year-old man is charged with murder, armed robbery for two cellphones, firearm possession by a felon, and violating probation. Three local newsrooms covered the death investigation and arrest; 0 of 32 tracked national outlets covered it as of Dec. 24, 2026.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The killing & arrest (WRAL, Dec. 20 & Dec. 24; News & Observer / ABC11, Dec. 22; WPTF, Dec. 24, 2026): Antonio McFarland was found dead Sunday morning, Dec. 20, 2026 near Marsh Creek Road and Lark Circle (near New Hope Church Road) in northeast Raleigh. Derrick Quentin McFadden, 40, was arrested Wednesday, Dec. 23, 2026 and charged with murder, robbery with a dangerous weapon, possession of a firearm by a felon, and violating probation. These are allegations; the defendant is charged, not convicted.",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Warrant allegations (WRAL & WPTF, Dec. 24, 2026): Arrest warrants allege McFadden threatened McFarland with a firearm and stole an iPhone 17 and a Samsung Galaxy S23 from him.",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prior murder case — federal court record (U.S. Court of Appeals for the Fourth Circuit, No. 12-6530 via GovInfo): Confirms appellate habeas corpus litigation titled 'Derrick McFadden v. State of North Carolina' (Derrick Q. McFadden, Appellant; State of North Carolina, Appellee).",
+     "url": "https://www.govinfo.gov/app/details/USCOURTS-ca4-12-06530"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Prior conviction & 2023 release — arithmetic note (WRAL & WPTF, Dec. 24, 2026): Both outlets report McFadden was originally charged with first-degree murder in Wake County, pleaded guilty to lesser second-degree murder in 2009, and was released in 2023 'after spending 22 years in prison.' Note: 2023 minus 2009 is 14 years; neither article explains whether the 22-year figure reflects pre-plea jail time / credit for time served since ~2001 or an error. Official NC Department of Adult Correction records were not directly accessible here; marked REPORTED pending primary verification.",
+     "url": "https://www.wptf.com/2026/12/24/20223/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "National coverage check (Dec. 24, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and 0 hits for 'Derrick Quentin McFadden' or 'Derrick McFadden' with 'Antonio McFarland'. Not found is a data point, not proof, and says nothing about why.",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-12-20",
+     "text": "DOCUMENTED: Antonio McFarland is found dead Sunday morning near Marsh Creek Road and Lark Circle in northeast Raleigh; police open a death investigation. (WRAL)",
+     "url": "https://www.wral.com/news/local/death-investigation-raleigh-december-2026/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "REPORTED: News & Observer / ABC11 reports neighbors heard a weekend party and gunfire near Lark Circle and Marsh Creek Road prior to the discovery of the body. (News & Observer / ABC11)",
+     "url": "https://www.newsobserver.com/news/local/crime/article318681000.html"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "DOCUMENTED: Raleigh police arrest Derrick Quentin McFadden, 40, on charges of murder, robbery with a dangerous weapon, possession of a firearm by a felon, and violating probation. (WRAL; WPTF, Dec. 24)",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "REPORTED: WRAL and WPTF report McFadden's prior 2009 Wake County second-degree murder guilty plea, 2023 release, and warrant allegations involving an iPhone 17 and Samsung Galaxy S23. (WRAL; WPTF)",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "WRAL (Dec. 24, 2026): Convicted murderer charged with killing man in Raleigh, stealing his iPhone",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/"
+    },
+    {
+     "label": "WPTF FM 92.9 / AM 680 (Dec. 24, 2026): Convicted murderer charged with multiple felonies in Raleigh",
+     "url": "https://www.wptf.com/2026/12/24/20223/"
+    },
+    {
+     "label": "The News & Observer / ABC11 (Dec. 22, 2026): Man found dead after reported weekend party, gunfire",
+     "url": "https://www.newsobserver.com/news/local/crime/article318681000.html"
+    },
+    {
+     "label": "WRAL (Dec. 20, 2026): Initial death investigation near Marsh Creek Road",
+     "url": "https://www.wral.com/news/local/death-investigation-raleigh-december-2026/"
+    },
+    {
+     "label": "U.S. Court of Appeals for the 4th Circuit via GovInfo: Derrick McFadden v. State of North Carolina (No. 12-6530)",
+     "url": "https://www.govinfo.gov/app/details/USCOURTS-ca4-12-06530"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "WRAL",
+     "scope": "local",
+     "first": "2026-12-20T16:56:56-05:00",
+     "title": "Death investigation underway in Raleigh",
+     "url": "https://www.wral.com/news/local/death-investigation-raleigh-december-2026/",
+     "days_after": 0,
+     "how": "article publish timestamp (Dec. 20, 2026, 4:56 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The News & Observer / ABC11",
+     "scope": "local",
+     "first": "2026-12-22T08:04:00-05:00",
+     "title": "Man found dead in Raleigh neighborhood after reported weekend party, gunfire",
+     "url": "https://www.newsobserver.com/news/local/crime/article318681000.html",
+     "days_after": 2,
+     "how": "article publish timestamp (Dec. 22, 2026, 8:04 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WPTF FM 92.9 / AM 680",
+     "scope": "local",
+     "first": "2026-12-24T16:34:00-05:00",
+     "title": "Convicted murderer charged with multiple felonies in Raleigh",
+     "url": "https://www.wptf.com/2026/12/24/20223/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 24, 2026, 4:34 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WRAL",
+     "scope": "local",
+     "first": "2026-12-24T17:15:31-05:00",
+     "title": "Convicted murderer charged with killing man in Raleigh, stealing his iPhone",
+     "url": "https://www.wral.com/news/local/convicted-murderer-charged-killing-raleigh-man-stealing-iphone-december-2026/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 24, 2026, 5:15 p.m. EST; updated 10:28 p.m.)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 24, 2026 Google News site: searches (\"Derrick Quentin McFadden\" OR \"Derrick McFadden\" \"Antonio McFarland\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "rpd-homicide",
+     "org": "Raleigh Police Department — Homicide Unit",
+     "emails": [],
+     "phones": [],
+     "urls": [
+      {
+       "label": "RPD Homicide Unit page",
+       "url": "https://raleighnc.gov/police/services/police-detective-division/homicide-unit"
+      }
+     ]
+    },
+    {
+     "id": "wake-courts",
+     "org": "Wake County Courthouse / Justice Center (Clerk of Superior Court)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "919-792-4000",
+       "role": "main / Clerk of Superior Court",
+       "source_url": "https://www.nccourts.gov/locations/wake-county/contact-directory",
+       "checked": "2026-12-24"
+      },
+      {
+       "value": "919-792-4300",
+       "role": "Felonies — Superior Court",
+       "source_url": "https://www.nccourts.gov/locations/wake-county/contact-directory",
+       "checked": "2026-12-24"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Wake County Contact Directory (NC Judicial Branch)",
+       "url": "https://www.nccourts.gov/locations/wake-county/contact-directory"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "North Carolina residents may submit courteous public-records requests under the North Carolina Public Records Law (N.C.G.S. Ch. 132) to the Wake County Clerk of Superior Court or NC Department of Adult Correction for McFadden's 2009 sentencing order, exact incarceration/credit-for-time-served dates, 2023 release terms, and active probation conditions. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Wake County Courts Contact Directory",
+      "url": "https://www.nccourts.gov/locations/wake-county/contact-directory"
+     },
+     {
+      "label": "Raleigh PD Homicide Unit",
+      "url": "https://raleighnc.gov/police/services/police-detective-division/homicide-unit"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 20, 2026 (victim found dead). Arrest Dec. 23, 2026; reported Dec. 24, 2026. All 32 tracked national outlets (34 domains) were checked Dec. 24, 2026 via Google News RSS (0 errors, 0 hits). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
