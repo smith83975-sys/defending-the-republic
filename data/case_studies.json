@@ -835,6 +835,16 @@
      "url": "https://www.wmnf.org/st-petersburg-asian-community-holds-vigil-christmas-eve-for-jie-cai-jacky-liang/"
     },
     {
+     "date": "2026-12-24",
+     "text": "REPORTED: In a Christmas Eve message obtained by the New York Post (11:31 p.m. ET), cousin Jiming 'Jimmy' Wu says the family will travel to their ancestral village in Enping, China to tell Liang's 75-year-old mother in person of his death and place his memorial tablet beside their ancestors, vowing to continue seeking justice. (New York Post)",
+     "url": "https://nypost.com/2026/12/24/us-news/jacky-liangs-family-vows-to-continue-fighting-for-justice-in-christmas-eve-message/"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "REPORTED: The Wall Street Journal publishes an opinion column examining New York's Raise the Age law and juvenile justice system in the wake of Liang's killing (indexed Dec. 25, 2026 00:13 UTC / Dec. 24, 7:13 p.m. ET). (WSJ Opinion)",
+     "url": "https://www.wsj.com/opinion/free-expression/a-broken-juvenile-justice-system-led-to-jacky-liangs-murder-e46389d8"
+    },
+    {
      "date": "2027-01-11",
      "text": "Scheduled: the 15-year-old girl's next Family Court date. (AP via The Independent)",
      "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html"
@@ -938,6 +948,14 @@
     {
      "label": "WMNF 88.5 FM (Dec. 24, 2026): St. Petersburg Asian community holds Christmas Eve vigil for Jacky Liang",
      "url": "https://www.wmnf.org/st-petersburg-asian-community-holds-vigil-christmas-eve-for-jie-cai-jacky-liang/"
+    },
+    {
+     "label": "New York Post (Dec. 24, 2026): Family vows to continue fighting for justice in Christmas Eve message",
+     "url": "https://nypost.com/2026/12/24/us-news/jacky-liangs-family-vows-to-continue-fighting-for-justice-in-christmas-eve-message/"
+    },
+    {
+     "label": "The Wall Street Journal Opinion (Dec. 24, 2026): From New York's 'Raise the Age' Law to Jacky Liang's Murder",
+     "url": "https://www.wsj.com/opinion/free-expression/a-broken-juvenile-justice-system-led-to-jacky-liangs-murder-e46389d8"
     }
    ],
    "timeline": [
@@ -7240,6 +7258,11 @@
      "date": "2026-12-22",
      "text": "REPORTED: The New York Post publishes its first story we found on the case (Dec. 22, 2:38 p.m. ET), 20 days after the Dec. 2 killing, reporting on the 911 audio obtained by Click2Houston. It is the first tracked national outlet we found covering the case (1 of 32; 31 not found in Dec. 22 web cross-checks). Outside the tracked list, People.com also published a story Dec. 22 (1:52 p.m. EST). (New York Post; People.com)",
      "url": "https://nypost.com/2026/12/22/us-news/texas-mom-begged-911-for-protection-from-ex-husband-who-killed-her-minutes-after-cops-left/"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "REPORTED: Atlanta Black Star publishes a follow-up report examining the Fort Bend County deputy's departure before Lassai's killing. Tracked national outlet count remains 1 of 32 (New York Post). (Atlanta Black Star)",
+     "url": "https://atlantablackstar.com/2026/12/24/texas-mother-killed-after-deputy-leaves-scene/"
     }
    ],
    "commentary": [
@@ -7278,6 +7301,10 @@
     {
      "label": "People.com (Dec. 22, 2026): Texas woman begged police to protect her while moving out",
      "url": "https://people.com/man-killed-ex-wife-and-self-as-she-begged-police-for-protection-12407068"
+    },
+    {
+     "label": "Atlanta Black Star (Dec. 24, 2026): Texas mother killed after deputy leaves scene",
+     "url": "https://atlantablackstar.com/2026/12/24/texas-mother-killed-after-deputy-leaves-scene/"
     }
    ],
    "timeline": [
@@ -13269,6 +13296,11 @@
      "url": "https://www.nbcboston.com/news/local/boston-parking-lot-stabbing-arrest/4068079/"
     },
     {
+     "date": "2026-12-23",
+     "text": "DOCUMENTED: Universal Hub notes Massachusetts State Police detectives — rather than Boston Police alone — handled the arrest because the Traveler Street parking lot sits under Interstate 93, which falls under State Police jurisdiction. Tracked national outlet count remains 0 of 32. (Universal Hub)",
+     "url": "https://www.universalhub.com/2026/man-charged-murder-parking-lot-under-i-93-south-end"
+    },
+    {
      "date": "2026-12-24",
      "text": "DOCUMENTED: At Boston Municipal Court arraignment, defendant pleads not guilty and is held without bail (next date Jan. 22, 2027). Prosecutors disclose he was out on bail in an open stabbing case, had defaulted in August, and was wearing a GPS monitor after a judge denied revocation. Mayor Wu's office confirms the site is a Mass & Cass spillover hot spot. (WCVB; Boston 25 News; Boston Herald; Boston Globe)",
      "url": "https://www.boston25news.com/news/local/suspect-boston-security-guards-killing-was-out-bail-wearing-gps-monitor-prosecutors-say/BTQVIJK5D5AWDNCGM4DUDVQE6E/"
@@ -13311,6 +13343,10 @@
     {
      "label": "CBS Boston local affiliate (Dec. 24, 2026): Video report on murder charge",
      "url": "https://www.cbsnews.com/boston/video/man-charged-with-murder-in-stabbing-death-of-security-guard-in-boston-parking-lot/"
+    },
+    {
+     "label": "Universal Hub (Dec. 23, 2026): Man charged with murder in parking lot under I-93 in the South End",
+     "url": "https://www.universalhub.com/2026/man-charged-murder-parking-lot-under-i-93-south-end"
     }
    ],
    "timeline": [
@@ -14293,6 +14329,1120 @@
     ]
    },
    "method": "Day 0 = Dec. 20, 2026 (victim found dead). Arrest Dec. 23, 2026; reported Dec. 24, 2026. All 32 tracked national outlets (34 domains) were checked Dec. 24, 2026 via Google News RSS (0 errors, 0 hits). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "ladameon-blanton",
+   "times": true,
+   "share": "A 14-year-old girl was shot and killed and her mother wounded in Hutchins, TX on Dec. 18, 2026. Police charged LaDameon Blanton, 33 — who had been out on bond since September 2026 after a July Dallas SWAT hostage standoff involving the same family, with prior felony arrests dating back to 2013. Minor's name withheld. 0 of 32 tracked national outlets covered it as of Dec. 25, 2026.",
+   "person": "14-year-old daughter (victim, name withheld) & Nacoreyia Speed (mother, wounded); LaDameon Blanton, 33 (charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-18",
+   "title": "Out on Bond After a July SWAT Hostage Standoff: Hutchins, TX",
+   "hero": "Around 2:50 a.m. on Friday, Dec. 18, 2026, Hutchins police responded to a shooting at the Hutchins Gateway Apartments (700 N. J.J. Lemmon Road) and found Nacoreyia Speed and her 14-year-old daughter each suffering from gunshot wounds; the 14-year-old later died at Children's Medical Center Dallas. Three other children, including a 5-year-old boy who ran outside to call 911, were inside the apartment and escaped injury. Police charged Speed's ex-boyfriend, 33-year-old LaDameon Blanton, with capital murder and aggravated assault with a deadly weapon after a crash and brief chase on eastbound Interstate 20. Dallas County arrest records cited by FOX 4 News show Blanton had been out on bond since September 2026 after a July 26, 2026 Dallas SWAT hostage standoff involving the same mother and children, on top of prior arrests spanning 2013–2023. Minor's name is withheld per site policy. Checked Dec. 25, 2026: 0 of 32 tracked national outlets ran a national report (only local affiliate CBS Texas posted a video).",
+   "summary": "Five months after a Dallas SWAT hostage standoff in which arrest records say he aimed a handgun with a green laser at his ex-girlfriend and held her children inside an apartment, 33-year-old LaDameon Blanton was free on bond and charged Dec. 18 with shooting her and fatally shooting her 14-year-old daughter (name withheld). Local North Texas outlets covered the killing and prior SWAT standoff; 0 of 32 tracked national outlets carried a national report as of Dec. 25, 2026.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The shooting and charges (FOX 4 News & Dallas Express, Dec. 22, 2026): Around 2:50 a.m. on Friday, Dec. 18, 2026, Hutchins police responded to the Hutchins Gateway Apartments at 700 N. J.J. Lemmon Road. Nacoreyia Speed and her 14-year-old daughter (name withheld per site policy) were found with gunshot wounds; each suffered two gunshot wounds, and the 14-year-old died at Children's Medical Center Dallas. Note minor age discrepancy: FOX 4 reports Speed's age as 35; Dallas Express reports 36. Three other children — including a 5-year-old boy who ran outside to call 911 — were placed with their grandmother, and Child Protective Services was notified. LaDameon Blanton, 33, faces one count of capital murder and one count of aggravated assault with a deadly weapon; court records showed no bond amount as of Tuesday morning, Dec. 22. Blanton is charged, not convicted.",
+     "url": "https://dallasexpress.com/crime/man-faces-capital-murder-charge-in-hutchins-teens-killing/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Pursuit and arrest (Dallas Express, citing arrest warrant affidavit & WFAA, Dec. 22, 2026): Police say Blanton fled before officers arrived in a Chevrolet Equinox registered to Speed. Dallas police later located the SUV after a crash on eastbound Interstate 20 near Bonnie View Road; Blanton fled on foot before being apprehended with the help of a police K-9 and treated at a hospital for K-9 injuries.",
+     "url": "https://dallasexpress.com/crime/man-faces-capital-murder-charge-in-hutchins-teens-killing/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "July 2026 Dallas SWAT hostage standoff and bond release (FOX 4 News, citing Dallas County arrest records, Dec. 22, 2026): Five months earlier, on July 26, 2026, Speed reported a green laser shone on her from her apartment balcony around 1 a.m. and saw Blanton aiming a handgun with an extended magazine and green laser at her car when she returned around 3:30 a.m. Three of Speed's children were inside; during a FaceTime call with officers, the children silently warned police Blanton was armed and trapping them. After roughly 90 minutes of SWAT negotiations, Blanton surrendered. FOX 4 reports Blanton had been out of jail on bond since September 2026 in connection with that incident and was due back in court in January 2027.",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prior North Texas arrest history (FOX 4 News, Dec. 22, 2026): Records cited by FOX 4 show prior arrests for aggravated robbery (Dallas PD, 2013), aggravated robbery and parole violations (Dallas PD, 2016), family aggravated assault (Dallas PD, 2022), failure to identify a fugitive (Lancaster PD, 2022), and unlawful possession of a firearm by a convicted felon (Mesquite PD, 2023). Neither FOX 4 nor Dallas Express reports disposition sentences for each prior arrest.",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Family account of the night of the shooting (FOX 4 News, Dec. 22, 2026): Speed's mother, Rolanda Emerson, told FOX 4 her daughter called late Thursday saying Blanton was beating on the door demanding toys from a recent toy drive, and Emerson recalled hearing Blanton say, 'It's not gonna be like it was the last time,' before she hung up and called 911. Police have not officially confirmed what sparked the argument.",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 25, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published a national report. The single hit on cbsnews.com is a local CBS Texas affiliate video (Dec. 21, 8:17 p.m. ET). Absence from Google News is a data point, not proof, and does not establish why an outlet did not publish. No race, ethnicity, or nationality was stated in the cited FOX 4 or Dallas Express reports, so none is stated here. No Targets. Just Truth.",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-07-26",
+     "text": "DOCUMENTED: Dallas police arrest LaDameon Blanton after a ~90-minute SWAT hostage standoff involving Nacoreyia Speed and three of her children. (FOX 4 News, citing Dallas County arrest records)",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    },
+    {
+     "date": "2026-09-01",
+     "text": "REPORTED: Blanton released on bond in connection with the July 2026 standoff case (exact day in September not specified in FOX 4 summary; next court date reported as January 2027). (FOX 4 News)",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "DOCUMENTED: Around 2:50 a.m., Hutchins police find Nacoreyia Speed and her 14-year-old daughter (name withheld) shot inside Hutchins Gateway Apartments; the teen dies at Children's Medical Center Dallas. Blanton arrested after an I-20 crash and brief chase. (FOX 4 News; Dallas Express)",
+     "url": "https://dallasexpress.com/crime/man-faces-capital-murder-charge-in-hutchins-teens-killing/"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "REPORTED: Local CBS Texas affiliate posts video report on the shooting and charges (Dec. 21, 8:17 p.m. ET). (CBS Texas)",
+     "url": "https://www.cbsnews.com/texas/video/man-charged-with-shooting-ex-girlfriend-killing-her-14-year-old-daughter/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "DOCUMENTED: FOX 4 News publishes Dallas County arrest records detailing the July SWAT standoff, September bond release, and 2013–2023 prior arrests. Dallas Express reports capital murder and aggravated assault charges with no bond amount shown in court records as of Tuesday morning. (FOX 4 News; Dallas Express)",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "FOX 4 News Dallas-Fort Worth (Dec. 22, 2026): Suspect killed teen months after Dallas SWAT hostage standoff",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff"
+    },
+    {
+     "label": "Dallas Express (Dec. 22, 2026): Man faces capital murder charge in Hutchins teen's killing",
+     "url": "https://dallasexpress.com/crime/man-faces-capital-murder-charge-in-hutchins-teens-killing/"
+    },
+    {
+     "label": "CBS Texas local affiliate (Dec. 21, 2026): Video report on charges",
+     "url": "https://www.cbsnews.com/texas/video/man-charged-with-shooting-ex-girlfriend-killing-her-14-year-old-daughter/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "CBS Texas (local affiliate)",
+     "scope": "local",
+     "first": "2026-12-21T20:17:00-05:00",
+     "title": "Man charged with shooting ex-girlfriend, killing her 14-year-old daughter",
+     "url": "https://www.cbsnews.com/texas/video/man-charged-with-shooting-ex-girlfriend-killing-her-14-year-old-daughter/",
+     "days_after": 3,
+     "how": "Google News RSS pubDate (2026-12-22 01:17 UTC / Dec. 21, 8:17 p.m. ET); local CBS Texas affiliate video"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "FOX 4 News Dallas-Fort Worth",
+     "scope": "local",
+     "first": "2026-12-22T13:40:00-05:00",
+     "title": "Hutchins shooting suspect killed teen months after Dallas SWAT hostage standoff",
+     "url": "https://www.fox4news.com/news/hutchins-shooting-suspect-killed-teen-months-after-dallas-swat-hostage-standoff",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 22, 2026, 12:40 p.m. CST / 1:40 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Dallas Express",
+     "scope": "local",
+     "first": "2026-12-22T14:00:00-05:00",
+     "title": "Man Faces Capital Murder Charge In Hutchins Teen's Killing",
+     "url": "https://dallasexpress.com/crime/man-faces-capital-murder-charge-in-hutchins-teens-killing/",
+     "days_after": 4,
+     "how": "article date (Dec. 22, 2026)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why. (Note: the single cbsnews.com Google News hit is a local CBS Texas affiliate video, counted under local coverage above.)"
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"LaDameon Blanton\" OR (\"Hutchins\" \"Nacoreyia Speed\")). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "hutchins-pd",
+     "org": "Hutchins Police Department",
+     "emails": [],
+     "phones": [
+      {
+       "value": "972-225-2225",
+       "role": "non-emergency",
+       "source_url": "https://www.cityofhutchinstx.gov/police/page/resource-directory",
+       "checked": "2026-12-25"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official Police Resource Directory",
+       "url": "https://www.cityofhutchinstx.gov/police/page/resource-directory"
+      }
+     ]
+    },
+    {
+     "id": "dallas-da",
+     "org": "Dallas County District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "214-653-3600",
+       "role": "main (Frank Crowley Courts Building, 133 N. Riverfront Blvd, LB 19, Dallas, TX 75207)",
+       "source_url": "https://www.dallascounty.org/government/district-attorney/contact-us.php",
+       "checked": "2026-12-25"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official Contact Us page",
+       "url": "https://www.dallascounty.org/government/district-attorney/contact-us.php"
+      }
+     ]
+    },
+    {
+     "id": "dallas-so",
+     "org": "Dallas County Sheriff's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "214-749-8641",
+       "role": "main / listed on Hutchins PD directory",
+       "source_url": "https://www.cityofhutchinstx.gov/police/page/resource-directory",
+       "checked": "2026-12-25"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Hutchins PD Resource Directory",
+       "url": "https://www.cityofhutchinstx.gov/police/page/resource-directory"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Texas residents may submit courteous public-information requests under the Texas Public Information Act (Tex. Gov't Code Ch. 552) to Dallas County or the Dallas County District Attorney's Office regarding bond settings, release conditions, and any protective-order terms entered after the July 26, 2026 SWAT standoff arrest. Never contact witnesses, victims' families, or minors. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Dallas County District Attorney — Contact Us",
+      "url": "https://www.dallascounty.org/government/district-attorney/contact-us.php"
+     },
+     {
+      "label": "Hutchins Police Department — Resource Directory",
+      "url": "https://www.cityofhutchinstx.gov/police/page/resource-directory"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 18, 2026 (fatal apartment shooting in Hutchins, TX). Local reports published Dec. 21–22, 2026. All 32 tracked national outlets (34 domains) were checked Dec. 25, 2026 via Google News RSS (0 errors, 0 national hits; 1 local affiliate hit at CBS Texas). Not found is a data point, not proof, and says nothing about why. Minor's name strictly withheld per site policy. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "alexander-root",
+   "times": true,
+   "share": "Former Greenville County, SC sheriff's deputy Alexander Paten Root, 25, is held without bond on a murder charge in the Dec. 19, 2026 shooting of Shane Smith, 41, outside a Raleigh Food Lion — prosecutors say he fired 4 seconds after drawing, while his attorney claims defense of a woman and 4-year-old child. He was previously cleared internally in a fatal 2024 deputy shooting whose wrongful-death lawsuit moved to federal court the same week. 0 of 32 tracked national outlets covered it as of Dec. 25, 2026.",
+   "person": "Shane Smith, 41 (victim); Alexander Paten Root, 25 (charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-19",
+   "title": "Former Deputy Cleared in 2024 Shooting Charged with Murder Outside Raleigh Food Lion",
+   "hero": "Around 9:07 p.m. on Saturday, Dec. 19, 2026, 41-year-old Shane Smith was shot and killed outside a Food Lion grocery store at 4510 Capital Blvd. in Raleigh, NC. Raleigh police say 25-year-old Alexander Paten Root — a former Greenville County, SC sheriff's deputy (Oct. 2023–Apr. 2026), former Clinton, SC police officer, former Vermont officer, and Army veteran — did not know Smith. Prosecutors told Wake County court Dec. 23 that video captured Root getting out of his vehicle, commanding Smith at gunpoint to let go of a 4-year-old child (name withheld), and firing a fatal shot to the head about four seconds later; Root's attorney argued defense of others, saying Smith was tightening his grip on the child's throat. Root is held without bond on an unassigned murder charge (next court date Jan. 13, 2027). The same week, a federal wrongful-death lawsuit naming Root over a fatal Dec. 28, 2024 Greenville County mental-health shooting moved to U.S. District Court. Checked Dec. 25, 2026: 0 of 32 tracked national outlets covered the case.",
+   "summary": "A former South Carolina deputy cleared internally after firing 16–17 rounds during a 2024 mental-health call (discrepancy across cited outlets) was charged with murder Dec. 22 in a separate fatal shooting outside a Raleigh, NC Food Lion. Prosecutors cite video showing four seconds from command to gunshot; defense counsel asserts lawful defense of a 4-year-old child. Local NC/SC stations reported both cases; 0 of 32 tracked national outlets carried a story as of Dec. 25, 2026.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The Raleigh shooting and murder charge (ABC11 & WRAL, Dec. 22–23; FOX Carolina, Dec. 24, 2026): Around 9:07 p.m. Saturday, Dec. 19, 2026, Raleigh police responded to a shooting outside the Food Lion at 4510 Capital Blvd. Shane Smith, 41, died at the scene. Police say Alexander Paten Root, 25, and Smith did not know each other. Root was booked into the Wake County Detention Center Tuesday, Dec. 22, on an unassigned murder charge (prosecutors have not yet decided first- vs. second-degree murder) and denied bond Wednesday, Dec. 23. Next court appearance: Jan. 13, 2027. Note minor custody-timing discrepancy across reports: WRAL reports police took Root into custody Saturday night and charged him Tuesday; FOX Carolina says he surrendered at the scene and was detained; ABC11's Dec. 23 court report says he remained at the scene and later turned himself in Tuesday when formally charged. Root is charged, not convicted.",
+     "url": "https://abc11.com/post/alexander-root-defendant-claims-he-acted-defense-others-food-lion-shooting/20191519/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prosecutors' courtroom account (ABC11 & WRAL, Dec. 23, 2026): Prosecutors said Smith was in an altercation with another individual in the presence of a 4-year-old child (name withheld), possibly tied to a custody dispute. On video, prosecutors said Root drove by, exited his vehicle, ordered Smith at gunpoint to let go of the child, and fired about four seconds later, striking Smith in the head.",
+     "url": "https://abc11.com/post/alexander-root-defendant-claims-he-acted-defense-others-food-lion-shooting/20191519/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Defense account — defense of others (ABC11 & WRAL, Dec. 23, 2026): Defense attorney Seth Blum argued Root was returning from a date night with his wife, saw an assault involving a woman and child, told Smith to let go, tried to pull him off, and fired only after Smith allegedly tightened his grip on the child's throat. Blum cited eyewitness accounts and Root's background (Army combat engineer, former Vermont officer, South Carolina deputy/officer). Whether deadly force was justified has not been adjudicated.",
+     "url": "https://www.wral.com/news/local/former-south-carolina-deputy-charged-murder-capital-blvd-shooting-dec-2026/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prior 2024 Greenville County fatal shooting & internal clearance (ABC11, Dec. 23; FOX Carolina & Greenville News, Dec. 24; WSPA, Dec. 22, 2026): The Greenville County Sheriff's Office confirmed Root served as a deputy from October 2023 until resigning in April 2026, after which he worked for the Clinton Police Department. On Dec. 28, 2024, deputies responded to a Travelers Rest home after Robyn Mason called 911 seeking help for her husband, Joseph Dominic Mason, 66, during a mental-health crisis (armed and intoxicated, per reporting). GCSO's internal review cleared Root in February 2025. Note minor round-count discrepancy across sources: ABC11 quotes Robyn Mason saying 16 bullets were fired (3 hitting her husband); WRAL and FOX Carolina, citing the wrongful-death lawsuit, report 17 rounds.",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Wrongful-death lawsuit removed to federal court (WSPA 7News, Dec. 22, 2026): In October 2026, Robyn Mason filed a wrongful-death lawsuit against Greenville County, GCSO, Sheriff Hobart Lewis, and Root alleging excessive force/negligence. In documents filed Dec. 4, 2026 and reported Dec. 22, defendants requested removal to the U.S. District Court for South Carolina citing federal civil rights claims.",
+     "url": "https://www.wspa.com/news/local-news/greenville-county-deputy-involved-shooting-lawsuit/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 25, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published a story on Alexander Root or the Raleigh Food Lion shooting. Coverage came from local North Carolina and South Carolina outlets plus specialty legal site Law & Crime. Absence from Google News is a data point, not proof, and does not establish why an outlet did not publish. No race, ethnicity, or nationality was stated in the cited reports, so none is stated here. No Targets. Just Truth.",
+     "url": "https://www.wral.com/news/local/former-south-carolina-deputy-charged-murder-capital-blvd-shooting-dec-2026/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2024-12-28",
+     "text": "DOCUMENTED: Then-Greenville County deputy Alexander Root fatally shoots Joseph Dominic Mason, 66, during a mental-health 911 response in Travelers Rest, SC. (ABC11; FOX Carolina; WSPA)",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/"
+    },
+    {
+     "date": "2025-02-01",
+     "text": "DOCUMENTED: Greenville County Sheriff's Office internal review clears Root of wrongdoing (exact day in February 2025 not stated in FOX Carolina summary). (FOX Carolina)",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/"
+    },
+    {
+     "date": "2026-04-01",
+     "text": "DOCUMENTED: Root resigns from Greenville County Sheriff's Office (exact day in April 2026 not stated) and later joins Clinton Police Department. (FOX Carolina)",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/"
+    },
+    {
+     "date": "2026-12-04",
+     "text": "DOCUMENTED: Defendants move to remove Robyn Mason's October 2026 wrongful-death lawsuit to the U.S. District Court for South Carolina. (WSPA 7News, reported Dec. 22)",
+     "url": "https://www.wspa.com/news/local-news/greenville-county-deputy-involved-shooting-lawsuit/"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "DOCUMENTED: Shane Smith, 41, is fatally shot outside the Food Lion at 4510 Capital Blvd., Raleigh, NC, around 9:07 p.m. (WRAL; ABC11; FOX Carolina)",
+     "url": "https://abc11.com/post/nc-food-lion-shooting-former-sc-officer-charged-deadly-outside-raleigh/20188762/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "DOCUMENTED: Root booked into Wake County Detention Center on an unassigned murder charge; WSPA reports removal of the 2024 SC wrongful-death lawsuit to federal court. (WRAL; FOX Carolina; WSPA)",
+     "url": "https://www.wral.com/news/local/former-south-carolina-deputy-charged-murder-capital-blvd-shooting-dec-2026/"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "DOCUMENTED: Wake County judge denies bond after competing accounts (prosecutors cite 4-second interval on video; defense counsel Seth Blum asserts defense of a woman and 4-year-old child). (ABC11; WRAL)",
+     "url": "https://abc11.com/post/alexander-root-defendant-claims-he-acted-defense-others-food-lion-shooting/20191519/"
+    },
+    {
+     "date": "2027-01-13",
+     "text": "Scheduled: next court appearance in Wake County court. (ABC11; FOX Carolina)",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "ABC11 / WTVD (Dec. 23, 2026): Defendant claims defense of others in Food Lion shooting",
+     "url": "https://abc11.com/post/alexander-root-defendant-claims-he-acted-defense-others-food-lion-shooting/20191519/"
+    },
+    {
+     "label": "ABC11 / WTVD (Dec. 23, 2026): Former SC deputy charged in deadly Raleigh Food Lion shooting",
+     "url": "https://abc11.com/post/nc-food-lion-shooting-former-sc-officer-charged-deadly-outside-raleigh/20188762/"
+    },
+    {
+     "label": "WRAL-TV (Dec. 22–23, 2026): Former South Carolina deputy charged with murder, held without bond",
+     "url": "https://www.wral.com/news/local/former-south-carolina-deputy-charged-murder-capital-blvd-shooting-dec-2026/"
+    },
+    {
+     "label": "FOX Carolina (Dec. 24, 2026): Former Greenville Co. deputy held without bond on NC murder charge",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/"
+    },
+    {
+     "label": "WSPA 7News (Dec. 22, 2026): Greenville County wrongful death lawsuit moves to federal court",
+     "url": "https://www.wspa.com/news/local-news/greenville-county-deputy-involved-shooting-lawsuit/"
+    },
+    {
+     "label": "The Greenville News (Dec. 24, 2026): Ex-Greenville deputy involved in 2024 shooting charged with murder",
+     "url": "https://www.greenvilleonline.com/story/news/crime/2026/12/24/former-greenville-deputy-charged-with-murder-in-raleigh-shooting/93374594007/"
+    },
+    {
+     "label": "Law & Crime (Dec. 24, 2026): Courtroom report on Food Lion shooting and defense claim",
+     "url": "https://lawandcrime.com/crime/ex-deputy-driving-by-food-lion-after-date-night-claims-man-started-to-tighten-his-grip-on-4-year-old-before-blasting-him-in-the-head-4-seconds-later-prosecutors/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "WRAL-TV (Raleigh)",
+     "scope": "local",
+     "first": "2026-12-22T22:47:00-05:00",
+     "title": "Former South Carolina deputy charged with murder in Raleigh shooting",
+     "url": "https://www.wral.com/news/local/former-south-carolina-deputy-charged-murder-capital-blvd-shooting-dec-2026/",
+     "days_after": 3,
+     "how": "article publish timestamp (Dec. 22, 2026, 10:47 p.m. EST; updated Dec. 23, 11:05 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WSPA 7News (Greenville, SC)",
+     "scope": "local",
+     "first": "2026-12-22T22:29:00-05:00",
+     "title": "Wrongful death lawsuit over Greenville County deputy-involved shooting moves to federal court",
+     "url": "https://www.wspa.com/news/local-news/greenville-county-deputy-involved-shooting-lawsuit/",
+     "days_after": 3,
+     "how": "article publish timestamp (Dec. 22, 2026, 10:29 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "ABC11 / WTVD (Raleigh-Durham)",
+     "scope": "local",
+     "first": "2026-12-23T04:29:00-05:00",
+     "title": "Former SC deputy charged in deadly shooting outside Raleigh Food Lion",
+     "url": "https://abc11.com/post/nc-food-lion-shooting-former-sc-officer-charged-deadly-outside-raleigh/20188762/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 23, 2026, 4:29 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "ABC11 / WTVD (Raleigh-Durham)",
+     "scope": "local",
+     "first": "2026-12-23T23:45:00-05:00",
+     "title": "Defendant claims he acted in defense of others in Food Lion shooting",
+     "url": "https://abc11.com/post/alexander-root-defendant-claims-he-acted-defense-others-food-lion-shooting/20191519/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 23, 2026, 11:45 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "FOX Carolina (Greenville, SC)",
+     "scope": "local",
+     "first": "2026-12-24T10:15:00-05:00",
+     "title": "Former Greenville Co. deputy held without bond on NC murder charge",
+     "url": "https://www.foxcarolina.com/2026/12/24/former-greenville-co-deputy-held-without-bond-nc-murder-charge/",
+     "days_after": 5,
+     "how": "article publish timestamp (Dec. 24, 2026, 10:15 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Law & Crime (specialty legal site)",
+     "scope": "local",
+     "first": "2026-12-24T17:27:00-05:00",
+     "title": "Ex-deputy driving by Food Lion after date night claims man started to tighten grip on 4-year-old before shooting",
+     "url": "https://lawandcrime.com/crime/ex-deputy-driving-by-food-lion-after-date-night-claims-man-started-to-tighten-his-grip-on-4-year-old-before-blasting-him-in-the-head-4-seconds-later-prosecutors/",
+     "days_after": 5,
+     "how": "article publish timestamp (Dec. 24, 2026, 5:27 p.m. EST); not one of 32 tracked national outlets"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The Greenville News",
+     "scope": "local",
+     "first": "2026-12-24T18:17:00-05:00",
+     "title": "Ex-Greenville deputy involved in 2024 shooting charged with murder",
+     "url": "https://www.greenvilleonline.com/story/news/crime/2026/12/24/former-greenville-deputy-charged-with-murder-in-raleigh-shooting/93374594007/",
+     "days_after": 5,
+     "how": "article update timestamp (Dec. 24, 2026, 6:17 p.m. EST)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 25, 2026 Google News site: searches (\"Alexander Root\" OR \"Alexander Paten Root\") (\"Raleigh\" OR \"Food Lion\" OR \"Shane Smith\" OR \"Greenville\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "wake-da",
+     "org": "Wake County District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "919-792-5000",
+       "role": "District Attorney main line",
+       "source_url": "https://www.nccourts.gov/locations/wake-county/contact-directory",
+       "checked": "2026-12-25"
+      },
+      {
+       "value": "919-792-4000",
+       "role": "Wake County Justice Center / Clerk of Superior Court",
+       "source_url": "https://www.nccourts.gov/locations/wake-county/contact-directory",
+       "checked": "2026-12-25"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Wake County Contact Directory (NC Judicial Branch)",
+       "url": "https://www.nccourts.gov/locations/wake-county/contact-directory"
+      }
+     ]
+    },
+    {
+     "id": "raleigh-pd",
+     "org": "Raleigh Police Department",
+     "emails": [],
+     "phones": [],
+     "urls": [
+      {
+       "label": "Official Police Districts, Divisions & Contacts",
+       "url": "https://raleighnc.gov/police/services/police-districts-divisions-and-contacts"
+      }
+     ]
+    },
+    {
+     "id": "greenville-so",
+     "org": "Greenville County Sheriff's Office (SC)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "864-271-5210",
+       "role": "non-emergency",
+       "source_url": "https://gcso.org/contact-us/",
+       "checked": "2026-12-25"
+      },
+      {
+       "value": "864-467-5300",
+       "role": "front desk (4 McGee St., Greenville, SC 29601)",
+       "source_url": "https://gcso.org/contact-us/",
+       "checked": "2026-12-25"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official Contact Us page",
+       "url": "https://gcso.org/contact-us/"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "North Carolina residents may request releasable incident records under the North Carolina Public Records Law (N.C.G.S. Ch. 132) or follow Wake County court dockets ahead of the Jan. 13, 2027 hearing. South Carolina residents may request public records on the 2025 internal review under the S.C. Freedom of Information Act (S.C. Code § 30-4-10 et seq.). Never contact witnesses, victims' families, or minors. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Wake County Contact Directory (NC Judicial Branch)",
+      "url": "https://www.nccourts.gov/locations/wake-county/contact-directory"
+     },
+     {
+      "label": "Raleigh Police Department — Contacts",
+      "url": "https://raleighnc.gov/police/services/police-districts-divisions-and-contacts"
+     },
+     {
+      "label": "Greenville County Sheriff's Office — Contact Us",
+      "url": "https://gcso.org/contact-us/"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 19, 2026 (fatal Food Lion shooting in Raleigh, NC). Charges filed Dec. 22; bond hearing Dec. 23, 2026. All 32 tracked national outlets (34 domains) were checked Dec. 25, 2026 via Google News RSS (0 errors, 0 hits). Not found is a data point, not proof, and says nothing about why. Minor's name strictly withheld per site policy. No race/ethnicity/nationality stated. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
