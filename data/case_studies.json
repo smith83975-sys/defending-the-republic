@@ -865,6 +865,11 @@
      "url": "https://www.wtnh.com/news/connecticut/hartford/hartford-community-holding-vigil-in-honor-of-jacky-liang/"
     },
     {
+     "date": "2026-12-25",
+     "text": "REPORTED: New York Daily News reports Jacky Liang's family is traveling to China to break the news of his death in person to his elderly mother (followed Dec. 26 by South China Morning Post reporting Liang's cousin is traveling to tell her). (New York Daily News; South China Morning Post)",
+     "url": "https://www.nydailynews.com/2026/12/25/jacky-liangs-family-break-news-death-mom-in-china/"
+    },
+    {
      "date": "2027-01-11",
      "text": "Scheduled: the 15-year-old girl's next Family Court date. (AP via The Independent)",
      "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html"
@@ -992,6 +997,14 @@
     {
      "label": "WTNH News 8 (Dec. 25, 2026): Hartford community holds vigil in honor of Jacky Liang",
      "url": "https://www.wtnh.com/news/connecticut/hartford/hartford-community-holding-vigil-in-honor-of-jacky-liang/"
+    },
+    {
+     "label": "New York Daily News (Dec. 25, 2026): Family traveling to China to break news to victim's mom",
+     "url": "https://www.nydailynews.com/2026/12/25/jacky-liangs-family-break-news-death-mom-in-china/"
+    },
+    {
+     "label": "South China Morning Post (Dec. 26, 2026): Cousin of slain chef Jacky Liang to break news to victim's mother in China",
+     "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china"
     }
    ],
    "timeline": [
@@ -11188,14 +11201,14 @@
   {
    "id": "braeden-jacob",
    "times": true,
-   "share": "Braeden Harrison Jacob, 32, a father of four including a one-month-old baby, was killed Dec. 7, 2026, in a wrong-way hit-and-run motorcycle crash in Spring, TX. On Dec. 23, deputies arrested the wanted driver's wife and adult stepdaughter on felony tampering-with-evidence charges; court records allege they wore gloves to hide the car and the wife drove him to a bus stop to catch a bus to Mexico. Wanted suspect David Vazquez Solis, 33, is also wanted by ICE, per Constable Mark Herman. 0 of 32 tracked national outlets covered it.",
+   "share": "Braeden Harrison Jacob, 32, a father of four including a one-month-old baby, was killed Dec. 7, 2026, in a wrong-way hit-and-run motorcycle crash in Spring, TX. On Dec. 23, deputies arrested the wanted driver's wife and adult stepdaughter (Fox News writes 'daughter') on felony tampering-with-evidence charges. Wanted suspect David Vazquez Solis, 33 — deported in 2018 and wanted by ICE, per Constable Mark Herman — remains at large. On Dec. 26 (day 19), Fox News and New York Post became the first 2 of 32 tracked national outlets to cover the case.",
    "person": "Braeden Harrison Jacob",
    "late_after": 3,
    "score": false,
    "date": "2026-12-07",
    "title": "Wrong-Way Hit-and-Run, Alleged Family Cover-Up, Driver Wanted by ICE: Braeden Harrison Jacob",
-   "hero": "On Dec. 7, 2026, shortly before 6 p.m., 32-year-old Braeden Harrison Jacob — a father of four, including a one-month-old baby — was struck and killed while riding his motorcycle in Spring, Texas, by a white 2009 Toyota Corolla traveling the wrong way on Spring Cypress Road. On Dec. 23, Harris County Precinct 4 Constable Mark Herman announced two felony arrests: Rosalinda Benitez Vazquez, 43 (wife of the wanted suspect), and Josephine Isabel Popoca, 26 (his adult stepdaughter), both charged with tampering with physical evidence. Court records allege they wore gloves to move and hide the damaged car at two locations, and that Vazquez told investigators she drove her husband to a bus stop so he could catch a bus to Mexico. The wanted driver, David Vazquez Solis, 33, faces a felony warrant for failure to stop and render aid causing death and is also wanted by U.S. Immigration and Customs Enforcement, according to Herman. All defendants are presumed innocent; charged, not convicted. Checked Dec. 23, 2026: 0 of 32 tracked national outlets found.",
-   "summary": "Father of four Braeden Harrison Jacob, 32, was killed Dec. 7, 2026, in a Spring, TX wrong-way hit-and-run. Wanted driver David Vazquez Solis, 33 (also wanted by ICE, per Constable Mark Herman), remains at large; on Dec. 23, his wife and adult stepdaughter were arrested for felony tampering with physical evidence after allegedly wearing gloves to hide the car and helping him flee toward Mexico. 0 of 32 tracked national outlets found.",
+   "hero": "On Dec. 7, 2026, shortly before 6 p.m., 32-year-old Braeden Harrison Jacob — a father of four, including a one-month-old baby — was struck and killed while riding his motorcycle in Spring, Texas, by a white 2009 Toyota Corolla traveling the wrong way on Spring Cypress Road. On Dec. 23, Harris County Precinct 4 Constable Mark Herman announced two felony arrests: Rosalinda Benitez Vazquez, 43 (wife of the wanted suspect), and Josephine Isabel Popoca, 26 (his adult stepdaughter), both charged with tampering with physical evidence. Court records allege they wore gloves to move and hide the damaged car at two locations, and that Vazquez told investigators she drove her husband to a bus stop so he could catch a bus to Mexico. The wanted driver, David Vazquez Solis, 33, faces a felony warrant for failure to stop and render aid causing death and is also wanted by U.S. Immigration and Customs Enforcement, according to Herman. All defendants are presumed innocent; charged, not convicted. Rechecked Dec. 26, 2026 (day 19): 2 of 32 tracked national outlets found — Fox News (2:30 a.m. ET) and New York Post (6:54 a.m. ET) both broke national stories, citing authorities that Solis was previously deported in 2018.",
+   "summary": "Father of four Braeden Harrison Jacob, 32, was killed Dec. 7, 2026, in a Spring, TX wrong-way hit-and-run. Wanted driver David Vazquez Solis, 33 (deported in 2018 and wanted by ICE, per Constable Mark Herman), remains at large after his wife and adult stepdaughter were arrested Dec. 23 for felony tampering with evidence. Rechecked Dec. 26, 2026 (day 19): 2 of 32 tracked national outlets found (Fox News and New York Post; first national coverage 19 days after the crash).",
    "facts": [
     {
      "label": "DOCUMENTED",
@@ -11219,8 +11232,8 @@
     },
     {
      "label": "DOCUMENTED",
-     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 0 of 32 national outlets covering the case (0 of 22 legacy national outlets). Not found is a data point, not proof, and says nothing about why.",
-     "url": "https://www.click2houston.com/news/local/2026/12/23/court-records-detail-alleged-family-cover-up-following-deadly-spring-hit-and-run/"
+     "text": "National coverage check (initially Dec. 23 -> rechecked Dec. 26, 2026): Initial Dec. 23 Google News RSS site: checks across 34 domains covering all 32 tracked national outlets found 0 of 32 national outlets. Rechecked Dec. 26, 2026 (day 19; 0 errors): 2 of 32 tracked national outlets now found — Fox News (Dec. 26, 2:30 a.m. ET) and New York Post (Dec. 26, 6:54 a.m. ET). Fox News also reports Solis was deported from the U.S. in 2018 and refers to Josephine Popoca as his daughter (earlier local reports wrote stepdaughter). Not found is a data point, not proof, and says nothing about why.",
+     "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
     }
    ],
    "developments": [
@@ -11243,6 +11256,11 @@
      "date": "2026-12-23",
      "text": "REPORTED: ABC13 Houston and KHOU report evening updates identifying Rosalinda Vazquez and Josephine Popoca as the two women arrested on tampering-with-evidence charges in the alleged Dec. 7 Spring Cypress Road hit-and-run cover-up; driver David Solis remains wanted. (ABC13 Houston; KHOU)",
      "url": "https://abc13.com/post/2-women-arrested-deadly-spring-cypress-road-hit-run-cover-deputies-say/20191754/"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "REPORTED: First tracked national coverage arrives on day 19: Fox News (2:30 a.m. ET) and New York Post (6:54 a.m. ET) publish national stories reporting that wanted driver David Vazquez Solis was deported from the U.S. in 2018 (Fox News also notes Flock cameras tracked the vehicle; writes 'daughter' for Josephine Popoca where local outlets wrote 'stepdaughter'). National count moves from 0/32 to 2/32. (Fox News; New York Post)",
+     "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
     }
    ],
    "commentary": [
@@ -11265,6 +11283,14 @@
     {
      "label": "KHOU (Dec. 23, 2026): Two women arrested after father of four killed; driver still wanted",
      "url": "https://www.khou.com/article/news/crime/spring-texas-deadly-hit-and-run-three-suspects-wanted/285-e8981fad-01a9-4aeb-b79b-4b6261d57bbb"
+    },
+    {
+     "label": "Fox News (Dec. 26, 2026): Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+     "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
+    },
+    {
+     "label": "New York Post (Dec. 26, 2026): Previously deported illegal migrant wanted in fatal hit-and-run that killed dad of four in Texas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3gyNzFqY3BVeV8xWXI4ZF9iUFJrWmNyeTU5RnA1dzFnb1BQQ2FmZ2stUUVKemZKc0k5NmtKYzc1d1dlZEI1YnVQYlZhMlNMcFdGdS1NMWFFV1dGdTh4MUJ6THBfSXdMRFZ0TTloS1ZKbjhUeGViRDZvbzhYNXVxN3pKU1c5LTRwNkRlYThIbnUyTkpQTXQ5Qi1vVC02cVEwVnlRT1FhU0lHYjVyOExQLXc1MkhfV1NxWW1nclpTV3pYS1U5aUNOZ1dlQXpvU25fdEgtQw?oc=5"
     }
    ],
    "timeline": [
@@ -11312,21 +11338,21 @@
      "outlet_id": "nypost",
      "outlet": "New York Post",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "first": "2026-12-26T06:54:00-05:00",
+     "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed dad of four in Texas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3gyNzFqY3BVeV8xWXI4ZF9iUFJrWmNyeTU5RnA1dzFnb1BQQ2FmZ2stUUVKemZKc0k5NmtKYzc1d1dlZEI1YnVQYlZhMlNMcFdGdS1NMWFFV1dGdTh4MUJ6THBfSXdMRFZ0TTloS1ZKbjhUeGViRDZvbzhYNXVxN3pKU1c5LTRwNkRlYThIbnUyTkpQTXQ5Qi1vVC02cVEwVnlRT1FhU0lHYjVyOExQLXc1MkhfV1NxWW1nclpTV3pYS1U5aUNOZ1dlQXpvU25fdEgtQw?oc=5",
+     "days_after": 19,
+     "how": "Google News RSS pubDate (2026-12-26 11:54 UTC / 6:54 a.m. ET); rechecked Dec. 26, 2026"
     },
     {
      "outlet_id": "fox",
      "outlet": "Fox News",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "first": "2026-12-26T02:30:24-05:00",
+     "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+     "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+     "days_after": 19,
+     "how": "Google News RSS pubDate (2026-12-26 07:30 UTC / 2:30 a.m. ET); direct article verified (notes 2018 deportation; refers to Josephine Popoca as 'daughter' while local reports say 'stepdaughter')"
     },
     {
      "outlet_id": "cbs",
@@ -11336,7 +11362,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "nyt",
@@ -11346,7 +11372,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "usatoday",
@@ -11356,7 +11382,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "abc",
@@ -11366,7 +11392,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "newsweek",
@@ -11376,7 +11402,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "dailywire",
@@ -11386,7 +11412,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "nbc",
@@ -11396,7 +11422,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "washtimes",
@@ -11406,7 +11432,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "guardian",
@@ -11416,7 +11442,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "cnn",
@@ -11426,7 +11452,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "breitbart",
@@ -11436,7 +11462,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "ap",
@@ -11446,7 +11472,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "reuters",
@@ -11456,7 +11482,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "msnow",
@@ -11466,7 +11492,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "npr",
@@ -11476,7 +11502,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "pbs",
@@ -11486,7 +11512,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "wsj",
@@ -11496,7 +11522,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "wapo",
@@ -11506,7 +11532,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "latimes",
@@ -11516,7 +11542,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "politico",
@@ -11526,7 +11552,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "thehill",
@@ -11536,7 +11562,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "axios",
@@ -11546,7 +11572,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "bloomberg",
@@ -11556,7 +11582,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "examiner",
@@ -11566,7 +11592,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "dailycaller",
@@ -11576,7 +11602,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "newsmax",
@@ -11586,7 +11612,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "epoch",
@@ -11596,7 +11622,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "huffpost",
@@ -11606,7 +11632,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "time",
@@ -11616,7 +11642,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     },
     {
      "outlet_id": "bi",
@@ -11626,7 +11652,7 @@
      "title": "",
      "url": "",
      "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\") and extra domain cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "note": "Not found in Dec. 26, 2026 Google News site: searches ((\"Braeden Jacob\" OR \"David Vazquez Solis\" OR \"Rosalinda Benitez Vazquez\" OR \"Josephine Isabel Popoca\" OR \"Josephine Popoca\" OR \"Rosalinda Vazquez\")). Not found is a data point, not proof, and says nothing about why."
     }
    ],
    "contacts": [
@@ -11690,7 +11716,7 @@
      }
     ]
    },
-   "method": "Day 0 = Dec. 7, 2026 (fatal crash). Local first-found times come from article publish timestamps and Google News RSS pubDate. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus extra domain cross-checks. Not found is a data point, not proof, and says nothing about why. No minor names or photos. No Targets. Just Truth.",
+   "method": "Day 0 = Dec. 7, 2026 (fatal crash). Local first-found times come from article publish timestamps and Google News RSS pubDate. All 32 tracked national outlets (34 domains) were initially checked Dec. 23, 2026 (0/32) and rechecked Dec. 26, 2026 (day 19) via Google News RSS (0 errors) -> 2/32 found (Fox News at 2:30 a.m. ET and New York Post at 6:54 a.m. ET). Not found is a data point, not proof, and says nothing about why. No minor names or photos. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
@@ -16527,6 +16553,1050 @@
    "clauses": [
     "preamble",
     "am4",
+    "am14"
+   ]
+  },
+  {
+   "id": "daniel-wilson-wichita-falls",
+   "times": true,
+   "share": "A fired Wichita Falls, TX police officer already indicted for official oppression was indicted Dec. 16, 2026 on two felony aggravated perjury counts alleging false statements under oath in the probable-cause affidavits used to arrest a 19-year-old woman whose charges were later dismissed. Local outlets covered it Dec. 24; 0 of 32 tracked national outlets found.",
+   "person": "Daniel James Wilson, 43 (former WFPD officer; charged, not convicted); Victoria Lang, 19 (arrested Aug. 2025; all charges dismissed)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-16",
+   "title": "Sworn Statements Contradicted: Former Wichita Falls Officer Indicted for Aggravated Perjury",
+   "hero": "On Dec. 16, 2026, a Wichita County, Texas grand jury returned two felony aggravated perjury indictments against former Wichita Falls Police Officer Daniel James Wilson, 43, alleging he made false reports under oath in the probable-cause affidavits for the Aug. 26, 2025 arrest of Victoria Lang, 19, at a McDonald's restaurant. All charges against Lang were later dismissed. Wilson was already facing two counts of official oppression after two district judges recused themselves and Taylor County DA James Hicks was appointed special prosecutor. Wilson was booked into Archer County Jail and released the same day on $10,000 combined bond. All charges are allegations; Wilson is presumed innocent unless proven guilty. Checked Dec. 26, 2026: 0 of 32 tracked national outlets found covering the new perjury indictments.",
+   "summary": "Former Wichita Falls, TX police officer Daniel James Wilson, 43 — fired after the Aug. 26, 2025 arrest of Victoria Lang, 19, and already indicted on two counts of official oppression — was indicted Dec. 16, 2026 on two third-degree felony counts of aggravated perjury alleging false statements under oath in her probable-cause affidavits. Local outlets reported the indictments Dec. 24; 0 of 32 tracked national outlets found.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The Dec. 16, 2026 aggravated perjury indictments (KAUZ & KFDX/KJTL, citing court indictment records): A Wichita County grand jury indicted former WFPD officer Daniel James Wilson, 43, on two third-degree felony counts of aggravated perjury (each carrying 2–10 years in prison and up to a $10,000 fine if convicted). Indictments allege he made false reports under oath 'with the intent to deceive and with the knowledge of the statement's meaning' in the probable-cause affidavits charging Victoria Lang with interfering with public duties and resisting arrest.",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "What the indictments say the sworn affidavit misstated (KAUZ & KFDX/KJTL): Wilson's affidavit alleged Lang 'continued to refuse to give officers her name and we were unable to gain the necessary information to complete the report.' The indictment states Lang 'had no legal obligation to identify herself nor was there any legal duty imposed or granted by law to identify her,' noting she had been trespass-warned and asked to leave and officers refused to let her leave. It further alleges Lang 'offered both hands to the officer... indicating her submission to authority' before being placed on the bathroom floor, dragged to a patrol vehicle, tangled in seatbelts, and forcefully loaded into the back seat.",
+     "url": "https://www.newschannel6now.com/2026/12/24/wf-police-officer-lang-incident-booked-new-perjury-charges/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Prior official oppression case, recusals, and dismissal of Lang's charges (KFDX/KJTL & Times Record News): Following an investigation and Jan. 8, 2026 press conference, WFPD fired Wilson. In February 2026, 30th District Judge Jeff McKnight appointed Taylor County DA James Hicks as attorney pro tem at the Wichita County DA's request. A grand jury indicted Wilson in April/May 2026 on two Class A misdemeanor counts of official oppression (up to 1 year jail and $4,000 fine each, plus loss of Texas peace officer license). Judges Dobie Kosub (89th District) and Meredith Kennedy (78th District) both voluntarily recused themselves; retired Judge Bob Brotherton was assigned June 17, 2026. A Dec. 7, 2026 trial date was postponed at the request of both sides. All charges against Lang were dismissed.",
+     "url": "https://www.texomashomepage.com/news/crime/trial-date-set-for-former-wichita-falls-police-officer-daniel-wilson/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Local booking-date discrepancy flagged for transparency: KFDX/KJTL reported online Archer County Jail records showed Wilson was booked Wednesday, Dec. 23, 2026 and released the same day on $10,000 combined bond; KAUZ reported an arrest/booking date of Dec. 17, 2026 and same-day release on $10,000 bond. Times Record News confirmed on Dec. 24 that Wilson was free from Archer County Jail on $10,000 bail. We flag the discrepancy and state both reported dates without guessing.",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/12/24/new-indictments-against-former-wichita-falls-police-officer/93371197007/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 26, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published coverage of the Dec. 16 aggravated perjury indictments. One USA Today hit matched a broad name token for an unrelated 2021 Afghanistan tribute article and was excluded. Local reporting came from KFDX/KJTL (Texoma's Homepage), Wichita Falls Times Record News, and News Channel 6 (KAUZ). Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No race, ethnicity, or nationality is stated here. No Targets. Just Truth.",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/12/24/new-indictments-against-former-wichita-falls-police-officer/93371197007/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2025-08-26",
+     "text": "DOCUMENTED: Arrest of Victoria Lang, 19, at McDonald's on Holliday Road in Wichita Falls, TX; probable-cause affidavits filed by Officer Daniel Wilson. (KFDX/KJTL; KAUZ)",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/"
+    },
+    {
+     "date": "2026-01-08",
+     "text": "REPORTED: WFPD and city officials hold press conference discussing allegations; Wilson terminated from WFPD following internal investigation. (Times Record News; KFDX/KJTL)",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/"
+    },
+    {
+     "date": "2026-02-01",
+     "text": "DOCUMENTED: 30th District Court Judge Jeff McKnight appoints Taylor County DA James Hicks as attorney pro tem at Wichita County DA's request. (KFDX/KJTL)",
+     "url": "https://www.texomashomepage.com/news/crime/trial-date-set-for-former-wichita-falls-police-officer-daniel-wilson/"
+    },
+    {
+     "date": "2026-04-09",
+     "text": "REPORTED: Times Record News reports city records show fired Officer Wilson had prior disciplinary cases on his record. (Times Record News)",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/04/09/wfpd-officer-fired-had-prior-discipline-issues/89520574007/"
+    },
+    {
+     "date": "2026-05-08",
+     "text": "DOCUMENTED: Wilson processed into Archer County Jail on two Class A misdemeanor counts of official oppression following April/May 2026 grand jury indictment. (Times Record News; KAUZ)",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/05/08/ex-wichita-falls-officer-arrested-on-abuse-charges-booked-into-archer-county-jail/89992055007/"
+    },
+    {
+     "date": "2026-06-17",
+     "text": "DOCUMENTED: After voluntary recusals by Judges Dobie Kosub and Meredith Kennedy, retired 30th District Judge Bob Brotherton is assigned to preside. (KFDX/KJTL)",
+     "url": "https://www.texomashomepage.com/news/crime/trial-date-set-for-former-wichita-falls-police-officer-daniel-wilson/"
+    },
+    {
+     "date": "2026-12-07",
+     "text": "DOCUMENTED: Scheduled trial date on official oppression counts postponed shortly before jury selection at request of both prosecution and defense. (KFDX/KJTL)",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "DOCUMENTED: Wichita County grand jury returns two third-degree felony aggravated perjury indictments against Wilson alleging false statements under oath in Lang's probable-cause affidavits. (KFDX/KJTL; Times Record News)",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "REPORTED: Wilson booked into Archer County Jail and released same day on $10,000 combined bond (KFDX/KJTL; KAUZ separately listed arrest date as Dec. 17). No new trial date yet set. (KFDX/KJTL; KAUZ; Times Record News)",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/12/24/new-indictments-against-former-wichita-falls-police-officer/93371197007/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "Texoma's Homepage / KFDX (Dec. 24, 2026): Ex-WFPD officer Daniel Wilson facing additional criminal charges",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/"
+    },
+    {
+     "label": "Wichita Falls Times Record News (Dec. 24, 2026): New indictments filed against fired Wichita Falls police officer",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/12/24/new-indictments-against-former-wichita-falls-police-officer/93371197007/"
+    },
+    {
+     "label": "News Channel 6 / KAUZ (Dec. 24, 2026): WF police officer from Lang incident booked on new perjury charges",
+     "url": "https://www.newschannel6now.com/2026/12/24/wf-police-officer-lang-incident-booked-new-perjury-charges/"
+    },
+    {
+     "label": "Texoma's Homepage / KFDX (Aug. 21, updated Dec. 24, 2026): Trial date set & procedural history",
+     "url": "https://www.texomashomepage.com/news/crime/trial-date-set-for-former-wichita-falls-police-officer-daniel-wilson/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "Texoma's Homepage (KFDX/KJTL)",
+     "scope": "local",
+     "first": "2026-12-24T02:18:00-05:00",
+     "title": "Ex-WFPD officer Daniel Wilson facing additional criminal charges",
+     "url": "https://www.texomashomepage.com/news/crime/ex-wfpd-officer-daniel-wilson-facing-additional-criminal-charges/",
+     "days_after": 8,
+     "how": "Google News RSS pubDate (2026-12-24 07:18 UTC); updated Dec. 24, 9:08 a.m. CT"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Wichita Falls Times Record News",
+     "scope": "local",
+     "first": "2026-12-24T11:38:00-05:00",
+     "title": "New indictments filed against fired Wichita Falls police officer",
+     "url": "https://www.timesrecordnews.com/story/news/local/2026/12/24/new-indictments-against-former-wichita-falls-police-officer/93371197007/",
+     "days_after": 8,
+     "how": "article publish timestamp (Dec. 24, 2026, 10:38 a.m. CT)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "News Channel 6 (KAUZ, Wichita Falls)",
+     "scope": "local",
+     "first": "2026-12-24T12:43:00-05:00",
+     "title": "WF police officer from Lang incident booked on new perjury charges",
+     "url": "https://www.newschannel6now.com/2026/12/24/wf-police-officer-lang-incident-booked-new-perjury-charges/",
+     "days_after": 8,
+     "how": "article publish timestamp (Dec. 24, 2026, 12:43 p.m. EST)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why. (Note: one 2021 USA Today Afghanistan tribute article matched a broad name token and was excluded as unrelated.)"
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches ((\"Daniel Wilson\" (\"Wichita Falls\" OR \"Victoria Lang\" OR \"aggravated perjury\" OR \"official oppression\")) OR \"Daniel James Wilson\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "wichita-county-da",
+     "org": "Wichita County District Attorney's Office",
+     "emails": [],
+     "phones": [
+      {
+       "value": "940-766-8113",
+       "role": "main office (900 7th Street, Rm 351, Wichita Falls, TX 76301)",
+       "source_url": "https://wichitacountytx.com/locations/district-attorney/",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official Directory Page",
+       "url": "https://wichitacountytx.com/locations/district-attorney/"
+      }
+     ]
+    },
+    {
+     "id": "wichita-falls-pd",
+     "org": "Wichita Falls Police Department",
+     "emails": [],
+     "phones": [
+      {
+       "value": "940-761-7792",
+       "role": "main office (610 Holliday Street, Wichita Falls, TX 76301)",
+       "source_url": "http://www.wichitafallstx.gov/Directory/Home/DepartmentListing?DID=3",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official Department Directory",
+       "url": "http://www.wichitafallstx.gov/Directory/Home/DepartmentListing?DID=3"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Texas residents may submit courteous requests under the Texas Public Information Act (Tex. Gov't Code ch. 552) to the City of Wichita Falls or Wichita County District Clerk for public indictment records and Brady/Giglio review policies for prior cases involving indicted officers. Never harass or threaten any individual. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Wichita County District Attorney",
+      "url": "https://wichitacountytx.com/locations/district-attorney/"
+     },
+     {
+      "label": "Wichita Falls Police Department",
+      "url": "http://www.wichitafallstx.gov/Directory/Home/DepartmentListing?DID=3"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 16, 2026 (grand jury aggravated perjury indictments). All 32 tracked national outlets (34 domains) were checked Dec. 26, 2026 via Google News RSS (0 errors, 0 relevant national hits; one unrelated 2021 USA Today Afghanistan tribute article excluded). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am4",
+    "am14"
+   ]
+  },
+  {
+   "id": "dennis-ditinno-mountain-city",
+   "times": true,
+   "share": "A Johnson County, TN judge reduced Dennis Ditinno's murder charge from first-degree to second-degree despite barn-camera audio that prosecutors say captured 'I'll kill you' before gunshots killed his wife Katherine 'Kate' Bailey-Ditinno, and set $500,000 bond. Ditinno posted bond Dec. 22 and is out on an ankle monitor. 0 of 32 tracked national outlets found.",
+   "person": "Katherine 'Kate' Bailey-Ditinno (victim; spelling varies as Kathryn/Katherine across local filings); Dennis Ditinno (charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-12",
+   "title": "Charge Reduced After 'I'll Kill You' Audio; Out on $500,000 Bond: Mountain City, TN",
+   "hero": "On Dec. 12, 2026, Katherine 'Kate' Bailey-Ditinno was found fatally shot in the head in the driver's seat of a truck on Stage Coach Loop in Mountain City, Tennessee. Her husband, Dennis Ditinno, called 911 and was initially charged with first-degree murder. At a Dec. 21 preliminary hearing, prosecutors played barn-camera audio that Investigator Doug McGlamery testified captured Ditinno saying 'I'll kill you' before gunshots were heard — yet the judge reduced the charge to second-degree murder citing lack of evidence of premeditation and set $500,000 bond. The Johnson County Sheriff's Office confirmed Ditinno posted bond Dec. 22 and was released with an ankle monitor and passport surrender. Next court date: April 6, 2027. Charged, not convicted; presumed innocent. Checked Dec. 26, 2026: 0 of 32 tracked national outlets found.",
+   "summary": "Johnson County, TN husband Dennis Ditinno was initially charged with first-degree murder in the Dec. 12, 2026 shooting death of his wife, Katherine 'Kate' Bailey-Ditinno. On Dec. 21 — despite barn-camera audio that prosecutors say captured 'I'll kill you' before gunshots — a judge reduced the charge to second-degree murder citing lack of premeditation and set $500,000 bond; Ditinno posted bond Dec. 22 and was released on an ankle monitor. 0 of 32 tracked national outlets found.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The Dec. 12, 2026 shooting and sworn affidavit (WJHL, WCYB & Law&Crime): Deputies responded to Stage Coach Loop in Mountain City, TN after Dennis Ditinno called 911 saying he had shot his wife and needed help. Deputies found her in the driver's seat of her truck with an apparent gunshot wound to the head; EMS pronounced her dead at the scene. The affidavit states Ditinno told investigators they argued 'throughout the evening,' she said she was scared and tried to leave, he followed her outside, retrieved a handgun (a Taurus Judge .44 Magnum per Law&Crime), fired a 'warning shot into the air,' and 'fired another shot and then she wrecked the truck into a tree.' (Note: local reports vary in spelling her first name as Kathryn, Katherine, or Kate.)",
+     "url": "https://www.wjhl.com/news/crime/affidavit-johnson-co-man-called-911-after-fatally-shooting-wife/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Dec. 21, 2026 preliminary hearing testimony and barn-camera audio (WJHL & WCYB): Johnson County Sheriff's Office Investigator Doug McGlamery testified Ditinno told investigators he fired four shots — two into the air and two toward a tree — and claimed the shooting was accidental. Prosecutors played audio from a barn camera on the property in which McGlamery and prosecutors said Ditinno can be heard stating, 'I'll kill you,' before gunshots are heard. McGlamery also confirmed Ditinno called 911 and was distraught when deputies arrived.",
+     "url": "https://www.wjhl.com/news/crime/judge-reduces-murder-charge-for-johnson-co-man-accused-of-killing-wife/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Charge reduction and Dec. 22 bond release (WJHL & WCYB, Dec. 21 & Dec. 25, 2026): Citing a lack of evidence of premeditation, the judge reduced the charge from first-degree murder to second-degree murder, bound the case over to a Johnson County grand jury, and set bond at $500,000. On Dec. 25, WCYB reported a Johnson County Sheriff's Office spokesperson confirmed Ditinno posted the $500,000 bond on Tuesday, Dec. 22, 2026. Conditions of release require an ankle monitor and surrender of his passport. Next court appearance is scheduled for April 6, 2027. Note: the cited local reports do not name the presiding judge.",
+     "url": "https://wcyb.com/news/local/johnson-county-man-accused-of-killing-wife-now-out-on-bond"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 26, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published coverage. Coverage appeared from Tri-Cities local stations WJHL and WCYB, WBIR (Knoxville), and specialty/entertainment outlets Law&Crime and People.com (neither in the 32 tracked national outlets). Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No race, ethnicity, or nationality is stated here. No Targets. Just Truth.",
+     "url": "https://wcyb.com/news/local/johnson-county-man-accused-of-killing-wife-now-out-on-bond"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-12-12",
+     "text": "DOCUMENTED: Katherine 'Kate' Bailey-Ditinno fatally shot in the head in a truck at Stage Coach Loop in Mountain City, TN; husband Dennis Ditinno calls 911 and is arrested and charged with first-degree murder. (WJHL; WCYB)",
+     "url": "https://www.wjhl.com/news/crime/affidavit-johnson-co-man-called-911-after-fatally-shooting-wife/"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "DOCUMENTED: Affidavit filed in Johnson County General Sessions Court details Ditinno's statement to deputies that his wife said she was scared and tried to leave before he retrieved a handgun and fired. (WJHL; WCYB; Law&Crime)",
+     "url": "https://lawandcrime.com/crime/couple-who-co-owned-a-wedding-venue-argued-throughout-the-evening-until-husband-shot-wife-in-the-head-police/"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "REPORTED: At preliminary hearing, prosecutors play barn-camera audio allegedly capturing 'I'll kill you' before gunshots. Judge reduces charge from first-degree to second-degree murder citing lack of evidence of premeditation, binds case over to grand jury, and sets $500,000 bond. (WJHL; WCYB)",
+     "url": "https://www.wjhl.com/news/crime/judge-reduces-murder-charge-for-johnson-co-man-accused-of-killing-wife/"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "DOCUMENTED: Dennis Ditinno posts $500,000 bond and is released from jail with conditions requiring an ankle monitor and passport surrender, confirmed by Johnson County Sheriff's Office spokesperson Dec. 25. (WCYB)",
+     "url": "https://wcyb.com/news/local/johnson-county-man-accused-of-killing-wife-now-out-on-bond"
+    },
+    {
+     "date": "2027-04-06",
+     "text": "REPORTED: Next scheduled court appearance (WCYB, Dec. 25, 2026).",
+     "url": "https://wcyb.com/news/local/johnson-county-man-accused-of-killing-wife-now-out-on-bond"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "WCYB News 5 (Dec. 25, 2026): Johnson County man accused of killing wife now out on bond",
+     "url": "https://wcyb.com/news/local/johnson-county-man-accused-of-killing-wife-now-out-on-bond"
+    },
+    {
+     "label": "WJHL 11 (Dec. 21, 2026): Judge reduces murder charge for Johnson Co. man accused of killing wife",
+     "url": "https://www.wjhl.com/news/crime/judge-reduces-murder-charge-for-johnson-co-man-accused-of-killing-wife/"
+    },
+    {
+     "label": "WCYB News 5 (Dec. 21, 2026): Case of man accused of killing wife heads to grand jury",
+     "url": "https://wcyb.com/news/local/man-accused-of-killing-wife-in-johnson-county-heads-to-grand-jury"
+    },
+    {
+     "label": "WJHL 11 (Dec. 16, 2026): Affidavit: Johnson Co. man called 911 after fatally shooting wife",
+     "url": "https://www.wjhl.com/news/crime/affidavit-johnson-co-man-called-911-after-fatally-shooting-wife/"
+    },
+    {
+     "label": "Law&Crime (Dec. 16, 2026): Wedding venue co-owners argued until husband shot wife: Police",
+     "url": "https://lawandcrime.com/crime/couple-who-co-owned-a-wedding-venue-argued-throughout-the-evening-until-husband-shot-wife-in-the-head-police/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "WJHL 11 (Tri-Cities, TN)",
+     "scope": "local",
+     "first": "2026-12-16T10:59:00-05:00",
+     "title": "Affidavit: Johnson Co. man called 911 after fatally shooting wife",
+     "url": "https://www.wjhl.com/news/crime/affidavit-johnson-co-man-called-911-after-fatally-shooting-wife/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 16, 2026, 10:59 a.m. EST; updated 12:13 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WCYB News 5 (Tri-Cities, TN)",
+     "scope": "local",
+     "first": "2026-12-16T11:16:00-05:00",
+     "title": "Affidavit reveals new details in Johnson County murder case",
+     "url": "https://wcyb.com/news/local/affidavit-reveals-new-details-in-johnson-county-murder-case",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 16, 2026, 11:16 a.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "Law&Crime (specialty)",
+     "scope": "local",
+     "first": "2026-12-16T17:13:00-05:00",
+     "title": "Couple who co-owned a wedding venue argued 'throughout the evening' until husband shot wife in the head: Police",
+     "url": "https://lawandcrime.com/crime/couple-who-co-owned-a-wedding-venue-argued-throughout-the-evening-until-husband-shot-wife-in-the-head-police/",
+     "days_after": 4,
+     "how": "article publish timestamp (Dec. 16, 2026, 5:13 p.m.); specialty legal outlet, not among 32 tracked national outlets"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WJHL 11 (Tri-Cities, TN)",
+     "scope": "local",
+     "first": "2026-12-21T17:21:00-05:00",
+     "title": "Judge reduces murder charge for Johnson Co. man accused of killing wife",
+     "url": "https://www.wjhl.com/news/crime/judge-reduces-murder-charge-for-johnson-co-man-accused-of-killing-wife/",
+     "days_after": 9,
+     "how": "article publish timestamp (Dec. 21, 2026, 5:21 p.m. EST; updated 11:22 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WCYB News 5 (Tri-Cities, TN)",
+     "scope": "local",
+     "first": "2026-12-21T20:25:00-05:00",
+     "title": "Case of man accused of killing wife in Johnson County heads to grand jury",
+     "url": "https://wcyb.com/news/local/man-accused-of-killing-wife-in-johnson-county-heads-to-grand-jury",
+     "days_after": 9,
+     "how": "article publish timestamp (Dec. 21, 2026, 8:25 p.m. EST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WCYB News 5 (Tri-Cities, TN)",
+     "scope": "local",
+     "first": "2026-12-25T20:46:00-05:00",
+     "title": "Johnson County man accused of killing wife now out on bond",
+     "url": "https://wcyb.com/news/local/johnson-county-man-accused-of-killing-wife-now-out-on-bond",
+     "days_after": 13,
+     "how": "article publish timestamp (Dec. 25, 2026, 8:46 p.m. EST)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Dennis Ditinno\" OR \"Kathryn Bailey-Ditinno\" OR \"Kate Bailey-Ditinno\" OR \"Katherine Ditinno\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "tn-da-1st",
+     "org": "Tennessee 1st Judicial District Attorney General's Office (Mountain City Office — DA Steven R. Finney)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "423-727-3959",
+       "role": "Mountain City Criminal Office (301 West Main Street, Mountain City, TN 37683)",
+       "source_url": "https://tennesseeda.gov/district-1/",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official 1st Judicial District DA Page",
+       "url": "https://tennesseeda.gov/district-1/"
+      }
+     ]
+    },
+    {
+     "id": "johnson-county-sheriff",
+     "org": "Johnson County Sheriff's Office (TN)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "423-727-7761",
+       "role": "main office (216 Honeysuckle St., Mountain City, TN 37683)",
+       "source_url": "https://www.johnsoncountytn.gov/county-officials",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Johnson County Officials Directory",
+       "url": "https://www.johnsoncountytn.gov/county-officials"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Tennessee citizens may submit courteous public-records requests under the Tennessee Public Records Act (Tenn. Code Ann. § 10-7-503 et seq.) to the Johnson County Court Clerk or District Attorney General's Office regarding the Dec. 21 preliminary-hearing order and grand jury schedule, or contact their state legislators regarding pretrial-release and premeditation standards in domestic homicide cases. Never harass or threaten any individual. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "1st Judicial District DA — Mountain City",
+      "url": "https://tennesseeda.gov/district-1/"
+     },
+     {
+      "label": "Johnson County Officials",
+      "url": "https://www.johnsoncountytn.gov/county-officials"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 12, 2026 (shooting date). All 32 tracked national outlets (34 domains) were checked Dec. 26, 2026 via Google News RSS (0 errors, 0 national hits). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
     "am14"
    ]
   }
