@@ -850,6 +850,11 @@
      "url": "https://amsterdamnews.com/news/2026/12/24/mlk-weekend-healing-summit-for-black-asian-communities-jacky-liang-death/"
     },
     {
+     "date": "2026-12-24",
+     "text": "REPORTED: Fox News (9:36 a.m. ET) reports Democratic lawmakers are split on whether the fatal beating of Jacky Liang should be treated as a hate crime and whether more federal assistance is needed. (Fox News)",
+     "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh"
+    },
+    {
      "date": "2026-12-25",
      "text": "REPORTED: The Washington Times reports Rep.-elect Darializa Avila Chevalier's remarks saying law enforcement was partly to blame for Liang's killing, expanding national coverage following the Dec. 24 New York Post report. (The Washington Times)",
      "url": "https://www.washingtontimes.com/news/2026/dec/25/rep-elect-darializa-chevalier-says-nypd-partly-blame-death-jacky/"
@@ -868,6 +873,21 @@
      "date": "2026-12-25",
      "text": "REPORTED: New York Daily News reports Jacky Liang's family is traveling to China to break the news of his death in person to his elderly mother (followed Dec. 26 by South China Morning Post reporting Liang's cousin is traveling to tell her). (New York Daily News; South China Morning Post)",
      "url": "https://www.nydailynews.com/2026/12/25/jacky-liangs-family-break-news-death-mom-in-china/"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "REPORTED: Queens City Councilman Phil Wong (D-Queens) sends a letter to NYC Schools Chancellor Kamar Samuels demanding an investigation and overhaul of Department of Education discipline policies after reports on the school histories of two teens accused in the subway killing (minors not named here). (New York Post, 7:58 a.m. ET)",
+     "url": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-doe-discipline-overhaul-after-jacky-liang-subway-stomping-murder/"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "REPORTED: Director of National Intelligence Jay Clayton says on 77 WABC Radio (Dec. 25) that federal officials 'will step in' if NYC leaders cannot 'deliver safety' on the subway, the same day President Trump addressed NYC subway crime on Truth Social. (New York Post, updated 8:44 a.m. ET)",
+     "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/"
+    },
+    {
+     "date": "2026-12-26",
+     "text": "REPORTED: Cousin Jiming 'Jimmy' Wu tells Fox News (10:02 a.m. ET) the family will soon travel to China to inform Liang's 75-year-old mother in Guangdong (previously withheld due to her heart condition). Family attorney Hugh H. Mo calls for changes to juvenile-violence laws. (Fox News)",
+     "url": "https://www.foxnews.com/us/jacky-liangs-family-travel-china-tell-his-mother-his-death-cousin"
     },
     {
      "date": "2027-01-11",
@@ -1005,6 +1025,22 @@
     {
      "label": "South China Morning Post (Dec. 26, 2026): Cousin of slain chef Jacky Liang to break news to victim's mother in China",
      "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china"
+    },
+    {
+     "label": "Fox News (Dec. 24, 2026): Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+     "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh"
+    },
+    {
+     "label": "New York Post (Dec. 26, 2026): NYC councilman demands DOE discipline overhaul after Jacky Liang killing",
+     "url": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-doe-discipline-overhaul-after-jacky-liang-subway-stomping-murder/"
+    },
+    {
+     "label": "New York Post (Dec. 26, 2026): DNI Jay Clayton warns feds will 'step in' if NYC can't keep subways safe",
+     "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/"
+    },
+    {
+     "label": "Fox News (Dec. 26, 2026): Jacky Liang's family to travel to China to tell his mother of his death",
+     "url": "https://www.foxnews.com/us/jacky-liangs-family-travel-china-tell-his-mother-his-death-cousin"
     }
    ],
    "timeline": [
@@ -17592,6 +17628,578 @@
     ]
    },
    "method": "Day 0 = Dec. 12, 2026 (shooting date). All 32 tracked national outlets (34 domains) were checked Dec. 26, 2026 via Google News RSS (0 errors, 0 national hits). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "related": [
+    "dm-law"
+   ],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "daniel-santillana-pismo-beach",
+   "times": true,
+   "share": "A jury unanimously convicted Hanford gang member Daniel Jacob Santillana of felony assault with a semiautomatic firearm and a gang enhancement for aiding the fatal 2023 Pismo Beach Pier shooting of Gustavo Aquino — while on probation for a gun felony, before two more felony gun convictions. On Dec. 21, 2026, Judge Rita C. Federman stayed the 5-year gang term despite both the DA and Probation recommending 8 years, imposing 3 years (312 days credited). 0 of 32 tracked national outlets found.",
+   "person": "Gustavo Aquino (victim); Daniel Jacob Santillana, 22 (convicted; DOB 03/19/2004); juvenile shooter unnamed (adjudicated separately)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-21",
+   "title": "Three Years After Jury Found Gang Enhancement True in Fatal Pier Shooting: Pismo Beach, CA",
+   "hero": "On Feb. 18, 2023, Gustavo Aquino was sitting near the Pismo Beach Pier restrooms with his wife when a group confronted him and a juvenile companion retrieved a handgun and fatally shot him. A San Luis Obispo County jury convicted Daniel Jacob Santillana — who aided the attack while on probation for a 2022 gun felony, then racked up two more felony gun convictions in 2025 — of assault with a semiautomatic firearm and unanimously found a Norteño criminal street gang enhancement true. Both the District Attorney and the Probation Department (which rated Santillana high-risk to reoffend) independently recommended 8 years in prison. On Dec. 21, 2026, Judge Rita C. Federman stayed the 5-year gang enhancement and imposed the 3-year low term, with 312 days credit for time served. Juvenile shooter unnamed. Checked Dec. 26, 2026: 0 of 32 tracked national outlets found.",
+   "summary": "On Dec. 21, 2026, SLO County Superior Court Judge Rita C. Federman sentenced convicted Hanford gang member Daniel Jacob Santillana, 22, to 3 years in state prison (312 days credited) for aiding and abetting the fatal Feb. 18, 2023 Pismo Beach Pier shooting of Gustavo Aquino. Both the District Attorney and Probation Department independently recommended 8 years (3-year base plus the jury-found 5-year gang enhancement). 0 of 32 tracked national outlets found.",
+   "facts": [
+    {
+     "label": "DOCUMENTED",
+     "text": "The Feb. 18, 2023 fatal shooting (SLO County DA official releases & KMPH Fox 26): Shortly before 11:45 p.m. on Feb. 18, 2023, Santillana (then 18) and others traveled from the Central Valley to Pismo Beach. Santillana and two others approached Gustavo Aquino, who was sitting with his wife and others near the pier promenade restrooms. After a verbal argument, a juvenile companion retrieved a semiautomatic handgun from their pickup truck and fired. After the first shot, Santillana advanced and threw a punch at Aquino; the juvenile fired additional shots, and the group fled. Aquino died early Feb. 19, 2023. The juvenile shooter — not named here — was held accountable in separate juvenile court proceedings.",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Conviction and prior/subsequent gun felonies (SLO County DA Dec. 21 release): Jurors convicted Santillana of assault with a semiautomatic firearm (Nov. 16, 2026) and unanimously found true the Norteño criminal street gang enhancement under Cal. Penal Code § 186.22(b)(1)(B) and great violence/great bodily harm (Nov. 19, 2026; note: the DA's Nov. 19 press release announced the verdict). Official record lists three felony firearm-possession convictions: Aug. 8, 2022 (Hanford, concealed firearm, 2 yrs probation — active during the 2023 shooting); June 9, 2025 (Hanford, felon in possession, probation); and Aug. 21, 2025 (Hanford, felon in possession, 16 months state prison). Two occurred after he was released from custody in this case. Probation's LS/CMI risk assessment placed him in the high-risk range to reoffend.",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Dec. 21, 2026 sentencing vs. DA & Probation recommendations (SLO County DA & KMPH): Assault with a semiautomatic firearm carries a 3-, 6-, or 9-year state prison range. Deputy DA Cameron M. Simoes and the Probation Department independently recommended 8 years (3-year low term plus the 5-year gang enhancement). Under Cal. Penal Code § 186.22(h), a court may withhold a gang enhancement only in 'an unusual case where the interests of justice would be served.' Judge Rita C. Federman relied on Santillana's youth (18 at the time) and defense-provided statements regarding childhood trauma to impose the 3-year low term and relied on those same factors again to stay the 5-year enhancement. Credit: 312 days served; remanded to CDCR. Defense counsel: court-appointed attorney Scott Taylor. Restitution hearing set for Feb. 23, 2027. DA Dan Dow said he was 'deeply disappointed and respectfully but firmly disagree[s].'",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 26, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published coverage. Coverage appeared from the SLO County DA (.gov), KMPH Fox 26 (Fresno), KSBY News, YourCentralValley.com, San Luis Obispo Tribune, News Channel 3-12, edhat, and regional California daily The Sacramento Bee (none in the 32 tracked national outlets). Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No race, ethnicity, or nationality is stated in the cited official releases or local reports. No Targets. Just Truth.",
+     "url": "https://kmph.com/news/local/hanford-man-gets-3-years-for-aiding-pismo-pier-fatal-shooting-gang-enhancements-denied"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2022-08-08",
+     "text": "DOCUMENTED: Daniel Jacob Santillana convicted in Hanford of felony carrying a concealed firearm (Cal. Penal Code § 25400); placed on 2 years of probation. (SLO County DA)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "date": "2023-02-18",
+     "text": "DOCUMENTED: While on probation, Santillana (then 18) confronts Gustavo Aquino on the Pismo Beach Pier promenade; juvenile companion (unnamed) fires a semiautomatic handgun. Aquino dies early Feb. 19, 2023. (SLO County DA)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "date": "2025-06-09",
+     "text": "DOCUMENTED: Santillana convicted in Hanford of felony possession of a firearm by a convicted felon; granted probation. (SLO County DA)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "date": "2025-08-21",
+     "text": "DOCUMENTED: Santillana convicted a third time (Hanford) of felony possession of a firearm by a convicted felon; sentenced to 16 months in state prison. (SLO County DA)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "date": "2026-11-19",
+     "text": "DOCUMENTED: SLO County jury convicts Santillana of assault with a semiautomatic firearm (verdict date Nov. 16 per Dec. 21 DA release) and unanimously finds Norteño gang enhancement true (Nov. 19). (SLO County DA; KSBY)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/november/jury-convicts-hanford-gang-member-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "DOCUMENTED: Judge Rita C. Federman imposes 3-year low term and stays the 5-year gang enhancement despite DA and Probation both recommending 8 years; 312 days credited; remanded to CDCR. (SLO County DA; KMPH; Sacramento Bee)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "date": "2027-02-23",
+     "text": "DOCUMENTED: Scheduled restitution hearing in San Luis Obispo County Superior Court. (SLO County DA Dec. 21 release)",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "SLO County DA (.gov, Dec. 21, 2026): Hanford gang member sentenced to 3 years after judge stays gang enhancement",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af"
+    },
+    {
+     "label": "KMPH Fox 26 (Dec. 21, 2026): Hanford man gets 3 years for aiding Pismo Pier fatal shooting; gang enhancements denied",
+     "url": "https://kmph.com/news/local/hanford-man-gets-3-years-for-aiding-pismo-pier-fatal-shooting-gang-enhancements-denied"
+    },
+    {
+     "label": "The Sacramento Bee (Dec. 21, 2026): SLO County DA criticizes lenient sentence in gang shooting",
+     "url": "https://www.sacbee.com/news/california/article318666291.html"
+    },
+    {
+     "label": "edhat (Dec. 25, 2026): Republished SLO County DA sentencing release",
+     "url": "https://www.edhat.com/slo/news/daniel-jacob-santillana-pismo-beach-shooting-sentenced/"
+    },
+    {
+     "label": "SLO County DA (.gov, Nov. 19, 2026): Jury convicts Hanford gang member in fatal Pismo Beach Pier shooting",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/november/jury-convicts-hanford-gang-member-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino"
+    },
+    {
+     "label": "KSBY News (Nov. 2026): Jury convicts Hanford gang member in Pismo Beach pier shooting case",
+     "url": "https://www.ksby.com/pismo-beach/jury-convicts-hanford-gang-member-in-pismo-beach-pier-shooting-case"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "San Luis Obispo County DA (official .gov)",
+     "scope": "local",
+     "first": "2026-11-19T16:26:00-08:00",
+     "title": "Jury Convicts Hanford Gang Member in Fatal Pismo Beach Pier Shooting of Gustavo Aquino",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/november/jury-convicts-hanford-gang-member-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino",
+     "days_after": -32,
+     "how": "official press release timestamp (Nov. 19, 2026, 4:26 p.m. PST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "San Luis Obispo County DA (official .gov)",
+     "scope": "local",
+     "first": "2026-12-21T12:37:00-08:00",
+     "title": "Hanford Gang Member Sentenced to Three Years in Fatal Pismo Beach Pier Shooting of Gustavo Aquino After Judge Stays Gang Enhancement Punishment",
+     "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af",
+     "days_after": 0,
+     "how": "official press release timestamp (Dec. 21, 2026, 12:37 p.m. PST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "KMPH Fox 26 (Fresno, CA)",
+     "scope": "local",
+     "first": "2026-12-21T16:11:00-08:00",
+     "title": "Hanford man gets 3 years for aiding Pismo Pier fatal shooting; gang enhancements denied",
+     "url": "https://kmph.com/news/local/hanford-man-gets-3-years-for-aiding-pismo-pier-fatal-shooting-gang-enhancements-denied",
+     "days_after": 0,
+     "how": "article publish timestamp (Dec. 21, 2026, 4:11 p.m. PST)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "The Sacramento Bee (regional CA daily)",
+     "scope": "local",
+     "first": "2026-12-21",
+     "title": "SLO County DA criticizes lenient sentence in gang shooting",
+     "url": "https://www.sacbee.com/news/california/article318666291.html",
+     "days_after": 0,
+     "how": "search index publish date (Dec. 21, 2026)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "edhat (Santa Barbara / SLO, CA)",
+     "scope": "local",
+     "first": "2026-12-25",
+     "title": "Hanford Man Gets 3 Years in Pismo Beach Pier Shooting as Judge Stays Gang Term",
+     "url": "https://www.edhat.com/slo/news/daniel-jacob-santillana-pismo-beach-shooting-sentenced/",
+     "days_after": 4,
+     "how": "republished official SLO DA press release (Dec. 25, 2026)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 26, 2026 Google News site: searches (\"Daniel Jacob Santillana\" OR \"Daniel Santillana\" OR (\"Gustavo Aquino\" \"Pismo\")). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "slo-county-da",
+     "org": "San Luis Obispo County District Attorney's Office (DA Dan Dow; ADA Eric J. Dobroth)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "805-781-5819",
+       "role": "Assistant District Attorney Eric J. Dobroth (listed media/case contact in Dec. 21 release)",
+       "source_url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af",
+       "checked": "2026-12-26"
+      },
+      {
+       "value": "805-781-5821",
+       "role": "Victim Witness Assistance Center (toll-free 866-781-5821)",
+       "source_url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/december-2026/hanford-gang-member-sentenced-to-three-years-in-fatal-pismo-beach-pier-shooting-of-gustavo-aquino-af",
+       "checked": "2026-12-26"
+      },
+      {
+       "value": "805-781-5000",
+       "role": "County Phone Directory (1055 Monterey Street, San Luis Obispo, CA 93408)",
+       "source_url": "https://www.slocounty.ca.gov/departments/district-attorney",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official SLO County DA Page",
+       "url": "https://www.slocounty.ca.gov/departments/district-attorney"
+      }
+     ]
+    },
+    {
+     "id": "slo-superior-court",
+     "org": "San Luis Obispo County Superior Court (Criminal Branch)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "805-706-3600",
+       "role": "Criminal Branch (1050 Monterey Street, Rm 220, San Luis Obispo, CA 93408; phones Mon–Fri 8:30 a.m.–12 p.m.)",
+       "source_url": "https://www.slo.courts.ca.gov/general-information/location-contact-info",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "SLO Superior Court Locations & Contact",
+       "url": "https://www.slo.courts.ca.gov/general-information/location-contact-info"
+      }
+     ]
+    },
+    {
+     "id": "pismo-beach-pd",
+     "org": "Pismo Beach Police Department",
+     "emails": [
+      {
+       "value": "pbpdadmin@pismobeach.org",
+       "role": "Police Administration",
+       "source_url": "https://pismobeach.org/Directory.aspx?did=7",
+       "checked": "2026-12-26"
+      }
+     ],
+     "phones": [
+      {
+       "value": "805-773-2208",
+       "role": "Main / Non-Emergency Dispatch (1000 Bello Street, Pismo Beach, CA 93449)",
+       "source_url": "https://pismobeach.org/Directory.aspx?did=7",
+       "checked": "2026-12-26"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Pismo Beach PD Directory",
+       "url": "https://pismobeach.org/Directory.aspx?did=7"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "California citizens may submit courteous public-records requests regarding the sentencing minute order, court-approved gang-enhancement stay findings under Cal. Penal Code § 186.22(h), and the Feb. 23, 2027 restitution hearing schedule through the SLO County Superior Court Clerk, or contact their state legislators regarding California's sentencing and gang-enhancement statutes. Never harass or threaten any judge, attorney, or individual. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "SLO County DA (.gov)",
+      "url": "https://www.slocounty.ca.gov/departments/district-attorney"
+     },
+     {
+      "label": "SLO Superior Court (.gov)",
+      "url": "https://www.slo.courts.ca.gov/general-information/location-contact-info"
+     },
+     {
+      "label": "Pismo Beach PD (.gov)",
+      "url": "https://pismobeach.org/Directory.aspx?did=7"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 21, 2026 (sentencing date). All 32 tracked national outlets (34 domains) were checked Dec. 26, 2026 via Google News RSS (0 errors, 0 national hits). Not found is a data point, not proof, and says nothing about why. Juvenile shooter strictly unnamed. No race/ethnicity/nationality stated in cited official sources. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
