@@ -10820,14 +10820,14 @@
   {
    "id": "jacqueline-inda-karlsen",
    "times": true,
-   "share": "Newly sworn-in Santa Barbara Unified school board member Jacqueline Inda Karlsen was arrested Dec. 17, 2026 — two days after taking office — on 32 felony counts alleging fraudulent invoices to county behavioral health programs. She pleaded not guilty Dec. 21 and was released with a fiduciary restriction; the county Democratic Party called for her resignation Dec. 22, and she resigned Dec. 23. 2 of 32 tracked national outlets covered it (New York Post, Dec. 21; Fox News, Dec. 28); 0 of 22 legacy national outlets found.",
+   "share": "Newly sworn-in Santa Barbara Unified school board member Jacqueline Inda Karlsen was arrested Dec. 17, 2026 — two days after taking office — on 32 felony counts alleging fraudulent invoices to county behavioral health programs. She pleaded not guilty Dec. 21 and was released with a fiduciary restriction; the county Democratic Party called for her resignation Dec. 22, and she resigned Dec. 23. 3 of 32 tracked national outlets covered it (New York Post, Dec. 21; Fox News, Dec. 28; The Washington Times, Dec. 29); 0 of 22 legacy national outlets found.",
    "person": "Jacqueline Inda Karlsen (public official charged)",
    "late_after": 3,
    "score": false,
    "date": "2026-12-17",
    "title": "32 Felony Charges Two Days After Taking Office: Santa Barbara School Board",
-   "hero": "On Dec. 15, 2026, Jacqueline Inda Karlsen (reported as 47 by Noozhawk and 46 by the New York Post) was sworn in to the Santa Barbara Unified School District Board of Trustees. Two days later, on Dec. 17, she was arrested on 32 felony counts — including forgery, grand theft, identity theft, failure to file an income tax return, and misappropriation of public funds — alongside two adult co-defendants. Prosecutors allege nearly $65,000 in fraudulent invoices were submitted to the Santa Barbara County Behavioral Wellness Department, with more than $40,000 paid out. She pleaded not guilty Dec. 21 and was released under a court order barring her from acting in a fiduciary capacity. On Dec. 22, the local Democratic Party asked her to resign weeks after endorsing her. Charged, not convicted. Rechecked Dec. 29, 2026: 2 of 32 tracked national outlets (New York Post, Dec. 21; Fox News, Dec. 28) and 0 of 22 legacy national outlets found.",
-   "summary": "Newly elected Santa Barbara Unified school board member Jacqueline Inda Karlsen was arrested Dec. 17, 2026, on 32 felony counts involving alleged fraudulent county invoices (~$65,000 billed, >$40,000 paid out). She pleaded not guilty Dec. 21 and was released pending trial; the county Democratic Party called for her resignation Dec. 22, and she resigned Dec. 23 — eight days after taking office. 2 of 32 tracked national outlets found (New York Post, Dec. 21; Fox News, Dec. 28); 0 of 22 legacy national outlets found.",
+   "hero": "On Dec. 15, 2026, Jacqueline Inda Karlsen (reported as 47 by Noozhawk and 46 by the New York Post) was sworn in to the Santa Barbara Unified School District Board of Trustees. Two days later, on Dec. 17, she was arrested on 32 felony counts — including forgery, grand theft, identity theft, failure to file an income tax return, and misappropriation of public funds — alongside two adult co-defendants. Prosecutors allege nearly $65,000 in fraudulent invoices were submitted to the Santa Barbara County Behavioral Wellness Department, with more than $40,000 paid out. She pleaded not guilty Dec. 21 and was released under a court order barring her from acting in a fiduciary capacity. On Dec. 22, the local Democratic Party asked her to resign weeks after endorsing her. Charged, not convicted. Rechecked Dec. 29, 2026: 3 of 32 tracked national outlets (New York Post, Dec. 21; Fox News, Dec. 28; The Washington Times, Dec. 29) and 0 of 22 legacy national outlets found.",
+   "summary": "Newly elected Santa Barbara Unified school board member Jacqueline Inda Karlsen was arrested Dec. 17, 2026, on 32 felony counts involving alleged fraudulent county invoices (~$65,000 billed, >$40,000 paid out). She pleaded not guilty Dec. 21 and was released pending trial; the county Democratic Party called for her resignation Dec. 22, and she resigned Dec. 23 — eight days after taking office. 3 of 32 tracked national outlets found (New York Post, Dec. 21; Fox News, Dec. 28; The Washington Times, Dec. 29); 0 of 22 legacy national outlets found.",
    "facts": [
     {
      "label": "DOCUMENTED",
@@ -10851,7 +10851,7 @@
     },
     {
      "label": "DOCUMENTED",
-     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 1 outlet covering the case: New York Post (Dec. 21, 2026, 6:08 p.m. ET; follow-up Dec. 22, 3:14 p.m. ET). Zero of 22 legacy national outlets — including the Los Angeles Times — were found. Not found is a data point, not proof, and says nothing about why. Morning recheck Dec. 29, 2026: Fox News published a report on Dec. 28, 2026 at 9:19 p.m. ET, 11 days after the arrest. 2 of 32 tracked national outlets now found (New York Post and Fox News).",
+     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 1 outlet covering the case: New York Post (Dec. 21, 2026, 6:08 p.m. ET; follow-up Dec. 22, 3:14 p.m. ET). Zero of 22 legacy national outlets — including the Los Angeles Times — were found. Evening recheck Dec. 29, 2026: The Washington Times published a report on Dec. 29, 2026 (Google News timestamp 9:53 a.m. ET). 3 of 32 tracked national outlets now found (New York Post, Fox News and The Washington Times). Not found is a data point, not proof, and says nothing about why. Morning recheck Dec. 29, 2026: Fox News published a report on Dec. 28, 2026 at 9:19 p.m. ET, 11 days after the arrest. 2 of 32 tracked national outlets now found (New York Post and Fox News).",
      "url": "https://nypost.com/2026/12/21/us-news/new-santa-barbara-trustee-arrested-on-32-felony-charges/"
     },
     {
@@ -10900,6 +10900,11 @@
      "date": "2026-12-28",
      "text": "REPORTED: Fox News (9:19 p.m. ET) reports on Inda Karlsen's resignation and the 32 felony charges, 11 days after her arrest. National count moves from 1/32 to 2/32. (Fox News)",
      "url": "https://www.foxnews.com/media/california-school-board-member-who-campaigned-protecting-students-from-ice-resigns-amid-32-felony-charges"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: The Washington Times publishes a report on Inda Karlsen's resignation amid 32 felony charges, 12 days after her arrest. National count moves from 2/32 to 3/32. (The Washington Times)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/anti-ice-california-school-board-member-resigns-32-felony-charges/"
     },
     {
      "date": "2027-01-12",
@@ -10952,6 +10957,10 @@
     {
      "label": "Santa Barbara News-Press (Dec. 23, 2026): Who will replace Jacqueline Inda Karlsen on the Santa Barbara Unified School Board",
      "url": "https://www.newspress.com/2026/12/23/who-will-replace-jacqueline-inda-karlsen-on-the-santa-barbara-unifed-school-board/"
+    },
+    {
+     "label": "The Washington Times (Dec. 29, 2026): Anti-ICE California school board member resigns after 32 felony charges",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/anti-ice-california-school-board-member-resigns-32-felony-charges/"
     }
    ],
    "timeline": [
@@ -11089,11 +11098,11 @@
      "outlet_id": "washtimes",
      "outlet": "The Washington Times",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Jacqueline Inda\" OR \"Jaqueline Inda\" OR \"Inda Karlsen\") and web search cross-checks. Not found is a data point, not proof, and says nothing about why."
+     "first": "2026-12-29T09:53:00-05:00",
+     "title": "Anti-ICE California school board member resigns after 32 felony charges",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/anti-ice-california-school-board-member-resigns-32-felony-charges/",
+     "days_after": 12,
+     "how": "Google News RSS timestamp (Dec. 29, 2026, 14:53 GMT / 9:53 a.m. ET); the article page could not be opened directly, and a search excerpt confirmed the story concerns Inda Karlsen's resignation. Found on Dec. 29, 2026 evening recheck."
     },
     {
      "outlet_id": "guardian",
@@ -11346,7 +11355,7 @@
      }
     ]
    },
-   "method": "Day 0 = Dec. 17, 2026 (arrest). Local first-found times come from article publish timestamps. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus web search cross-checks. Morning recheck Dec. 29, 2026 found Fox News coverage from Dec. 28, 2026 -> 2/32 found (New York Post; Fox News). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "method": "Day 0 = Dec. 17, 2026 (arrest). Local first-found times come from article publish timestamps. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus web search cross-checks. Morning recheck Dec. 29, 2026 found Fox News coverage from Dec. 28, 2026 -> 2/32 found (New York Post; Fox News). Evening recheck Dec. 29, 2026 found The Washington Times coverage from Dec. 29, 2026 -> 3/32 found (New York Post; Fox News; The Washington Times). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
@@ -11894,14 +11903,14 @@
   {
    "id": "corletra-mance",
    "times": true,
-   "share": "Davidson County, TN Third Circuit Court Judge Corletra Mance — who presides over divorces and orders of protection after taking office Sept. 1, 2026 — was arrested Dec. 20 on a misdemeanor domestic assault charge. Per an MNPD affidavit, living-room video captured her striking her boyfriend multiple times after an argument; she maintains her innocence through counsel and is free on $1,000 bond pending a Dec. 29 court date. 1 of 32 tracked national outlets covered it (USA Today, Dec. 21, via its Tennessean sister paper).",
+   "share": "Davidson County, TN Third Circuit Court Judge Corletra Mance — who presides over divorces and orders of protection after taking office Sept. 1, 2026 — was arrested Dec. 20 on a misdemeanor domestic assault charge. Per an MNPD affidavit, living-room video captured her striking her boyfriend multiple times after an argument; she maintains her innocence through counsel and is free on $1,000 bond pending a Dec. 29 court date. 2 of 32 tracked national outlets covered it (USA Today, Dec. 21, via its Tennessean sister paper; New York Post, Dec. 29).",
    "person": "Judge Corletra Mance (public official charged)",
    "late_after": 3,
    "score": false,
    "date": "2026-12-20",
    "title": "Domestic Relations Judge Arrested on Domestic Assault Charge: Nashville, TN",
-   "hero": "On Dec. 20, 2026, Davidson County Third Circuit Court Judge Corletra Mance — who presides over divorces, civil domestic violence matters, and orders of protection in Nashville — was arrested and charged with misdemeanor domestic assault causing bodily injury. Mance won her May primary and ran unopposed in August, taking the bench Sept. 1, 2026. According to a Metro Nashville Police Department arrest affidavit cited by The Tennessean, WKRN, and USA Today, living-room camera footage captured Mance striking her boyfriend multiple times after an album release party; the boyfriend suffered scratches on his arm and cheek and was treated at a hospital. Mance told police she threw water (the affidavit alleges liquor) and injured her shoulder when he pinned her against a couch. Her attorney, David King, stated she is maintaining her innocence. Released on $1,000 bond; court date Dec. 29, 2026. Charged, not convicted. Checked Dec. 23, 2026: 1 of 32 tracked national outlets (USA Today, Dec. 21 — part of the same Gannett/USA TODAY Network as The Tennessean).",
-   "summary": "Nashville domestic relations judge Corletra Mance (took office Sept. 1, 2026) was arrested Dec. 20 on misdemeanor domestic assault causing bodily injury. Court filings cite living-room video; her attorney says she maintains her innocence. Free on $1,000 bond, due in court Dec. 29. 1 of 32 tracked national outlets found (USA Today, Dec. 21, via USA TODAY Network).",
+   "hero": "On Dec. 20, 2026, Davidson County Third Circuit Court Judge Corletra Mance — who presides over divorces, civil domestic violence matters, and orders of protection in Nashville — was arrested and charged with misdemeanor domestic assault causing bodily injury. Mance won her May primary and ran unopposed in August, taking the bench Sept. 1, 2026. According to a Metro Nashville Police Department arrest affidavit cited by The Tennessean, WKRN, and USA Today, living-room camera footage captured Mance striking her boyfriend multiple times after an album release party; the boyfriend suffered scratches on his arm and cheek and was treated at a hospital. Mance told police she threw water (the affidavit alleges liquor) and injured her shoulder when he pinned her against a couch. Her attorney, David King, stated she is maintaining her innocence. Released on $1,000 bond; court date Dec. 29, 2026. Charged, not convicted. Rechecked Dec. 29, 2026: 2 of 32 tracked national outlets (USA Today, Dec. 21 — part of the same Gannett/USA TODAY Network as The Tennessean; New York Post, Dec. 29).",
+   "summary": "Nashville domestic relations judge Corletra Mance (took office Sept. 1, 2026) was arrested Dec. 20 on misdemeanor domestic assault causing bodily injury. Court filings cite living-room video; her attorney says she maintains her innocence. Free on $1,000 bond, due in court Dec. 29. 2 of 32 tracked national outlets found (USA Today, Dec. 21, via USA TODAY Network; New York Post, Dec. 29).",
    "facts": [
     {
      "label": "DOCUMENTED",
@@ -11925,8 +11934,13 @@
     },
     {
      "label": "DOCUMENTED",
-     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 1 outlet covering the arrest: USA Today (Dec. 21, 2026, 3:32 p.m. ET, shared byline with sister paper The Tennessean). An Axios hit dated May 5, 2026 covered an earlier primary race, not the Dec. 20 arrest. Not found is a data point, not proof, and says nothing about why.",
+     "text": "National coverage check (Dec. 23, 2026): Google News RSS site: checks across 34 national domains covering all 32 tracked national outlets returned 0 errors and found 1 outlet covering the arrest: USA Today (Dec. 21, 2026, 3:32 p.m. ET, shared byline with sister paper The Tennessean). An Axios hit dated May 5, 2026 covered an earlier primary race, not the Dec. 20 arrest. Evening recheck Dec. 29, 2026: New York Post published a report on Dec. 29, 2026 at 5:50 p.m. ET, 9 days after the arrest. 2 of 32 tracked national outlets now found (USA Today and New York Post). Not found is a data point, not proof, and says nothing about why.",
      "url": "https://www.usatoday.com/story/news/crime/2026/12/21/domestic-relations-judge-charged-domestic-assault-nashville/93335251007/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Next court date: The New York Post reported Dec. 29, 2026 that Mance's next court appearance is scheduled for Jan. 25, 2027. The Post said details from a Tuesday court hearing and Mance's employment status were not immediately clear. The article first referred to her as 'Judge Coletra Mance'; other cited sources spell her first name Corletra. (New York Post)",
+     "url": "https://nypost.com/2026/12/29/us-news/nashville-family-court-judge-charged-with-domestic-assault-for-allegedly-attacking-boyfriend/"
     }
    ],
    "developments": [
@@ -11949,6 +11963,16 @@
      "date": "2026-12-29",
      "text": "Scheduled: court appearance for Judge Corletra Mance in Davidson County Criminal Court. (USA Today)",
      "url": "https://www.usatoday.com/story/news/crime/2026/12/21/domestic-relations-judge-charged-domestic-assault-nashville/93335251007/"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: New York Post (5:50 p.m. ET) publishes a report on the domestic assault charge against Mance, citing the police affidavit. National count moves from 1/32 to 2/32. (New York Post)",
+     "url": "https://nypost.com/2026/12/29/us-news/nashville-family-court-judge-charged-with-domestic-assault-for-allegedly-attacking-boyfriend/"
+    },
+    {
+     "date": "2027-01-25",
+     "text": "Scheduled: Mance's next court appearance. (New York Post)",
+     "url": "https://nypost.com/2026/12/29/us-news/nashville-family-court-judge-charged-with-domestic-assault-for-allegedly-attacking-boyfriend/"
     }
    ],
    "commentary": [
@@ -11963,6 +11987,10 @@
     {
      "label": "USA Today (Dec. 21, 2026): Domestic relations judge arrested on domestic assault charge",
      "url": "https://www.usatoday.com/story/news/crime/2026/12/21/domestic-relations-judge-charged-domestic-assault-nashville/93335251007/"
+    },
+    {
+     "label": "New York Post (Dec. 29, 2026): Nashville family court judge charged with domestic assault for allegedly attacking boyfriend",
+     "url": "https://nypost.com/2026/12/29/us-news/nashville-family-court-judge-charged-with-domestic-assault-for-allegedly-attacking-boyfriend/"
     }
    ],
    "timeline": [
@@ -12000,11 +12028,11 @@
      "outlet_id": "nypost",
      "outlet": "New York Post",
      "scope": "national",
-     "first": null,
-     "title": "",
-     "url": "",
-     "days_after": null,
-     "note": "Not found in Dec. 23, 2026 Google News site: searches (\"Corletra Mance\") and extra domain cross-checks (note: May 5, 2026 Axios hit covered an earlier primary race, not the Dec. 20 arrest). Not found is a data point, not proof, and says nothing about why."
+     "first": "2026-12-29T17:50:06-05:00",
+     "title": "Nashville family court judge charged with domestic assault for allegedly attacking boyfriend",
+     "url": "https://nypost.com/2026/12/29/us-news/nashville-family-court-judge-charged-with-domestic-assault-for-allegedly-attacking-boyfriend/",
+     "days_after": 9,
+     "how": "article page publish timestamp (datePublished 2026-12-29T22:50:06Z / 5:50 p.m. ET). Found on Dec. 29, 2026 evening recheck."
     },
     {
      "outlet_id": "fox",
@@ -12382,7 +12410,7 @@
      }
     ]
    },
-   "method": "Day 0 = Dec. 20, 2026 (arrest). Local and national first-found times come from article publish timestamps. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus extra domain cross-checks. Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
+   "method": "Day 0 = Dec. 20, 2026 (arrest). Local and national first-found times come from article publish timestamps. All 32 tracked national outlets (34 domains) were checked Dec. 23, 2026 via Google News RSS (0 errors) plus extra domain cross-checks. Evening recheck Dec. 29, 2026 found New York Post coverage from Dec. 29, 2026 -> 2/32 found (USA Today; New York Post). Not found is a data point, not proof, and says nothing about why. No race/ethnicity/nationality stated. No Targets. Just Truth.",
    "related": [
     "dm-law"
    ],
@@ -18341,14 +18369,14 @@
   {
    "id": "yeiber-lavana-sanz-chicago",
    "times": true,
-   "share": "Prosecutors say a Texas man who flew to Chicago to buy a Lamborghini Urus was kidnapped at gunpoint on Nov. 14, 2026, pistol-whipped with a companion, and held in a basement while his wife handed over about $48,000-$50,000. Yeiber Lavana Sanz, 25, is charged with armed kidnapping, armed robbery and unlawful restraint and was ordered detained. Local outlets CWB Chicago and Univision Chicago reported it Dec. 27, 2026. 0 of 32 tracked national outlets found.",
+   "share": "Prosecutors say a Texas man who flew to Chicago to buy a Lamborghini Urus was kidnapped at gunpoint on Nov. 14, 2026, pistol-whipped with a companion, and held in a basement while his wife handed over about $48,000-$50,000. Yeiber Lavana Sanz, 25, is charged with armed kidnapping, armed robbery and unlawful restraint and was ordered detained. Local outlets CWB Chicago and Univision Chicago reported it Dec. 27, 2026. 1 of 32 tracked national outlets found (Breitbart News).",
    "person": "Unnamed 25-year-old Texas buyer and unnamed 20-year-old companion (victims); Yeiber Lavana Sanz, 25 (charged, not convicted)",
    "late_after": 3,
    "score": false,
    "date": "2026-12-27",
    "title": "Flew In to Buy a Lamborghini, Kidnapped at Gunpoint: Chicago, IL",
-   "hero": "On Nov. 14, 2026, a 25-year-old man flew from Dallas to Chicago to buy a Lamborghini Urus through a car broker he had been in contact with since July. According to a Cook County detention filing cited by CWB Chicago and court documents cited by Univision Chicago, he and a 20-year-old friend were picked up, threatened with guns, pistol-whipped and taken to a basement, where armed men demanded money; the buyer's wife handed over between $48,000 and $50,000 to accomplices in Texas. Yeiber Lavana Sanz, 25, is charged with multiple counts of armed kidnapping, armed robbery and unlawful restraint. Judge Susan Ortiz ordered him detained. CWB Chicago describes him as a Venezuelan man who entered the United States illegally in 2023. Checked Dec. 27, 2026: 0 of 32 tracked national outlets found.",
-   "summary": "Cook County prosecutors allege that on Nov. 14, 2026, a Texas man who came to Chicago to buy a Lamborghini Urus and his companion were kidnapped at gunpoint, pistol-whipped and held in a basement while about $48,000-$50,000 was extorted from the buyer's wife. Yeiber Lavana Sanz, 25, faces armed kidnapping, armed robbery and unlawful restraint charges and was ordered detained. Reported locally by CWB Chicago and Univision Chicago on Dec. 27, 2026. 0 of 32 tracked national outlets found.",
+   "hero": "On Nov. 14, 2026, a 25-year-old man flew from Dallas to Chicago to buy a Lamborghini Urus through a car broker he had been in contact with since July. According to a Cook County detention filing cited by CWB Chicago and court documents cited by Univision Chicago, he and a 20-year-old friend were picked up, threatened with guns, pistol-whipped and taken to a basement, where armed men demanded money; the buyer's wife handed over between $48,000 and $50,000 to accomplices in Texas. Yeiber Lavana Sanz, 25, is charged with multiple counts of armed kidnapping, armed robbery and unlawful restraint. Judge Susan Ortiz ordered him detained. CWB Chicago describes him as a Venezuelan man who entered the United States illegally in 2023. Rechecked Dec. 29, 2026: 1 of 32 tracked national outlets found (Breitbart News, Dec. 29).",
+   "summary": "Cook County prosecutors allege that on Nov. 14, 2026, a Texas man who came to Chicago to buy a Lamborghini Urus and his companion were kidnapped at gunpoint, pistol-whipped and held in a basement while about $48,000-$50,000 was extorted from the buyer's wife. Yeiber Lavana Sanz, 25, faces armed kidnapping, armed robbery and unlawful restraint charges and was ordered detained. Reported locally by CWB Chicago and Univision Chicago on Dec. 27, 2026. 1 of 32 tracked national outlets found (Breitbart News).",
    "facts": [
     {
      "label": "REPORTED",
@@ -18372,7 +18400,7 @@
     },
     {
      "label": "DOCUMENTED",
-     "text": "Media malfeasance: what the record shows (Dec. 27, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published coverage. Coverage appeared from CWB Chicago (Dec. 27, 3:48 a.m. ET) and Univision Chicago (Dec. 27, 2:40 p.m. ET). The Daily Mail also listed a story on Dec. 27 (outside the 32 tracked national outlets). Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No Targets. Just Truth.",
+     "text": "Media malfeasance: what the record shows (Dec. 27, 2026 Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published coverage. Coverage appeared from CWB Chicago (Dec. 27, 3:48 a.m. ET) and Univision Chicago (Dec. 27, 2:40 p.m. ET). The Daily Mail also listed a story on Dec. 27 (outside the 32 tracked national outlets). Evening recheck Dec. 29, 2026: Breitbart News published a report on Dec. 29, 2026 at 2:07 p.m. ET, citing CWB Chicago. 1 of 32 tracked national outlets now found. Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No Targets. Just Truth.",
      "url": "https://www.univision.com/local/chicago-wgbo/chicago-texas-lamborghini-secuestro-chicago-lamborghini-urus-yeiber-lavana-sanz"
     }
    ],
@@ -18391,6 +18419,11 @@
      "date": "2026-12-27",
      "text": "REPORTED: Univision Chicago (2:40 p.m. ET) reports the same allegations from Cook County court documents, including that a judge ordered Lavana Sanz held while the case continues. (Univision Chicago)",
      "url": "https://www.univision.com/local/chicago-wgbo/chicago-texas-lamborghini-secuestro-chicago-lamborghini-urus-yeiber-lavana-sanz"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: Breitbart News (2:07 p.m. ET) publishes a report on the kidnapping charges against Lavana Sanz, citing CWB Chicago. National count moves from 0/32 to 1/32. (Breitbart News)",
+     "url": "https://www.breitbart.com/pre-viral/2026/12/29/illegal-alien-accused-of-kidnapping-texas-man-and-demanding-ransom-from-victims-wife/"
     }
    ],
    "commentary": [
@@ -18401,6 +18434,10 @@
     {
      "label": "Univision Chicago (Dec. 27, 2026): Hombre de Texas viaja a Chicago para comprar un Lamborghini y termina secuestrado",
      "url": "https://www.univision.com/local/chicago-wgbo/chicago-texas-lamborghini-secuestro-chicago-lamborghini-urus-yeiber-lavana-sanz"
+    },
+    {
+     "label": "Breitbart News (Dec. 29, 2026): Illegal Alien Accused of Kidnapping Texas Man and Demanding Ransom from Victim's Wife",
+     "url": "https://www.breitbart.com/pre-viral/2026/12/29/illegal-alien-accused-of-kidnapping-texas-man-and-demanding-ransom-from-victims-wife/"
     }
    ],
    "timeline": [
@@ -18548,11 +18585,11 @@
      "outlet_id": "breitbart",
      "outlet": "Breitbart News",
      "scope": "national",
-     "first": null,
-     "title": null,
-     "url": null,
-     "days_after": null,
-     "how": "Not found in Dec. 27, 2026 Google News site: searches (\"Lavana Sanz\" OR \"Yeiber Lavana\" OR \"Lavana\" OR (\"Lamborghini Urus\" kidnapping) OR (Lamborghini kidnapped Chicago)). Not found is a data point, not proof, and says nothing about why."
+     "first": "2026-12-29T14:07:14-05:00",
+     "title": "Illegal Alien Accused of Kidnapping Texas Man and Demanding Ransom from Victim's Wife",
+     "url": "https://www.breitbart.com/pre-viral/2026/12/29/illegal-alien-accused-of-kidnapping-texas-man-and-demanding-ransom-from-victims-wife/",
+     "days_after": 2,
+     "how": "article page publish timestamp (datePublished 2026-12-29T19:07:14Z / 2:07 p.m. ET). Cites CWB Chicago. Found on Dec. 29, 2026 evening recheck."
     },
     {
      "outlet_id": "ap",
@@ -18811,7 +18848,7 @@
      }
     ]
    },
-   "method": "Day 0 = Dec. 27, 2026 (first local report, CWB Chicago). All 32 tracked national outlets (34 domains) were checked Dec. 27, 2026 via Google News RSS site: searches (0 errors, 0 relevant national hits). Not found is a data point, not proof, and says nothing about why. Victims unnamed in sources. Nationality stated only as reported by CWB Chicago. Charged, not convicted. No Targets. Just Truth.",
+   "method": "Day 0 = Dec. 27, 2026 (first local report, CWB Chicago). All 32 tracked national outlets (34 domains) were checked Dec. 27, 2026 via Google News RSS site: searches (0 errors, 0 relevant national hits). Evening recheck Dec. 29, 2026 found Breitbart News coverage from Dec. 29, 2026 -> 1/32 found. Not found is a data point, not proof, and says nothing about why. Victims unnamed in sources. Nationality stated only as reported by CWB Chicago. Charged, not convicted. No Targets. Just Truth.",
    "related": [],
    "clauses": [
     "preamble",
@@ -18864,6 +18901,11 @@
      "label": "REPORTED",
      "text": "First court appearance: On Dec. 28, 2026, Seminole County Judge James DeKleva found probable cause and said Nisbett-Ovesen is not eligible for bond on the charges he now faces. The public defender objected, arguing the case is not capital because there was no homicide. His next court date is Feb. 2, 2027. He is charged, not convicted, and is presumed innocent. (WKMG)",
      "url": "https://www.clickorlando.com/news/local/2026/12/28/altamonte-mall-stabbing-suspect-held-without-bond-on-attempted-murder-charge/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "U.S. Army service: Fort Riley officials confirmed on Dec. 29, 2026 that Zion Malik Nisbett-Ovesen, 19, is a soldier assigned to Fort Riley, Kansas. WFTV reports officials identified him as a private. He has served as an air traffic control operator since February 2026 and arrived at Fort Riley on Dec. 4, 2026. Officials told WFTV the base is cooperating with law enforcement and referred further questions to Altamonte Springs police. (WESH; WFTV)",
+     "url": "https://www.wftv.com/news/local/army-confirms-altamonte-mall-stabbing-suspect-is-soldier-assigned-fort-riley/WHLGTEHO35GBBLY2GHWZR5BMA4/"
     }
    ],
    "developments": [
@@ -18891,6 +18933,11 @@
      "date": "2026-12-28",
      "text": "REPORTED: New York Post (6:37 p.m. ET) publishes a report naming Nisbett-Ovesen and reporting the active protection order, the charges and that he was held without bond. National count moves from 1/32 to 2/32. (New York Post)",
      "url": "https://nypost.com/2026/12/28/us-news/florida-woman-stabbed-17-times-in-busy-mall-by-teen-she-had-protection-order-against/"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: Fort Riley confirms Nisbett-Ovesen is an Army air traffic control operator assigned to the base since Dec. 4. (WESH; WFTV)",
+     "url": "https://www.wesh.com/article/altamonte-mall-stabbing-suspect-traffic-control-operator-us-army/74812441"
     },
     {
      "date": "2027-02-02",
@@ -18926,6 +18973,14 @@
     {
      "label": "New York Post (Dec. 28, 2026): Florida woman stabbed 17 times in busy mall by teen she had protection order against",
      "url": "https://nypost.com/2026/12/28/us-news/florida-woman-stabbed-17-times-in-busy-mall-by-teen-she-had-protection-order-against/"
+    },
+    {
+     "label": "WESH (Dec. 29, 2026): Altamonte Mall stabbing suspect was US Army soldier",
+     "url": "https://www.wesh.com/article/altamonte-mall-stabbing-suspect-traffic-control-operator-us-army/74812441"
+    },
+    {
+     "label": "WFTV (Dec. 29, 2026): Army soldier charged with attempted murder at Altamonte Mall",
+     "url": "https://www.wftv.com/news/local/army-confirms-altamonte-mall-stabbing-suspect-is-soldier-assigned-fort-riley/WHLGTEHO35GBBLY2GHWZR5BMA4/"
     }
    ],
    "timeline": [
@@ -19390,6 +19445,11 @@
      "label": "DOCUMENTED",
      "text": "Race or ethnicity: none of the sources cited state the race or ethnicity of the victim or the accused, so race is not stated here. The earlier offenses involved child victims; no minor is named or pictured here. No home address is published. No photos are used.",
      "url": "https://www.wilsontimes.com/news/man-faces-murder-charge-in-stabbing-death-4d0d05f2"
+    },
+    {
+     "label": "REPORTED",
+     "text": "First court appearance: At Aaron Brock Hawn's first appearance on Tuesday, Dec. 29, 2026, District Court Judge Ed Brown denied him bond on the felony murder charge. Hawn requested a court-appointed lawyer. (The Wilson Times)",
+     "url": "https://www.wilsontimes.com/news/hawn-given-no-bond-in-murder-charge-4c06ac8c"
     }
    ],
    "developments": [
@@ -19417,6 +19477,11 @@
      "date": "2026-12-29",
      "text": "Scheduled: Hawn's first appearance hearing in Wilson County Criminal District Court. (The Wilson Times)",
      "url": "https://www.wilsontimes.com/news/man-faces-murder-charge-in-stabbing-death-4d0d05f2"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: At his first appearance, Hawn is denied bond by District Court Judge Ed Brown and requests a court-appointed lawyer. (The Wilson Times)",
+     "url": "https://www.wilsontimes.com/news/hawn-given-no-bond-in-murder-charge-4c06ac8c"
     }
    ],
    "commentary": [
@@ -19431,6 +19496,10 @@
     {
      "label": "WITN (Dec. 28, 2026): Wilson stabbing suspect charged with murder",
      "url": "https://www.witn.com/2026/12/28/wilson-stabbing-suspect-charged-with-murder/"
+    },
+    {
+     "label": "The Wilson Times (Dec. 29, 2026): Hawn receives no bond in murder charge",
+     "url": "https://www.wilsontimes.com/news/hawn-given-no-bond-in-murder-charge-4c06ac8c"
     }
    ],
    "timeline": [
@@ -20443,6 +20512,21 @@
      "label": "DOCUMENTED",
      "text": "Race or ethnicity: none of the sources cited state the race or ethnicity of the victim or the accused, so race is not stated here. No minor is named or pictured. No home address is published. No photos are used.",
      "url": "https://www.lex18.com/news/covering-kentucky/georgetown-man-charged-with-murder-days-after-posting-bond-in-domestic-violence-case"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Arraignment: Thomas Williams was arraigned Tuesday, Dec. 29, 2026, in Scott County court, where a judge set his bond at $5 million. He will be appointed a public defender. His preliminary hearing in the murder case is scheduled for Jan. 5, 2027. (WKYT)",
+     "url": "https://www.wkyt.com/2026/12/29/georgetown-murder-suspect-arraigned-bond-set-5-million/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Earlier bond hearing video: WKYT Investigates obtained video of the Dec. 22 hearing, which lasted three minutes and 19 seconds. The prosecutor told the judge the Commonwealth did not agree with a $250 bond and said Williams was on felony probation out of Jessamine County. Williams denied the assault allegations. Judge Sarah Hays Spedding reduced his bond to $1,000 cash and ordered no contact with the victim. (WKYT)",
+     "url": "https://www.wkyt.com/2026/12/29/wkyt-investigatesgeorgetown-man-posted-reduced-bond-days-before-murder-charge/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Probation report: A probation violation report signed Dec. 18, four days before the bond hearing, shows a Jessamine County probation officer recommended revoking Williams's probation. The report was entered in Jessamine Circuit Court records on Dec. 29. WKYT reports that the report does not establish whether the judge at the Dec. 22 hearing had seen the recommendation. (WKYT)",
+     "url": "https://www.wkyt.com/2026/12/29/wkyt-investigatesgeorgetown-man-posted-reduced-bond-days-before-murder-charge/"
     }
    ],
    "developments": [
@@ -20465,6 +20549,16 @@
      "date": "2026-12-28",
      "text": "REPORTED: Georgetown police find Cheryl Wilson, 61, dead. Williams is arrested before 1 p.m. and charged with murder and other offenses. The Scott County coroner identifies Wilson. (Georgetown News-Graphic; LEX 18)",
      "url": "https://www.news-graphic.com/breaking_news/man-charged-with-wife-s-murder-monday/article_1ec4f2b0-64b8-4133-9eef-c8a47d8c5745.html"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: Williams is arraigned; bond is set at $5 million. WKYT publishes details from video of the Dec. 22 bond hearing and a Dec. 18 probation report recommending revocation. (WKYT)",
+     "url": "https://www.wkyt.com/2026/12/29/georgetown-murder-suspect-arraigned-bond-set-5-million/"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "Scheduled: Williams's preliminary hearing in the murder case. (WKYT)",
+     "url": "https://www.wkyt.com/2026/12/29/georgetown-murder-suspect-arraigned-bond-set-5-million/"
     }
    ],
    "commentary": [
@@ -20475,6 +20569,14 @@
     {
      "label": "LEX 18 (Dec. 28, 2026): Georgetown man charged with murder 5 days after posting bond in assault case",
      "url": "https://www.lex18.com/news/covering-kentucky/georgetown-man-charged-with-murder-days-after-posting-bond-in-domestic-violence-case"
+    },
+    {
+     "label": "WKYT (Dec. 29, 2026): Georgetown murder suspect arraigned, bond set at $5 million",
+     "url": "https://www.wkyt.com/2026/12/29/georgetown-murder-suspect-arraigned-bond-set-5-million/"
+    },
+    {
+     "label": "WKYT (Dec. 29, 2026): WKYT Investigates | Georgetown man posted reduced bond days before murder charge",
+     "url": "https://www.wkyt.com/2026/12/29/wkyt-investigatesgeorgetown-man-posted-reduced-bond-days-before-murder-charge/"
     }
    ],
    "timeline": [
@@ -21377,6 +21479,1526 @@
     ]
    },
    "method": "Day 0 = Dec. 28, 2026 (police announcement of the arrest and first local reports). All 32 tracked national outlets (34 domains) were checked Dec. 29, 2026 morning via Google News RSS site: searches (0 errors); 0/32 found. Not found is a data point, not proof, and says nothing about why. Charged, not convicted. No photos used. No Targets. Just Truth.",
+   "related": [],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "james-godfrey-charlotte-bus",
+   "times": true,
+   "share": "Moses Luther Early II, 31, was charged Dec. 28, 2026 with second-degree murder after James Godfrey, a 64-year-old veteran paralyzed in a March 2025 attack on a Charlotte CATS bus, died from his injuries. Early had been released on bond in June 2025. 0 of 32 tracked national outlets found.",
+   "person": "James Markham Godfrey, 64 at the time of the attack (victim); Moses Luther Early II, 31 (charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-28",
+   "title": "Murder Charge After Veteran Paralyzed in 2025 Bus Attack Dies: Charlotte, NC",
+   "hero": "On March 6, 2025, James Markham Godfrey, then 64, a veteran, was attacked on a Charlotte Area Transit System (CATS) bus and left paralyzed. Moses Luther Early II was initially charged with attempted first-degree murder and other offenses and was released in June 2025 after posting a $200,000 bond. After Godfrey died, Early, 31, was charged on Dec. 28, 2026 with second-degree murder. Checked Dec. 29, 2026: 0 of 32 tracked national outlets found.",
+   "summary": "Charlotte authorities charged Moses Luther Early II with second-degree murder after veteran James Godfrey died from injuries suffered in a March 2025 CATS bus attack. Early had been released on bond in June 2025 and was arrested again in March 2026 in an unrelated incident. Reported by WBTV and WSOC. 0 of 32 tracked national outlets found.",
+   "facts": [
+    {
+     "label": "REPORTED",
+     "text": "New charge: Moses Luther Early II, 31, was charged on Dec. 28, 2026 with second-degree murder without regard in the death of James Markham Godfrey and is being held in the Mecklenburg County jail. He was initially denied bond and was scheduled to appear in court Dec. 29. (WBTV; WSOC) He is charged, not convicted, and is presumed innocent.",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "The attack: The attack happened March 6, 2025, on a CATS bus in north Charlotte, near Statesville Road. An affidavit cited by WBTV said bus video showed Godfrey and Early arguing before Godfrey reached for Early's bookbag; it said Early struck Godfrey in the head with his knee, knocking him to the floor, and then allegedly kicked and stomped him. WSOC reports that detectives said video showed Godfrey lunging for a bag before he was punched and attacked. (WBTV; WSOC)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Injuries and death: According to the affidavit, doctors told detectives Godfrey had a broken neck and a severe spinal cord injury. His family told WBTV he was paralyzed. Police said his death was caused by the injuries he suffered on the bus. (WBTV; WSOC)",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Earlier charges and release: Early was initially charged with attempted first-degree murder, assault with a deadly weapon with intent to kill inflicting serious injury, and assault inflicting serious bodily injury. Court records showed he was released from the Mecklenburg County jail in June 2025 after posting a $200,000 bond. (WBTV)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Later arrest: Early was arrested again in March 2026 following an unrelated incident and charged with resisting a public officer and second-degree trespassing. (WBTV)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Response on the bus: WSOC reports that, in the video, the driver waited at least 10 minutes before calling for help, until she arrived at the transit center in Uptown. CATS officials told WSOC that when an incident occurs, drivers should pull over, open the doors, call the Bus Operations Control Center and wait for assistance. (WSOC)",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Family statement: A month after the attack, Godfrey's sister, Angelia Adams, told WSOC that he had suffered severe injuries, was paralyzed and was confined to a hospital bed. (WSOC)",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Earlier charge status: WSOC reports that the previous attempted murder charge could be dropped following the new murder charge. (WSOC)",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/"
+    },
+    {
+     "label": "UNPROVEN",
+     "text": "The sources read do not report the exact date of Godfrey's death, the outcome of the scheduled Dec. 29 court appearance, or defense counsel's response to the new charge.",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 29, 2026 evening Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published a story found on the case. Local reporting on Dec. 29, 2026 included WCNC and Queen City News, listed by Google News, as well as WBTV at 10:51 a.m. ET and WSOC at 3:31 p.m. ET. Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No Targets. Just Truth.",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Race or ethnicity: none of the sources cited state the race or ethnicity of the people involved, so race is not stated here. No minor is named or pictured. No home address is published. No photos are used.",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2025-03-06",
+     "text": "REPORTED: James Godfrey is attacked on a Charlotte CATS bus and suffers severe injuries that leave him paralyzed. Early is arrested after the attack. (WBTV; WSOC)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "date": "2025-06-01",
+     "text": "REPORTED: Court records show Early was released from the Mecklenburg County jail in June 2025 (exact day not stated) after posting a $200,000 bond. (WBTV)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "date": "2026-03-01",
+     "text": "REPORTED: Early is arrested in March 2026 (exact day not stated) in an unrelated incident and charged with resisting a public officer and second-degree trespassing. (WBTV)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "date": "2026-12-28",
+     "text": "REPORTED: After Godfrey's death, Early is charged with second-degree murder without regard. (WBTV; WSOC)",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: WBTV and WSOC report the murder charge. WBTV reports Early was scheduled to appear in court this day. (WBTV; WSOC)",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "WBTV (Dec. 29, 2026): Man charged with murder after Charlotte bus attack paralyzed veteran",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/"
+    },
+    {
+     "label": "WSOC TV (Dec. 29, 2026): Man charged with murder after CATS bus attack victim dies",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "WBTV (local TV)",
+     "scope": "local",
+     "first": "2026-12-29T10:51:48-05:00",
+     "title": "Man charged with murder after Charlotte bus attack paralyzed veteran",
+     "url": "https://www.wbtv.com/2026/12/29/man-charged-with-murder-after-charlotte-bus-attack-paralyzed-veteran/",
+     "days_after": 1,
+     "how": "article page publish timestamp (datePublished 2026-12-29T15:51:48Z / 10:51 a.m. ET)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WSOC TV (local TV)",
+     "scope": "local",
+     "first": "2026-12-29T15:31:14-05:00",
+     "title": "Man charged with murder after CATS bus attack victim dies",
+     "url": "https://www.wsoctv.com/news/local/man-charged-with-murder-after-cats-bus-attack-victim-dies/AW4EY3WBIBGFBES5DHPCI6QTCA/",
+     "days_after": 1,
+     "how": "article page publish timestamp (datePublished 2026-12-29T20:31:14Z / 3:31 p.m. ET)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Moses Luther Early\" OR \"Moses Early\" OR \"James Godfrey\" OR \"James Markham Godfrey\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "charlotte-cmpd-godfrey",
+     "org": "Charlotte-Mecklenburg Police Department",
+     "emails": [],
+     "phones": [
+      {
+       "value": "704-432-6296",
+       "role": "Public Records Unit",
+       "source_url": "https://www.charlottenc.gov/cmpd/Our-Organization",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "CMPD organization and contacts",
+       "url": "https://www.charlottenc.gov/cmpd/Our-Organization"
+      }
+     ]
+    },
+    {
+     "id": "charlotte-meck-da-godfrey",
+     "org": "Mecklenburg County District Attorney's Office (NC Prosecutorial District 26)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "704-686-0700",
+       "role": "Main line",
+       "source_url": "https://charmeckda.com/",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Official District Attorney website",
+       "url": "https://charmeckda.com/"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Any person may lawfully request releasable public records from the Charlotte-Mecklenburg Police Department or the Charlotte Area Transit System under the North Carolina Public Records Law (N.C. Gen. Stat. Ch. 132), subject to exemptions, or send a courteous inquiry to the Mecklenburg County District Attorney's Office about the case status. The defendant is presumed innocent unless proven guilty. Never harass or threaten any victim, witness, defendant, officer or attorney. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Charlotte-Mecklenburg Police Department",
+      "url": "https://www.charlottenc.gov/cmpd/Our-Organization"
+     },
+     {
+      "label": "Mecklenburg County District Attorney",
+      "url": "https://charmeckda.com/"
+     },
+     {
+      "label": "North Carolina Public Records Law, Chapter 132",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_132.html"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 28, 2026 (second-degree murder charge). Approximate development dates (2025-06-01 and 2026-03-01) mark the month reported. All 32 tracked national outlets (34 domains) were checked Dec. 29, 2026 evening via Google News RSS site: searches (0 errors); 0/32 found. Not found is a data point, not proof, and says nothing about why. No photos used. No Targets. Just Truth.",
+   "related": [],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "leah-clubb-mocksville",
+   "times": true,
+   "share": "Leah Camille Clubb, 30, was fatally shot in Mocksville, North Carolina, on Dec. 28, 2026, while her four children were with her. A domestic violence protective order she had obtained against Christopher Michael Clubb, 33, who also died at the scene, had been dismissed by a court on Nov. 16. 0 of 32 tracked national outlets found.",
+   "person": "Leah Camille Clubb, 30 (victim); Christopher Michael Clubb, 33 (died at the scene; investigation ongoing)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-28",
+   "title": "Mother of Four Fatally Shot Six Weeks After Court Dismissed Protective Order: Mocksville, NC",
+   "hero": "On the morning of Dec. 28, 2026, Davie County deputies found Leah Camille Clubb, 30, fatally shot in a Mocksville parking lot; her four children were present and were not physically injured. Christopher Michael Clubb, 33, the children's father, also died at the scene. Sheriff's records show a domestic violence protective order was issued Aug. 28 and dismissed by the court Nov. 16, 2026. Checked Dec. 29, 2026: 0 of 32 tracked national outlets found.",
+   "summary": "Leah Camille Clubb, 30, was fatally shot in Mocksville on Dec. 28, 2026, in the presence of her four children. A court had dismissed a protective order against Christopher Clubb on Nov. 16; he also died at the scene. Reported by the Davie County Enterprise Record and ABC45. 0 of 32 tracked national outlets found.",
+   "facts": [
+    {
+     "label": "REPORTED",
+     "text": "Initial call: Davie County Sheriff's Office deputies responded around 6:34 a.m. on Dec. 28, 2026, to calls reporting gunshots near East Lexington Road and East Lake Drive in Mocksville. They found Leah Camille Clubb, 30, with a gunshot wound. (Davie County Enterprise Record; ABC45)",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Children: Four children were present. None were physically injured, and all four were placed in the care of the Davie County Department of Social Services. Investigators identified Christopher Clubb as their father. (Davie County Enterprise Record; ABC45)",
+     "url": "https://abc45.com/news/local/two-dead-four-children-unharmed-following-shooting-in-mocksville"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Second death: While deputies were at the scene, Christopher Michael Clubb, 33, exited an apartment armed with a firearm. A deputy fired one round toward him; the sheriff's office said he then died at the scene by suicide. Both were pronounced dead. (Davie County Enterprise Record; ABC45)",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Earlier call and protective order: The sheriff's office release, quoted by the Davie County Enterprise Record, states that deputies responded Aug. 27, 2026 to a reported misdemeanor crime of domestic violence involving the two. A domestic violence protective order listing Leah Clubb as complainant and Christopher Clubb as defendant was issued Aug. 28, 2026, and the court dismissed it on Nov. 16, 2026. ABC45 reports the same sequence. (Davie County Enterprise Record; ABC45)",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Investigation: The N.C. State Bureau of Investigation is investigating the deputy's use of force. The North Carolina Office of the Chief Medical Examiner is to conduct autopsies to determine the cause and manner of both deaths. ABC45 reported that authorities had not determined a motive. (Davie County Enterprise Record; ABC45)",
+     "url": "https://abc45.com/news/local/two-dead-four-children-unharmed-following-shooting-in-mocksville"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Family statement, as relayed by Us Weekly: Citing WFMY News 2, Us Weekly reported that Leah Clubb's father, Tim West, said the couple was estranged and that she had told him several times she was scared. (Us Weekly)",
+     "url": "https://www.usmagazine.com/crime-news/news/mom-shot-after-protective-order-against-husband-expired/"
+    },
+    {
+     "label": "UNPROVEN",
+     "text": "The sources read do not give the court's reason for dismissing the protective order or the results of the autopsies. Us Weekly reported on Dec. 29 that the sheriff's statement did not confirm that Christopher Clubb shot Leah Clubb; no charges were reported in the sources read.",
+     "url": "https://www.usmagazine.com/crime-news/news/mom-shot-after-protective-order-against-husband-expired/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "If you or someone you know is in crisis, call or text 988. The National Domestic Violence Hotline is 1-800-799-7233 (text START to 88788). (ABC45; Us Weekly)",
+     "url": "https://abc45.com/news/local/two-dead-four-children-unharmed-following-shooting-in-mocksville"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 29, 2026 evening Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published a story found on the case. Local reports on Dec. 28, 2026 included the Davie County Enterprise Record at 9:35 a.m. ET and ABC45 at 6:16 p.m. ET. Us Weekly's Dec. 29 headline said the protective order had 'expired'; its article text, like the two local reports, said the court dismissed it in November. Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No Targets. Just Truth.",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Race or ethnicity: none of the sources cited state the race or ethnicity of the people involved, so race is not stated here. No minor is named or pictured. No home address is published. No photos are used.",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-08-27",
+     "text": "DOCUMENTED: Davie County deputies respond to a reported misdemeanor domestic violence incident involving Leah and Christopher Clubb. (Davie County Enterprise Record; ABC45)",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "date": "2026-08-28",
+     "text": "DOCUMENTED: A domestic violence protective order is issued, with Leah Clubb as complainant and Christopher Clubb as defendant. (Davie County Enterprise Record; ABC45)",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "date": "2026-11-16",
+     "text": "DOCUMENTED: The court dismisses the protective order. (Davie County Enterprise Record; ABC45)",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "date": "2026-12-28",
+     "text": "REPORTED: Leah Clubb is fatally shot in Mocksville; Christopher Clubb dies at the scene. The State Bureau of Investigation is contacted to investigate the deputy's use of force. (Davie County Enterprise Record; ABC45)",
+     "url": "https://abc45.com/news/local/two-dead-four-children-unharmed-following-shooting-in-mocksville"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: Us Weekly, outside the 32 tracked national outlets, publishes a report citing the sheriff's office and WFMY News 2. (Us Weekly)",
+     "url": "https://www.usmagazine.com/crime-news/news/mom-shot-after-protective-order-against-husband-expired/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "Davie County Enterprise Record (Dec. 28, 2026): Two dead after Monday morning shooting",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/"
+    },
+    {
+     "label": "ABC45 (Dec. 28, 2026): Two dead, four children unharmed following shooting in Mocksville",
+     "url": "https://abc45.com/news/local/two-dead-four-children-unharmed-following-shooting-in-mocksville"
+    },
+    {
+     "label": "Us Weekly (Dec. 29, 2026): Mom of 4 Fatally Shot in Front of Children After Protective Order Against Estranged Husband Expired",
+     "url": "https://www.usmagazine.com/crime-news/news/mom-shot-after-protective-order-against-husband-expired/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "Davie County Enterprise Record (local newspaper)",
+     "scope": "local",
+     "first": "2026-12-28T09:35:00-05:00",
+     "title": "Two dead after Monday morning shooting",
+     "url": "https://ourdavie.com/2026/12/28/two-dead-after-monday-morning-shooting/",
+     "days_after": 0,
+     "how": "article page publish timestamp (datePublished 2026-12-28T14:35:00Z / 9:35 a.m. ET)"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "ABC45 (local TV)",
+     "scope": "local",
+     "first": "2026-12-28T18:16:35-05:00",
+     "title": "Two dead, four children unharmed following shooting in Mocksville",
+     "url": "https://abc45.com/news/local/two-dead-four-children-unharmed-following-shooting-in-mocksville",
+     "days_after": 0,
+     "how": "article page publish timestamp (datePublished 2026-12-28T18:16:35-05:00)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (\"Leah Clubb\" OR \"Christopher Clubb\" OR \"Leah Camille Clubb\" OR \"Christopher Michael Clubb\"). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "davie-nc-so",
+     "org": "Davie County Sheriff's Office (North Carolina)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "336-751-6238",
+       "role": "Sheriff's Office non-emergency line",
+       "source_url": "https://dcsonc.com/contacts.htm",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Sheriff's Office contacts",
+       "url": "https://dcsonc.com/contacts.htm"
+      }
+     ]
+    },
+    {
+     "id": "davie-nc-da",
+     "org": "Davie County District Attorney, Mocksville (North Carolina)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "336-936-3010",
+       "role": "District Attorney",
+       "source_url": "https://www.nccourts.gov/locations/davie-county/contact-directory",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Davie County Contact Directory (NC Judicial Branch)",
+       "url": "https://www.nccourts.gov/locations/davie-county/contact-directory"
+      }
+     ]
+    },
+    {
+     "id": "davie-nc-clerk",
+     "org": "Davie County Clerk of Superior Court (North Carolina)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "336-936-3000",
+       "role": "Clerk of Superior Court",
+       "source_url": "https://www.nccourts.gov/locations/davie-county/contact-directory",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "Davie County Contact Directory (NC Judicial Branch)",
+       "url": "https://www.nccourts.gov/locations/davie-county/contact-directory"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Any person may lawfully request releasable public records from the Davie County Sheriff's Office under the North Carolina Public Records Law (N.C. Gen. Stat. Ch. 132), subject to exemptions for active investigations, or ask the Davie County Clerk of Superior Court about public court records. A courteous inquiry may be sent to the District Attorney's Office about the status of the investigation. Please respect the privacy of the surviving children. Never harass or threaten any victim, witness, defendant, officer or attorney. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "Davie County Sheriff's Office",
+      "url": "https://dcsonc.com/contacts.htm"
+     },
+     {
+      "label": "Davie County Court Directory",
+      "url": "https://www.nccourts.gov/locations/davie-county/contact-directory"
+     },
+     {
+      "label": "North Carolina Public Records Law, Chapter 132",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_132.html"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 28, 2026 (the shooting). All 32 tracked national outlets (34 domains) were checked Dec. 29, 2026 evening via Google News RSS site: searches (0 errors); 0/32 found. Not found is a data point, not proof, and says nothing about why. No photos used. No Targets. Just Truth.",
+   "related": [],
+   "clauses": [
+    "preamble",
+    "am14"
+   ]
+  },
+  {
+   "id": "iaeger-wv-mayor-recorder-embezzlement",
+   "times": true,
+   "share": "McDowell County, West Virginia deputies arrested Iaeger Mayor Joe David Ford, 71, and Town Recorder Robert Bowles, 45, on Dec. 29, 2026, on charges including embezzlement and falsifying accounts. Ford denied misappropriating town money. 0 of 32 tracked national outlets found.",
+   "person": "Joe David Ford, 71 (Iaeger mayor; charged, not convicted); Robert Bowles, 45 (town recorder; charged, not convicted)",
+   "late_after": 3,
+   "score": false,
+   "date": "2026-12-29",
+   "title": "Mayor and Town Recorder Arrested on Embezzlement and Falsifying Accounts Charges: Iaeger, WV",
+   "hero": "On Dec. 29, 2026, McDowell County Sheriff's deputies arrested Iaeger Mayor Joe David Ford, 71, and Town Recorder Robert Bowles, 45. Both are charged with embezzlement and falsifying accounts, among other charges. Deputies found more than 50 town reimbursements to Ford, totaling more than $100,000, without receipts or documentation. Ford denied misappropriating the town's money. Checked Dec. 29, 2026: 0 of 32 tracked national outlets found.",
+   "summary": "Iaeger, West Virginia's mayor and town recorder were arrested Dec. 29, 2026 on charges including embezzlement and falsifying accounts. The mayor denied misappropriating town money. Reported by WVVA and WVNS. 0 of 32 tracked national outlets found.",
+   "facts": [
+    {
+     "label": "REPORTED",
+     "text": "Arrests and charges: McDowell County Sheriff's deputies arrested Mayor Joe David Ford, 71, and Robert Bowles, 45, on the afternoon of Dec. 29, 2026, Chief Deputy Dalton Martin told WVVA. Both are charged with embezzlement and falsifying accounts. WVNS reports that McDowell County Magistrate Court records also list a charge against Ford concerning itemized statements of claims. (WVVA; WVNS) Both men are charged, not convicted, and are presumed innocent.",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Payments to the mayor: Deputies found more than 50 reimbursements from the town to Ford, totaling more than $100,000, that did not have receipts or documentation. (WVVA) Lootpress, citing the criminal complaint, put the transactions associated with Ford at $106,772.53 and said investigators alleged that more than $100,000 in transactions lacked adequate supporting documentation. (Lootpress)",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Mayor's response: Ford denied misappropriating the town's money, according to a police report cited by WVVA. (WVVA; Lootpress)",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Town recorder: Bowles allegedly admitted to forging Ford's signature, issuing checks with no work performed, giving himself fraudulent reimbursement checks and using town money for personal purchases. Deputies found 62 checks to a local business totaling more than $53,000. Bowles is also charged with conspiracy. (WVVA)",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "REPORTED",
+     "text": "Ongoing investigation: Martin said five more people will be charged and arrested as a result of the month-long investigation. (WVVA)",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "UNPROVEN",
+     "text": "The sources read do not report bond amounts, court dates, whether any money has been recovered, or the identities of others who may be charged.",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Media malfeasance: what the record shows (Dec. 29, 2026 evening Google News RSS sweep, 32 tracked national outlets / 34 domains, 0 errors): 0 of 32 tracked national outlets published a story found on the case. WVNS published at 5:38 p.m. ET and WVVA at 5:43 p.m. ET on Dec. 29, 2026. Absence from Google News is a data point, not proof, and says nothing about why an outlet did not publish. No Targets. Just Truth.",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "DOCUMENTED",
+     "text": "Race or ethnicity: none of the sources cited state the race or ethnicity of the people involved, so race is not stated here. No minor is named or pictured. No home address is published. No photos are used.",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    }
+   ],
+   "developments": [
+    {
+     "date": "2026-12-29",
+     "text": "REPORTED: McDowell County deputies arrest Iaeger Mayor Joe David Ford and Town Recorder Robert Bowles on charges including embezzlement and falsifying accounts. (WVVA; WVNS)",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    }
+   ],
+   "commentary": [
+    {
+     "label": "WVVA (Dec. 29, 2026): Iaeger mayor, town recorder arrested",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/"
+    },
+    {
+     "label": "WVNS (Dec. 29, 2026): Mayor of Iaeger arrested on counts of embezzlement, falsifying accounts",
+     "url": "https://www.wvnstv.com/news/crime/mcdowell-county-crime/mayor-of-iager-arrested-on-counts-of-embezzlement-falsifying-accounts/"
+    },
+    {
+     "label": "Lootpress (Dec. 29, 2026): McDowell County mayor, town recorder charged with embezzlement of municipal funds",
+     "url": "https://www.lootpress.com/mcdowell-county-mayor-town-recorder-charged-with-embezzlement-of-municipal-funds/"
+    }
+   ],
+   "timeline": [
+    {
+     "outlet_id": null,
+     "outlet": "WVNS (local TV)",
+     "scope": "local",
+     "first": "2026-12-29T17:38:43-05:00",
+     "title": "Mayor of Iaeger arrested on counts of embezzlement, falsifying accounts",
+     "url": "https://www.wvnstv.com/news/crime/mcdowell-county-crime/mayor-of-iager-arrested-on-counts-of-embezzlement-falsifying-accounts/",
+     "days_after": 0,
+     "how": "WVNS public RSS feed timestamp (22:38:43 GMT / 5:38 p.m. ET); full article was not accessible"
+    },
+    {
+     "outlet_id": null,
+     "outlet": "WVVA (local TV)",
+     "scope": "local",
+     "first": "2026-12-29T17:43:29-05:00",
+     "title": "Iaeger mayor, town recorder arrested",
+     "url": "https://www.wvva.com/2026/12/29/iaeger-mayor-town-recorder-arrested/",
+     "days_after": 0,
+     "how": "article page publish timestamp (datePublished 2026-12-29T22:43:29Z / 5:43 p.m. ET)"
+    },
+    {
+     "outlet_id": "nypost",
+     "outlet": "New York Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "fox",
+     "outlet": "Fox News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cbs",
+     "outlet": "CBS News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nyt",
+     "outlet": "The New York Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "usatoday",
+     "outlet": "USA Today",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "abc",
+     "outlet": "ABC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsweek",
+     "outlet": "Newsweek",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailywire",
+     "outlet": "The Daily Wire",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "nbc",
+     "outlet": "NBC News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "washtimes",
+     "outlet": "The Washington Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "guardian",
+     "outlet": "The Guardian (US edition)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "cnn",
+     "outlet": "CNN",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "breitbart",
+     "outlet": "Breitbart News",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "ap",
+     "outlet": "Associated Press",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "reuters",
+     "outlet": "Reuters",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "msnow",
+     "outlet": "MS NOW (formerly MSNBC)",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "npr",
+     "outlet": "NPR",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "pbs",
+     "outlet": "PBS NewsHour",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wsj",
+     "outlet": "The Wall Street Journal",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "wapo",
+     "outlet": "The Washington Post",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "latimes",
+     "outlet": "Los Angeles Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "politico",
+     "outlet": "POLITICO",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "thehill",
+     "outlet": "The Hill",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "axios",
+     "outlet": "Axios",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bloomberg",
+     "outlet": "Bloomberg",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "examiner",
+     "outlet": "Washington Examiner",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "dailycaller",
+     "outlet": "Daily Caller",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "newsmax",
+     "outlet": "Newsmax",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "epoch",
+     "outlet": "The Epoch Times",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "huffpost",
+     "outlet": "HuffPost",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "time",
+     "outlet": "TIME",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    },
+    {
+     "outlet_id": "bi",
+     "outlet": "Business Insider",
+     "scope": "national",
+     "first": null,
+     "title": null,
+     "url": null,
+     "days_after": null,
+     "how": "Not found in Dec. 29, 2026 Google News site: searches (Iaeger). Not found is a data point, not proof, and says nothing about why."
+    }
+   ],
+   "contacts": [
+    {
+     "id": "mcdowell-wv-so",
+     "org": "McDowell County Sheriff's Office (West Virginia)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "304-436-8525",
+       "role": "Sheriff's Office desk phone",
+       "source_url": "https://mcdowellcountycommission.com/county-directory/",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "McDowell County office directory",
+       "url": "https://mcdowellcountycommission.com/county-directory/"
+      }
+     ]
+    },
+    {
+     "id": "mcdowell-wv-pa",
+     "org": "McDowell County Prosecuting Attorney (West Virginia)",
+     "emails": [],
+     "phones": [
+      {
+       "value": "304-436-8551",
+       "role": "Prosecuting Attorney office",
+       "source_url": "https://pai.wv.gov/offices/mcdowell-county-prosecutor-offices",
+       "checked": "2026-12-29"
+      }
+     ],
+     "urls": [
+      {
+       "label": "WV Prosecuting Attorneys Institute directory",
+       "url": "https://pai.wv.gov/offices/mcdowell-county-prosecutor-offices"
+      }
+     ]
+    }
+   ],
+   "action": {
+    "text": "Any person may lawfully submit a request for releasable public records to the McDowell County Sheriff's Office under the West Virginia Freedom of Information Act (W. Va. Code Ch. 29B), subject to exemptions for active investigations, or send a courteous inquiry to the McDowell County Prosecuting Attorney about the case status. The defendants are presumed innocent unless proven guilty. Never harass or threaten any victim, witness, defendant, officer or attorney. Lawful civil action only. No Targets. Just Truth.",
+    "links": [
+     {
+      "label": "McDowell County office directory",
+      "url": "https://mcdowellcountycommission.com/county-directory/"
+     },
+     {
+      "label": "McDowell County Prosecuting Attorney",
+      "url": "https://pai.wv.gov/offices/mcdowell-county-prosecutor-offices"
+     },
+     {
+      "label": "West Virginia Freedom of Information Act, Chapter 29B",
+      "url": "https://code.wvlegislature.gov/29B/"
+     }
+    ]
+   },
+   "method": "Day 0 = Dec. 29, 2026 (arrests). All 32 tracked national outlets (34 domains) were checked Dec. 29, 2026 evening via Google News RSS site: searches (0 errors); 0/32 found. Not found is a data point, not proof, and says nothing about why. No photos used. No Targets. Just Truth.",
    "related": [],
    "clauses": [
     "preamble",
